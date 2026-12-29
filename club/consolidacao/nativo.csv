@@ -1,0 +1,67 @@
+VA,bytes,significado
+0xca3c3f,e82c3df8ff,TEAM chama TEAM_BASE
+0xc6aa35,e886a30000,CLUB chama TEAM_CONTAINER
+0xc2798d,e8fefe7eff,TEAM_BASE chama 417890
+0xc74dde,e8ad2a7aff,TEAM_CONTAINER chama 417890
+0x417890,8bc1,registro em EAX
+0x4178c3,83c9ff,ECX = -1
+0x4178e8,894814894818,dois DWORD em +20 e +24
+0xc74e3e,895e68885e6c,vetor C+104 e byte C+108
+0xc6aacb,899e34010000889e38010000,vetor C+308 e byte C+312
+0xc6ac2b,899e1c010000,C+284
+0xca3cc0,899eb400000066899eb8000000,vetor T+180 e inicialização conjunta de dois bytes em T+184
+0xc7c660,33c089413889413c,T+56 e T+60
+0xc7d0d0,8b413c85c0740883f802740333c0c3b801000000c3,predicado 0 ou 2
+0xc7d0f0,8b413c83f801740883f810740333c0c3b801000000c3,predicado 1 ou 16
+0xc7d110,8b413c83f80b741283f80c740d83f812740883f80a740333c0c3b801000000c3,predicado 11 12 18 10
+0xc7d900,8b413c83f803740d83f80c7e0583f8117e0332c0c3b001c3,predicado 3 ou 13 a 17
+0xc6a68f,e88c8e0500,construção de CLUB_FINANCE_BASE
+0xcc3539,894604,DWORD F+4
+0xc6a7e4,014140014144,mesmo incremento F+64 e F+68
+0xcd3d94,c706b4945901,tabela CLUB_FINANCE em ESI
+0xc7d4b8,0fbe4c240c8d54240c894e3c,extensão de sinal de byte para DWORD em +60
+0xcd3e63,c7464864000000,DWORD F+72 recebe 100
+0xcc7b92,8bf18b464885c0,F+72 lido como DWORD
+0xcc7ba3,83f8647d15,limiar 100
+0xcc7bb0,dc0d50384801,"multiplicação pelo fator 0,01"
+0x1483850,7b14ae47e17a843f,constante
+0xf44d3b,6a0457ff5008,argumento de tamanho 4
+0x15994bc,70b4cc00,CLUB_FINANCE slot 2 aponta para 0xccb470
+0x15994f8,907bcc00,CLUB_FINANCE slot 17 aponta para 0xcc7b90
+0x15994f4,e0a7c600,CLUB_FINANCE slot 16 aponta para 0xc6a7e0
+0xccb479,8d4644508bcfc644240f00e8a7982700,endereço F+68 entregue a F44D30
+0xccb491,8d4e40518bcfe894982700,endereço F+64 entregue a F44D30
+0xccb664,8d8ec0000000518bcfe8be962700,endereço F+192 entregue a F44D30
+0xccb707,8d96b8000000528bcfe81b962700,endereço F+184 entregue a F44D30
+0xccb88c,8d4e48518bcfe899942700,endereço F+72 entregue a F44D30
+0xc7cc00,8b4424044083f8130f87f40000000fb68024cdc700ff248504cdc700,despacho do nome de equipe por código mais um
+0xc7cd24,0001070707070707070702030405070707070706,índices do despacho
+0xc7cd04,f4ccc7001cccc70040ccc70064ccc700acccc700d0ccc70088ccc70002cdc700,destinos
+0xc7eb5c,8b452c,código do formatador em EBP+44
+0xc7ec85,8b452c,segunda leitura do código do formatador
+0xc7cc35,689cb85901,rótulo de grupo 0
+0xc7cc59,6890b85901,rótulo de grupo 9
+0xc7cc7d,6884b85901,rótulo de grupo 10
+0xc7ccc5,686cb85901,rótulo de grupo 11
+0xc7cce9,685cb85901,rótulo de grupo 12
+0xc7cca1,6878b85901,rótulo de grupo 18
+0xc7eb5f,83f80275136a006834c35901,comparação e referência de texto 2
+0xc7eb77,83f80375136a006820c35901,comparação e referência de texto 3
+0xc7eb8f,83f80d75136a00680cc35901,comparação e referência de texto 13
+0xc7eba7,83f80e75136a0068e0c25901,comparação e referência de texto 14
+0xc7ebbf,83f80f75136a0068ccc25901,comparação e referência de texto 15
+0xc7ebd7,83f81075136a0068b8c25901,comparação e referência de texto 16
+0xc7ebef,83f81175136a0068a4c25901,comparação e referência de texto 17
+0xc7ec07,83f80475136a006888c25901,comparação e referência de texto 4
+0xc7ec1f,83f80575136a00686cc25901,comparação e referência de texto 5
+0xc7ec37,83f80675136a006850c25901,comparação e referência de texto 6
+0xc7ec4f,83f80775136a006834c25901,comparação e referência de texto 7
+0xc7ec88,83f80175136a00681cc25901,comparação e referência de texto 1
+0xc7eca0,83f80975136a006800c25901,comparação e referência de texto 9
+0xc7ecb8,83f80a75106a0068e4c15901,comparação e referência de texto 10
+0xc7eccd,83f81275106a0068c8c15901,comparação e referência de texto 18
+0xc7ece2,83f80b75106a0068acc15901,comparação e referência de texto 11
+0xc7ecf7,83f80c75106a006890c15901,comparação e referência de texto 12
+0xc7ed0c,83f80875106a006870c75901,comparação e referência de texto 8
+0xc7ed21,83f81375076858c75901,comparação e referência de texto 19
+0xc7ed2d,83f8147513683c872901,comparação e referência de texto 20

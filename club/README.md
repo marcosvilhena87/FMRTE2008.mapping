@@ -1,5 +1,7 @@
 # Fase 06 — Club, Clubs, Teams e PlayersList
 
+A [auditoria 06.1](consolidacao/README.md) complementa esta etapa com os códigos nativos de equipe e a largura de F+72.
+
 A seleção identifica uma equipe. O construtor 1052 recebe T, conserva esse endereço em teamPointer e chama 1000 para obter C. Duas equipes do mesmo clube compartilham as informações institucionais e podem ter reputação, estádio, classificação e jogadores diferentes. O inventário não contém uma classe gerenciada Team singular. A instância Club combina duas bases.
 
 ## Identificação e hierarquia
@@ -81,7 +83,7 @@ Os [19 vínculos](vinculos.csv) incluem Text e Checked. Os [52 eventos](eventos.
 |9, 10, 11, 18|Sub23, Sub21, Sub19, Sub20|
 |Outros, inclusive 12|Desconhecida|
 
-Não há rótulo independente para reservas nesse switch. Equiparar toda equipe B às reservas ou atribuir essa função ao código 12 exigiria evidência adicional.
+O editor não oferece rótulos independentes para reservas e Sub-18. A [análise nativa posterior](consolidacao/categorias.csv) identificou os códigos 1 e 12 na 52395.
 
 1078 lê o total em Tᵢ+184. Zero encerra a carga. O vetor gerenciado é alocado antes do limite de 200. Para 1 a 199, P = D(D(Tᵢ+180)+4j). 787 exige D(P) igual a OffsetPlayer antes de chamar 744. O marcador específico do híbrido não é testado como alternativa. Entradas rejeitadas permanecem nulas.
 

@@ -1,0 +1,33 @@
+rid,IL,chave,valor,mascara,PT,EN
+223,IL_0027,3001,0,0x1,Jogadores podem se transferir a custo zero,Players may move freely
+223,IL_004D,3002,1,0x2,Joadores podem ser emprestados,Players may go on loan
+223,IL_0073,3003,2,0x4,Clube Mãe tem direito de opção na compra de jogadores do clube “filho”,Main club has first option to buy
+223,IL_0099,3004,3,0x8,Efectuar jogos amigaveis entre as duas equipas,Play friendlies
+223,IL_00BF,3005,8,0x100,Pagamento anual,Annual payment fee
+223,IL_00E6,3006,9,0x200,Ajudar o clube filho a actualizar as suas instalações,Help feeder club with a one-off upgrade to their facilities
+223,IL_010D,3007,11,0x800,A presença do Clube Mãe no país do clube filho é um grande beneficio para as vendas de merchandising,"The presence of main club, in the feeder club country is a majos benefit for all merchandising sales"
+224,IL_0028,3008,33,,Uma parceria local onde os jogadores podem ser emprestados,A local partnership in which players are loaned
+224,IL_004F,3009,65,,Uma parceria nacional onde os jogadores podem ser emprestados,A national partnership in which players are loaned
+224,IL_0079,3010,261,,Clube Mãe tem direito de opção na compra de jogadores do clube “filho”,The parent team has first option on the feeder club's players
+224,IL_00A3,3011,389,,Para evitar regulamentos de licenças de trabalho.,To avoid work permit regulations.
+224,IL_00CD,3012,513,,Benefícios financeiros para ambas as equipas,Financial benefits for both teams
+224,IL_00F7,3013,1025,,Uma parceria internacional onde os jogadores podem ser emprestados,An international partnership in witch players are loaned
+1138,IL_00E4,8001,10,,Sub21,U21
+1138,IL_0119,8002,9,,Sub23,U23
+1138,IL_014E,8003,18,,Sub20,U20
+1138,IL_0183,8004,11,,Sub19,U19
+1138,IL_01B8,8005,3,,B,B
+1138,IL_01EA,8006,13,,C,C
+1138,IL_021C,8007,outros,,Desconhecida,Unknown
+576,IL_001B,0022,,,Profissional,Profissional
+576,IL_0036,0023,,,Semi-Profissional,Semi-Profissional
+576,IL_0051,0024,,,Amador,Amateur
+1140,IL_0011,8008,,,Nome,Name
+1140,IL_0031,8009,,,CA,CA
+1140,IL_0051,8010,,,PA,PA
+1140,IL_0071,8011,,,Nacionalidade,Nation
+1140,IL_0091,8012,,,Idade,Age
+1140,IL_00B1,8013,,,Int.,Caps.
+1140,IL_00D1,8014,,,Int G.,Int G.
+1140,IL_00F1,8015,,,S21 Int,S21 Caps
+1140,IL_0112,8016,,,S21 G.,S21 G.

@@ -1,0 +1,321 @@
+token,campo,tipo,classe,b44497,b48774,b52395,b52512,R,W,endereco,locais
+0x04000152,FMRTE.GameClasses.Leagues::OffsetLeagueID,int16,comum,20,20,20,20,2,1,0,291/IL_0002/stsfld 295/IL_0012/ldsfld 305/IL_001B/ldsfld
+0x04000153,FMRTE.GameClasses.Leagues::OffsetLeagueNamePTR,int16,comum,60,60,60,60,3,1,0,291/IL_0009/stsfld 296/IL_0012/ldsfld 298/IL_0001/ldsfld 305/IL_0009/ldsfld
+0x04000154,FMRTE.GameClasses.Leagues::OffsetLeaguesList,int32,variável,22400372,22558692,22639428,22639428,1,4,0,293/IL_0024/stsfld 293/IL_0039/stsfld 293/IL_004E/stsfld 293/IL_0063/stsfld 608/IL_0029/ldsfld
+0x04000155,FMRTE.GameClasses.Leagues::OffsetStandingTeamPtr,int16,comum,0,0,0,0,1,1,0,291/IL_000F/stsfld 326/IL_0009/ldsfld
+0x04000156,FMRTE.GameClasses.Leagues::OffsetStandingGamesPlayed,int16,comum,21,21,21,21,2,1,0,291/IL_0016/stsfld 326/IL_001B/ldsfld 327/IL_0006/ldsfld
+0x04000157,FMRTE.GameClasses.Leagues::OffsetStandingGamesWon,int16,comum,22,22,22,22,2,1,0,291/IL_001D/stsfld 326/IL_002D/ldsfld 327/IL_001E/ldsfld
+0x04000158,FMRTE.GameClasses.Leagues::OffsetStandingGamesLost,int16,comum,24,24,24,24,2,1,0,291/IL_0024/stsfld 326/IL_003F/ldsfld 327/IL_0036/ldsfld
+0x04000159,FMRTE.GameClasses.Leagues::OffsetStandingGamesDraws,int16,comum,23,23,23,23,2,1,0,291/IL_002B/stsfld 326/IL_0051/ldsfld 327/IL_004E/ldsfld
+0x0400015A,FMRTE.GameClasses.Leagues::OffsetStandingGoalsScored,int16,comum,26,26,26,26,2,1,0,291/IL_0032/stsfld 326/IL_0075/ldsfld 327/IL_007E/ldsfld
+0x0400015B,FMRTE.GameClasses.Leagues::OffsetStandingGoalsAllowed,int16,comum,28,28,28,28,2,1,0,291/IL_0039/stsfld 326/IL_0063/ldsfld 327/IL_0066/ldsfld
+0x0400015C,FMRTE.GameClasses.Leagues::OffsetStandingTotalPts,int16,comum,30,30,30,30,3,1,0,291/IL_0040/stsfld 326/IL_0087/ldsfld 326/IL_00AC/ldsfld 327/IL_0096/ldsfld
+0x0400015D,FMRTE.GameClasses.Leagues::OffsetStandingPosition,int16,comum,4,4,4,4,1,1,0,291/IL_0046/stsfld 326/IL_0099/ldsfld
+0x0400017F,FMRTE.GameClasses.Contracts::OffsetAgreedPrice,int16,comum,56,56,56,56,2,1,0,363/IL_0052/ldsfld 364/IL_007E/ldsfld 365/IL_0073/stsfld
+0x04000180,FMRTE.GameClasses.Contracts::OffsetPlayerContract,int16,comum,396,396,396,396,2,1,0,365/IL_0005/stsfld 367/IL_0001/ldsfld 368/IL_0001/ldsfld
+0x04000181,FMRTE.GameClasses.Contracts::OffsetPlayerPointer,int16,comum,4,4,4,4,2,1,0,356/IL_0045/ldsfld 363/IL_002E/ldsfld 365/IL_000B/stsfld
+0x04000182,FMRTE.GameClasses.Contracts::OffsetClubPointer,int16,comum,8,8,8,8,2,1,0,356/IL_0033/ldsfld 363/IL_001C/ldsfld 365/IL_0011/stsfld
+0x04000183,FMRTE.GameClasses.Contracts::OffsetSalario,int16,comum,16,16,16,16,4,1,0,356/IL_0057/ldsfld 357/IL_0036/ldsfld 363/IL_0040/ldsfld 364/IL_0006/ldsfld 365/IL_0018/stsfld
+0x04000184,FMRTE.GameClasses.Contracts::OffsetDataInicioDM,int16,comum,24,24,24,24,4,1,0,356/IL_00F9/ldsfld 357/IL_010E/ldsfld 363/IL_009A/ldsfld 364/IL_0066/ldsfld 365/IL_001F/stsfld
+0x04000185,FMRTE.GameClasses.Contracts::OffsetDataInicioAno,int16,comum,26,26,26,26,4,1,0,356/IL_00E7/ldsfld 357/IL_00F6/ldsfld 363/IL_0088/ldsfld 364/IL_004E/ldsfld 365/IL_0026/stsfld
+0x04000186,FMRTE.GameClasses.Contracts::OffsetDataFimDM,int16,comum,32,32,32,32,4,1,0,356/IL_00D5/ldsfld 357/IL_00DE/ldsfld 363/IL_0076/ldsfld 364/IL_0036/ldsfld 365/IL_002D/stsfld
+0x04000187,FMRTE.GameClasses.Contracts::OffsetDataFimAno,int16,comum,34,34,34,34,4,1,0,356/IL_00C3/ldsfld 357/IL_00C6/ldsfld 363/IL_0064/ldsfld 364/IL_001E/ldsfld 365/IL_0034/stsfld
+0x04000188,FMRTE.GameClasses.Contracts::OffsetSquadStatus,int16,comum,37,37,37,37,2,1,0,356/IL_007B/ldsfld 357/IL_0066/ldsfld 365/IL_003B/stsfld
+0x04000189,FMRTE.GameClasses.Contracts::OffsetTransfLoanStatus,int16,comum,39,39,39,39,2,1,0,356/IL_008D/ldsfld 357/IL_007E/ldsfld 365/IL_0042/stsfld
+0x0400018A,FMRTE.GameClasses.Contracts::OffsetUnhappy,int16,comum,40,40,40,40,2,1,0,356/IL_009F/ldsfld 357/IL_0096/ldsfld 365/IL_0049/stsfld
+0x0400018B,FMRTE.GameClasses.Contracts::OffsetHappiness,int16,comum,48,48,48,48,2,1,0,356/IL_00B1/ldsfld 357/IL_00AE/ldsfld 365/IL_0050/stsfld
+0x0400018C,FMRTE.GameClasses.Contracts::OffsetSquadNumber,int16,comum,49,49,49,49,2,1,0,356/IL_0069/ldsfld 357/IL_004E/ldsfld 365/IL_0057/stsfld
+0x0400018D,FMRTE.GameClasses.Contracts::OffsetApearsBonus,int16,comum,72,72,72,72,2,1,0,356/IL_000F/ldsfld 357/IL_0006/ldsfld 365/IL_005E/stsfld
+0x0400018E,FMRTE.GameClasses.Contracts::OffsetGoalBonus,int16,comum,76,76,76,76,0,1,0,365/IL_0065/stsfld
+0x0400018F,FMRTE.GameClasses.Contracts::OffsetCleanSheetBonus,int16,comum,80,80,80,80,2,1,0,356/IL_0021/ldsfld 357/IL_001E/ldsfld 365/IL_006C/stsfld
+0x0400023A,FMRTE.GameClasses.Nations::OffsetNationsList,int32,somente alternativo,,,,,1,4,0,505/IL_0024/stsfld 505/IL_0039/stsfld 505/IL_004E/stsfld 505/IL_0063/stsfld 610/IL_0029/ldsfld
+0x0400023B,FMRTE.GameClasses.Nations::OffsetNationID,int16,comum,20,20,20,20,3,1,0,504/IL_0002/stsfld 507/IL_0012/ldsfld 510/IL_0001/ldsfld 540/IL_003F/ldsfld
+0x0400023C,FMRTE.GameClasses.Nations::OffsetNationName,int16,comum,40,40,40,40,3,1,0,504/IL_0009/stsfld 509/IL_0001/ldsfld 511/IL_0012/ldsfld 540/IL_0075/ldsfld
+0x0400023D,FMRTE.GameClasses.Nations::OffsetNationLeagueStandard,int16,comum,247,247,247,247,2,1,0,504/IL_0013/stsfld 540/IL_0063/ldsfld 541/IL_0066/ldsfld
+0x0400023E,FMRTE.GameClasses.Nations::OffsetNationRep,int16,comum,268,268,268,268,2,1,0,504/IL_001D/stsfld 540/IL_0087/ldsfld 541/IL_007E/ldsfld
+0x0400023F,FMRTE.GameClasses.Nations::OffsetNationEconomicFactor,int16,comum,249,249,249,249,2,1,0,504/IL_0027/stsfld 540/IL_001B/ldsfld 541/IL_001E/ldsfld
+0x04000240,FMRTE.GameClasses.Nations::OffsetNationDevelopment,int16,comum,244,244,244,244,2,1,0,504/IL_0031/stsfld 540/IL_0009/ldsfld 541/IL_0006/ldsfld
+0x04000241,FMRTE.GameClasses.Nations::OffsetNationEUMember,int16,comum,245,245,245,245,2,1,0,504/IL_003B/stsfld 540/IL_002D/ldsfld 541/IL_0036/ldsfld
+0x04000242,FMRTE.GameClasses.Nations::OffsetNationImportance,int16,comum,246,246,246,246,2,1,0,504/IL_0045/stsfld 540/IL_0051/ldsfld 541/IL_004E/ldsfld
+0x040002EB,FMRTE.GameClasses.Players::OffsetPlayerID,int16,comum,256,256,256,256,3,3,0,747/IL_0076/ldsfld 747/IL_0238/ldsfld 754/IL_000F/stsfld 755/IL_000F/stsfld 756/IL_000F/stsfld 759/IL_0012/ldsfld
+0x040002EC,FMRTE.GameClasses.Players::OffsetFirstName,int16,comum,280,280,280,280,5,3,0,749/IL_00DA/ldsfld 754/IL_0019/stsfld 755/IL_0019/stsfld 756/IL_0019/stsfld 760/IL_0019/ldsfld 761/IL_000A/ldsfld 764/IL_0012/ldsfld 765/IL_0012/ldsfld
+0x040002ED,FMRTE.GameClasses.Players::OffsetLastName,int16,comum,284,284,284,284,5,3,0,749/IL_00F2/ldsfld 754/IL_0023/stsfld 755/IL_0023/stsfld 756/IL_0023/stsfld 762/IL_000A/ldsfld 764/IL_0029/ldsfld 766/IL_0012/ldsfld 768/IL_0019/ldsfld
+0x040002EE,FMRTE.GameClasses.Players::OffsetCommonName,int16,comum,288,288,288,288,5,3,0,749/IL_010A/ldsfld 754/IL_002D/stsfld 755/IL_002D/stsfld 756/IL_002D/stsfld 763/IL_000A/ldsfld 764/IL_0040/ldsfld 767/IL_0012/ldsfld 769/IL_0019/ldsfld
+0x040002EF,FMRTE.GameClasses.Players::OffsetNames,int16,comum,36,36,36,36,26,3,0,747/IL_0261/ldsfld 747/IL_0278/ldsfld 747/IL_028F/ldsfld 748/IL_0007/ldsfld 748/IL_001E/ldsfld 748/IL_0035/ldsfld 754/IL_0034/stsfld 755/IL_0034/stsfld 756/IL_0034/stsfld 760/IL_0028/ldsfld 764/IL_0021/ldsfld 764/IL_0038/ldsfld 764/IL_0053/ldsfld 765/IL_0021/ldsfld 766/IL_0021/ldsfld 767/IL_0021/ldsfld 768/IL_0028/ldsfld 769/IL_002B/ldsfld 770/IL_0001/ldsfld 771/IL_0001/ldsfld 1186/IL_0028/ldsfld 1187/IL_0019/ldsfld 1188/IL_0019/ldsfld 1189/IL_0019/ldsfld 1190/IL_0028/ldsfld 1191/IL_0028/ldsfld 1228/IL_0006/ldsfld 1229/IL_0006/ldsfld 1230/IL_0006/ldsfld
+0x040002F0,FMRTE.GameClasses.Players::OffsetPersonality,int16,comum,440,440,440,440,2,3,0,754/IL_0005/stsfld 755/IL_0005/stsfld 756/IL_0005/stsfld 782/IL_0010/ldsfld 786/IL_0001/ldsfld
+0x040002F1,FMRTE.GameClasses.Players::OffsetNationPtr,int16,comum,316,316,316,316,2,3,0,747/IL_024A/ldsfld 749/IL_0122/ldsfld 754/IL_003E/stsfld 755/IL_003E/stsfld 756/IL_003E/stsfld
+0x040002F2,FMRTE.GameClasses.Players::OffsetPlayerPtr,int16,comum,236,236,236,236,1,3,0,754/IL_035A/stsfld 755/IL_035A/stsfld 756/IL_035A/stsfld 781/IL_0010/ldsfld
+0x040002F3,FMRTE.GameClasses.Players::OffsetPlayerNationPtr,int16,sem atribuição,,,,,0,0,0,
+0x040002F4,FMRTE.GameClasses.Players::OffsetFitness,int16,comum,8,8,8,8,2,3,0,715/IL_027A/ldsfld 716/IL_0343/ldsfld 754/IL_0098/stsfld 755/IL_0098/stsfld 756/IL_0098/stsfld
+0x040002F5,FMRTE.GameClasses.Players::OffsetMatchExer,int16,comum,10,10,10,10,2,3,0,715/IL_0268/ldsfld 716/IL_032B/ldsfld 754/IL_0092/stsfld 755/IL_0092/stsfld 756/IL_0092/stsfld
+0x040002F6,FMRTE.GameClasses.Players::OffsetJadeness,int16,comum,12,12,12,12,2,3,0,715/IL_0256/ldsfld 716/IL_0313/ldsfld 754/IL_008B/stsfld 755/IL_008B/stsfld 756/IL_008B/stsfld
+0x040002F7,FMRTE.GameClasses.Players::OffsetHomeRep,int16,comum,14,14,14,14,2,3,0,715/IL_0244/ldsfld 716/IL_02FB/ldsfld 754/IL_0084/stsfld 755/IL_0084/stsfld 756/IL_0084/stsfld
+0x040002F8,FMRTE.GameClasses.Players::OffsetCurRep,int16,comum,16,16,16,16,2,3,0,715/IL_0232/ldsfld 716/IL_02E3/ldsfld 754/IL_007D/stsfld 755/IL_007D/stsfld 756/IL_007D/stsfld
+0x040002F9,FMRTE.GameClasses.Players::OffsetWorldRep,int16,comum,18,18,18,18,2,3,0,715/IL_0220/ldsfld 716/IL_02CB/ldsfld 754/IL_0076/stsfld 755/IL_0076/stsfld 756/IL_0076/stsfld
+0x040002FA,FMRTE.GameClasses.Players::OffsetCa,int16,comum,20,20,20,20,2,3,0,715/IL_01D8/ldsfld 716/IL_026B/ldsfld 754/IL_006F/stsfld 755/IL_006F/stsfld 756/IL_006F/stsfld
+0x040002FB,FMRTE.GameClasses.Players::OffsetPa,int16,comum,22,22,22,22,2,3,0,715/IL_01EA/ldsfld 716/IL_0283/ldsfld 754/IL_0068/stsfld 755/IL_0068/stsfld 756/IL_0068/stsfld
+0x040002FC,FMRTE.GameClasses.Players::OffsetPeso,int16,comum,28,28,28,28,2,3,0,715/IL_020E/ldsfld 716/IL_02B3/ldsfld 754/IL_0061/stsfld 755/IL_0061/stsfld 756/IL_0061/stsfld
+0x040002FD,FMRTE.GameClasses.Players::OffsetAltura,int16,comum,30,30,30,30,2,3,0,715/IL_01FC/ldsfld 716/IL_029B/ldsfld 754/IL_005A/stsfld 755/IL_005A/stsfld 756/IL_005A/stsfld
+0x040002FE,FMRTE.GameClasses.Players::OffsetValue,int16,comum,36,36,36,36,2,3,0,715/IL_02C2/ldsfld 716/IL_03A3/ldsfld 754/IL_0053/stsfld 755/IL_0053/stsfld 756/IL_0053/stsfld
+0x040002FF,FMRTE.GameClasses.Players::OffsetAskValue,int16,comum,40,40,40,40,2,3,0,715/IL_02B0/ldsfld 716/IL_038B/ldsfld 754/IL_004C/stsfld 755/IL_004C/stsfld 756/IL_004C/stsfld
+0x04000300,FMRTE.GameClasses.Players::OffsetMorale,int16,comum,72,72,72,72,2,3,0,715/IL_01C6/ldsfld 716/IL_0253/ldsfld 754/IL_0045/stsfld 755/IL_0045/stsfld 756/IL_0045/stsfld
+0x04000301,FMRTE.GameClasses.Players::OffsetDiaMesNasc,int16,comum,308,308,308,308,2,3,0,715/IL_028C/ldsfld 716/IL_035B/ldsfld 754/IL_00A2/stsfld 755/IL_00A2/stsfld 756/IL_00A2/stsfld
+0x04000302,FMRTE.GameClasses.Players::OffsetAnoNasc,int16,comum,310,310,310,310,2,3,0,715/IL_029E/ldsfld 716/IL_0373/ldsfld 754/IL_00AC/stsfld 755/IL_00AC/stsfld 756/IL_00AC/stsfld
+0x04000303,FMRTE.GameClasses.Players::OffsetIntCaps,int16,comum,327,327,327,327,2,3,0,715/IL_017E/ldsfld 716/IL_01F3/ldsfld 754/IL_00C0/stsfld 755/IL_00C0/stsfld 756/IL_00C0/stsfld
+0x04000304,FMRTE.GameClasses.Players::OffsetIntGoals,int16,comum,329,329,329,329,2,3,0,715/IL_0190/ldsfld 716/IL_020B/ldsfld 754/IL_00CA/stsfld 755/IL_00CA/stsfld 756/IL_00CA/stsfld
+0x04000305,FMRTE.GameClasses.Players::OffsetSubCaps,int16,comum,328,328,328,328,2,3,0,715/IL_01A2/ldsfld 716/IL_0223/ldsfld 754/IL_00D4/stsfld 755/IL_00D4/stsfld 756/IL_00D4/stsfld
+0x04000306,FMRTE.GameClasses.Players::OffsetSubGoals,int16,comum,330,330,330,330,2,3,0,715/IL_01B4/ldsfld 716/IL_023B/ldsfld 754/IL_00DE/stsfld 755/IL_00DE/stsfld 756/IL_00DE/stsfld
+0x04000307,FMRTE.GameClasses.Players::OffsetPrefMoves,int16,comum,208,208,208,208,2,3,0,715/IL_02D4/ldsfld 716/IL_03BB/ldsfld 754/IL_00B6/stsfld 755/IL_00B6/stsfld 756/IL_00B6/stsfld
+0x04000308,FMRTE.GameClasses.Players::OffsetStaffPlayerAttributesAndPositions,int16,variável,-92,-88,-88,-88,1,3,0,754/IL_0346/stsfld 755/IL_0346/stsfld 756/IL_0346/stsfld 784/IL_0001/ldsfld
+0x04000309,FMRTE.GameClasses.Players::OffsetAttributesAndPositions,int16,variável,200,204,204,204,2,3,0,754/IL_0350/stsfld 755/IL_0350/stsfld 756/IL_0350/stsfld 783/IL_0010/ldsfld 785/IL_0001/ldsfld
+0x0400030A,FMRTE.GameClasses.Players::OffsetsPosGK,int16,comum,28,28,28,28,2,3,0,754/IL_011D/stsfld 755/IL_011D/stsfld 756/IL_011D/stsfld 844/IL_0007/ldsfld 845/IL_0006/ldsfld
+0x0400030B,FMRTE.GameClasses.Players::OffsetsPosSweeper,int16,comum,29,29,29,29,2,3,0,754/IL_0124/stsfld 755/IL_0124/stsfld 756/IL_0124/stsfld 844/IL_001E/ldsfld 845/IL_001E/ldsfld
+0x0400030C,FMRTE.GameClasses.Players::OffsetsPosDefender,int16,comum,30,30,30,30,2,3,0,754/IL_012B/stsfld 755/IL_012B/stsfld 756/IL_012B/stsfld 844/IL_0035/ldsfld 845/IL_0036/ldsfld
+0x0400030D,FMRTE.GameClasses.Players::OffsetsPosDefMid,int16,comum,31,31,31,31,2,3,0,754/IL_0132/stsfld 755/IL_0132/stsfld 756/IL_0132/stsfld 844/IL_004C/ldsfld 845/IL_004E/ldsfld
+0x0400030E,FMRTE.GameClasses.Players::OffsetsPosMidfielder,int16,comum,32,32,32,32,2,3,0,754/IL_0139/stsfld 755/IL_0139/stsfld 756/IL_0139/stsfld 844/IL_0063/ldsfld 845/IL_0066/ldsfld
+0x0400030F,FMRTE.GameClasses.Players::OffsetsPosAtcMid,int16,comum,33,33,33,33,2,3,0,754/IL_0140/stsfld 755/IL_0140/stsfld 756/IL_0140/stsfld 844/IL_007A/ldsfld 845/IL_007E/ldsfld
+0x04000310,FMRTE.GameClasses.Players::OffsetsPosAtacker,int16,comum,34,34,34,34,2,3,0,754/IL_0147/stsfld 755/IL_0147/stsfld 756/IL_0147/stsfld 844/IL_0091/ldsfld 845/IL_0096/ldsfld
+0x04000311,FMRTE.GameClasses.Players::OffsetsPosWingBack,int16,comum,35,35,35,35,2,3,0,754/IL_014E/stsfld 755/IL_014E/stsfld 756/IL_014E/stsfld 844/IL_00A8/ldsfld 845/IL_00AE/ldsfld
+0x04000312,FMRTE.GameClasses.Players::OffsetsPosFreeRole,int16,comum,36,36,36,36,2,3,0,754/IL_0155/stsfld 755/IL_0155/stsfld 756/IL_0155/stsfld 844/IL_00BF/ldsfld 845/IL_00C6/ldsfld
+0x04000313,FMRTE.GameClasses.Players::OffsetsPosRightSide,int16,comum,37,37,37,37,2,3,0,754/IL_015C/stsfld 755/IL_015C/stsfld 756/IL_015C/stsfld 844/IL_00D6/ldsfld 845/IL_00DE/ldsfld
+0x04000314,FMRTE.GameClasses.Players::OffsetsPosLeftSide,int16,comum,38,38,38,38,2,3,0,754/IL_0163/stsfld 755/IL_0163/stsfld 756/IL_0163/stsfld 844/IL_00ED/ldsfld 845/IL_00F6/ldsfld
+0x04000315,FMRTE.GameClasses.Players::OffsetsPosCenterSide,int16,comum,39,39,39,39,2,3,0,754/IL_016A/stsfld 755/IL_016A/stsfld 756/IL_016A/stsfld 844/IL_0104/ldsfld 845/IL_010E/ldsfld
+0x04000316,FMRTE.GameClasses.Players::OffsetsNewPosLeftDefender,int16,comum,40,40,40,40,2,3,0,754/IL_0171/stsfld 755/IL_0171/stsfld 756/IL_0171/stsfld 844/IL_011B/ldsfld 845/IL_0126/ldsfld
+0x04000317,FMRTE.GameClasses.Players::OffsetsNewPosCenterDefender,int16,comum,41,41,41,41,2,3,0,754/IL_0178/stsfld 755/IL_0178/stsfld 756/IL_0178/stsfld 844/IL_0132/ldsfld 845/IL_013E/ldsfld
+0x04000318,FMRTE.GameClasses.Players::OffsetsNewPosRightDefender,int16,comum,42,42,42,42,2,3,0,754/IL_017F/stsfld 755/IL_017F/stsfld 756/IL_017F/stsfld 844/IL_0149/ldsfld 845/IL_0156/ldsfld
+0x04000319,FMRTE.GameClasses.Players::OffsetsNewPosDefCM,int16,comum,43,43,43,43,2,3,0,754/IL_0186/stsfld 755/IL_0186/stsfld 756/IL_0186/stsfld 844/IL_0160/ldsfld 845/IL_016E/ldsfld
+0x0400031A,FMRTE.GameClasses.Players::OffsetsNewPosMidLeft,int16,comum,44,44,44,44,2,3,0,754/IL_018D/stsfld 755/IL_018D/stsfld 756/IL_018D/stsfld 844/IL_0177/ldsfld 845/IL_0186/ldsfld
+0x0400031B,FMRTE.GameClasses.Players::OffsetsNewPosMidCenter,int16,comum,45,45,45,45,2,3,0,754/IL_0194/stsfld 755/IL_0194/stsfld 756/IL_0194/stsfld 844/IL_018E/ldsfld 845/IL_019E/ldsfld
+0x0400031C,FMRTE.GameClasses.Players::OffsetsNewPosMidRight,int16,comum,46,46,46,46,2,3,0,754/IL_019B/stsfld 755/IL_019B/stsfld 756/IL_019B/stsfld 844/IL_01A5/ldsfld 845/IL_01B6/ldsfld
+0x0400031D,FMRTE.GameClasses.Players::OffsetsNewPosAtcMidLeft,int16,comum,47,47,47,47,2,3,0,754/IL_01A2/stsfld 755/IL_01A2/stsfld 756/IL_01A2/stsfld 844/IL_01BC/ldsfld 845/IL_01CE/ldsfld
+0x0400031E,FMRTE.GameClasses.Players::OffsetsNewPosAtcMidCenter,int16,comum,48,48,48,48,2,3,0,754/IL_01A9/stsfld 755/IL_01A9/stsfld 756/IL_01A9/stsfld 844/IL_01EA/ldsfld 845/IL_01E6/ldsfld
+0x0400031F,FMRTE.GameClasses.Players::OffsetsNewPosAtcMidRight,int16,comum,49,49,49,49,2,3,0,754/IL_01B0/stsfld 755/IL_01B0/stsfld 756/IL_01B0/stsfld 844/IL_01D3/ldsfld 845/IL_01FE/ldsfld
+0x04000320,FMRTE.GameClasses.Players::OffsetsNewPosAtcCenter,int16,comum,50,50,50,50,2,3,0,754/IL_01B7/stsfld 755/IL_01B7/stsfld 756/IL_01B7/stsfld 844/IL_0201/ldsfld 845/IL_0216/ldsfld
+0x04000321,FMRTE.GameClasses.Players::OffsetsNewPosWingBL,int16,comum,51,51,51,51,2,3,0,754/IL_01BE/stsfld 755/IL_01BE/stsfld 756/IL_01BE/stsfld 844/IL_0218/ldsfld 845/IL_022E/ldsfld
+0x04000322,FMRTE.GameClasses.Players::OffsetsNewPosWingBR,int16,comum,52,52,52,52,2,3,0,754/IL_01C5/stsfld 755/IL_01C5/stsfld 756/IL_01C5/stsfld 844/IL_022F/ldsfld 845/IL_0246/ldsfld
+0x04000323,FMRTE.GameClasses.Players::OffsetAdaptability,int16,comum,28,28,28,28,2,3,0,672/IL_0009/ldsfld 673/IL_0006/ldsfld 754/IL_00E5/stsfld 755/IL_00E5/stsfld 756/IL_00E5/stsfld
+0x04000324,FMRTE.GameClasses.Players::OffsetAmbition,int16,comum,29,29,29,29,2,3,0,672/IL_001B/ldsfld 673/IL_001E/ldsfld 754/IL_00EC/stsfld 755/IL_00EC/stsfld 756/IL_00EC/stsfld
+0x04000325,FMRTE.GameClasses.Players::OffsetLoyalty,int16,comum,30,30,30,30,2,3,0,672/IL_003F/ldsfld 673/IL_004E/ldsfld 754/IL_00F3/stsfld 755/IL_00F3/stsfld 756/IL_00F3/stsfld
+0x04000326,FMRTE.GameClasses.Players::OffsetPressure,int16,comum,31,31,31,31,2,3,0,672/IL_0051/ldsfld 673/IL_0066/ldsfld 754/IL_00FA/stsfld 755/IL_00FA/stsfld 756/IL_00FA/stsfld
+0x04000327,FMRTE.GameClasses.Players::OffsetProfessional,int16,comum,32,32,32,32,2,3,0,672/IL_0063/ldsfld 673/IL_007E/ldsfld 754/IL_0101/stsfld 755/IL_0101/stsfld 756/IL_0101/stsfld
+0x04000328,FMRTE.GameClasses.Players::OffsetSportmanship,int16,comum,33,33,33,33,2,3,0,672/IL_0075/ldsfld 673/IL_0096/ldsfld 754/IL_0108/stsfld 755/IL_0108/stsfld 756/IL_0108/stsfld
+0x04000329,FMRTE.GameClasses.Players::OffsetTemperament,int16,comum,34,34,34,34,2,3,0,672/IL_0087/ldsfld 673/IL_00AE/ldsfld 754/IL_010F/stsfld 755/IL_010F/stsfld 756/IL_010F/stsfld
+0x0400032A,FMRTE.GameClasses.Players::OffsetControversy,int16,comum,35,35,35,35,2,3,0,672/IL_002D/ldsfld 673/IL_0036/ldsfld 754/IL_0116/stsfld 755/IL_0116/stsfld 756/IL_0116/stsfld
+0x0400032B,FMRTE.GameClasses.Players::OffsetGkHandling,int16,comum,64,64,64,64,2,3,0,754/IL_01CC/stsfld 755/IL_01CC/stsfld 756/IL_01CC/stsfld 958/IL_0007/ldsfld 959/IL_0006/ldsfld
+0x0400032C,FMRTE.GameClasses.Players::OffsetGkAerialAbility,int16,comum,65,65,65,65,2,3,0,754/IL_01D3/stsfld 755/IL_01D3/stsfld 756/IL_01D3/stsfld 958/IL_001E/ldsfld 959/IL_001E/ldsfld
+0x0400032D,FMRTE.GameClasses.Players::OffsetGkCmdOfArea,int16,comum,66,66,66,66,2,3,0,754/IL_01DA/stsfld 755/IL_01DA/stsfld 756/IL_01DA/stsfld 958/IL_0035/ldsfld 959/IL_0036/ldsfld
+0x0400032E,FMRTE.GameClasses.Players::OffsetGkCommunication,int16,comum,67,67,67,67,2,3,0,754/IL_01E1/stsfld 755/IL_01E1/stsfld 756/IL_01E1/stsfld 958/IL_004C/ldsfld 959/IL_004E/ldsfld
+0x0400032F,FMRTE.GameClasses.Players::OffsetGkKicking,int16,comum,68,68,68,68,2,3,0,754/IL_01E8/stsfld 755/IL_01E8/stsfld 756/IL_01E8/stsfld 958/IL_0063/ldsfld 959/IL_0066/ldsfld
+0x04000330,FMRTE.GameClasses.Players::OffsetGkThrowing,int16,comum,69,69,69,69,2,3,0,754/IL_01EF/stsfld 755/IL_01EF/stsfld 756/IL_01EF/stsfld 958/IL_007A/ldsfld 959/IL_007E/ldsfld
+0x04000331,FMRTE.GameClasses.Players::OffsetGkEccentricity,int16,comum,85,85,85,85,2,3,0,754/IL_01F6/stsfld 755/IL_01F6/stsfld 756/IL_01F6/stsfld 958/IL_0091/ldsfld 959/IL_0096/ldsfld
+0x04000332,FMRTE.GameClasses.Players::OffsetGkRushingOut,int16,comum,86,86,86,86,2,3,0,754/IL_01FD/stsfld 755/IL_01FD/stsfld 756/IL_01FD/stsfld 958/IL_00A8/ldsfld 959/IL_00AE/ldsfld
+0x04000333,FMRTE.GameClasses.Players::OffsetGkTendencyToPunch,int16,comum,87,87,87,87,2,3,0,754/IL_0204/stsfld 755/IL_0204/stsfld 756/IL_0204/stsfld 958/IL_00BF/ldsfld 959/IL_00C6/ldsfld
+0x04000334,FMRTE.GameClasses.Players::OffsetGkReflexes,int16,comum,75,75,75,75,2,3,0,754/IL_020B/stsfld 755/IL_020B/stsfld 756/IL_020B/stsfld 958/IL_00D6/ldsfld 959/IL_00DE/ldsfld
+0x04000335,FMRTE.GameClasses.Players::OffsetGkOneOnOnes,int16,comum,73,73,73,73,2,3,0,754/IL_0212/stsfld 755/IL_0212/stsfld 756/IL_0212/stsfld 958/IL_00ED/ldsfld 959/IL_00F6/ldsfld
+0x04000336,FMRTE.GameClasses.Players::OffsetCrossing,int16,comum,53,53,53,53,2,3,0,754/IL_0219/stsfld 755/IL_0219/stsfld 756/IL_0219/stsfld 958/IL_0104/ldsfld 959/IL_010E/ldsfld
+0x04000337,FMRTE.GameClasses.Players::OffsetDribling,int16,comum,54,54,54,54,2,3,0,754/IL_0220/stsfld 755/IL_0220/stsfld 756/IL_0220/stsfld 958/IL_011B/ldsfld 959/IL_0126/ldsfld
+0x04000338,FMRTE.GameClasses.Players::OffsetFinishing,int16,comum,55,55,55,55,2,3,0,754/IL_0227/stsfld 755/IL_0227/stsfld 756/IL_0227/stsfld 958/IL_0132/ldsfld 959/IL_013E/ldsfld
+0x04000339,FMRTE.GameClasses.Players::OffsetHeading,int16,comum,56,56,56,56,2,3,0,754/IL_022E/stsfld 755/IL_022E/stsfld 756/IL_022E/stsfld 958/IL_0149/ldsfld 959/IL_0156/ldsfld
+0x0400033A,FMRTE.GameClasses.Players::OffsetLongShots,int16,comum,57,57,57,57,2,3,0,754/IL_0235/stsfld 755/IL_0235/stsfld 756/IL_0235/stsfld 958/IL_0160/ldsfld 959/IL_016E/ldsfld
+0x0400033B,FMRTE.GameClasses.Players::OffsetMarking,int16,comum,58,58,58,58,2,3,0,754/IL_023C/stsfld 755/IL_023C/stsfld 756/IL_023C/stsfld 958/IL_0177/ldsfld 959/IL_0186/ldsfld
+0x0400033C,FMRTE.GameClasses.Players::OffsetOffTheBall,int16,comum,59,59,59,59,2,3,0,754/IL_0243/stsfld 755/IL_0243/stsfld 756/IL_0243/stsfld 958/IL_018E/ldsfld 959/IL_019E/ldsfld
+0x0400033D,FMRTE.GameClasses.Players::OffsetPassing,int16,comum,60,60,60,60,2,3,0,754/IL_024A/stsfld 755/IL_024A/stsfld 756/IL_024A/stsfld 958/IL_01A5/ldsfld 959/IL_01B6/ldsfld
+0x0400033E,FMRTE.GameClasses.Players::OffsetPenalty,int16,comum,61,61,61,61,2,3,0,754/IL_0251/stsfld 755/IL_0251/stsfld 756/IL_0251/stsfld 958/IL_01BC/ldsfld 959/IL_01CE/ldsfld
+0x0400033F,FMRTE.GameClasses.Players::OffsetTackling,int16,comum,62,62,62,62,2,3,0,754/IL_0258/stsfld 755/IL_0258/stsfld 756/IL_0258/stsfld 958/IL_01D3/ldsfld 959/IL_01E6/ldsfld
+0x04000340,FMRTE.GameClasses.Players::OffsetCreativity,int16,comum,63,63,63,63,2,3,0,754/IL_025F/stsfld 755/IL_025F/stsfld 756/IL_025F/stsfld 958/IL_01EA/ldsfld 959/IL_01FE/ldsfld
+0x04000341,FMRTE.GameClasses.Players::OffsetAnticipation,int16,comum,71,71,71,71,2,3,0,754/IL_0266/stsfld 755/IL_0266/stsfld 756/IL_0266/stsfld 958/IL_0201/ldsfld 959/IL_0216/ldsfld
+0x04000342,FMRTE.GameClasses.Players::OffsetDecision,int16,comum,72,72,72,72,2,3,0,754/IL_026D/stsfld 755/IL_026D/stsfld 756/IL_026D/stsfld 958/IL_0218/ldsfld 959/IL_022E/ldsfld
+0x04000343,FMRTE.GameClasses.Players::OffsetPositioning,int16,comum,74,74,74,74,2,3,0,754/IL_0274/stsfld 755/IL_0274/stsfld 756/IL_0274/stsfld 958/IL_022F/ldsfld 959/IL_0246/ldsfld
+0x04000344,FMRTE.GameClasses.Players::OffsetFirstTouch,int16,comum,76,76,76,76,2,3,0,754/IL_027B/stsfld 755/IL_027B/stsfld 756/IL_027B/stsfld 958/IL_0246/ldsfld 959/IL_025E/ldsfld
+0x04000345,FMRTE.GameClasses.Players::OffsetTechnique,int16,comum,77,77,77,77,2,3,0,754/IL_0282/stsfld 755/IL_0282/stsfld 756/IL_0282/stsfld 958/IL_025D/ldsfld 959/IL_0276/ldsfld
+0x04000346,FMRTE.GameClasses.Players::OffsetLeftFoot,int16,comum,78,78,78,78,2,3,0,754/IL_0289/stsfld 755/IL_0289/stsfld 756/IL_0289/stsfld 958/IL_0274/ldsfld 959/IL_028E/ldsfld
+0x04000347,FMRTE.GameClasses.Players::OffsetRightFoot,int16,comum,79,79,79,79,2,3,0,754/IL_0290/stsfld 755/IL_0290/stsfld 756/IL_0290/stsfld 958/IL_028B/ldsfld 959/IL_02A6/ldsfld
+0x04000348,FMRTE.GameClasses.Players::OffsetFlair,int16,comum,80,80,80,80,2,3,0,754/IL_0297/stsfld 755/IL_0297/stsfld 756/IL_0297/stsfld 958/IL_02A2/ldsfld 959/IL_02BE/ldsfld
+0x04000349,FMRTE.GameClasses.Players::OffsetCorner,int16,comum,81,81,81,81,2,3,0,754/IL_029E/stsfld 755/IL_029E/stsfld 756/IL_029E/stsfld 958/IL_02B9/ldsfld 959/IL_02D6/ldsfld
+0x0400034A,FMRTE.GameClasses.Players::OffsetTeamWork,int16,comum,82,82,82,82,2,3,0,754/IL_02A5/stsfld 755/IL_02A5/stsfld 756/IL_02A5/stsfld 958/IL_02D0/ldsfld 959/IL_02EE/ldsfld
+0x0400034B,FMRTE.GameClasses.Players::OffsetWorkRate,int16,comum,83,83,83,83,2,3,0,754/IL_02AC/stsfld 755/IL_02AC/stsfld 756/IL_02AC/stsfld 958/IL_02E7/ldsfld 959/IL_0306/ldsfld
+0x0400034C,FMRTE.GameClasses.Players::OffsetLongThrows,int16,comum,84,84,84,84,2,3,0,754/IL_02B3/stsfld 755/IL_02B3/stsfld 756/IL_02B3/stsfld 958/IL_02FE/ldsfld 959/IL_031E/ldsfld
+0x0400034D,FMRTE.GameClasses.Players::OffsetAcceleration,int16,comum,88,88,88,88,2,3,0,754/IL_02BA/stsfld 755/IL_02BA/stsfld 756/IL_02BA/stsfld 958/IL_0315/ldsfld 959/IL_0336/ldsfld
+0x0400034E,FMRTE.GameClasses.Players::OffsetSetPieces,int16,comum,89,89,89,89,2,3,0,754/IL_02C1/stsfld 755/IL_02C1/stsfld 756/IL_02C1/stsfld 958/IL_032C/ldsfld 959/IL_034E/ldsfld
+0x0400034F,FMRTE.GameClasses.Players::OffsetStrength,int16,comum,90,90,90,90,2,3,0,754/IL_02C8/stsfld 755/IL_02C8/stsfld 756/IL_02C8/stsfld 958/IL_0343/ldsfld 959/IL_0366/ldsfld
+0x04000350,FMRTE.GameClasses.Players::OffsetStamia,int16,comum,91,91,91,91,2,3,0,754/IL_02CF/stsfld 755/IL_02CF/stsfld 756/IL_02CF/stsfld 958/IL_035A/ldsfld 959/IL_037E/ldsfld
+0x04000351,FMRTE.GameClasses.Players::OffsetPace,int16,comum,92,92,92,92,2,3,0,754/IL_02D6/stsfld 755/IL_02D6/stsfld 756/IL_02D6/stsfld 958/IL_0371/ldsfld 959/IL_0396/ldsfld
+0x04000352,FMRTE.GameClasses.Players::OffsetJumping,int16,comum,93,93,93,93,2,3,0,754/IL_02DD/stsfld 755/IL_02DD/stsfld 756/IL_02DD/stsfld 958/IL_0388/ldsfld 959/IL_03AE/ldsfld
+0x04000353,FMRTE.GameClasses.Players::OffsetInfluence,int16,comum,94,94,94,94,2,3,0,754/IL_02E4/stsfld 755/IL_02E4/stsfld 756/IL_02E4/stsfld 958/IL_039F/ldsfld 959/IL_03C6/ldsfld
+0x04000354,FMRTE.GameClasses.Players::OffsetDirtiness,int16,comum,95,95,95,95,2,3,0,754/IL_02EB/stsfld 755/IL_02EB/stsfld 756/IL_02EB/stsfld 958/IL_03B6/ldsfld 959/IL_03DE/ldsfld
+0x04000355,FMRTE.GameClasses.Players::OffsetBalance,int16,comum,96,96,96,96,2,3,0,754/IL_02F2/stsfld 755/IL_02F2/stsfld 756/IL_02F2/stsfld 958/IL_03CD/ldsfld 959/IL_03F6/ldsfld
+0x04000356,FMRTE.GameClasses.Players::OffsetBravery,int16,comum,97,97,97,97,2,3,0,754/IL_02F9/stsfld 755/IL_02F9/stsfld 756/IL_02F9/stsfld 958/IL_03E4/ldsfld 959/IL_040E/ldsfld
+0x04000357,FMRTE.GameClasses.Players::OffsetConsistency,int16,comum,98,98,98,98,2,3,0,754/IL_0300/stsfld 755/IL_0300/stsfld 756/IL_0300/stsfld 958/IL_03FB/ldsfld 959/IL_0426/ldsfld
+0x04000358,FMRTE.GameClasses.Players::OffsetAggression,int16,comum,99,99,99,99,2,3,0,754/IL_0307/stsfld 755/IL_0307/stsfld 756/IL_0307/stsfld 958/IL_0412/ldsfld 959/IL_043E/ldsfld
+0x04000359,FMRTE.GameClasses.Players::OffsetAgility,int16,comum,100,100,100,100,2,3,0,754/IL_030E/stsfld 755/IL_030E/stsfld 756/IL_030E/stsfld 958/IL_0429/ldsfld 959/IL_0456/ldsfld
+0x0400035A,FMRTE.GameClasses.Players::OffsetImpMatch,int16,comum,101,101,101,101,2,3,0,754/IL_0315/stsfld 755/IL_0315/stsfld 756/IL_0315/stsfld 958/IL_0440/ldsfld 959/IL_046E/ldsfld
+0x0400035B,FMRTE.GameClasses.Players::OffsetInjuryProne,int16,comum,102,102,102,102,2,3,0,754/IL_031C/stsfld 755/IL_031C/stsfld 756/IL_031C/stsfld 958/IL_0457/ldsfld 959/IL_0486/ldsfld
+0x0400035C,FMRTE.GameClasses.Players::OffsetVersatility,int16,comum,103,103,103,103,2,3,0,754/IL_0323/stsfld 755/IL_0323/stsfld 756/IL_0323/stsfld 958/IL_046E/ldsfld 959/IL_049E/ldsfld
+0x0400035D,FMRTE.GameClasses.Players::OffsetNaturalFitness,int16,comum,104,104,104,104,2,3,0,754/IL_032A/stsfld 755/IL_032A/stsfld 756/IL_032A/stsfld 958/IL_0485/ldsfld 959/IL_04B6/ldsfld
+0x0400035E,FMRTE.GameClasses.Players::OffsetDetermination,int16,comum,105,105,105,105,2,3,0,754/IL_0331/stsfld 755/IL_0331/stsfld 756/IL_0331/stsfld 958/IL_049C/ldsfld 959/IL_04CE/ldsfld
+0x0400035F,FMRTE.GameClasses.Players::OffsetComposure,int16,comum,106,106,106,106,2,3,0,754/IL_0338/stsfld 755/IL_0338/stsfld 756/IL_0338/stsfld 958/IL_04B3/ldsfld 959/IL_04E6/ldsfld
+0x04000360,FMRTE.GameClasses.Players::OffsetConcentration,int16,comum,107,107,107,107,2,3,0,754/IL_033F/stsfld 755/IL_033F/stsfld 756/IL_033F/stsfld 958/IL_04CA/ldsfld 959/IL_04FE/ldsfld
+0x04000361,FMRTE.GameClasses.Players::OffsetPlayerBanInjuryPtr,int16,comum,48,48,48,48,2,3,0,747/IL_0008/ldsfld 749/IL_0006/ldsfld 754/IL_036B/stsfld 755/IL_036B/stsfld 756/IL_036B/stsfld
+0x04000362,FMRTE.GameClasses.Players::OffsetPlayerBan,int32,variável,22720460,22881020,22976660,22976660,2,3,0,747/IL_0022/ldsfld 749/IL_0020/ldsfld 754/IL_0375/stsfld 755/IL_0375/stsfld 756/IL_0375/stsfld
+0x04000363,FMRTE.GameClasses.Players::OffsetPlayerInjury,int32,variável,22720400,22880960,22976600,22976600,2,3,0,747/IL_0049/ldsfld 749/IL_0048/ldsfld 754/IL_037F/stsfld 755/IL_037F/stsfld 756/IL_037F/stsfld
+0x04000364,FMRTE.GameClasses.Players::OffsetPlayerBanFromPtr,int16,comum,32,32,32,32,4,3,0,747/IL_0015/ldsfld 747/IL_002B/ldsfld 749/IL_0013/ldsfld 749/IL_0028/ldsfld 754/IL_0386/stsfld 755/IL_0386/stsfld 756/IL_0386/stsfld
+0x04000365,FMRTE.GameClasses.Players::OffsetPlayerInjuryFromPtr,int16,comum,20,20,20,20,4,3,0,747/IL_003C/ldsfld 747/IL_0052/ldsfld 749/IL_003B/ldsfld 749/IL_0050/ldsfld 754/IL_038D/stsfld 755/IL_038D/stsfld 756/IL_038D/stsfld
+0x04000366,FMRTE.GameClasses.Players::OffsetPlayer,int32,variável,22427308,22585628,22721556,22721556,1,3,0,754/IL_0364/stsfld 755/IL_0364/stsfld 756/IL_0364/stsfld 787/IL_0008/ldsfld
+0x040003C2,FMRTE.GameClasses.Clubs::OffsetClubsList,int32,somente alternativo,,,,,1,3,0,606/IL_0029/ldsfld 969/IL_002E/stsfld 969/IL_004D/stsfld 969/IL_006C/stsfld
+0x040003C4,FMRTE.GameClasses.Clubs::OffsetClubInformation,int16,comum,284,284,284,284,1,1,0,967/IL_0005/stsfld 1022/IL_0001/ldsfld
+0x040003C5,FMRTE.GameClasses.Clubs::OffsetClubID,int16,comum,20,20,20,20,3,1,0,967/IL_0041/stsfld 971/IL_0012/ldsfld 997/IL_0012/ldsfld 1053/IL_0064/ldsfld
+0x040003C6,FMRTE.GameClasses.Clubs::OffsetCash,int16,comum,4,4,4,4,2,1,0,967/IL_000B/stsfld 1023/IL_0008/ldsfld 1024/IL_0007/ldsfld
+0x040003C7,FMRTE.GameClasses.Clubs::OffsetBudgetRemain,int16,comum,64,64,64,64,2,1,0,967/IL_0018/stsfld 1023/IL_0041/ldsfld 1024/IL_004C/ldsfld
+0x040003C8,FMRTE.GameClasses.Clubs::OffsetTransferBudget,int16,comum,68,68,68,68,2,1,0,967/IL_001F/stsfld 1023/IL_001B/ldsfld 1024/IL_001E/ldsfld
+0x040003C9,FMRTE.GameClasses.Clubs::OffsetAvaiablePercentage,int16,comum,72,72,72,72,2,1,0,967/IL_0026/stsfld 1023/IL_0054/ldsfld 1024/IL_007A/ldsfld
+0x040003CA,FMRTE.GameClasses.Clubs::OffsetWageBudget,int16,comum,184,184,184,184,2,1,0,967/IL_0030/stsfld 1023/IL_002E/ldsfld 1024/IL_0035/ldsfld
+0x040003CB,FMRTE.GameClasses.Clubs::OffsetWageUsed,int16,comum,192,192,192,192,1,1,0,967/IL_003A/stsfld 1024/IL_0063/ldsfld
+0x040003CC,FMRTE.GameClasses.Clubs::OffsetYouthAcademy,int16,comum,224,224,224,224,2,1,0,967/IL_004B/stsfld 1053/IL_00D0/ldsfld 1054/IL_00B5/ldsfld
+0x040003CD,FMRTE.GameClasses.Clubs::OffsetYouthSetup,int16,comum,225,225,225,225,2,1,0,967/IL_0055/stsfld 1053/IL_00E2/ldsfld 1054/IL_00C8/ldsfld
+0x040003CE,FMRTE.GameClasses.Clubs::OffsetMorale,int16,comum,232,232,232,232,3,1,0,967/IL_005F/stsfld 1053/IL_00AC/ldsfld 1054/IL_006B/ldsfld 1054/IL_007C/ldsfld
+0x040003CF,FMRTE.GameClasses.Clubs::OffsetProfessionalStatus,int16,comum,234,234,234,234,2,1,0,967/IL_0069/stsfld 1053/IL_00BE/ldsfld 1054/IL_00A2/ldsfld
+0x040003D0,FMRTE.GameClasses.Clubs::OffsetFacilities,int16,comum,235,235,235,235,2,1,0,967/IL_0073/stsfld 1053/IL_0076/ldsfld 1054/IL_008F/ldsfld
+0x040003D1,FMRTE.GameClasses.Clubs::OffsetAverageAttend,int16,comum,244,244,244,244,2,1,0,967/IL_007D/stsfld 1053/IL_0052/ldsfld 1054/IL_0031/ldsfld
+0x040003D2,FMRTE.GameClasses.Clubs::OffsetMinimumAttend,int16,comum,248,248,248,248,2,1,0,967/IL_0087/stsfld 1053/IL_009A/ldsfld 1054/IL_0057/ldsfld
+0x040003D3,FMRTE.GameClasses.Clubs::OffsetMaximumAttend,int16,comum,252,252,252,252,2,1,0,967/IL_0091/stsfld 1053/IL_0088/ldsfld 1054/IL_0044/ldsfld
+0x040003D4,FMRTE.GameClasses.Clubs::OffsetPointer,int16,comum,0,0,0,0,0,1,0,967/IL_0011/stsfld
+0x040003D5,FMRTE.GameClasses.Clubs::OffsetLongName,int16,comum,40,40,40,40,4,1,0,967/IL_0098/stsfld 973/IL_0001/ldsfld 976/IL_0019/ldsfld 977/IL_001F/ldsfld 1053/IL_0040/ldsfld
+0x040003D6,FMRTE.GameClasses.Clubs::OffsetShortName,int16,comum,56,56,56,56,4,1,0,967/IL_009F/stsfld 974/IL_0001/ldsfld 978/IL_001F/ldsfld 979/IL_0019/ldsfld 1053/IL_002E/ldsfld
+0x040003D7,FMRTE.GameClasses.Clubs::OffsetSquadTotalNumber,int16,comum,152,152,152,152,0,1,0,967/IL_00A9/stsfld
+0x040003D8,FMRTE.GameClasses.Clubs::OffsetClubAffiliations,int16,comum,308,308,308,308,1,1,0,967/IL_00B3/stsfld 1056/IL_0001/ldsfld
+0x040003D9,FMRTE.GameClasses.Clubs::OffsetClubTotalAffs,int16,comum,4,4,4,4,1,1,0,967/IL_00B9/stsfld 1056/IL_000B/ldsfld
+0x040003DA,FMRTE.GameClasses.Clubs::OffsetClubAffMainClubPtr,int16,comum,0,0,0,0,2,1,0,967/IL_00C9/stsfld 1059/IL_0013/ldsfld 1060/IL_0006/ldsfld
+0x040003DB,FMRTE.GameClasses.Clubs::OffsetClubAffOtherClubPtr,int16,comum,4,4,4,4,2,1,0,967/IL_00CF/stsfld 1059/IL_002A/ldsfld 1060/IL_001E/ldsfld
+0x040003DC,FMRTE.GameClasses.Clubs::OffsetClubAffFrindshipType,int16,comum,12,12,12,12,2,1,0,967/IL_00D6/stsfld 1059/IL_0041/ldsfld 1060/IL_0036/ldsfld
+0x040003DD,FMRTE.GameClasses.Clubs::OffsetClubAffAnualPayment,int16,comum,44,44,44,44,2,1,0,967/IL_00DD/stsfld 1059/IL_0058/ldsfld 1060/IL_004E/ldsfld
+0x040003DE,FMRTE.GameClasses.Clubs::OffsetClubAffBenefitType,int16,comum,16,16,16,16,2,1,0,967/IL_00E4/stsfld 1059/IL_006F/ldsfld 1060/IL_0066/ldsfld
+0x040003DF,FMRTE.GameClasses.Clubs::OffsetClubAffDataDay,int16,comum,24,24,24,24,2,1,0,967/IL_00EB/stsfld 1059/IL_0086/ldsfld 1060/IL_007E/ldsfld
+0x040003E0,FMRTE.GameClasses.Clubs::OffsetClubAffDataYear,int16,comum,26,26,26,26,2,1,0,967/IL_00F2/stsfld 1059/IL_009D/ldsfld 1060/IL_0096/ldsfld
+0x040003E1,FMRTE.GameClasses.Clubs::OffsetClubNationPtr,int16,comum,220,220,220,220,2,1,0,967/IL_00C3/stsfld 975/IL_0001/ldsfld 1053/IL_00F4/ldsfld
+0x040003E4,FMRTE.GameClasses.Teams::OffsetTeamsList,int32,variável,22399068,22557388,22638124,22638124,1,4,0,607/IL_0029/ldsfld 996/IL_0024/stsfld 996/IL_0039/stsfld 996/IL_004E/stsfld 996/IL_0063/stsfld
+0x040003E5,FMRTE.GameClasses.Teams::OffsetClubID,int16,comum,20,20,20,20,0,4,0,991/IL_0016/stsfld 992/IL_0016/stsfld 993/IL_0016/stsfld 994/IL_0016/stsfld
+0x040003E6,FMRTE.GameClasses.Teams::OffsetClubPtr,int16,comum,56,56,56,56,5,4,0,977/IL_0012/ldsfld 978/IL_0012/ldsfld 991/IL_001D/stsfld 992/IL_001D/stsfld 993/IL_001D/stsfld 994/IL_001D/stsfld 1000/IL_0001/ldsfld 1001/IL_0001/ldsfld 1002/IL_0016/ldsfld
+0x040003E7,FMRTE.GameClasses.Teams::OffsetTeamReputation,int16,comum,112,112,112,112,2,4,0,991/IL_0024/stsfld 992/IL_0024/stsfld 993/IL_0024/stsfld 994/IL_0024/stsfld 1053/IL_0151/ldsfld 1054/IL_00E0/ldsfld
+0x040003E8,FMRTE.GameClasses.Teams::OffsetTeamLastPosition,int16,comum,96,96,96,96,2,4,0,991/IL_0039/stsfld 992/IL_0039/stsfld 993/IL_0039/stsfld 994/IL_0039/stsfld 1053/IL_0168/ldsfld 1054/IL_00F8/ldsfld
+0x040003E9,FMRTE.GameClasses.Teams::OffsetTeamStadiumPtr,int16,comum,108,108,108,108,2,4,0,519/IL_0017/ldsfld 991/IL_002B/stsfld 992/IL_002B/stsfld 993/IL_002B/stsfld 994/IL_002B/stsfld 1053/IL_0112/ldsfld
+0x040003EA,FMRTE.GameClasses.Teams::OffsetTeamLeaguePtr,int16,comum,84,84,84,84,1,4,0,991/IL_0032/stsfld 992/IL_0032/stsfld 993/IL_0032/stsfld 994/IL_0032/stsfld 1053/IL_013A/ldsfld
+0x040003EB,FMRTE.GameClasses.Teams::OffsetStadiumCapacity,int16,comum,56,56,56,56,2,4,0,991/IL_0040/stsfld 992/IL_0040/stsfld 993/IL_0040/stsfld 994/IL_0040/stsfld 1075/IL_0009/ldsfld 1076/IL_0006/ldsfld
+0x040003EC,FMRTE.GameClasses.Teams::OffsetStadiumSeating,int16,comum,60,60,60,60,2,4,0,991/IL_0047/stsfld 992/IL_0047/stsfld 993/IL_0047/stsfld 994/IL_0047/stsfld 1075/IL_003A/ldsfld 1076/IL_0036/ldsfld
+0x040003ED,FMRTE.GameClasses.Teams::OffsetStadiumUsedCap,int16,comum,64,64,64,64,2,4,0,991/IL_004E/stsfld 992/IL_004E/stsfld 993/IL_004E/stsfld 994/IL_004E/stsfld 1075/IL_004C/ldsfld 1076/IL_004E/ldsfld
+0x040003EE,FMRTE.GameClasses.Teams::OffsetStadiumExpCap,int16,comum,68,68,68,68,2,4,0,991/IL_0055/stsfld 992/IL_0055/stsfld 993/IL_0055/stsfld 994/IL_0055/stsfld 1075/IL_001B/ldsfld 1076/IL_001E/ldsfld
+0x040003EF,FMRTE.GameClasses.Teams::OffsetStadiumPtichW,int16,comum,80,80,80,80,2,4,0,991/IL_005C/stsfld 992/IL_005C/stsfld 993/IL_005C/stsfld 994/IL_005C/stsfld 1075/IL_005E/ldsfld 1076/IL_0066/ldsfld
+0x040003F0,FMRTE.GameClasses.Teams::OffsetStadiumPitchLen,int16,comum,78,78,78,78,2,4,0,991/IL_0063/stsfld 992/IL_0063/stsfld 993/IL_0063/stsfld 994/IL_0063/stsfld 1075/IL_0070/ldsfld 1076/IL_007E/ldsfld
+0x040003F1,FMRTE.GameClasses.Teams::OffsetStadiumNamePtr,int16,comum,36,36,36,36,1,4,0,991/IL_006A/stsfld 992/IL_006A/stsfld 993/IL_006A/stsfld 994/IL_006A/stsfld 1075/IL_002D/ldsfld
+0x040003F2,FMRTE.GameClasses.Teams::OffsetNation,int32,variável,22606716,22767268,22848852,22848868,2,4,0,991/IL_007E/stsfld 992/IL_007E/stsfld 993/IL_007E/stsfld 994/IL_007E/stsfld 1004/IL_0019/ldsfld 1005/IL_0019/ldsfld
+0x040003F3,FMRTE.GameClasses.Teams::OffsetClub,int32,variável,22478172,22638220,22715916,22715916,1,4,0,991/IL_0074/stsfld 992/IL_0074/stsfld 993/IL_0074/stsfld 994/IL_0074/stsfld 1005/IL_0024/ldsfld
+0x040003F4,FMRTE.GameClasses.Teams::OffsetTeamsTotalTeams,int16,comum,108,108,108,108,2,4,0,519/IL_0038/ldsfld 991/IL_0085/stsfld 992/IL_0085/stsfld 993/IL_0085/stsfld 994/IL_0085/stsfld 1053/IL_017E/ldsfld
+0x040003F5,FMRTE.GameClasses.Teams::OffsetTeamsTeamsListPtr,int16,comum,104,104,104,104,2,4,0,519/IL_004E/ldsfld 991/IL_008C/stsfld 992/IL_008C/stsfld 993/IL_008C/stsfld 994/IL_008C/stsfld 1053/IL_019C/ldsfld
+0x040003F6,FMRTE.GameClasses.Teams::OffsetTeamsTeamType,int16,comum,60,60,60,60,1,4,0,991/IL_0093/stsfld 992/IL_0093/stsfld 993/IL_0093/stsfld 994/IL_0093/stsfld 1078/IL_0002/ldsfld
+0x040003F7,FMRTE.GameClasses.Teams::OffsetTeamsTeamTotalPlayers,int16,comum,184,184,184,184,1,4,0,991/IL_009D/stsfld 992/IL_009D/stsfld 993/IL_009D/stsfld 994/IL_009D/stsfld 1078/IL_0013/ldsfld
+0x040003F8,FMRTE.GameClasses.Teams::OffsetTeamsPlayerListPtr,int16,comum,180,180,180,180,1,4,0,991/IL_00A7/stsfld 992/IL_00A7/stsfld 993/IL_00A7/stsfld 994/IL_00A7/stsfld 1078/IL_0030/ldsfld
+0x040004F8,FMRTE.GameClasses.Persons::OffsetPersonsList,int32,variável,22403224,22561544,22642280,22642280,1,4,0,609/IL_0029/ldsfld 1170/IL_0005/stsfld 1171/IL_0005/stsfld 1172/IL_0005/stsfld 1173/IL_0005/stsfld
+0x040004F9,FMRTE.GameClasses.Persons::OffsetCoachNationPTR,int16,comum,80,80,80,80,3,4,0,747/IL_0200/ldsfld 1170/IL_000C/stsfld 1171/IL_000C/stsfld 1172/IL_000C/stsfld 1173/IL_000C/stsfld 1232/IL_0294/ldsfld 1233/IL_0087/ldsfld
+0x040004FA,FMRTE.GameClasses.Persons::OffsetCoachFirstNamePTR,int16,comum,44,44,44,44,5,4,0,747/IL_01CA/ldsfld 1170/IL_0013/stsfld 1171/IL_0013/stsfld 1172/IL_0013/stsfld 1173/IL_0013/stsfld 1186/IL_0019/ldsfld 1187/IL_0001/ldsfld 1232/IL_025E/ldsfld 1233/IL_003F/ldsfld
+0x040004FB,FMRTE.GameClasses.Persons::OffsetCoachLastNamePTR,int16,comum,48,48,48,48,5,4,0,747/IL_01DC/ldsfld 1170/IL_001A/stsfld 1171/IL_001A/stsfld 1172/IL_001A/stsfld 1173/IL_001A/stsfld 1188/IL_0001/ldsfld 1190/IL_0019/ldsfld 1232/IL_0270/ldsfld 1233/IL_0057/ldsfld
+0x040004FC,FMRTE.GameClasses.Persons::OffsetCoachCommonNamePTR,int16,comum,52,52,52,52,5,4,0,747/IL_01EE/ldsfld 1170/IL_0021/stsfld 1171/IL_0021/stsfld 1172/IL_0021/stsfld 1173/IL_0021/stsfld 1189/IL_0001/ldsfld 1191/IL_0019/ldsfld 1232/IL_0282/ldsfld 1233/IL_006F/ldsfld
+0x040004FD,FMRTE.GameClasses.Persons::OffsetCoachContractPTR,int16,comum,160,160,160,160,1,4,0,1170/IL_002B/stsfld 1171/IL_002B/stsfld 1172/IL_002B/stsfld 1173/IL_002B/stsfld 1181/IL_0001/ldsfld
+0x040004FE,FMRTE.GameClasses.Persons::OffsetCoachRelationsPTR,int16,comum,208,208,208,208,0,4,0,1170/IL_0035/stsfld 1171/IL_0035/stsfld 1172/IL_0035/stsfld 1173/IL_0035/stsfld
+0x040004FF,FMRTE.GameClasses.Persons::OffsetCoachID,int16,comum,20,20,20,20,3,4,0,747/IL_01B8/ldsfld 1170/IL_003C/stsfld 1171/IL_003C/stsfld 1172/IL_003C/stsfld 1173/IL_003C/stsfld 1182/IL_0012/ldsfld 1232/IL_024C/ldsfld
+0x04000500,FMRTE.GameClasses.Persons::OffsetCoachCA,int16,comum,-38,-38,-38,-38,3,4,0,1170/IL_0043/stsfld 1171/IL_0043/stsfld 1172/IL_0043/stsfld 1173/IL_0043/stsfld 1232/IL_003D/ldsfld 1232/IL_00AD/ldsfld 1233/IL_0149/ldsfld
+0x04000501,FMRTE.GameClasses.Persons::OffsetCoachPA,int16,comum,-36,-36,-36,-36,3,4,0,1170/IL_004A/stsfld 1171/IL_004A/stsfld 1172/IL_004A/stsfld 1173/IL_004A/stsfld 1232/IL_004F/ldsfld 1232/IL_00BF/ldsfld 1233/IL_0161/ldsfld
+0x04000502,FMRTE.GameClasses.Persons::OffsetCoachAnoNasc,int16,comum,74,74,74,74,2,4,0,1170/IL_0051/stsfld 1171/IL_0051/stsfld 1172/IL_0051/stsfld 1173/IL_0051/stsfld 1232/IL_02A6/ldsfld 1233/IL_009F/ldsfld
+0x04000503,FMRTE.GameClasses.Persons::OffsetCoachDiaNasc,int16,comum,72,72,72,72,2,4,0,1170/IL_0058/stsfld 1171/IL_0058/stsfld 1172/IL_0058/stsfld 1173/IL_0058/stsfld 1232/IL_02B8/ldsfld 1233/IL_00B7/ldsfld
+0x04000504,FMRTE.GameClasses.Persons::OffsetCoachHomeRep,int16,comum,-44,-44,-44,-44,3,4,0,1170/IL_005F/stsfld 1171/IL_005F/stsfld 1172/IL_005F/stsfld 1173/IL_005F/stsfld 1232/IL_0061/ldsfld 1232/IL_00D1/ldsfld 1233/IL_0179/ldsfld
+0x04000505,FMRTE.GameClasses.Persons::OffsetCoachCurRep,int16,comum,-42,-42,-42,-42,3,4,0,1170/IL_0066/stsfld 1171/IL_0066/stsfld 1172/IL_0066/stsfld 1173/IL_0066/stsfld 1232/IL_0073/ldsfld 1232/IL_00E3/ldsfld 1233/IL_0191/ldsfld
+0x04000506,FMRTE.GameClasses.Persons::OffsetCoachWorldRep,int16,comum,-40,-40,-40,-40,3,4,0,1170/IL_006D/stsfld 1171/IL_006D/stsfld 1172/IL_006D/stsfld 1173/IL_006D/stsfld 1232/IL_0085/ldsfld 1232/IL_00F5/ldsfld 1233/IL_01A9/ldsfld
+0x04000507,FMRTE.GameClasses.Persons::OffsetCoachIntCaps,int16,comum,91,91,91,91,2,4,0,1170/IL_0074/stsfld 1171/IL_0074/stsfld 1172/IL_0074/stsfld 1173/IL_0074/stsfld 1232/IL_02CA/ldsfld 1233/IL_00CF/ldsfld
+0x04000508,FMRTE.GameClasses.Persons::OffsetCoachIntGoals,int16,comum,93,93,93,93,2,4,0,1170/IL_007B/stsfld 1171/IL_007B/stsfld 1172/IL_007B/stsfld 1173/IL_007B/stsfld 1232/IL_02DC/ldsfld 1233/IL_00E7/ldsfld
+0x04000509,FMRTE.GameClasses.Persons::OffsetCoachSubCaps,int16,comum,92,92,92,92,2,4,0,1170/IL_0082/stsfld 1171/IL_0082/stsfld 1172/IL_0082/stsfld 1173/IL_0082/stsfld 1232/IL_02EE/ldsfld 1233/IL_0117/ldsfld
+0x0400050A,FMRTE.GameClasses.Persons::OffsetCoachSubGoals,int16,comum,94,94,94,94,2,4,0,1170/IL_0089/stsfld 1171/IL_0089/stsfld 1172/IL_0089/stsfld 1173/IL_0089/stsfld 1232/IL_0300/ldsfld 1233/IL_00FF/ldsfld
+0x0400050B,FMRTE.GameClasses.Persons::OffsetCoachPersonalityPTR,int16,comum,204,204,204,204,1,4,0,1170/IL_0093/stsfld 1171/IL_0093/stsfld 1172/IL_0093/stsfld 1173/IL_0093/stsfld 1178/IL_0001/ldsfld
+0x0400050C,FMRTE.GameClasses.Persons::OffsetPlayerAltura,int16,comum,-262,-262,-262,-262,2,4,0,715/IL_0039/ldsfld 716/IL_0042/ldsfld 1170/IL_015A/stsfld 1171/IL_015A/stsfld 1172/IL_015A/stsfld 1173/IL_015A/stsfld
+0x0400050D,FMRTE.GameClasses.Persons::OffsetPlayerPeso,int16,comum,-264,-264,-264,-264,2,4,0,715/IL_004B/ldsfld 716/IL_005A/ldsfld 1170/IL_0150/stsfld 1171/IL_0150/stsfld 1172/IL_0150/stsfld 1173/IL_0150/stsfld
+0x0400050E,FMRTE.GameClasses.Persons::OffsetPlayerCoachCA,int16,comum,-272,-272,-272,-272,2,4,0,715/IL_0015/ldsfld 716/IL_0012/ldsfld 1170/IL_009D/stsfld 1171/IL_009D/stsfld 1172/IL_009D/stsfld 1173/IL_009D/stsfld
+0x0400050F,FMRTE.GameClasses.Persons::OffsetPlayerCoachPA,int16,comum,-270,-270,-270,-270,2,4,0,715/IL_0027/ldsfld 716/IL_002A/ldsfld 1170/IL_00A7/stsfld 1171/IL_00A7/stsfld 1172/IL_00A7/stsfld 1173/IL_00A7/stsfld
+0x04000510,FMRTE.GameClasses.Persons::OffsetPlayerCoachAnoNasc,int16,comum,-278,-278,-278,-278,0,4,0,1170/IL_00B1/stsfld 1171/IL_00B1/stsfld 1172/IL_00B1/stsfld 1173/IL_00B1/stsfld
+0x04000511,FMRTE.GameClasses.Persons::OffsetPlayerCoachDiaNasc,int16,comum,-278,-278,-278,-278,0,4,0,1170/IL_00BB/stsfld 1171/IL_00BB/stsfld 1172/IL_00BB/stsfld 1173/IL_00BB/stsfld
+0x04000512,FMRTE.GameClasses.Persons::OffsetPlayerCoachHomeRep,int16,comum,-278,-278,-278,-278,2,4,0,715/IL_005D/ldsfld 716/IL_0072/ldsfld 1170/IL_00C5/stsfld 1171/IL_00C5/stsfld 1172/IL_00C5/stsfld 1173/IL_00C5/stsfld
+0x04000513,FMRTE.GameClasses.Persons::OffsetPlayerCoachCurRep,int16,comum,-276,-276,-276,-276,2,4,0,715/IL_006F/ldsfld 716/IL_008A/ldsfld 1170/IL_00CF/stsfld 1171/IL_00CF/stsfld 1172/IL_00CF/stsfld 1173/IL_00CF/stsfld
+0x04000514,FMRTE.GameClasses.Persons::OffsetPlayerCoachWorldRep,int16,comum,-274,-274,-274,-274,2,4,0,715/IL_0081/ldsfld 716/IL_00A2/ldsfld 1170/IL_00D9/stsfld 1171/IL_00D9/stsfld 1172/IL_00D9/stsfld 1173/IL_00D9/stsfld
+0x04000515,FMRTE.GameClasses.Persons::OffsetPlayerJadeness,int16,comum,-280,-280,-280,-280,2,4,0,715/IL_0093/ldsfld 716/IL_00BA/ldsfld 1170/IL_00E3/stsfld 1171/IL_00E3/stsfld 1172/IL_00E3/stsfld 1173/IL_00E3/stsfld
+0x04000516,FMRTE.GameClasses.Persons::OffsetPlayerMatchExer,int16,comum,-282,-282,-282,-282,2,4,0,715/IL_00A5/ldsfld 716/IL_00D2/ldsfld 1170/IL_00ED/stsfld 1171/IL_00ED/stsfld 1172/IL_00ED/stsfld 1173/IL_00ED/stsfld
+0x04000517,FMRTE.GameClasses.Persons::OffsetPlayerFitness,int16,comum,-284,-284,-284,-284,2,4,0,715/IL_00B7/ldsfld 716/IL_00EA/ldsfld 1170/IL_00F7/stsfld 1171/IL_00F7/stsfld 1172/IL_00F7/stsfld 1173/IL_00F7/stsfld
+0x04000518,FMRTE.GameClasses.Persons::OffsetPlayerDiaMesNasc,int16,comum,72,72,72,72,2,4,0,715/IL_00C9/ldsfld 716/IL_0102/ldsfld 1170/IL_00FE/stsfld 1171/IL_00FE/stsfld 1172/IL_00FE/stsfld 1173/IL_00FE/stsfld
+0x04000519,FMRTE.GameClasses.Persons::OffsetPlayerAnoNasc,int16,comum,74,74,74,74,2,4,0,715/IL_00DB/ldsfld 716/IL_011A/ldsfld 1170/IL_0105/stsfld 1171/IL_0105/stsfld 1172/IL_0105/stsfld 1173/IL_0105/stsfld
+0x0400051A,FMRTE.GameClasses.Persons::OffsetPlayerAskValue,int16,comum,-252,-252,-252,-252,2,4,0,715/IL_00ED/ldsfld 716/IL_0132/ldsfld 1170/IL_010F/stsfld 1171/IL_010F/stsfld 1172/IL_010F/stsfld 1173/IL_010F/stsfld
+0x0400051B,FMRTE.GameClasses.Persons::OffsetPlayerValue,int16,comum,-256,-256,-256,-256,2,4,0,715/IL_00FF/ldsfld 716/IL_014A/ldsfld 1170/IL_0119/stsfld 1171/IL_0119/stsfld 1172/IL_0119/stsfld 1173/IL_0119/stsfld
+0x0400051C,FMRTE.GameClasses.Persons::OffsetPlayerPrefMoves,int16,comum,-84,-84,-84,-84,2,4,0,715/IL_0111/ldsfld 716/IL_0162/ldsfld 1170/IL_0120/stsfld 1171/IL_0120/stsfld 1172/IL_0120/stsfld 1173/IL_0120/stsfld
+0x0400051D,FMRTE.GameClasses.Persons::OffsetPlayerIntCaps,int16,comum,91,91,91,91,2,4,0,715/IL_0123/ldsfld 716/IL_017A/ldsfld 1170/IL_0127/stsfld 1171/IL_0127/stsfld 1172/IL_0127/stsfld 1173/IL_0127/stsfld
+0x0400051E,FMRTE.GameClasses.Persons::OffsetPlayerIntGoals,int16,comum,93,93,93,93,2,4,0,715/IL_0135/ldsfld 716/IL_0192/ldsfld 1170/IL_012E/stsfld 1171/IL_012E/stsfld 1172/IL_012E/stsfld 1173/IL_012E/stsfld
+0x0400051F,FMRTE.GameClasses.Persons::OffsetPlayerSubCaps,int16,comum,92,92,92,92,2,4,0,715/IL_0147/ldsfld 716/IL_01AA/ldsfld 1170/IL_0135/stsfld 1171/IL_0135/stsfld 1172/IL_0135/stsfld 1173/IL_0135/stsfld
+0x04000520,FMRTE.GameClasses.Persons::OffsetPlayerSubGoals,int16,comum,94,94,94,94,2,4,0,715/IL_0159/ldsfld 716/IL_01C2/ldsfld 1170/IL_013C/stsfld 1171/IL_013C/stsfld 1172/IL_013C/stsfld 1173/IL_013C/stsfld
+0x04000521,FMRTE.GameClasses.Persons::OffsetPlayerMorale,int16,comum,-220,-220,-220,-220,2,4,0,715/IL_016B/ldsfld 716/IL_01DA/ldsfld 1170/IL_0146/stsfld 1171/IL_0146/stsfld 1172/IL_0146/stsfld 1173/IL_0146/stsfld
+0x04000522,FMRTE.GameClasses.Persons::OffsetCoachAdptability,int16,comum,28,28,28,28,0,4,0,1170/IL_0161/stsfld 1171/IL_0161/stsfld 1172/IL_0161/stsfld 1173/IL_0161/stsfld
+0x04000523,FMRTE.GameClasses.Persons::OffsetCoachAmbition,int16,comum,29,29,29,29,0,4,0,1170/IL_0168/stsfld 1171/IL_0168/stsfld 1172/IL_0168/stsfld 1173/IL_0168/stsfld
+0x04000524,FMRTE.GameClasses.Persons::OffsetCoachLoyalty,int16,comum,30,30,30,30,0,4,0,1170/IL_016F/stsfld 1171/IL_016F/stsfld 1172/IL_016F/stsfld 1173/IL_016F/stsfld
+0x04000525,FMRTE.GameClasses.Persons::OffsetCoachPressure,int16,comum,31,31,31,31,0,4,0,1170/IL_0176/stsfld 1171/IL_0176/stsfld 1172/IL_0176/stsfld 1173/IL_0176/stsfld
+0x04000526,FMRTE.GameClasses.Persons::OffsetCoachProfessional,int16,comum,32,32,32,32,0,4,0,1170/IL_017D/stsfld 1171/IL_017D/stsfld 1172/IL_017D/stsfld 1173/IL_017D/stsfld
+0x04000527,FMRTE.GameClasses.Persons::OffsetCoachSportsmanship,int16,comum,33,33,33,33,0,4,0,1170/IL_0184/stsfld 1171/IL_0184/stsfld 1172/IL_0184/stsfld 1173/IL_0184/stsfld
+0x04000528,FMRTE.GameClasses.Persons::OffsetCoachTemperament,int16,comum,34,34,34,34,0,4,0,1170/IL_018B/stsfld 1171/IL_018B/stsfld 1172/IL_018B/stsfld 1173/IL_018B/stsfld
+0x04000529,FMRTE.GameClasses.Persons::OffsetCoachControversy,int16,comum,35,35,35,35,0,4,0,1170/IL_0192/stsfld 1171/IL_0192/stsfld 1172/IL_0192/stsfld 1173/IL_0192/stsfld
+0x0400052A,FMRTE.GameClasses.Persons::OffsetCoachAttributesPTR,int16,comum,-8,-8,-8,-8,1,4,0,1170/IL_0199/stsfld 1171/IL_0199/stsfld 1172/IL_0199/stsfld 1173/IL_0199/stsfld 1179/IL_0001/ldsfld
+0x0400052B,FMRTE.GameClasses.Persons::OffsetGamerAttributesPTR,int16,comum,-624,-624,-624,-624,1,4,0,1170/IL_01A3/stsfld 1171/IL_01A3/stsfld 1172/IL_01A3/stsfld 1173/IL_01A3/stsfld 1180/IL_0001/ldsfld
+0x0400052C,FMRTE.GameClasses.Persons::OffsetGamerCA,int16,comum,-654,-654,-654,-654,2,4,0,1170/IL_01AD/stsfld 1171/IL_01AD/stsfld 1172/IL_01AD/stsfld 1173/IL_01AD/stsfld 1232/IL_0149/ldsfld 1233/IL_01C2/ldsfld
+0x0400052D,FMRTE.GameClasses.Persons::OffsetGamerPA,int16,comum,-652,-652,-652,-652,2,4,0,1170/IL_01B7/stsfld 1171/IL_01B7/stsfld 1172/IL_01B7/stsfld 1173/IL_01B7/stsfld 1232/IL_015B/ldsfld 1233/IL_01DA/ldsfld
+0x0400052E,FMRTE.GameClasses.Persons::OffsetGamerWorldRep,int16,comum,-656,-656,-656,-656,2,4,0,1170/IL_01C1/stsfld 1171/IL_01C1/stsfld 1172/IL_01C1/stsfld 1173/IL_01C1/stsfld 1232/IL_0191/ldsfld 1233/IL_0222/ldsfld
+0x0400052F,FMRTE.GameClasses.Persons::OffsetGamerCurRep,int16,comum,-658,-658,-658,-658,2,4,0,1170/IL_01CB/stsfld 1171/IL_01CB/stsfld 1172/IL_01CB/stsfld 1173/IL_01CB/stsfld 1232/IL_017F/ldsfld 1233/IL_020A/ldsfld
+0x04000530,FMRTE.GameClasses.Persons::OffsetGamerHomeRep,int16,comum,-660,-660,-660,-660,2,4,0,1170/IL_01D5/stsfld 1171/IL_01D5/stsfld 1172/IL_01D5/stsfld 1173/IL_01D5/stsfld 1232/IL_016D/ldsfld 1233/IL_01F2/ldsfld
+0x04000531,FMRTE.GameClasses.Persons::OffsetGamerFinancialControl,int16,comum,-32,-32,-32,-32,2,4,0,1170/IL_01DC/stsfld 1171/IL_01DC/stsfld 1172/IL_01DC/stsfld 1173/IL_01DC/stsfld 1232/IL_01A3/ldsfld 1233/IL_023A/ldsfld
+0x04000532,FMRTE.GameClasses.Persons::OffsetGamerSquadDiscipline,int16,comum,-31,-31,-31,-31,2,4,0,1170/IL_01E3/stsfld 1171/IL_01E3/stsfld 1172/IL_01E3/stsfld 1173/IL_01E3/stsfld 1232/IL_01B5/ldsfld 1233/IL_0252/ldsfld
+0x04000533,FMRTE.GameClasses.Persons::OffsetGamerLoaylty,int16,comum,-30,-30,-30,-30,2,4,0,1170/IL_01EA/stsfld 1171/IL_01EA/stsfld 1172/IL_01EA/stsfld 1173/IL_01EA/stsfld 1232/IL_01C7/ldsfld 1233/IL_026A/ldsfld
+0x04000534,FMRTE.GameClasses.Persons::OffsetGamerTacticalConsitency,int16,comum,-29,-29,-29,-29,2,4,0,1170/IL_01F1/stsfld 1171/IL_01F1/stsfld 1172/IL_01F1/stsfld 1173/IL_01F1/stsfld 1232/IL_01D9/ldsfld 1233/IL_0282/ldsfld
+0x04000535,FMRTE.GameClasses.Persons::OffsetGamerDomesticPlayerBias,int16,comum,-28,-28,-28,-28,2,4,0,1170/IL_01F8/stsfld 1171/IL_01F8/stsfld 1172/IL_01F8/stsfld 1173/IL_01F8/stsfld 1232/IL_01EB/ldsfld 1233/IL_029A/ldsfld
+0x04000536,FMRTE.GameClasses.Persons::OffsetGamerHandsOnAproach,int16,comum,-27,-27,-27,-27,2,4,0,1170/IL_01FF/stsfld 1171/IL_01FF/stsfld 1172/IL_01FF/stsfld 1173/IL_01FF/stsfld 1232/IL_01FD/ldsfld 1233/IL_02B2/ldsfld
+0x04000537,FMRTE.GameClasses.Persons::OffsetCoachAttackTrend,int16,comum,28,28,28,28,2,4,0,1170/IL_0206/stsfld 1171/IL_0206/stsfld 1172/IL_0206/stsfld 1173/IL_0206/stsfld 1315/IL_0009/ldsfld 1316/IL_0006/ldsfld
+0x04000538,FMRTE.GameClasses.Persons::OffsetCoachBusiness,int16,comum,29,29,29,29,2,4,0,1170/IL_020D/stsfld 1171/IL_020D/stsfld 1172/IL_020D/stsfld 1173/IL_020D/stsfld 1315/IL_001B/ldsfld 1316/IL_001E/ldsfld
+0x04000539,FMRTE.GameClasses.Persons::OffsetCoachTechnique,int16,comum,30,30,30,30,2,4,0,1170/IL_0214/stsfld 1171/IL_0214/stsfld 1172/IL_0214/stsfld 1173/IL_0214/stsfld 1315/IL_002D/ldsfld 1316/IL_0036/ldsfld
+0x0400053A,FMRTE.GameClasses.Persons::OffsetCoachDirectness,int16,comum,31,31,31,31,2,4,0,1170/IL_021B/stsfld 1171/IL_021B/stsfld 1172/IL_021B/stsfld 1173/IL_021B/stsfld 1315/IL_003F/ldsfld 1316/IL_004E/ldsfld
+0x0400053B,FMRTE.GameClasses.Persons::OffsetCoachDiscipline,int16,comum,32,32,32,32,2,4,0,1170/IL_0222/stsfld 1171/IL_0222/stsfld 1172/IL_0222/stsfld 1173/IL_0222/stsfld 1315/IL_0051/ldsfld 1316/IL_0066/ldsfld
+0x0400053C,FMRTE.GameClasses.Persons::OffsetCoachFreeRoles,int16,comum,33,33,33,33,2,4,0,1170/IL_0229/stsfld 1171/IL_0229/stsfld 1172/IL_0229/stsfld 1173/IL_0229/stsfld 1315/IL_0063/ldsfld 1316/IL_007E/ldsfld
+0x0400053D,FMRTE.GameClasses.Persons::OffsetCoachInterference,int16,comum,34,34,34,34,2,4,0,1170/IL_0230/stsfld 1171/IL_0230/stsfld 1172/IL_0230/stsfld 1173/IL_0230/stsfld 1315/IL_0075/ldsfld 1316/IL_0096/ldsfld
+0x0400053E,FMRTE.GameClasses.Persons::OffsetCoachMarking,int16,comum,35,35,35,35,2,4,0,1170/IL_0237/stsfld 1171/IL_0237/stsfld 1172/IL_0237/stsfld 1173/IL_0237/stsfld 1315/IL_0087/ldsfld 1316/IL_00AE/ldsfld
+0x0400053F,FMRTE.GameClasses.Persons::OffsetCoachOffside,int16,comum,36,36,36,36,2,4,0,1170/IL_023E/stsfld 1171/IL_023E/stsfld 1172/IL_023E/stsfld 1173/IL_023E/stsfld 1315/IL_0099/ldsfld 1316/IL_00C6/ldsfld
+0x04000540,FMRTE.GameClasses.Persons::OffsetCoachPatience,int16,comum,37,37,37,37,2,4,0,1170/IL_0245/stsfld 1171/IL_0245/stsfld 1172/IL_0245/stsfld 1173/IL_0245/stsfld 1315/IL_00AB/ldsfld 1316/IL_00DE/ldsfld
+0x04000541,FMRTE.GameClasses.Persons::OffsetCoachPressing,int16,comum,38,38,38,38,2,4,0,1170/IL_024C/stsfld 1171/IL_024C/stsfld 1172/IL_024C/stsfld 1173/IL_024C/stsfld 1315/IL_00BD/ldsfld 1316/IL_00F6/ldsfld
+0x04000542,FMRTE.GameClasses.Persons::OffsetCoachResources,int16,comum,39,39,39,39,2,4,0,1170/IL_0253/stsfld 1171/IL_0253/stsfld 1172/IL_0253/stsfld 1173/IL_0253/stsfld 1315/IL_00CF/ldsfld 1316/IL_010E/ldsfld
+0x04000543,FMRTE.GameClasses.Persons::OffsetCoachYoungsters,int16,comum,40,40,40,40,2,4,0,1170/IL_025A/stsfld 1171/IL_025A/stsfld 1172/IL_025A/stsfld 1173/IL_025A/stsfld 1315/IL_00E1/ldsfld 1316/IL_0126/ldsfld
+0x04000544,FMRTE.GameClasses.Persons::OffsetCoachDetermination,int16,comum,41,41,41,41,2,4,0,1170/IL_0261/stsfld 1171/IL_0261/stsfld 1172/IL_0261/stsfld 1173/IL_0261/stsfld 1315/IL_00F3/ldsfld 1316/IL_013E/ldsfld
+0x04000545,FMRTE.GameClasses.Persons::OffsetCoachBuyingPlayer,int16,comum,42,42,42,42,2,4,0,1170/IL_0268/stsfld 1171/IL_0268/stsfld 1172/IL_0268/stsfld 1173/IL_0268/stsfld 1315/IL_0105/ldsfld 1316/IL_0156/ldsfld
+0x04000546,FMRTE.GameClasses.Persons::OffsetCoachMindGames,int16,comum,43,43,43,43,2,4,0,1170/IL_026F/stsfld 1171/IL_026F/stsfld 1172/IL_026F/stsfld 1173/IL_026F/stsfld 1315/IL_0117/ldsfld 1316/IL_016E/ldsfld
+0x04000547,FMRTE.GameClasses.Persons::OffsetCoachSittingBack,int16,comum,44,44,44,44,2,4,0,1170/IL_0276/stsfld 1171/IL_0276/stsfld 1172/IL_0276/stsfld 1173/IL_0276/stsfld 1315/IL_0129/ldsfld 1316/IL_0186/ldsfld
+0x04000548,FMRTE.GameClasses.Persons::OffsetCoachPlaymaker,int16,comum,45,45,45,45,2,4,0,1170/IL_027D/stsfld 1171/IL_027D/stsfld 1172/IL_027D/stsfld 1173/IL_027D/stsfld 1315/IL_013B/ldsfld 1316/IL_019E/ldsfld
+0x04000549,FMRTE.GameClasses.Persons::OffsetCoachUseOfSubs,int16,comum,46,46,46,46,2,4,0,1170/IL_0284/stsfld 1171/IL_0284/stsfld 1172/IL_0284/stsfld 1173/IL_0284/stsfld 1315/IL_014D/ldsfld 1316/IL_01B6/ldsfld
+0x0400054A,FMRTE.GameClasses.Persons::OffsetCoachDepth,int16,comum,47,47,47,47,2,4,0,1170/IL_028B/stsfld 1171/IL_028B/stsfld 1172/IL_028B/stsfld 1173/IL_028B/stsfld 1315/IL_015F/ldsfld 1316/IL_01CE/ldsfld
+0x0400054B,FMRTE.GameClasses.Persons::OffsetCoachFlamboyancy,int16,comum,48,48,48,48,2,4,0,1170/IL_0292/stsfld 1171/IL_0292/stsfld 1172/IL_0292/stsfld 1173/IL_0292/stsfld 1315/IL_0171/ldsfld 1316/IL_01E6/ldsfld
+0x0400054C,FMRTE.GameClasses.Persons::OffsetCoachFlexibility,int16,comum,49,49,49,49,2,4,0,1170/IL_0299/stsfld 1171/IL_0299/stsfld 1172/IL_0299/stsfld 1173/IL_0299/stsfld 1315/IL_0183/ldsfld 1316/IL_01FE/ldsfld
+0x0400054D,FMRTE.GameClasses.Persons::OffsetCoachTrainHard,int16,comum,50,50,50,50,2,4,0,1170/IL_02A0/stsfld 1171/IL_02A0/stsfld 1172/IL_02A0/stsfld 1173/IL_02A0/stsfld 1315/IL_0195/ldsfld 1316/IL_0216/ldsfld
+0x0400054E,FMRTE.GameClasses.Persons::OffsetCoachRotation,int16,comum,51,51,51,51,2,4,0,1170/IL_02A7/stsfld 1171/IL_02A7/stsfld 1172/IL_02A7/stsfld 1173/IL_02A7/stsfld 1315/IL_01A7/ldsfld 1316/IL_022E/ldsfld
+0x0400054F,FMRTE.GameClasses.Persons::OffsetCoachTempo,int16,comum,52,52,52,52,2,4,0,1170/IL_02AE/stsfld 1171/IL_02AE/stsfld 1172/IL_02AE/stsfld 1173/IL_02AE/stsfld 1315/IL_01B9/ldsfld 1316/IL_0246/ldsfld
+0x04000550,FMRTE.GameClasses.Persons::OffsetCoachWidth,int16,comum,53,53,53,53,2,4,0,1170/IL_02B5/stsfld 1171/IL_02B5/stsfld 1172/IL_02B5/stsfld 1173/IL_02B5/stsfld 1315/IL_01CB/ldsfld 1316/IL_025E/ldsfld
+0x04000551,FMRTE.GameClasses.Persons::OffsetCoachOutfield,int16,comum,54,54,54,54,2,4,0,1170/IL_02BC/stsfld 1171/IL_02BC/stsfld 1172/IL_02BC/stsfld 1173/IL_02BC/stsfld 1315/IL_01DD/ldsfld 1316/IL_0276/ldsfld
+0x04000552,FMRTE.GameClasses.Persons::OffsetCoachGoalkeepers,int16,comum,55,55,55,55,2,4,0,1170/IL_02C3/stsfld 1171/IL_02C3/stsfld 1172/IL_02C3/stsfld 1173/IL_02C3/stsfld 1315/IL_01EF/ldsfld 1316/IL_028E/ldsfld
+0x04000553,FMRTE.GameClasses.Persons::OffsetCoachJudgingCA,int16,comum,56,56,56,56,2,4,0,1170/IL_02CA/stsfld 1171/IL_02CA/stsfld 1172/IL_02CA/stsfld 1173/IL_02CA/stsfld 1315/IL_0201/ldsfld 1316/IL_02A6/ldsfld
+0x04000554,FMRTE.GameClasses.Persons::OffsetCoachJudgingPA,int16,comum,57,57,57,57,2,4,0,1170/IL_02D1/stsfld 1171/IL_02D1/stsfld 1172/IL_02D1/stsfld 1173/IL_02D1/stsfld 1315/IL_0213/ldsfld 1316/IL_02BE/ldsfld
+0x04000555,FMRTE.GameClasses.Persons::OffsetCoachManHandle,int16,comum,58,58,58,58,2,4,0,1170/IL_02D8/stsfld 1171/IL_02D8/stsfld 1172/IL_02D8/stsfld 1173/IL_02D8/stsfld 1315/IL_0225/ldsfld 1316/IL_02D6/ldsfld
+0x04000556,FMRTE.GameClasses.Persons::OffsetCoachMotivating,int16,comum,59,59,59,59,2,4,0,1170/IL_02DF/stsfld 1171/IL_02DF/stsfld 1172/IL_02DF/stsfld 1173/IL_02DF/stsfld 1315/IL_0237/ldsfld 1316/IL_02EE/ldsfld
+0x04000557,FMRTE.GameClasses.Persons::OffsetCoachPhysio,int16,comum,60,60,60,60,2,4,0,1170/IL_02E6/stsfld 1171/IL_02E6/stsfld 1172/IL_02E6/stsfld 1173/IL_02E6/stsfld 1315/IL_0249/ldsfld 1316/IL_0306/ldsfld
+0x04000558,FMRTE.GameClasses.Persons::OffsetCoachTactics,int16,comum,61,61,61,61,2,4,0,1170/IL_02ED/stsfld 1171/IL_02ED/stsfld 1172/IL_02ED/stsfld 1173/IL_02ED/stsfld 1315/IL_025B/ldsfld 1316/IL_031E/ldsfld
+0x04000559,FMRTE.GameClasses.Persons::OffsetCoachAttacking,int16,comum,62,62,62,62,2,4,0,1170/IL_02F4/stsfld 1171/IL_02F4/stsfld 1172/IL_02F4/stsfld 1173/IL_02F4/stsfld 1315/IL_026D/ldsfld 1316/IL_0336/ldsfld
+0x0400055A,FMRTE.GameClasses.Persons::OffsetCoachDefending,int16,comum,63,63,63,63,2,4,0,1170/IL_02FB/stsfld 1171/IL_02FB/stsfld 1172/IL_02FB/stsfld 1173/IL_02FB/stsfld 1315/IL_027F/ldsfld 1316/IL_034E/ldsfld
+0x0400055B,FMRTE.GameClasses.Persons::OffsetCoachFitness,int16,comum,64,64,64,64,2,4,0,1170/IL_0302/stsfld 1171/IL_0302/stsfld 1172/IL_0302/stsfld 1173/IL_0302/stsfld 1315/IL_0291/ldsfld 1316/IL_0366/ldsfld
+0x0400055C,FMRTE.GameClasses.Persons::OffsetCoachMental,int16,comum,65,65,65,65,2,4,0,1170/IL_0309/stsfld 1171/IL_0309/stsfld 1172/IL_0309/stsfld 1173/IL_0309/stsfld 1315/IL_02A3/ldsfld 1316/IL_037E/ldsfld
+0x0400055D,FMRTE.GameClasses.Persons::OffsetCoachTechnical,int16,comum,66,66,66,66,2,4,0,1170/IL_0310/stsfld 1171/IL_0310/stsfld 1172/IL_0310/stsfld 1173/IL_0310/stsfld 1315/IL_02B5/ldsfld 1316/IL_0396/ldsfld
+0x0400055E,FMRTE.GameClasses.Persons::OffsetCoachTactical,int16,comum,67,67,67,67,2,4,0,1170/IL_0317/stsfld 1171/IL_0317/stsfld 1172/IL_0317/stsfld 1173/IL_0317/stsfld 1315/IL_02C7/ldsfld 1316/IL_03AE/ldsfld
+0x0400055F,FMRTE.GameClasses.Persons::OffsetStaff,int32,variável,22501220,22661292,22742756,22742772,2,4,0,1170/IL_0321/stsfld 1171/IL_0321/stsfld 1172/IL_0321/stsfld 1173/IL_0321/stsfld 1176/IL_0045/ldsfld 1177/IL_0019/ldsfld
+0x04000560,FMRTE.GameClasses.Persons::OffsetPlayerStaff,int32,variável,22721572,22882132,22977756,22977772,3,4,0,1170/IL_032B/stsfld 1171/IL_032B/stsfld 1172/IL_032B/stsfld 1173/IL_032B/stsfld 1176/IL_003D/ldsfld 1176/IL_004D/ldsfld 1177/IL_0023/ldsfld
+0x04000561,FMRTE.GameClasses.Persons::OffsetGamer,int32,variável,22491308,22651372,22732836,22732852,2,4,0,1170/IL_0335/stsfld 1171/IL_0335/stsfld 1172/IL_0335/stsfld 1173/IL_0335/stsfld 1176/IL_0055/ldsfld 1177/IL_002D/ldsfld

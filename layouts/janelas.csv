@@ -1,0 +1,193 @@
+mapa,VA,bytes,significado
+club/consolidacao/nativo,0xca3c3f,e82c3df8ff,TEAM chama TEAM_BASE
+club/consolidacao/nativo,0xc6aa35,e886a30000,CLUB chama TEAM_CONTAINER
+club/consolidacao/nativo,0xc2798d,e8fefe7eff,TEAM_BASE chama 417890
+club/consolidacao/nativo,0xc74dde,e8ad2a7aff,TEAM_CONTAINER chama 417890
+club/consolidacao/nativo,0x417890,8bc1,registro em EAX
+club/consolidacao/nativo,0x4178c3,83c9ff,ECX = -1
+club/consolidacao/nativo,0x4178e8,894814894818,dois DWORD em +20 e +24
+club/consolidacao/nativo,0xc74e3e,895e68885e6c,vetor C+104 e byte C+108
+club/consolidacao/nativo,0xc6aacb,899e34010000889e38010000,vetor C+308 e byte C+312
+club/consolidacao/nativo,0xc6ac2b,899e1c010000,C+284
+club/consolidacao/nativo,0xca3cc0,899eb400000066899eb8000000,vetor T+180 e inicialização conjunta de dois bytes em T+184
+club/consolidacao/nativo,0xc7c660,33c089413889413c,T+56 e T+60
+club/consolidacao/nativo,0xc7d0d0,8b413c85c0740883f802740333c0c3b801000000c3,predicado 0 ou 2
+club/consolidacao/nativo,0xc7d0f0,8b413c83f801740883f810740333c0c3b801000000c3,predicado 1 ou 16
+club/consolidacao/nativo,0xc7d110,8b413c83f80b741283f80c740d83f812740883f80a740333c0c3b801000000c3,predicado 11 12 18 10
+club/consolidacao/nativo,0xc7d900,8b413c83f803740d83f80c7e0583f8117e0332c0c3b001c3,predicado 3 ou 13 a 17
+club/consolidacao/nativo,0xc6a68f,e88c8e0500,construção de CLUB_FINANCE_BASE
+club/consolidacao/nativo,0xcc3539,894604,DWORD F+4
+club/consolidacao/nativo,0xc6a7e4,014140014144,mesmo incremento F+64 e F+68
+club/consolidacao/nativo,0xcd3d94,c706b4945901,tabela CLUB_FINANCE em ESI
+club/consolidacao/nativo,0xc7d4b8,0fbe4c240c8d54240c894e3c,extensão de sinal de byte para DWORD em +60
+club/consolidacao/nativo,0xcd3e63,c7464864000000,DWORD F+72 recebe 100
+club/consolidacao/nativo,0xcc7b92,8bf18b464885c0,F+72 lido como DWORD
+club/consolidacao/nativo,0xcc7ba3,83f8647d15,limiar 100
+club/consolidacao/nativo,0xcc7bb0,dc0d50384801,"multiplicação pelo fator 0,01"
+club/consolidacao/nativo,0x1483850,7b14ae47e17a843f,constante
+club/consolidacao/nativo,0xf44d3b,6a0457ff5008,argumento de tamanho 4
+club/consolidacao/nativo,0x15994bc,70b4cc00,CLUB_FINANCE slot 2 aponta para 0xccb470
+club/consolidacao/nativo,0x15994f8,907bcc00,CLUB_FINANCE slot 17 aponta para 0xcc7b90
+club/consolidacao/nativo,0x15994f4,e0a7c600,CLUB_FINANCE slot 16 aponta para 0xc6a7e0
+club/consolidacao/nativo,0xccb479,8d4644508bcfc644240f00e8a7982700,endereço F+68 entregue a F44D30
+club/consolidacao/nativo,0xccb491,8d4e40518bcfe894982700,endereço F+64 entregue a F44D30
+club/consolidacao/nativo,0xccb664,8d8ec0000000518bcfe8be962700,endereço F+192 entregue a F44D30
+club/consolidacao/nativo,0xccb707,8d96b8000000528bcfe81b962700,endereço F+184 entregue a F44D30
+club/consolidacao/nativo,0xccb88c,8d4e48518bcfe899942700,endereço F+72 entregue a F44D30
+club/consolidacao/nativo,0xc7cc00,8b4424044083f8130f87f40000000fb68024cdc700ff248504cdc700,despacho do nome de equipe por código mais um
+club/consolidacao/nativo,0xc7cd24,0001070707070707070702030405070707070706,índices do despacho
+club/consolidacao/nativo,0xc7cd04,f4ccc7001cccc70040ccc70064ccc700acccc700d0ccc70088ccc70002cdc700,destinos
+club/consolidacao/nativo,0xc7eb5c,8b452c,código do formatador em EBP+44
+club/consolidacao/nativo,0xc7ec85,8b452c,segunda leitura do código do formatador
+club/consolidacao/nativo,0xc7cc35,689cb85901,rótulo de grupo 0
+club/consolidacao/nativo,0xc7cc59,6890b85901,rótulo de grupo 9
+club/consolidacao/nativo,0xc7cc7d,6884b85901,rótulo de grupo 10
+club/consolidacao/nativo,0xc7ccc5,686cb85901,rótulo de grupo 11
+club/consolidacao/nativo,0xc7cce9,685cb85901,rótulo de grupo 12
+club/consolidacao/nativo,0xc7cca1,6878b85901,rótulo de grupo 18
+club/consolidacao/nativo,0xc7eb5f,83f80275136a006834c35901,comparação e referência de texto 2
+club/consolidacao/nativo,0xc7eb77,83f80375136a006820c35901,comparação e referência de texto 3
+club/consolidacao/nativo,0xc7eb8f,83f80d75136a00680cc35901,comparação e referência de texto 13
+club/consolidacao/nativo,0xc7eba7,83f80e75136a0068e0c25901,comparação e referência de texto 14
+club/consolidacao/nativo,0xc7ebbf,83f80f75136a0068ccc25901,comparação e referência de texto 15
+club/consolidacao/nativo,0xc7ebd7,83f81075136a0068b8c25901,comparação e referência de texto 16
+club/consolidacao/nativo,0xc7ebef,83f81175136a0068a4c25901,comparação e referência de texto 17
+club/consolidacao/nativo,0xc7ec07,83f80475136a006888c25901,comparação e referência de texto 4
+club/consolidacao/nativo,0xc7ec1f,83f80575136a00686cc25901,comparação e referência de texto 5
+club/consolidacao/nativo,0xc7ec37,83f80675136a006850c25901,comparação e referência de texto 6
+club/consolidacao/nativo,0xc7ec4f,83f80775136a006834c25901,comparação e referência de texto 7
+club/consolidacao/nativo,0xc7ec88,83f80175136a00681cc25901,comparação e referência de texto 1
+club/consolidacao/nativo,0xc7eca0,83f80975136a006800c25901,comparação e referência de texto 9
+club/consolidacao/nativo,0xc7ecb8,83f80a75106a0068e4c15901,comparação e referência de texto 10
+club/consolidacao/nativo,0xc7eccd,83f81275106a0068c8c15901,comparação e referência de texto 18
+club/consolidacao/nativo,0xc7ece2,83f80b75106a0068acc15901,comparação e referência de texto 11
+club/consolidacao/nativo,0xc7ecf7,83f80c75106a006890c15901,comparação e referência de texto 12
+club/consolidacao/nativo,0xc7ed0c,83f80875106a006870c75901,comparação e referência de texto 8
+club/consolidacao/nativo,0xc7ed21,83f81375076858c75901,comparação e referência de texto 19
+club/consolidacao/nativo,0xc7ed2d,83f8147513683c872901,comparação e referência de texto 20
+league/nativo,0x1096c90,8b4114c3,ID
+league/nativo,0xdd0760,0fbe4424048b51348d0480c1e00403c2c20400,acesso indexado
+league/nativo,0xdd08fa,8b463485c0741f8b48fc578d78fc68b0d2db00516a5050e8f6e8350057,destruição
+league/nativo,0xdc4120,8b4f340fbef08d34b6c1e60403f18846048b,posição
+league/nativo,0xdc4144,885e18885e17885e16885e15885e1466895e1e66895e1c66895e1a895e,reset
+league/nativo,0xdc4ab3,884d156a008bcee8c198fcff6a00660fbed06601551a6a016a018bcee8ac98fcff660fbec06601451c85,jogos e gols
+league/nativo,0xdc4b33,6601431a6a016a008bcee83e98fcff660fbec866014b1c8a,adversário
+league/nativo,0xdc4b93,e87873ffff0fbecb8a5c241488442c10c1e104660fbec0660144391e6601471e,pontos
+league/nativo,0xdbbf99,8b4f3c8b690c32d2,regras
+league/nativo,0xdc4c81,fe4517fe4717eb06fe4516fe4716,empate e vitória
+league/nativo,0xdc4d3a,fe45188a4f18,derrota
+league/nativo,0xdc9fe3,68c05cdc00,comparador
+league/nativo,0xdc5cc0,518b4424088b4c240c538b19558b280fbf431e0fbf551e2bc2757b8b0da0ffb10185c95657c64424180074668d6424008a4424183a41087d598b4424188b1150ff522c8b0da4ffb1018b338844241c8b45008b7c241c5150578d4d10e8dfc4ffff8b15a4ffb101520fbfc056578d4b108944241ce8c7c4ffff8b4c24100fbfc02bc17510fe4424188b0da0ffb10185c9,ordenação
+league/nativo,0xdc5ad6,68602ddc006a50558b6c242055e8d89836008a94,ordenação alternativa
+league/nativo,0xdc2d60,518b0d9cffb1018b015556ff90980000008b6c24108b7424140fbec0c1e0040fbf4c281e0fbf44301e2bc10f85bd0000008b0d9cffb1018b115357c644241800ff929c00000084c00f8e9c0000008bff8b0d9cffb1018b5424188b0152ff90a000000084c08844241074083c0174043c0275478b0d9cffb1018b018b368b7d00ff501050578b7c2418578d4d10e80ef4ffff8b0d9cffb1018b110fbfd8ff521050568b742424578d4e10e8f1f3ffff0fbfc02bc375368a4424103c06750c0fbe4d450fbe46452bc175228a5c24188b0d9cff,comparador alternativo
+league/nativo,0xdc2200,538b5c24080fbec383f80a568bf10f87ac000000ff2485c822dc0033c9668b4e0c33c0668b460a5e5b2bc1c20c00668b460a5e5bc20c00660fbe46065e5bc20c00a0e4edb10184c074768b74241085f674298bcee847a5ebff85c0741e6a006a018bcee838a5ebff8bc8e841dee9ffd900e8f6cf36005e5bc20c00d905b4a52101e8e6cf36005e5bc20c008b4c241485c97418e81878edff8b5424105052538bcee89abfffff5e5bc20c008b54241033c05052538bcee885bfffff5e5bc20c005e6633c05bc20c00,critérios
+league/nativo,0xdc22c8,1b22dc00,critério 0
+league/nativo,0xdc22cc,2e22dc00,critério 1
+league/nativo,0xdc22d0,3722dc00,critério 2
+league/nativo,0xdc22d4,c022dc00,critério 3
+league/nativo,0xdc22d8,c022dc00,critério 4
+league/nativo,0xdc22dc,2e22dc00,critério 5
+league/nativo,0xdc22e0,c022dc00,critério 6
+league/nativo,0xdc22e4,4122dc00,critério 7
+league/nativo,0xdc22e8,c022dc00,critério 8
+league/nativo,0xdc22ec,8b22dc00,critério 9
+league/nativo,0xdc22f0,8b22dc00,critério 10
+nation/nativo,0x15aa750,a04cca00,tabela 15AA73C índice 5 aponta a CA4CA0
+nation/nativo,0x15aa774,c068ca00,tabela 15AA73C índice 14 aponta a CA68C0
+nation/nativo,0x15aa770,208eca00,tabela 15AA73C índice 13 aponta a CA8E20
+nation/nativo,0x15aa778,509dca00,tabela 15AA73C índice 15 aponta a CA9D50
+nation/nativo,0x15ca708,c06ecf00,tabela 15CA6EC índice 7 aponta a CF6EC0
+nation/nativo,0x15aa74c,906c0901,tabela 15AA73C índice 4 aponta a 1096C90
+nation/nativo,0x15ca564,906c0901,tabela 15CA554 índice 4 aponta a 1096C90
+nation/nativo,0x15ca6fc,906c0901,tabela 15CA6EC índice 4 aponta a 1096C90
+nation/nativo,0x1096c90,8b4114c3,ID DWORD em +20
+nation/nativo,0xcad0e1,e8da7cfcff,NATION chama TEAM_CONTAINER
+nation/nativo,0xcf4bce,e84df0faff,NATIONAL_TEAM chama TEAM
+nation/nativo,0xca4ca0,8b81c8000000,retorna N+200 desreferenciado
+nation/nativo,0xca68ca,8d86c8000000508bcfe888a2f7ff,endereço N+200 para C20B60
+nation/nativo,0xc20ba9,8b49188b49043b4108,"coleção +24, vetor +4, tamanho +8"
+nation/nativo,0xc20bb4,8b1150ff522c8906,resolve e substitui a referência
+nation/nativo,0xcf6ee1,b9d0ecb10133f6e843acf2ff,CONTINENT consulta C21B30
+nation/nativo,0xcf6ef5,b9d0ecb101e8d1a7f2ff,CONTINENT enumera por C216D0
+nation/nativo,0xc21b30,8b41188b48048b4108c3,tamanho da coleção +24
+nation/nativo,0xc216d7,8b4918,entrada da coleção +24
+nation/nativo,0xca5f02,80bef500000002,compara UE com 2
+nation/nativo,0xca7df8,660fbebef7000000,padrão da liga com sinal
+nation/nativo,0xca7e14,660fbe96f6000000,importância com sinal
+nation/nativo,0xca9837,8d960c010000528bcfe8abb42900,endereço N+268
+nation/nativo,0xcaa5d3,668b860c0100008bcf50e8ceab2900,leitura N+268
+nation/nativo,0xca9863,8d8ef4000000518bcfe86fb42900,endereço N+244
+nation/nativo,0xcaa604,8a96f40000008bcf52e88eab2900,leitura N+244
+nation/nativo,0xca9879,8d96f5000000528bcfe859b42900,endereço N+245
+nation/nativo,0xcaa61c,8a86f50000008bcf50e876ab2900,leitura N+245
+nation/nativo,0xca988f,8d86f6000000508bcfe843b42900,endereço N+246
+nation/nativo,0xcaa634,8a8ef6000000518bcfe85eab2900,leitura N+246
+nation/nativo,0xca98a5,8d8ef7000000518bcfe82db42900,endereço N+247
+nation/nativo,0xcaa64c,8a96f70000008bcf52e846ab2900,leitura N+247
+nation/nativo,0xca98bb,8d96f8000000528bcfe817b42900,endereço N+248
+nation/nativo,0xcaa664,8a86f80000008bcf50e82eab2900,leitura N+248
+nation/nativo,0xca98d1,8d86f9000000508bcfe801b42900,endereço N+249
+nation/nativo,0xcaa67c,8a8ef9000000518bcfe816ab2900,leitura N+249
+nation/consolidacao/nativo,0xc57f69,e8a28bffff,chama 0xc50b10
+nation/consolidacao/nativo,0xc57f6e,eb0233c08b8e04010000,sucesso salta sobre a atribuição de zero
+nation/consolidacao/nativo,0xc57f80,894618,tabela no gerenciador +24
+nation/consolidacao/nativo,0xc50b29,c70658715901,DATABASE_TABLE CONTINENT
+nation/consolidacao/nativo,0xc50b3c,c7461084365901,STEP_ARRAY CONTINENT
+nation/consolidacao/nativo,0xc50b68,c70080735901,DEL_STEP_ARRAY CONTINENT
+nation/consolidacao/nativo,0xc50b6e,894604,vetor indireto em +4
+nation/consolidacao/nativo,0xc5810d,e85e8dffff,chama 0xc50e70
+nation/consolidacao/nativo,0xc58112,eb0233c08b8e04010000,sucesso salta sobre a atribuição de zero
+nation/consolidacao/nativo,0xc58124,894630,tabela no gerenciador +48
+nation/consolidacao/nativo,0xc50e89,c70688715901,DATABASE_TABLE NATION
+nation/consolidacao/nativo,0xc50e9c,c74610d4375901,STEP_ARRAY NATION
+nation/consolidacao/nativo,0xc50ec8,c700e8745901,DEL_STEP_ARRAY NATION
+nation/consolidacao/nativo,0xc50ece,894604,vetor indireto em +4
+nation/consolidacao/nativo,0xca68ca,8d86c8000000508bcf,passa endereço N+200
+nation/consolidacao/nativo,0xc20b98,83f8ff750cc70600000000,índice -1 vira nulo
+nation/consolidacao/nativo,0xc20ba9,8b49188b49043b41087d0e8b1150ff522c8906,"gerenciador +24, tabela +4, tamanho +8 e resolução"
+nation/consolidacao/nativo,0xcaa6aa,8b86c800000085c074058b4018eb0383c8ff508bcf,serializa D(continente+24) ou -1
+nation/consolidacao/nativo,0x1096c90,8b4114c3,ID em +20
+nation/consolidacao/nativo,0xca98bb,8d96f8000000528bcf,endereço do byte N+248
+nation/consolidacao/nativo,0xf44ce6,6a0152ff5008,tamanho de entrada 1
+nation/consolidacao/nativo,0xcaa662,33c08a86f80000008bcf50,carrega N+248 com extensão por zero
+nation/consolidacao/nativo,0xf451a2,6a018d54240852ff5004,tamanho de saída 1
+nation/consolidacao/nativo,0xca68d3,e888a2f7ff,chama 0xc20b60
+nation/consolidacao/nativo,0xcaa6bf,e82cab2900,chama 0xf451f0
+nation/consolidacao/nativo,0xca98c4,e817b42900,chama 0xf44ce0
+nation/consolidacao/nativo,0xcaa66d,e82eab2900,chama 0xf451a0
+nation/consolidacao/nativo,0xca90ef,8d8e1c010000518bcf,endereço N+284
+nation/consolidacao/nativo,0xca90f8,e833bc2900,chama 0xf44d30
+nation/consolidacao/nativo,0xca8ec2,8d8e34010000518bcf,endereço N+308
+nation/consolidacao/nativo,0xca8ecb,e860be2900,chama 0xf44d30
+nation/consolidacao/nativo,0xca8ed8,8d9638010000528bcf,endereço N+312
+nation/consolidacao/nativo,0xca8ee1,e84abe2900,chama 0xf44d30
+nation/consolidacao/nativo,0xf44d3b,6a0457ff5008,tamanho de entrada 4
+coach/consolidacao/instrucoes_nativas,0xd2a7d2,8dbee8000000538bcf,Q = O + 232 e ECX = Q
+coach/consolidacao/instrucoes_nativas,0xd2a7e3,e8c8b2fbff,construtor comum 0xCE5AB0
+coach/consolidacao/instrucoes_nativas,0xcdc451,e85a960000,construtor comum 0xCE5AB0
+coach/consolidacao/instrucoes_nativas,0xce5acd,33db,EBX = 0
+coach/consolidacao/instrucoes_nativas,0xce5ad2,8bf1,ESI = ECX
+coach/consolidacao/instrucoes_nativas,0xce5bde,895e18,DWORD em Q+24
+coach/consolidacao/instrucoes_nativas,0xce5bff,885e14,byte em Q+20
+coach/consolidacao/instrucoes_nativas,0xce5c02,885e15,byte em Q+21
+coach/consolidacao/instrucoes_nativas,0xce5c05,885e13,byte em Q+19
+coach/consolidacao/instrucoes_nativas,0xce5c08,885e12,byte em Q+18
+coach/consolidacao/instrucoes_nativas,0xce5beb,66895e08,WORD em Q+8
+coach/consolidacao/instrucoes_nativas,0xce5bef,66895e0a,WORD em Q+10
+coach/consolidacao/instrucoes_nativas,0xce5bf3,66895e0c,WORD em Q+12
+coach/consolidacao/instrucoes_nativas,0xce5bf7,66895e0e,WORD em Q+14
+coach/consolidacao/instrucoes_nativas,0xce5bfb,66895e10,WORD em Q+16
+coach/consolidacao/instrucoes_nativas,0xcdb610,8a4112c3,leitor de byte Q+18
+coach/consolidacao/instrucoes_nativas,0xcdb620,8a4113c3,leitor de byte Q+19
+coach/consolidacao/instrucoes_nativas,0xcdb630,8a4114c3,leitor de byte Q+20
+coach/consolidacao/instrucoes_nativas,0xcdb640,8a4115c3,leitor de byte Q+21
+coach/consolidacao/instrucoes_nativas,0xcba270,668b4114,Player slot 0 tabela 0x15ab414
+coach/consolidacao/instrucoes_nativas,0xcae920,668b4116,Player slot 1 tabela 0x15ab414
+coach/consolidacao/instrucoes_nativas,0xd3f3d0,668b4112,Player slot 2 tabela 0x15ab414
+coach/consolidacao/instrucoes_nativas,0xcba280,668b4110,Player slot 3 tabela 0x15ab414
+coach/consolidacao/instrucoes_nativas,0xcdb3c0,668b410e,Player slot 4 tabela 0x15ab414
+coach/consolidacao/instrucoes_nativas,0xcba270,668b4114,Player slot 0 tabela 0x15ea0d4
+coach/consolidacao/instrucoes_nativas,0xcae920,668b4116,Player slot 1 tabela 0x15ea0d4
+coach/consolidacao/instrucoes_nativas,0xd3f3d0,668b4112,Player slot 2 tabela 0x15ea0d4
+coach/consolidacao/instrucoes_nativas,0xcba280,668b4110,Player slot 3 tabela 0x15ea0d4
+coach/consolidacao/instrucoes_nativas,0xcdb3c0,668b410e,Player slot 4 tabela 0x15ea0d4

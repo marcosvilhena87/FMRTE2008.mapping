@@ -1,0 +1,122 @@
+rid,token,nome,assinatura,acesso,instrucoes,listagem
+3,0x06000003,FMRTE.UserControls.commonUserControl::.ctor,instance void .ctor(),public,5,listagens/0001.il
+4,0x06000004,FMRTE.UserControls.commonUserControl::load,instance void load(int32 index),public,1,listagens/0001.il
+5,0x06000005,FMRTE.UserControls.commonUserControl::save,instance void save(),public,1,listagens/0001.il
+7,0x06000007,FMRTE.UserControls.commonUserControl::loadLang,instance void loadLang(),public,3,listagens/0001.il
+110,0x0600006E,FMRTE.frmMain::fillTreeView,"instance void fillTreeView(int32 ind, char type)",public,961,listagens/0101.il
+114,0x06000072,FMRTE.frmMain::loadControlsStrings,static void loadControlsStrings(class System.Windows.Forms.Control c),public,47,listagens/0101.il
+116,0x06000074,FMRTE.frmMain::treeView_AfterSelect,"instance void treeView_AfterSelect(object sender, class System.Windows.Forms.TreeViewEventArgs e)",private,386,listagens/0101.il
+126,0x0600007E,FMRTE.frmMain::addContractInformation,"instance void addContractInformation(string ind, valuetype FM_Editor.UserControls.Type t)",private,51,listagens/0101.il
+131,0x06000083,FMRTE.frmMain::btnSave_Click,"instance void btnSave_Click(object sender, class System.EventArgs e)",private,36,listagens/0101.il
+262,0x06000106,FM_Editor.UserControls.staffInformation::unLoad,instance void unLoad(),public,19,listagens/0251.il
+265,0x06000109,FM_Editor.UserControls.contractsInformation::Dispose,instance void Dispose(bool disposing),protected,12,listagens/0251.il
+266,0x0600010A,FM_Editor.UserControls.contractsInformation::InitializeComponent,instance void InitializeComponent(),private,2144,listagens/0251.il
+267,0x0600010B,FM_Editor.UserControls.contractsInformation::.ctor,instance void .ctor(),public,5,listagens/0251.il
+268,0x0600010C,FM_Editor.UserControls.contractsInformation::saveUnhappyStrings,instance void saveUnhappyStrings(),public,257,listagens/0251.il
+269,0x0600010D,FM_Editor.UserControls.contractsInformation::fillUnhappyCheckList,instance void fillUnhappyCheckList(),public,459,listagens/0251.il
+270,0x0600010E,FM_Editor.UserControls.contractsInformation::loadLang,instance void loadLang(),public,15,listagens/0251.il
+271,0x0600010F,FM_Editor.UserControls.contractsInformation::getUnhappyCksValue,instance int64 getUnhappyCksValue(),public,36,listagens/0251.il
+272,0x06000110,FM_Editor.UserControls.contractsInformation::setUnhappyCksValue,instance void setUnhappyCksValue(int64 val),public,27,listagens/0251.il
+273,0x06000111,FM_Editor.UserControls.contractsInformation::contractsInformation_Load,"instance void contractsInformation_Load(object sender, class System.EventArgs e)",private,1,listagens/0251.il
+274,0x06000112,FM_Editor.UserControls.contractsInformation::BitArrayToByteArray,instance uint8[] BitArrayToByteArray(class System.Collections.BitArray bits),private,68,listagens/0251.il
+275,0x06000113,FM_Editor.UserControls.contractsInformation::btnClearUnhappy_Click,"instance void btnClearUnhappy_Click(object sender, class System.EventArgs e)",private,19,listagens/0251.il
+276,0x06000114,FM_Editor.UserControls.contractsInformation::btnSetAllUnhappy_Click,"instance void btnSetAllUnhappy_Click(object sender, class System.EventArgs e)",private,19,listagens/0251.il
+277,0x06000115,FM_Editor.UserControls.contractsInformation::txt_enterEvent,"instance void txt_enterEvent(object sender, class System.EventArgs e)",private,12,listagens/0251.il
+278,0x06000116,FM_Editor.UserControls.contractsInformation::txt_leaveEvent,"instance void txt_leaveEvent(object sender, class System.EventArgs e)",private,12,listagens/0251.il
+279,0x06000117,FM_Editor.UserControls.contractsInformation::load,instance void load(int32 index),public,410,listagens/0251.il
+280,0x06000118,FM_Editor.UserControls.contractsInformation::SetVisible,instance void SetVisible(),private,85,listagens/0251.il
+281,0x06000119,FM_Editor.UserControls.contractsInformation::save,instance void save(),public,285,listagens/0251.il
+282,0x0600011A,FM_Editor.UserControls.contractsInformation::readPlayerTransfStatus,instance void readPlayerTransfStatus(int32 val),private,126,listagens/0251.il
+283,0x0600011B,FM_Editor.UserControls.contractsInformation::fillPlayerStatusCombos,instance void fillPlayerStatusCombos(),private,121,listagens/0251.il
+284,0x0600011C,FM_Editor.UserControls.contractsInformation::cmbContrTransfStatus_SelectedIndexChanged,"instance void cmbContrTransfStatus_SelectedIndexChanged(object sender, class System.EventArgs e)",private,27,listagens/0251.il
+285,0x0600011D,FM_Editor.UserControls.contractsInformation::txtContrWage_TextChanged,"instance void txtContrWage_TextChanged(object sender, class System.EventArgs e)",private,1,listagens/0251.il
+286,0x0600011E,FM_Editor.UserControls.contractsInformation::grpContractDetails_Enter,"instance void grpContractDetails_Enter(object sender, class System.EventArgs e)",private,1,listagens/0251.il
+328,0x06000148,FMRTE.GameClasses.Contract::get_Salario,instance int32 get_Salario(),public,3,listagens/0301.il
+329,0x06000149,FMRTE.GameClasses.Contract::set_Salario,instance void set_Salario(int32 value),public,4,listagens/0301.il
+330,0x0600014A,FMRTE.GameClasses.Contract::get_DataInicioDM,instance int16 get_DataInicioDM(),public,3,listagens/0301.il
+331,0x0600014B,FMRTE.GameClasses.Contract::set_DataInicioDM,instance void set_DataInicioDM(int16 value),public,4,listagens/0301.il
+332,0x0600014C,FMRTE.GameClasses.Contract::get_DataInicioAno,instance int16 get_DataInicioAno(),public,3,listagens/0301.il
+333,0x0600014D,FMRTE.GameClasses.Contract::set_DataInicioAno,instance void set_DataInicioAno(int16 value),public,4,listagens/0301.il
+334,0x0600014E,FMRTE.GameClasses.Contract::get_DataFimDM,instance int16 get_DataFimDM(),public,3,listagens/0301.il
+335,0x0600014F,FMRTE.GameClasses.Contract::set_DataFimDM,instance void set_DataFimDM(int16 value),public,4,listagens/0301.il
+336,0x06000150,FMRTE.GameClasses.Contract::get_DataFimAno,instance int16 get_DataFimAno(),public,3,listagens/0301.il
+337,0x06000151,FMRTE.GameClasses.Contract::set_DataFimAno,instance void set_DataFimAno(int16 value),public,4,listagens/0301.il
+338,0x06000152,FMRTE.GameClasses.Contract::get_SquadStatus,instance uint8 get_SquadStatus(),public,3,listagens/0301.il
+339,0x06000153,FMRTE.GameClasses.Contract::set_SquadStatus,instance void set_SquadStatus(uint8 value),public,4,listagens/0301.il
+340,0x06000154,FMRTE.GameClasses.Contract::get_TransfLoanStatus,instance uint8 get_TransfLoanStatus(),public,3,listagens/0301.il
+341,0x06000155,FMRTE.GameClasses.Contract::set_TransfLoanStatus,instance void set_TransfLoanStatus(uint8 value),public,4,listagens/0301.il
+342,0x06000156,FMRTE.GameClasses.Contract::get_Unhappy,instance int64 get_Unhappy(),public,3,listagens/0301.il
+343,0x06000157,FMRTE.GameClasses.Contract::set_Unhappy,instance void set_Unhappy(int64 value),public,4,listagens/0301.il
+344,0x06000158,FMRTE.GameClasses.Contract::get_Happiness,instance uint8 get_Happiness(),public,3,listagens/0301.il
+345,0x06000159,FMRTE.GameClasses.Contract::set_Happiness,instance void set_Happiness(uint8 value),public,4,listagens/0301.il
+346,0x0600015A,FMRTE.GameClasses.Contract::get_SquadNumber,instance uint8 get_SquadNumber(),public,3,listagens/0301.il
+347,0x0600015B,FMRTE.GameClasses.Contract::set_SquadNumber,instance void set_SquadNumber(uint8 value),public,4,listagens/0301.il
+348,0x0600015C,FMRTE.GameClasses.Contract::get_ApearsBonus,instance int32 get_ApearsBonus(),public,3,listagens/0301.il
+349,0x0600015D,FMRTE.GameClasses.Contract::set_ApearsBonus,instance void set_ApearsBonus(int32 value),public,4,listagens/0301.il
+350,0x0600015E,FMRTE.GameClasses.Contract::get_GoalBonus,instance int32 get_GoalBonus(),public,3,listagens/0301.il
+351,0x0600015F,FMRTE.GameClasses.Contract::set_GoalBonus,instance void set_GoalBonus(int32 value),public,4,listagens/0351.il
+352,0x06000160,FMRTE.GameClasses.Contract::get_CleanSheetBonus,instance int32 get_CleanSheetBonus(),public,3,listagens/0351.il
+353,0x06000161,FMRTE.GameClasses.Contract::set_CleanSheetBonus,instance void set_CleanSheetBonus(int32 value),public,4,listagens/0351.il
+354,0x06000162,FMRTE.GameClasses.Contract::.ctor,instance void .ctor(),public,3,listagens/0351.il
+355,0x06000163,FMRTE.GameClasses.Contract::.ctor,instance void .ctor(int32 ptr),public,7,listagens/0351.il
+356,0x06000164,FMRTE.GameClasses.Contract::loadContract,instance bool loadContract(int32 ptr),public,93,listagens/0351.il
+357,0x06000165,FMRTE.GameClasses.Contract::saveContract,instance void saveContract(),public,97,listagens/0351.il
+358,0x06000166,FMRTE.GameClasses.Contract::getClubPointer,static native int getClubPointer(native int ptr),public,2,listagens/0351.il
+359,0x06000167,FMRTE.GameClasses.LoanContract::get_AgreedPrice,instance int32 get_AgreedPrice(),public,3,listagens/0351.il
+360,0x06000168,FMRTE.GameClasses.LoanContract::set_AgreedPrice,instance void set_AgreedPrice(int32 value),public,4,listagens/0351.il
+361,0x06000169,FMRTE.GameClasses.LoanContract::.ctor,instance void .ctor(int32 ptr),public,10,listagens/0351.il
+362,0x0600016A,FMRTE.GameClasses.LoanContract::.ctor,instance void .ctor(),public,3,listagens/0351.il
+363,0x0600016B,FMRTE.GameClasses.LoanContract::loadContract,instance bool loadContract(int32 ptr),public,61,listagens/0351.il
+364,0x0600016C,FMRTE.GameClasses.LoanContract::saveContract,instance void saveContract(),public,49,listagens/0351.il
+365,0x0600016D,FMRTE.GameClasses.Contracts::loadOffsets_8_0_2v2,static void loadOffsets_8_0_2v2(),private,35,listagens/0351.il
+366,0x0600016E,FMRTE.GameClasses.Contracts::initContracts,static void initContracts(valuetype FMRTE.GameClasses.GameVersions version),public,13,listagens/0351.il
+367,0x0600016F,FMRTE.GameClasses.Contracts::getDirectContractPlayerPtr,static int32 getDirectContractPlayerPtr(int32 ptr),public,14,listagens/0351.il
+368,0x06000170,FMRTE.GameClasses.Contracts::getDirectLoanPlayerPtr,static int32 getDirectLoanPlayerPtr(int32 ptr),public,24,listagens/0351.il
+369,0x06000171,FMRTE.GameClasses.Contracts::.ctor,instance void .ctor(),public,3,listagens/0351.il
+421,0x060001A5,FM_Editor.UserControls.personInformation::unLoad,instance void unLoad(),public,26,listagens/0401.il
+585,0x06000249,FM_Editor.ScanFunctions::loadFMProcess,static int32 loadFMProcess(string& gameVersion),public,69,listagens/0551.il
+597,0x06000255,FM_Editor.ScanFunctions::readByteValue,static uint8 readByteValue(int32 ptr),public,26,listagens/0551.il
+598,0x06000256,FM_Editor.ScanFunctions::read16BitsValue,static int16 read16BitsValue(int32 ptr),public,26,listagens/0551.il
+599,0x06000257,FM_Editor.ScanFunctions::read32BitsValue,static int32 read32BitsValue(int32 ptr),public,26,listagens/0551.il
+600,0x06000258,FM_Editor.ScanFunctions::readXBytesValue,"static uint8[] readXBytesValue(int32 ptr, uint32 X)",public,24,listagens/0551.il
+601,0x06000259,FM_Editor.ScanFunctions::read64BitsValue,static int64 read64BitsValue(int32 ptr),public,26,listagens/0601.il
+602,0x0600025A,FM_Editor.ScanFunctions::save64BitsValue,"static int32 save64BitsValue(int32 ptr, int64 value)",public,20,listagens/0601.il
+603,0x0600025B,FM_Editor.ScanFunctions::save32BitsValue,"static int32 save32BitsValue(int32 ptr, int32 value)",public,20,listagens/0601.il
+604,0x0600025C,FM_Editor.ScanFunctions::save16BitsValue,"static int32 save16BitsValue(int32 ptr, int16 value)",public,20,listagens/0601.il
+605,0x0600025D,FM_Editor.ScanFunctions::saveByteValue,"static int32 saveByteValue(int32 ptr, uint8 value)",public,20,listagens/0601.il
+627,0x06000273,FM_Editor.Multilang::getString,static string getString(object id),public,18,listagens/0601.il
+644,0x06000284,FM_Editor.Config::get_Currency,instance valuetype FM_Editor.GameCurrencies get_Currency(),public,3,listagens/0601.il
+743,0x060002E7,FMRTE.GameClasses.Player::Dispose,instance void Dispose(),public,21,listagens/0701.il
+744,0x060002E8,FMRTE.GameClasses.Player::.ctor,instance void .ctor(int32 ptr),public,10,listagens/0701.il
+746,0x060002EA,FMRTE.GameClasses.Player::.ctor,"instance void .ctor(int32 ptr, int8 type)",public,10,listagens/0701.il
+747,0x060002EB,FMRTE.GameClasses.Player::loadPlayer,"instance void loadPlayer(int32 ptr, bool infoOnly)",public,239,listagens/0701.il
+749,0x060002ED,FMRTE.GameClasses.Player::savePlayer,instance void savePlayer(),public,105,listagens/0701.il
+780,0x0600030C,FMRTE.GameClasses.Players::getPlayerPtrAtIndex,static int32 getPlayerPtrAtIndex(int32 index),public,9,listagens/0751.il
+974,0x060003CE,FMRTE.GameClasses.Clubs::getClubShortNameAtPtr,static string getClubShortNameAtPtr(int32 ptr),public,7,listagens/0951.il
+1093,0x06000445,FMRTE.GameClasses.Common::poundToEuro,static int32 poundToEuro(int32 pound),public,9,listagens/1051.il
+1094,0x06000446,FMRTE.GameClasses.Common::poundToDollar,static int32 poundToDollar(int32 pound),public,9,listagens/1051.il
+1095,0x06000447,FMRTE.GameClasses.Common::euroToPound,static int32 euroToPound(int32 euro),internal,9,listagens/1051.il
+1096,0x06000448,FMRTE.GameClasses.Common::dollarToPound,static int32 dollarToPound(int32 dollar),internal,9,listagens/1051.il
+1097,0x06000449,FMRTE.GameClasses.Common::dataCalculation,"static void dataCalculation(int32 ano, int32 diaMes, int32& mes, int32& dia)",public,19,listagens/1051.il
+1101,0x0600044D,FMRTE.GameClasses.Common::.cctor,static void .cctor(),private,5,listagens/1101.il
+1106,0x06000452,FMRTE.GameClasses.Common+ValuePair::.ctor,"instance void .ctor(string key, int32 value)",public,9,listagens/1101.il
+1146,0x0600047A,FMRTE.UserControls.clubsPlayers::btnInspireTeam_Click,"instance void btnInspireTeam_Click(object sender, class System.EventArgs e)",private,117,listagens/1101.il
+1152,0x06000480,FM_Editor.UserControls.relations::saveRelations,instance void saveRelations(),internal,28,listagens/1151.il
+1170,0x06000492,FMRTE.GameClasses.Persons::loadOffsets_8_0_2v2,static void loadOffsets_8_0_2v2(),public,213,listagens/1151.il
+1171,0x06000493,FMRTE.GameClasses.Persons::loadOffsets_8_0_2v1,static void loadOffsets_8_0_2v1(),public,213,listagens/1151.il
+1172,0x06000494,FMRTE.GameClasses.Persons::loadOffsets_8_0_1,static void loadOffsets_8_0_1(),public,213,listagens/1151.il
+1173,0x06000495,FMRTE.GameClasses.Persons::loadOffsets_8_0_0,static void loadOffsets_8_0_0(),public,213,listagens/1151.il
+1174,0x06000496,FMRTE.GameClasses.Persons::initPersonsList,static void initPersonsList(int32 val),public,16,listagens/1151.il
+1175,0x06000497,FMRTE.GameClasses.Persons::getPersonsListsOffset,static int32 getPersonsListsOffset(valuetype FMRTE.GameClasses.GameVersions version),public,19,listagens/1151.il
+1177,0x06000499,FMRTE.GameClasses.Persons::getCoachTypeByIndex,static int8 getCoachTypeByIndex(int32 index),public,29,listagens/1151.il
+1181,0x0600049D,FMRTE.GameClasses.Persons::getDirectContractCoachPtr,static int32 getDirectContractCoachPtr(int32 ptr),public,14,listagens/1151.il
+1183,0x0600049F,FMRTE.GameClasses.Persons::getCoachPtrAtIndex,static int32 getCoachPtrAtIndex(int32 index),public,9,listagens/1151.il
+1231,0x060004CF,FMRTE.GameClasses.Coach::.ctor,"instance void .ctor(int32 ptr, int8 t)",public,7,listagens/1201.il
+1232,0x060004D0,FMRTE.GameClasses.Coach::loadCoach,"instance void loadCoach(int32 ptr, int8 t)",public,263,listagens/1201.il
+1233,0x060004D1,FMRTE.GameClasses.Coach::saveCoach,instance void saveCoach(),public,234,listagens/1201.il
+1405,0x0600057D,FM_Editor.MemoryScanner.ProcessMemoryReader::.ctor,instance void .ctor(),public,6,listagens/1401.il
+1407,0x0600057F,FM_Editor.MemoryScanner.ProcessMemoryReader::set_ReadProcess,instance void set_ReadProcess(class System.Diagnostics.Process value),public,4,listagens/1401.il
+1409,0x06000581,FM_Editor.MemoryScanner.ProcessMemoryReader::OpenProcess,instance void OpenProcess(),public,11,listagens/1401.il
+1410,0x06000582,FM_Editor.MemoryScanner.ProcessMemoryReader::CloseHandle,instance void CloseHandle(),public,20,listagens/1401.il
+1411,0x06000583,FM_Editor.MemoryScanner.ProcessMemoryReader::ReadProcessMemory,"instance uint8[] ReadProcessMemory(native int MemoryAddress, uint32 bytesToRead, int32& bytesRead)",public,20,listagens/1401.il
+1413,0x06000585,FM_Editor.MemoryScanner.ProcessMemoryReader::WriteProcessMemory,"instance void WriteProcessMemory(native int MemoryAddress, uint8[] bytesToWrite, int32& bytesWritten)",public,15,listagens/1401.il

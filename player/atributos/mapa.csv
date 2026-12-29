@@ -1,0 +1,55 @@
+grupo,propriedade,controle,label,pt,en,IL1133,token_prop,get,set,token_campo,campo,token_offset,offset,v800,v801,v802a,v802b,IL958,IL959
+goleiro,GkHandling,txtPlayerGkHandling,label89,Handling:,Handling:,IL_008D,0x170000BE,952,953,0x04000383,_gkHandling,0x0400032B,OffsetGkHandling,64,64,64,64,IL_000D,IL_0012
+goleiro,GkAerialAbility,txtPlayerGkAerialAbility,label100,Aerial Ability:,Aerial Ability:,IL_00BE,0x170000BD,950,951,0x04000384,_gkAerialAbility,0x0400032C,OffsetGkAerialAbility,65,65,65,65,IL_0024,IL_002A
+goleiro,GkCmdOfArea,txtPlayerGkCmdOfArea,label101,Cmd. of Area:,Cmd. of Area:,IL_00EF,0x170000BC,948,949,0x04000385,_gkCmdOfArea,0x0400032D,OffsetGkCmdOfArea,66,66,66,66,IL_003B,IL_0042
+goleiro,GkCommunication,txtPlayerGkCommunication,label102,Communication:,Communication:,IL_0120,0x170000BB,946,947,0x04000386,_gkCommunication,0x0400032E,OffsetGkCommunication,67,67,67,67,IL_0052,IL_005A
+goleiro,GkKicking,txtPlayerGkKicking,label97,Kicking:,Kicking:,IL_0151,0x170000BA,944,945,0x04000387,_gkKicking,0x0400032F,OffsetGkKicking,68,68,68,68,IL_0069,IL_0072
+goleiro,GkThrowing,txtPlayerGkThrowing,label90,Throwing:,Throwing:,IL_0182,0x170000B9,942,943,0x04000388,_gkThrowing,0x04000330,OffsetGkThrowing,69,69,69,69,IL_0080,IL_008A
+goleiro,GkEccentricity,txtPlayerGkEccentricity,label91,Eccentricity:,Eccentricity:,IL_01B3,0x170000B8,940,941,0x04000389,_gkEccentricity,0x04000331,OffsetGkEccentricity,85,85,85,85,IL_0097,IL_00A2
+goleiro,GkRushingOut,txtPlayerGkRushingOut,label96,Rushing Out:,Rushing Out:,IL_01E4,0x170000B7,938,939,0x0400038A,_gkRushingOut,0x04000332,OffsetGkRushingOut,86,86,86,86,IL_00AE,IL_00BA
+goleiro,GkTendencyToPunch,txtPlayerGkTendencyToPunch,label95,Tend. to Punch:,Tend. to Punch:,IL_0215,0x170000B6,936,937,0x0400038B,_gkTendencyToPunch,0x04000333,OffsetGkTendencyToPunch,87,87,87,87,IL_00C5,IL_00D2
+goleiro,GkReflexes,txtPlayerGkReflexes,label94,Reflexes:,Reflexes:,IL_0246,0x170000B5,934,935,0x0400038C,_gkReflexes,0x04000334,OffsetGkReflexes,75,75,75,75,IL_00DC,IL_00EA
+goleiro,GkOneOnOnes,txtPlayerGkOneOnOnes,label99,One On Ones:,One On Ones:,IL_0277,0x170000B4,932,933,0x0400038D,_gkOneOnOnes,0x04000335,OffsetGkOneOnOnes,73,73,73,73,IL_00F3,IL_0102
+técnico,Crossing,txtPlayerCrossing,label14,Crossing:,Crossing:,IL_02A8,0x170000B3,930,931,0x0400038E,_crossing,0x04000336,OffsetCrossing,53,53,53,53,IL_010A,IL_011A
+técnico,Dribling,txtPlayerDribling,label13,Dribbling,Dribbling,IL_02D9,0x170000B2,928,929,0x0400038F,_dribling,0x04000337,OffsetDribling,54,54,54,54,IL_0121,IL_0132
+técnico,Finishing,txtPlayerFinishing,label12,Finishing:,Finishing:,IL_030A,0x170000B1,926,927,0x04000390,_finishing,0x04000338,OffsetFinishing,55,55,55,55,IL_0138,IL_014A
+técnico,Heading,txtPlayerHeading,label11,Heading:,Heading:,IL_033B,0x170000B0,924,925,0x04000391,_heading,0x04000339,OffsetHeading,56,56,56,56,IL_014F,IL_0162
+técnico,LongShots,txtPlayerLongShots,label19,Long Shots:,Long Shots:,IL_036C,0x170000AF,922,923,0x04000392,_longShots,0x0400033A,OffsetLongShots,57,57,57,57,IL_0166,IL_017A
+técnico,Marking,txtPlayerMarking,label30,Marking:,Marking:,IL_039D,0x170000AE,920,921,0x04000393,_marking,0x0400033B,OffsetMarking,58,58,58,58,IL_017D,IL_0192
+mental,OffTheBall,txtPlayerOffTheBall,label15,Off the ball:,Off the ball:,IL_03CE,0x170000AD,918,919,0x04000394,_offTheBall,0x0400033C,OffsetOffTheBall,59,59,59,59,IL_0194,IL_01AA
+técnico,Passing,txtPlayerPassing,label29,Passing:,Passing:,IL_03FF,0x170000AC,916,917,0x04000395,_passing,0x0400033D,OffsetPassing,60,60,60,60,IL_01AB,IL_01C2
+técnico,Penalty,txtPlayerPenalty,label17,Penalty:,Penalty:,IL_0430,0x170000AB,914,915,0x04000396,_penalty,0x0400033E,OffsetPenalty,61,61,61,61,IL_01C2,IL_01DA
+técnico,Tackling,txtPlayerTackling,label20,Tackling:,Tackling:,IL_0461,0x170000AA,912,913,0x04000397,_tackling,0x0400033F,OffsetTackling,62,62,62,62,IL_01D9,IL_01F2
+mental,Creativity,txtPlayerCreativity,label3,Creativity:,Creativity:,IL_0492,0x170000A9,910,911,0x04000398,_creativity,0x04000340,OffsetCreativity,63,63,63,63,IL_01F0,IL_020A
+mental,Anticipation,txtPlayerAnticipation,label24,Anticipation:,Anticipation:,IL_04C3,0x170000A8,908,909,0x04000399,_anticipation,0x04000341,OffsetAnticipation,71,71,71,71,IL_0207,IL_0222
+mental,Decision,txtPlayerDecision,label26,Decision:,Decision:,IL_04F4,0x170000A7,906,907,0x0400039A,_decision,0x04000342,OffsetDecision,72,72,72,72,IL_021E,IL_023A
+mental,Positioning,txtPlayerPositioning,label28,Positioning:,Positioning:,IL_0525,0x170000A6,904,905,0x0400039B,_positioning,0x04000343,OffsetPositioning,74,74,74,74,IL_0235,IL_0252
+técnico,FirstTouch,txtPlayerFirstTouch,label21,First Touch:,First Touch:,IL_0556,0x170000A5,902,903,0x0400039C,_firstTouch,0x04000344,OffsetFirstTouch,76,76,76,76,IL_024C,IL_026A
+técnico,Technique,txtPlayerTechnique,label22,Technique:,Technique:,IL_0587,0x170000A4,900,901,0x0400039D,_technique,0x04000345,OffsetTechnique,77,77,77,77,IL_0263,IL_0282
+físico,LeftFoot,txtPlayerLeftFoot,label58,Left foot:,Left foot:,IL_05B8,0x170000A3,898,899,0x0400039E,_leftFoot,0x04000346,OffsetLeftFoot,78,78,78,78,IL_027A,IL_029A
+físico,RightFoot,txtPlayerRightFoot,label63,Right foot:,Right foot:,IL_05E9,0x170000A2,896,897,0x0400039F,_rightFoot,0x04000347,OffsetRightFoot,79,79,79,79,IL_0291,IL_02B2
+mental,Flair,txtPlayerFlair,label10,Flair:,Flair:,IL_061A,0x170000A1,894,895,0x040003A0,_flair,0x04000348,OffsetFlair,80,80,80,80,IL_02A8,IL_02CA
+técnico,Corner,txtPlayerCorner,label18,Corner:,Corner:,IL_064B,0x170000A0,892,893,0x040003A1,_corner,0x04000349,OffsetCorner,81,81,81,81,IL_02BF,IL_02E2
+mental,TeamWork,txtPlayerTeamWork,label31,Team Work:,Team Work:,IL_067C,0x1700009F,890,891,0x040003A2,_teamWork,0x0400034A,OffsetTeamWork,82,82,82,82,IL_02D6,IL_02FA
+mental,WorkRate,txtPlayerWorkRate,label32,Work Rate:,Work Rate:,IL_06AD,0x1700009E,888,889,0x040003A3,_workRate,0x0400034B,OffsetWorkRate,83,83,83,83,IL_02ED,IL_0312
+técnico,LongThrows,txtPlayerLongThrows,label25,Long Throws:,Long Throws:,IL_06DE,0x1700009D,886,887,0x040003A4,_longThrows,0x0400034C,OffsetLongThrows,84,84,84,84,IL_0304,IL_032A
+físico,Acceleration,txtPlayerAcceleration,label49,Acceleration:,Acceleration:,IL_070F,0x1700009C,884,885,0x040003A5,_acceleration,0x0400034D,OffsetAcceleration,88,88,88,88,IL_031B,IL_0342
+técnico,SetPieces,txtPlayerSetPieces,label27,Set Pieces:,Set Pieces:,IL_0740,0x1700009B,882,883,0x040003A6,_setPieces,0x0400034E,OffsetSetPieces,89,89,89,89,IL_0332,IL_035A
+físico,Strength,txtPlayerStrength,label64,Strength:,Strength:,IL_0771,0x1700009A,880,881,0x040003A7,_strength,0x0400034F,OffsetStrength,90,90,90,90,IL_0349,IL_0372
+físico,Stamia,txtPlayerStamia,label65,Stamia:,Stamia:,IL_07A2,0x17000099,878,879,0x040003A8,_stamia,0x04000350,OffsetStamia,91,91,91,91,IL_0360,IL_038A
+físico,Pace,txtPlayerPace,label66,Pace:,Pace:,IL_07D3,0x17000098,876,877,0x040003A9,_pace,0x04000351,OffsetPace,92,92,92,92,IL_0377,IL_03A2
+físico,Jumping,txtPlayerJumping,label61,Jumping:,Jumping:,IL_0804,0x17000097,874,875,0x040003AA,_jumping,0x04000352,OffsetJumping,93,93,93,93,IL_038E,IL_03BA
+mental,Influence,txtPlayerInfluence,label9,Influence:,Influence:,IL_0835,0x17000096,872,873,0x040003AB,_influence,0x04000353,OffsetInfluence,94,94,94,94,IL_03A5,IL_03D2
+mental,Dirtiness,txtPlayerDirtiness,label8,Dirtiness:,Dirtiness:,IL_0866,0x17000095,870,871,0x040003AC,_dirtiness,0x04000354,OffsetDirtiness,95,95,95,95,IL_03BC,IL_03EA
+físico,Balance,txtPlayerBalance,label52,Balance:,Balance:,IL_0897,0x17000094,868,869,0x040003AD,_balance,0x04000355,OffsetBalance,96,96,96,96,IL_03D3,IL_0402
+mental,Bravery,txtPlayerBravery,label23,Bravery:,Bravery:,IL_08C8,0x17000093,866,867,0x040003AE,_bravery,0x04000356,OffsetBravery,97,97,97,97,IL_03EA,IL_041A
+mental,Consistency,txtPlayerConsistency,label16,Consistency:,Consistency:,IL_08F9,0x17000092,864,865,0x040003AF,_consistency,0x04000357,OffsetConsistency,98,98,98,98,IL_0401,IL_0432
+mental,Aggression,txtPlayerAggression,label6,Aggression:,Aggression:,IL_092A,0x17000091,862,863,0x040003B0,_aggression,0x04000358,OffsetAggression,99,99,99,99,IL_0418,IL_044A
+físico,Agility,txtPlayerAgility,label59,Agility:,Agility:,IL_095B,0x17000090,860,861,0x040003B1,_agility,0x04000359,OffsetAgility,100,100,100,100,IL_042F,IL_0462
+mental,ImpMatch,txtPlayerImpMatch,label7,Imp. Match:,Imp. Match:,IL_098C,0x1700008F,858,859,0x040003B2,_impMatch,0x0400035A,OffsetImpMatch,101,101,101,101,IL_0446,IL_047A
+físico,InjuryProne,txtPlayerInjuryProne,label53,Injury Prone:,Injury Prone:,IL_09BD,0x1700008E,856,857,0x040003B3,_injuryProne,0x0400035B,OffsetInjuryProne,102,102,102,102,IL_045D,IL_0492
+mental,Versatility,txtPlayerVersatility,label48,Versatility:,Versatility:,IL_09EE,0x1700008D,854,855,0x040003B4,_versatility,0x0400035C,OffsetVersatility,103,103,103,103,IL_0474,IL_04AA
+físico,NaturalFitness,txtPlayerNaturalFitness,label60,Natural fitness:,Natural fitness:,IL_0A1F,0x1700008C,852,853,0x040003B5,_naturalFitness,0x0400035D,OffsetNaturalFitness,104,104,104,104,IL_048B,IL_04C2
+mental,Determination,txtPlayerDetermination,label47,Determination:,Determination:,IL_0A50,0x1700008B,850,851,0x040003B6,_determination,0x0400035E,OffsetDetermination,105,105,105,105,IL_04A2,IL_04DA
+mental,Composure,txtPlayerComposure,label4,Composure:,Composure:,IL_0A81,0x1700008A,848,849,0x040003B7,_composure,0x0400035F,OffsetComposure,106,106,106,106,IL_04B9,IL_04F2
+mental,Concentration,txtPlayerConcentration,label5,Concentration:,Concentration:,IL_0AB2,0x17000089,846,847,0x040003B8,_concentration,0x04000360,OffsetConcentration,107,107,107,107,IL_04D0,IL_050A

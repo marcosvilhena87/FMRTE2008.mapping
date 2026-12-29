@@ -2,6 +2,10 @@
 
 Este repositório documenta como o editor [FMRTE2008](https://github.com/marcosvilhena87/FMRTE2008) se organiza internamente e como suas rotinas se relacionam. O executável original é a fonte primária. A reconstrução modernizada e os testes em partidas pertencem a projetos separados.
 
+## [Fase 04.2 — PlayerAttributes](player/atributos/README.md)
+
+O [mapa dos 54 atributos](player/atributos/mapa.csv) relaciona controles, propriedades e operações de memória. A [auditoria dos dois layouts nas quatro builds](player/atributos/auditoria.csv) acompanha a análise das escalas, predefinições e alterações de CA e PA.
+
 ## [Fase 04.1 — PlayerInfo](player/info/README.md)
 
 O [mapa dos dois layouts](player/info/campos.csv) relaciona as 20 propriedades aos controles e aos locais de leitura e gravação. A [auditoria por build](player/info/auditoria.csv) e o [catálogo de movimentos](player/info/movimentos.csv) complementam a análise de idade, moeda e validação.

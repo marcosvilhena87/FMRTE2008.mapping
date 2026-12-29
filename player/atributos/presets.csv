@@ -1,0 +1,8 @@
+rid,metodo,m1,m5,lesao_especial,CA,PA,IL1124
+1123,btnPlayerLegend_Click,100,20,1,200,200,IL_0052
+1125,btnPlayerWClass_Click,80,16,2,160,190,IL_0052
+1126,btnPlayerInter_Click,70,14,3,140,170,IL_0052
+1127,btnPlayerPro_Click,60,12,4,120,150,IL_004F
+1128,btnPlayerAverage_Click,50,10,4,100,130,IL_004F
+1129,btnPlayerPoor_Click,25,5,,50,100,IL_0025
+1130,btnPlayerVeryPoor_Click,5,1,,1,50,IL_0023

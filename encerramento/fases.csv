@@ -1,0 +1,42 @@
+fase,titulo,relatorio,pasta,arquivos_diretos,csv_diretos
+11.8,Matriz funcional do editor original,funcionalidades/README.md,funcionalidades,17,15
+11.7,Catálogo global de inconsistências,inconsistencias/README.md,inconsistencias,8,6
+11.6,Compatibilidade dos layouts de memória,layouts/README.md,layouts,18,17
+11.5,Auditoria transversal de leitura e gravação,operacoes/README.md,operacoes,14,13
+11.4,Grafo global e alcançabilidade,alcance/README.md,alcance,18,16
+11.3,Fluxo e pilha das 76.520 instruções,cobertura_cil/README.md,cobertura_cil,27,26
+11.2,Auditoria estrutural,estrutura/README.md,estrutura,8,7
+11.1,Auxiliares de Common e cobertura funcional,common/README.md,common,7,6
+10.1,Auditoria consolidada da interface,interface/auditoria/README.md,interface/auditoria,7,6
+10,Interface gráfica e ciclo de vida,interface/README.md,interface,17,15
+09.1,Consolidação das preferências,preferencias/consolidacao/README.md,preferencias/consolidacao,7,6
+09,"Configurações, idiomas e preferências globais",preferencias/README.md,preferencias,21,20
+08.1,Consolidação de League e Standing,league/consolidacao/README.md,league/consolidacao,8,7
+08,"League, Leagues, Standing e Standings",league/README.md,league,16,15
+07.1,Consolidação de Nation e Nations,nation/consolidacao/README.md,nation/consolidacao,6,5
+07,Nation e Nations,nation/README.md,nation,17,16
+06.1,Consolidação de Club e Team,club/consolidacao/README.md,club/consolidacao,8,7
+06,Club e Team,club/README.md,club,16,15
+05.1,Consolidação da comissão técnica,coach/consolidacao/README.md,coach/consolidacao,10,9
+05,Coach e comissão técnica,coach/README.md,coach,22,21
+04.13,Consolidação de Player,player/consolidacao/README.md,player/consolidacao,10,9
+04.12,Operações coletivas e clonagem,player/coletivas/README.md,player/coletivas,11,10
+04.11,Jogadores-técnicos,player/hibridos/README.md,player/hibridos,12,11
+04.10,Identidade e nomes,player/identidade/README.md,player/identidade,10,9
+04.9,Lesões e suspensões,player/lesoes/README.md,player/lesoes,9,8
+04.8,Relations e Relation,player/relacoes/README.md,player/relacoes,10,9
+04.7,LoanContract,player/emprestimo/README.md,player/emprestimo,6,5
+04.6,Contract,player/contrato/README.md,player/contrato,10,9
+04.5,Preferred Moves,player/movimentos/README.md,player/movimentos,11,10
+04.4,Personality,player/personalidade/README.md,player/personalidade,10,9
+04.3,Positions,player/posicoes/README.md,player/posicoes,9,8
+04.2,PlayerAttributes,player/atributos/README.md,player/atributos,9,8
+04.1,PlayerInfo,player/info/README.md,player/info,9,8
+04,Player,player/README.md,player,16,15
+03,"Pesquisa, indexação e resolução de entidades",pesquisa/README.md,pesquisa,12,11
+02,Versões e gerenciamento de memória,memoria/README.md,memoria,12,11
+01,Inicialização e carregamento,inicializacao/README.md,inicializacao,8,7
+00.4,Desassemblagem e rastreabilidade CIL,cil/README.md,cil,15,11
+00.3,Arquitetura interna,arquitetura/README.md,arquitetura,8,7
+00.1,Inventário estrutural,README.md,inventario,11,11
+00.2,Inventário integral dos metadados,README.md,inventario,11,11

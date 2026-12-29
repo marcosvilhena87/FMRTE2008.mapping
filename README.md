@@ -2,6 +2,10 @@
 
 Este repositório documenta como o editor [FMRTE2008](https://github.com/marcosvilhena87/FMRTE2008) se organiza internamente e como suas rotinas se relacionam. O executável original é a fonte primária. A reconstrução modernizada e os testes em partidas pertencem a projetos separados.
 
+## [Fase 11.9 — Encerramento da investigação estática](encerramento/README.md)
+
+[Conferência independente dos métodos](encerramento/metodos.csv), [integridade da base](encerramento/base.csv) e [pendências por build](encerramento/pendencias.csv).
+
 ## [Fase 11.8 — Matriz funcional do editor original](funcionalidades/README.md)
 
 [311 pontos funcionais](funcionalidades/matriz.csv), [29 rotas de página](funcionalidades/paginas.csv) e [compatibilidade nas quatro builds](funcionalidades/builds.csv).

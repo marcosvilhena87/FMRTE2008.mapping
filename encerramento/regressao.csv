@@ -1,0 +1,41 @@
+programa,entrada,retorno
+tools/verificar.py,acervo,0
+tools/verificar_arquitetura.py,acervo,0
+tools/verificar_atributos.py,acervo,0
+tools/verificar_cil.py,acervo,0
+tools/verificar_club.py,acervo,0
+tools/verificar_coach.py,acervo,0
+tools/verificar_coletivas.py,acervo,0
+tools/verificar_consolidacao.py,acervo,0
+tools/verificar_consolidacao_club.py,acervo,0
+tools/verificar_consolidacao_coach.py,acervo,0
+tools/verificar_consolidacao_league.py,52395,0
+tools/verificar_consolidacao_nation.py,acervo,0
+tools/verificar_consolidacao_preferencias.py,editor e leitor,0
+tools/verificar_contrato.py,acervo,0
+tools/verificar_emprestimo.py,acervo,0
+tools/verificar_hibridos.py,acervo,0
+tools/verificar_identidade.py,acervo,0
+tools/verificar_interface.py,editor e leitor,0
+tools/verificar_league.py,acervo,0
+tools/verificar_lesoes.py,acervo,0
+tools/verificar_memoria.py,acervo,0
+tools/verificar_movimentos.py,acervo,0
+tools/verificar_nation.py,acervo,0
+tools/verificar_personalidade.py,acervo,0
+tools/verificar_pesquisa.py,acervo,0
+tools/verificar_player.py,acervo,0
+tools/verificar_playerinfo.py,acervo,0
+tools/verificar_posicoes.py,acervo,0
+tools/verificar_preferencias.py,editor e leitor,0
+tools/verificar_relacoes.py,acervo,0
+tools/cenarios_iniciais.py,acervo,0
+tools/auditar_alcance.py,editor e leitor,0
+tools/auditar_common.py,editor e leitor,0
+tools/auditar_estrutura.py,editor e leitor,0
+tools/auditar_funcionalidades.py,editor e leitor,0
+tools/auditar_inconsistencias.py,editor e leitor,0
+tools/auditar_interface.py,editor e leitor,0
+tools/auditar_layouts.py,"52395, editor e leitor",0
+tools/auditar_operacoes.py,editor e leitor,0
+tools/auditar_pilha.py,editor e leitor,0

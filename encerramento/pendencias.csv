@@ -1,0 +1,329 @@
+id,build,gravidade,natureza,evidencia,entidade,antecedentes,objetivo,cenario,RID_IL,teste_dinamico
+M01,44497,alta,risco,CIL,Leitor,,reproduzir condição e verificar efeito,Simular abertura negada,1409/0014 1409/0019,não executado
+M01,48774,alta,risco,CIL,Leitor,,reproduzir condição e verificar efeito,Simular abertura negada,1409/0014 1409/0019,não executado
+M01,52395,alta,risco,CIL,Leitor,,reproduzir condição e verificar efeito,Simular abertura negada,1409/0014 1409/0019,não executado
+M01,52512,alta,risco,CIL,Leitor,,reproduzir condição e verificar efeito,Simular abertura negada,1409/0014 1409/0019,não executado
+M02,44497,alta,risco,CIL,Leituras,M01,reproduzir condição e verificar efeito,Comparar transferência curta com zero válido,1411/001B 599/0026,não executado
+M02,48774,alta,risco,CIL,Leituras,M01,reproduzir condição e verificar efeito,Comparar transferência curta com zero válido,1411/001B 599/0026,não executado
+M02,52395,alta,risco,CIL,Leituras,M01,reproduzir condição e verificar efeito,Comparar transferência curta com zero válido,1411/001B 599/0026,não executado
+M02,52512,alta,risco,CIL,Leituras,M01,reproduzir condição e verificar efeito,Comparar transferência curta com zero válido,1411/001B 599/0026,não executado
+M03,44497,alta,divergência,CIL,Gravações,M01,medir consequência e persistência,Simular retorno curto nos quatro serviços,1412/0014 1413/0012,não executado
+M03,48774,alta,divergência,CIL,Gravações,M01,medir consequência e persistência,Simular retorno curto nos quatro serviços,1412/0014 1413/0012,não executado
+M03,52395,alta,divergência,CIL,Gravações,M01,medir consequência e persistência,Simular retorno curto nos quatro serviços,1412/0014 1413/0012,não executado
+M03,52512,alta,divergência,CIL,Gravações,M01,medir consequência e persistência,Simular retorno curto nos quatro serviços,1412/0014 1413/0012,não executado
+M04,44497,alta,risco,CIL,Recursos,,reproduzir condição e verificar efeito,Interromper antes da liberação em modelo isolado,1345/00A1 1345/01BE 1410/0006,não executado
+M04,48774,alta,risco,CIL,Recursos,,reproduzir condição e verificar efeito,Interromper antes da liberação em modelo isolado,1345/00A1 1345/01BE 1410/0006,não executado
+M04,52395,alta,risco,CIL,Recursos,,reproduzir condição e verificar efeito,Interromper antes da liberação em modelo isolado,1345/00A1 1345/01BE 1410/0006,não executado
+M04,52512,alta,risco,CIL,Recursos,,reproduzir condição e verificar efeito,Interromper antes da liberação em modelo isolado,1345/00A1 1345/01BE 1410/0006,não executado
+M05,44497,alta,risco,CIL,Player e Coach,M02 S06 A02 A05 H03,reproduzir condição e verificar efeito,Interromper entre dois campos e comparar objetos,749/0070 749/0096 1233/0034,não executado
+M05,48774,alta,risco,CIL,Player e Coach,M02 S06 A02 A05 H03,reproduzir condição e verificar efeito,Interromper entre dois campos e comparar objetos,749/0070 749/0096 1233/0034,não executado
+M05,52395,alta,risco,CIL,Player e Coach,M02 S06 A02 A05 H03,reproduzir condição e verificar efeito,Interromper entre dois campos e comparar objetos,749/0070 749/0096 1233/0034,não executado
+M05,52512,alta,risco,CIL,Player e Coach,M02 S06 A02 A05 H03,reproduzir condição e verificar efeito,Interromper entre dois campos e comparar objetos,749/0070 749/0096 1233/0034,não executado
+M06,44497,média,divergência,CIL,Salvar,M03 M05,medir consequência e persistência,Comparar página vazia e falha por retorno normal,131/003A 131/004F 5/0000,não executado
+M06,48774,média,divergência,CIL,Salvar,M03 M05,medir consequência e persistência,Comparar página vazia e falha por retorno normal,131/003A 131/004F 5/0000,não executado
+M06,52395,média,divergência,CIL,Salvar,M03 M05,medir consequência e persistência,Comparar página vazia e falha por retorno normal,131/003A 131/004F 5/0000,não executado
+M06,52512,média,divergência,CIL,Salvar,M03 M05,medir consequência e persistência,Comparar página vazia e falha por retorno normal,131/003A 131/004F 5/0000,não executado
+S01,44497,média,risco,CIL,Processo,,reproduzir condição e verificar efeito,Enumerar processos sem correspondência,584/0000 585/00AF,não executado
+S01,48774,média,risco,CIL,Processo,,reproduzir condição e verificar efeito,Enumerar processos sem correspondência,584/0000 585/00AF,não executado
+S01,52395,média,risco,CIL,Processo,,reproduzir condição e verificar efeito,Enumerar processos sem correspondência,584/0000 585/00AF,não executado
+S01,52512,média,risco,CIL,Processo,,reproduzir condição e verificar efeito,Enumerar processos sem correspondência,584/0000 585/00AF,não executado
+S02,44497,média,divergência,CIL,Carregamento,,medir consequência e persistência,Contar callbacks após duas tentativas,132/0039 132/004A 132/0067,não executado
+S02,48774,média,divergência,CIL,Carregamento,,medir consequência e persistência,Contar callbacks após duas tentativas,132/0039 132/004A 132/0067,não executado
+S02,52395,média,divergência,CIL,Carregamento,,medir consequência e persistência,Contar callbacks após duas tentativas,132/0039 132/004A 132/0067,não executado
+S02,52512,média,divergência,CIL,Carregamento,,medir consequência e persistência,Contar callbacks após duas tentativas,132/0039 132/004A 132/0067,não executado
+S03,44497,alta,risco,CIL,Sessão,,reproduzir condição e verificar efeito,Intercalar duas gerações sintéticas,611/0011 611/003E,não executado
+S03,48774,alta,risco,CIL,Sessão,,reproduzir condição e verificar efeito,Intercalar duas gerações sintéticas,611/0011 611/003E,não executado
+S03,52395,alta,risco,CIL,Sessão,,reproduzir condição e verificar efeito,Intercalar duas gerações sintéticas,611/0011 611/003E,não executado
+S03,52512,alta,risco,CIL,Sessão,,reproduzir condição e verificar efeito,Intercalar duas gerações sintéticas,611/0011 611/003E,não executado
+S04,44497,média,risco,CIL,Progresso,,reproduzir condição e verificar efeito,Comparar primeira carga e repetição,134/0032 583/0000,não executado
+S04,48774,média,risco,CIL,Progresso,,reproduzir condição e verificar efeito,Comparar primeira carga e repetição,134/0032 583/0000,não executado
+S04,52395,média,risco,CIL,Progresso,,reproduzir condição e verificar efeito,Comparar primeira carga e repetição,134/0032 583/0000,não executado
+S04,52512,média,risco,CIL,Progresso,,reproduzir condição e verificar efeito,Comparar primeira carga e repetição,134/0032 583/0000,não executado
+S05,44497,alta,risco,CIL,WinForms,S02,reproduzir condição e verificar efeito,Fechar com callback pendente,86/0000 133/0000 136/0000 137/0000,não executado
+S05,48774,alta,risco,CIL,WinForms,S02,reproduzir condição e verificar efeito,Fechar com callback pendente,86/0000 133/0000 136/0000 137/0000,não executado
+S05,52395,alta,risco,CIL,WinForms,S02,reproduzir condição e verificar efeito,Fechar com callback pendente,86/0000 133/0000 136/0000 137/0000,não executado
+S05,52512,alta,risco,CIL,WinForms,S02,reproduzir condição e verificar efeito,Fechar com callback pendente,86/0000 133/0000 136/0000 137/0000,não executado
+S06,44497,alta,risco,CIL,Navegação,,reproduzir condição e verificar efeito,Trocar ordem das entidades entre sessões,132/0051 166/001B 167/0036,não executado
+S06,48774,alta,risco,CIL,Navegação,,reproduzir condição e verificar efeito,Trocar ordem das entidades entre sessões,132/0051 166/001B 167/0036,não executado
+S06,52395,alta,risco,CIL,Navegação,,reproduzir condição e verificar efeito,Trocar ordem das entidades entre sessões,132/0051 166/001B 167/0036,não executado
+S06,52512,alta,risco,CIL,Navegação,,reproduzir condição e verificar efeito,Trocar ordem das entidades entre sessões,132/0051 166/001B 167/0036,não executado
+S07,44497,baixa,risco,CIL,Bandeja,,reproduzir condição e verificar efeito,Minimizar e ativar pela bandeja,147/0000 165/0000,não executado
+S07,48774,baixa,risco,CIL,Bandeja,,reproduzir condição e verificar efeito,Minimizar e ativar pela bandeja,147/0000 165/0000,não executado
+S07,52395,baixa,risco,CIL,Bandeja,,reproduzir condição e verificar efeito,Minimizar e ativar pela bandeja,147/0000 165/0000,não executado
+S07,52512,baixa,risco,CIL,Bandeja,,reproduzir condição e verificar efeito,Minimizar e ativar pela bandeja,147/0000 165/0000,não executado
+S08,44497,média,risco,CIL,Sessão,S03 S09,reproduzir condição e verificar efeito,Observar estados em tentativa interrompida,89/0000 484/0000 131/0000 169/0000,não executado
+S08,48774,média,risco,CIL,Sessão,S03 S09,reproduzir condição e verificar efeito,Observar estados em tentativa interrompida,89/0000 484/0000 131/0000 169/0000,não executado
+S08,52395,média,risco,CIL,Sessão,S03 S09,reproduzir condição e verificar efeito,Observar estados em tentativa interrompida,89/0000 484/0000 131/0000 169/0000,não executado
+S08,52512,média,risco,CIL,Sessão,S03 S09,reproduzir condição e verificar efeito,Observar estados em tentativa interrompida,89/0000 484/0000 131/0000 169/0000,não executado
+Q01,44497,média,risco,CIL,Índices,,reproduzir condição e verificar efeito,Usar vetores com última entrada válida e com sentinela,773/001B 774/0091 775/008F 1176/0073 1003/0000,não executado
+Q01,48774,média,risco,CIL,Índices,,reproduzir condição e verificar efeito,Usar vetores com última entrada válida e com sentinela,773/001B 774/0091 775/008F 1176/0073 1003/0000,não executado
+Q01,52395,média,risco,CIL,Índices,,reproduzir condição e verificar efeito,Usar vetores com última entrada válida e com sentinela,773/001B 774/0091 775/008F 1176/0073 1003/0000,não executado
+Q01,52512,média,risco,CIL,Índices,,reproduzir condição e verificar efeito,Usar vetores com última entrada válida e com sentinela,773/001B 774/0091 775/008F 1176/0073 1003/0000,não executado
+Q02,44497,média,limitação,CIL,Pessoa atual,,delimitar o alcance real,Comparar atalho e busca explícita,169/0030 773/001B,não executado
+Q02,48774,média,limitação,CIL,Pessoa atual,,delimitar o alcance real,Comparar atalho e busca explícita,169/0030 773/001B,não executado
+Q02,52395,média,limitação,CIL,Pessoa atual,,delimitar o alcance real,Comparar atalho e busca explícita,169/0030 773/001B,não executado
+Q02,52512,média,limitação,CIL,Pessoa atual,,delimitar o alcance real,Comparar atalho e busca explícita,169/0030 773/001B,não executado
+Q03,44497,média,risco,CIL,Nomes,,reproduzir condição e verificar efeito,Usar caracteres com byte baixo zero,594/0030,não executado
+Q03,48774,média,risco,CIL,Nomes,,reproduzir condição e verificar efeito,Usar caracteres com byte baixo zero,594/0030,não executado
+Q03,52395,média,risco,CIL,Nomes,,reproduzir condição e verificar efeito,Usar caracteres com byte baixo zero,594/0030,não executado
+Q03,52512,média,risco,CIL,Nomes,,reproduzir condição e verificar efeito,Usar caracteres com byte baixo zero,594/0030,não executado
+Q04,44497,média,risco,CIL,Pesquisa,,reproduzir condição e verificar efeito,Pesquisar colchete e ponto literais,595/0074 1185/0060,não executado
+Q04,48774,média,risco,CIL,Pesquisa,,reproduzir condição e verificar efeito,Pesquisar colchete e ponto literais,595/0074 1185/0060,não executado
+Q04,52395,média,risco,CIL,Pesquisa,,reproduzir condição e verificar efeito,Pesquisar colchete e ponto literais,595/0074 1185/0060,não executado
+Q04,52512,média,risco,CIL,Pesquisa,,reproduzir condição e verificar efeito,Pesquisar colchete e ponto literais,595/0074 1185/0060,não executado
+Q05,44497,média,risco,CIL,Persons,,reproduzir condição e verificar efeito,Repetir consulta com espaços e acentos,1185/004E 1185/00E1 1185/00F9 1185/0150,não executado
+Q05,48774,média,risco,CIL,Persons,,reproduzir condição e verificar efeito,Repetir consulta com espaços e acentos,1185/004E 1185/00E1 1185/00F9 1185/0150,não executado
+Q05,52395,média,risco,CIL,Persons,,reproduzir condição e verificar efeito,Repetir consulta com espaços e acentos,1185/004E 1185/00E1 1185/00F9 1185/0150,não executado
+Q05,52512,média,risco,CIL,Persons,,reproduzir condição e verificar efeito,Repetir consulta com espaços e acentos,1185/004E 1185/00E1 1185/00F9 1185/0150,não executado
+Q06,44497,média,risco,CIL,Coach,,reproduzir condição e verificar efeito,Verificar alcance pela interface,1177/0036 1232/0022 1233/0131,não executado
+Q06,48774,média,risco,CIL,Coach,,reproduzir condição e verificar efeito,Verificar alcance pela interface,1177/0036 1232/0022 1233/0131,não executado
+Q06,52395,média,risco,CIL,Coach,,reproduzir condição e verificar efeito,Verificar alcance pela interface,1177/0036 1232/0022 1233/0131,não executado
+Q06,52512,média,risco,CIL,Coach,,reproduzir condição e verificar efeito,Verificar alcance pela interface,1177/0036 1232/0022 1233/0131,não executado
+Q07,44497,baixa,divergência,CIL,Coach,,medir consequência e persistência,Conferir dois idiomas,257/000C 258/001C 259/002D,não executado
+Q07,48774,baixa,divergência,CIL,Coach,,medir consequência e persistência,Conferir dois idiomas,257/000C 258/001C 259/002D,não executado
+Q07,52395,baixa,divergência,CIL,Coach,,medir consequência e persistência,Conferir dois idiomas,257/000C 258/001C 259/002D,não executado
+Q07,52512,baixa,divergência,CIL,Coach,,medir consequência e persistência,Conferir dois idiomas,257/000C 258/001C 259/002D,não executado
+Q08,44497,média,risco,CIL,Histórico,Q01 Q09,reproduzir condição e verificar efeito,Escolher jogador ausente e repetir seleção,1142/0000 1143/0000 108/0044 167/0036,não executado
+Q08,48774,média,risco,CIL,Histórico,Q01 Q09,reproduzir condição e verificar efeito,Escolher jogador ausente e repetir seleção,1142/0000 1143/0000 108/0044 167/0036,não executado
+Q08,52395,média,risco,CIL,Histórico,Q01 Q09,reproduzir condição e verificar efeito,Escolher jogador ausente e repetir seleção,1142/0000 1143/0000 108/0044 167/0036,não executado
+Q08,52512,média,risco,CIL,Histórico,Q01 Q09,reproduzir condição e verificar efeito,Escolher jogador ausente e repetir seleção,1142/0000 1143/0000 108/0044 167/0036,não executado
+P01,44497,média,limitação,CIL,Player,,delimitar o alcance real,Comparar ambos os valores do argumento,745/000F 747/0087,não executado
+P01,48774,média,limitação,CIL,Player,,delimitar o alcance real,Comparar ambos os valores do argumento,745/000F 747/0087,não executado
+P01,52395,média,limitação,CIL,Player,,delimitar o alcance real,Comparar ambos os valores do argumento,745/000F 747/0087,não executado
+P01,52512,média,limitação,CIL,Player,,delimitar o alcance real,Comparar ambos os valores do argumento,745/000F 747/0087,não executado
+P02,44497,crítica,divergência,CIL / comparação nativa pendente,Identidade híbrida,M05,medir consequência e persistência,Comparar os quatro destinos com origem e rota Coach,747/01D0 747/01E2 747/01F4 747/0206 749/00E6 749/00FE 749/0116 749/012E 1233/004B,não executado
+P02,48774,crítica,divergência,CIL / comparação nativa pendente,Identidade híbrida,M05,medir consequência e persistência,Comparar os quatro destinos com origem e rota Coach,747/01D0 747/01E2 747/01F4 747/0206 749/00E6 749/00FE 749/0116 749/012E 1233/004B,não executado
+P02,52395,crítica,divergência,CIL + recorte nativo,Identidade híbrida,M05,medir consequência e persistência,Comparar os quatro destinos com origem e rota Coach,747/01D0 747/01E2 747/01F4 747/0206 749/00E6 749/00FE 749/0116 749/012E 1233/004B,não executado
+P02,52512,crítica,divergência,CIL / comparação nativa pendente,Identidade híbrida,M05,medir consequência e persistência,Comparar os quatro destinos com origem e rota Coach,747/01D0 747/01E2 747/01F4 747/0206 749/00E6 749/00FE 749/0116 749/012E 1233/004B,não executado
+P03,44497,média,divergência,CIL / comparação nativa pendente,ID híbrido,,medir consequência e persistência,Distinguir acesso inicial e valor final,747/007C 747/01BE,não executado
+P03,48774,média,divergência,CIL / comparação nativa pendente,ID híbrido,,medir consequência e persistência,Distinguir acesso inicial e valor final,747/007C 747/01BE,não executado
+P03,52395,média,divergência,CIL + recorte nativo,ID híbrido,,medir consequência e persistência,Distinguir acesso inicial e valor final,747/007C 747/01BE,não executado
+P03,52512,média,divergência,CIL / comparação nativa pendente,ID híbrido,,medir consequência e persistência,Distinguir acesso inicial e valor final,747/007C 747/01BE,não executado
+P04,44497,média,divergência,CIL,Moral,A01,medir consequência e persistência,Comparar reabertura dos dois caminhos,407/0000 1146/00EF 697/0002,não executado
+P04,48774,média,divergência,CIL,Moral,A01,medir consequência e persistência,Comparar reabertura dos dois caminhos,407/0000 1146/00EF 697/0002,não executado
+P04,52395,média,divergência,CIL,Moral,A01,medir consequência e persistência,Comparar reabertura dos dois caminhos,407/0000 1146/00EF 697/0002,não executado
+P04,52512,média,divergência,CIL,Moral,A01,medir consequência e persistência,Comparar reabertura dos dois caminhos,407/0000 1146/00EF 697/0002,não executado
+P05,44497,média,limitação,CIL,Predefinições,,delimitar o alcance real,Comparar predefinição e salvamento explícito,1124/0020 1124/005D 1134/000E,não executado
+P05,48774,média,limitação,CIL,Predefinições,,delimitar o alcance real,Comparar predefinição e salvamento explícito,1124/0020 1124/005D 1134/000E,não executado
+P05,52395,média,limitação,CIL,Predefinições,,delimitar o alcance real,Comparar predefinição e salvamento explícito,1124/0020 1124/005D 1134/000E,não executado
+P05,52512,média,limitação,CIL,Predefinições,,delimitar o alcance real,Comparar predefinição e salvamento explícito,1124/0020 1124/005D 1134/000E,não executado
+P06,44497,alta,divergência,CIL,Atributos Player e Coach,,medir consequência e persistência,Testar os 69 campos com e sem reatribuição,648/0000 1117/0000 1121/0000 189/0023 193/0049 194/006B 1312/0010 1313/000C,não executado
+P06,48774,alta,divergência,CIL,Atributos Player e Coach,,medir consequência e persistência,Testar os 69 campos com e sem reatribuição,648/0000 1117/0000 1121/0000 189/0023 193/0049 194/006B 1312/0010 1313/000C,não executado
+P06,52395,alta,divergência,CIL,Atributos Player e Coach,,medir consequência e persistência,Testar os 69 campos com e sem reatribuição,648/0000 1117/0000 1121/0000 189/0023 193/0049 194/006B 1312/0010 1313/000C,não executado
+P06,52512,alta,divergência,CIL,Atributos Player e Coach,,medir consequência e persistência,Testar os 69 campos com e sem reatribuição,648/0000 1117/0000 1121/0000 189/0023 193/0049 194/006B 1312/0010 1313/000C,não executado
+P07,44497,alta,divergência,CIL,Posições,M05 A06,medir consequência e persistência,Usar dois bytes distintos e salvar duas vezes,844/01F0 845/020A 844/01D9 845/01F2 15/006D 20/001C,não executado
+P07,48774,alta,divergência,CIL,Posições,M05 A06,medir consequência e persistência,Usar dois bytes distintos e salvar duas vezes,844/01F0 845/020A 844/01D9 845/01F2 15/006D 20/001C,não executado
+P07,52395,alta,divergência,CIL,Posições,M05 A06,medir consequência e persistência,Usar dois bytes distintos e salvar duas vezes,844/01F0 845/020A 844/01D9 845/01F2 15/006D 20/001C,não executado
+P07,52512,alta,divergência,CIL,Posições,M05 A06,medir consequência e persistência,Usar dois bytes distintos e salvar duas vezes,844/01F0 845/020A 844/01D9 845/01F2 15/006D 20/001C,não executado
+P08,44497,alta,risco,CIL,Personalidade,M05,reproduzir condição e verificar efeito,Alternar páginas com cópias divergentes,672/000F 673/0012 1233/0021 1178/0009,não executado
+P08,48774,alta,risco,CIL,Personalidade,M05,reproduzir condição e verificar efeito,Alternar páginas com cópias divergentes,672/000F 673/0012 1233/0021 1178/0009,não executado
+P08,52395,alta,risco,CIL,Personalidade,M05,reproduzir condição e verificar efeito,Alternar páginas com cópias divergentes,672/000F 673/0012 1233/0021 1178/0009,não executado
+P08,52512,alta,risco,CIL,Personalidade,M05,reproduzir condição e verificar efeito,Alternar páginas com cópias divergentes,672/000F 673/0012 1233/0021 1178/0009,não executado
+P09,44497,alta,divergência,CIL,Movimentos,,medir consequência e persistência,Preservar padrão alto em ida e volta gráfica e direta,16/0000 15/006D 20/001C,não executado
+P09,48774,alta,divergência,CIL,Movimentos,,medir consequência e persistência,Preservar padrão alto em ida e volta gráfica e direta,16/0000 15/006D 20/001C,não executado
+P09,52395,alta,divergência,CIL,Movimentos,,medir consequência e persistência,Preservar padrão alto em ida e volta gráfica e direta,16/0000 15/006D 20/001C,não executado
+P09,52512,alta,divergência,CIL,Movimentos,,medir consequência e persistência,Preservar padrão alto em ida e volta gráfica e direta,16/0000 15/006D 20/001C,não executado
+P10,44497,baixa,divergência,CIL,Movimentos,,medir consequência e persistência,Confrontar texto e máscara,16/0000 22/000A,não executado
+P10,48774,baixa,divergência,CIL,Movimentos,,medir consequência e persistência,Confrontar texto e máscara,16/0000 22/000A,não executado
+P10,52395,baixa,divergência,CIL,Movimentos,,medir consequência e persistência,Confrontar texto e máscara,16/0000 22/000A,não executado
+P10,52512,baixa,divergência,CIL,Movimentos,,medir consequência e persistência,Confrontar texto e máscara,16/0000 22/000A,não executado
+P11,44497,média,risco,CIL,Idade,,reproduzir condição e verificar efeito,Testar ano bissexto e data indisponível,1099/0000 1141/0146 1141/015A,não executado
+P11,48774,média,risco,CIL,Idade,,reproduzir condição e verificar efeito,Testar ano bissexto e data indisponível,1099/0000 1141/0146 1141/015A,não executado
+P11,52395,média,risco,CIL,Idade,,reproduzir condição e verificar efeito,Testar ano bissexto e data indisponível,1099/0000 1141/0146 1141/015A,não executado
+P11,52512,média,risco,CIL,Idade,,reproduzir condição e verificar efeito,Testar ano bissexto e data indisponível,1099/0000 1141/0146 1141/015A,não executado
+C01,44497,alta,divergência,CIL / comparação nativa pendente,Habilidades e reputações híbridas,,medir consequência e persistência,Reconciliar cinco valores com os slots nativos,1232/0043 1232/0055 1232/0067 1232/0079 1232/008B,não executado
+C01,48774,alta,divergência,CIL / comparação nativa pendente,Habilidades e reputações híbridas,,medir consequência e persistência,Reconciliar cinco valores com os slots nativos,1232/0043 1232/0055 1232/0067 1232/0079 1232/008B,não executado
+C01,52395,alta,divergência,CIL + recorte nativo,Habilidades e reputações híbridas,,medir consequência e persistência,Reconciliar cinco valores com os slots nativos,1232/0043 1232/0055 1232/0067 1232/0079 1232/008B,não executado
+C01,52512,alta,divergência,CIL / comparação nativa pendente,Habilidades e reputações híbridas,,medir consequência e persistência,Reconciliar cinco valores com os slots nativos,1232/0043 1232/0055 1232/0067 1232/0079 1232/008B,não executado
+C02,44497,média,limitação,CIL,Coach híbrido,C01,delimitar o alcance real,Separar CA e PA técnicas das de jogador,195/0014 196/0007 196/0013 1233/0131 1233/02C4,não executado
+C02,48774,média,limitação,CIL,Coach híbrido,C01,delimitar o alcance real,Separar CA e PA técnicas das de jogador,195/0014 196/0007 196/0013 1233/0131 1233/02C4,não executado
+C02,52395,média,limitação,CIL,Coach híbrido,C01,delimitar o alcance real,Separar CA e PA técnicas das de jogador,195/0014 196/0007 196/0013 1233/0131 1233/02C4,não executado
+C02,52512,média,limitação,CIL,Coach híbrido,C01,delimitar o alcance real,Separar CA e PA técnicas das de jogador,195/0014 196/0007 196/0013 1233/0131 1233/02C4,não executado
+K01,44497,alta,divergência,CIL,Contrato e empréstimo,K05,medir consequência e persistência,Comparar GBP EUR USD com valor inicial 10000,279/0000 281/0090 1093/0000 1094/0000,não executado
+K01,48774,alta,divergência,CIL,Contrato e empréstimo,K05,medir consequência e persistência,Comparar GBP EUR USD com valor inicial 10000,279/0000 281/0090 1093/0000 1094/0000,não executado
+K01,52395,alta,divergência,CIL,Contrato e empréstimo,K05,medir consequência e persistência,Comparar GBP EUR USD com valor inicial 10000,279/0000 281/0090 1093/0000 1094/0000,não executado
+K01,52512,alta,divergência,CIL,Contrato e empréstimo,K05,medir consequência e persistência,Comparar GBP EUR USD com valor inicial 10000,279/0000 281/0090 1093/0000 1094/0000,não executado
+K02,44497,média,limitação,CIL,Bônus por gol,K01,delimitar o alcance real,Comparar campo após recarga,365/0065 350/0001 351/0002,não executado
+K02,48774,média,limitação,CIL,Bônus por gol,K01,delimitar o alcance real,Comparar campo após recarga,365/0065 350/0001 351/0002,não executado
+K02,52395,média,limitação,CIL,Bônus por gol,K01,delimitar o alcance real,Comparar campo após recarga,365/0065 350/0001 351/0002,não executado
+K02,52512,média,limitação,CIL,Bônus por gol,K01,delimitar o alcance real,Comparar campo após recarga,365/0065 350/0001 351/0002,não executado
+K03,44497,média,risco,CIL,Empréstimo,,reproduzir condição e verificar efeito,Identificar o marcador por imagem,368/001E,não executado
+K03,48774,média,risco,CIL,Empréstimo,,reproduzir condição e verificar efeito,Identificar o marcador por imagem,368/001E,não executado
+K03,52395,média,risco,CIL,Empréstimo,,reproduzir condição e verificar efeito,Identificar o marcador por imagem,368/001E,não executado
+K03,52512,média,risco,CIL,Empréstimo,,reproduzir condição e verificar efeito,Identificar o marcador por imagem,368/001E,não executado
+K04,44497,média,limitação,CIL,Empréstimo híbrido,,delimitar o alcance real,Comparar empréstimos nos dois perfis,747/0118,não executado
+K04,48774,média,limitação,CIL,Empréstimo híbrido,,delimitar o alcance real,Comparar empréstimos nos dois perfis,747/0118,não executado
+K04,52395,média,limitação,CIL,Empréstimo híbrido,,delimitar o alcance real,Comparar empréstimos nos dois perfis,747/0118,não executado
+K04,52512,média,limitação,CIL,Empréstimo híbrido,,delimitar o alcance real,Comparar empréstimos nos dois perfis,747/0118,não executado
+K05,44497,alta,risco,CIL,Contrato,,reproduzir condição e verificar efeito,Usar campo oculto vazio,279/00CF 281/002B 281/0283,não executado
+K05,48774,alta,risco,CIL,Contrato,,reproduzir condição e verificar efeito,Usar campo oculto vazio,279/00CF 281/002B 281/0283,não executado
+K05,52395,alta,risco,CIL,Contrato,,reproduzir condição e verificar efeito,Usar campo oculto vazio,279/00CF 281/002B 281/0283,não executado
+K05,52512,alta,risco,CIL,Contrato,,reproduzir condição e verificar efeito,Usar campo oculto vazio,279/00CF 281/002B 281/0283,não executado
+R01,44497,média,limitação,CIL,Relações,,delimitar o alcance real,Comparar 199 e 200 entradas,1320/000E 1332/0048,não executado
+R01,48774,média,limitação,CIL,Relações,,delimitar o alcance real,Comparar 199 e 200 entradas,1320/000E 1332/0048,não executado
+R01,52395,média,limitação,CIL,Relações,,delimitar o alcance real,Comparar 199 e 200 entradas,1320/000E 1332/0048,não executado
+R01,52512,média,limitação,CIL,Relações,,delimitar o alcance real,Comparar 199 e 200 entradas,1320/000E 1332/0048,não executado
+R02,44497,alta,risco,CIL,Relações,R01,reproduzir condição e verificar efeito,Cancelar após alternar pessoa e clube,548/0000 556/0000,não executado
+R02,48774,alta,risco,CIL,Relações,R01,reproduzir condição e verificar efeito,Cancelar após alternar pessoa e clube,548/0000 556/0000,não executado
+R02,52395,alta,risco,CIL,Relações,R01,reproduzir condição e verificar efeito,Cancelar após alternar pessoa e clube,548/0000 556/0000,não executado
+R02,52512,alta,risco,CIL,Relações,R01,reproduzir condição e verificar efeito,Cancelar após alternar pessoa e clube,548/0000 556/0000,não executado
+R03,44497,alta,risco,CIL,Relações,,reproduzir condição e verificar efeito,Ocultar intensidade originalmente positiva,557/0039,não executado
+R03,48774,alta,risco,CIL,Relações,,reproduzir condição e verificar efeito,Ocultar intensidade originalmente positiva,557/0039,não executado
+R03,52395,alta,risco,CIL,Relações,,reproduzir condição e verificar efeito,Ocultar intensidade originalmente positiva,557/0039,não executado
+R03,52512,alta,risco,CIL,Relações,,reproduzir condição e verificar efeito,Ocultar intensidade originalmente positiva,557/0039,não executado
+H01,44497,alta,divergência,CIL / comparação nativa pendente,Lesões e suspensões,,medir consequência e persistência,Conferir marcadores por subtipo,747/001D 747/0044 749/001B 749/0043,não executado
+H01,48774,alta,divergência,CIL / comparação nativa pendente,Lesões e suspensões,,medir consequência e persistência,Conferir marcadores por subtipo,747/001D 747/0044 749/001B 749/0043,não executado
+H01,52395,alta,divergência,CIL + recorte nativo,Lesões e suspensões,,medir consequência e persistência,Conferir marcadores por subtipo,747/001D 747/0044 749/001B 749/0043,não executado
+H01,52512,alta,divergência,CIL / comparação nativa pendente,Lesões e suspensões,,medir consequência e persistência,Conferir marcadores por subtipo,747/001D 747/0044 749/001B 749/0043,não executado
+H02,44497,crítica,risco,CIL / comparação nativa pendente,Híbrido clínico,A06 H01,reproduzir condição e verificar efeito,Identificar objeto antes de interpretar +20 e +32,747/000E 747/01E2 749/000C,não executado
+H02,48774,crítica,risco,CIL / comparação nativa pendente,Híbrido clínico,A06 H01,reproduzir condição e verificar efeito,Identificar objeto antes de interpretar +20 e +32,747/000E 747/01E2 749/000C,não executado
+H02,52395,crítica,risco,CIL + recorte nativo,Híbrido clínico,A06 H01,reproduzir condição e verificar efeito,Identificar objeto antes de interpretar +20 e +32,747/000E 747/01E2 749/000C,não executado
+H02,52512,crítica,risco,CIL / comparação nativa pendente,Híbrido clínico,A06 H01,reproduzir condição e verificar efeito,Identificar objeto antes de interpretar +20 e +32,747/000E 747/01E2 749/000C,não executado
+H03,44497,alta,divergência,CIL,Estado clínico,,medir consequência e persistência,Alternar duas vezes com contagem maior que um,718/000D 720/000D 424/0011 425/0011,não executado
+H03,48774,alta,divergência,CIL,Estado clínico,,medir consequência e persistência,Alternar duas vezes com contagem maior que um,718/000D 720/000D 424/0011 425/0011,não executado
+H03,52395,alta,divergência,CIL,Estado clínico,,medir consequência e persistência,Alternar duas vezes com contagem maior que um,718/000D 720/000D 424/0011 425/0011,não executado
+H03,52512,alta,divergência,CIL,Estado clínico,,medir consequência e persistência,Alternar duas vezes com contagem maior que um,718/000D 720/000D 424/0011 425/0011,não executado
+A01,44497,média,divergência,CIL,Elencos,,medir consequência e persistência,Testar elenco unitário,1078/0043 1141/02DC 1144/00AF 1145/00AF 1146/0169,não executado
+A01,48774,média,divergência,CIL,Elencos,,medir consequência e persistência,Testar elenco unitário,1078/0043 1141/02DC 1144/00AF 1145/00AF 1146/0169,não executado
+A01,52395,média,divergência,CIL,Elencos,,medir consequência e persistência,Testar elenco unitário,1078/0043 1141/02DC 1144/00AF 1145/00AF 1146/0169,não executado
+A01,52512,média,divergência,CIL,Elencos,,medir consequência e persistência,Testar elenco unitário,1078/0043 1141/02DC 1144/00AF 1145/00AF 1146/0169,não executado
+A02,44497,alta,risco,CIL,Elencos,B03,reproduzir condição e verificar efeito,Intercalar entrada nula e contrato ausente,1141/005F 1144/00AF 1145/00AF 1146/0169,não executado
+A02,48774,alta,risco,CIL,Elencos,B03,reproduzir condição e verificar efeito,Intercalar entrada nula e contrato ausente,1141/005F 1144/00AF 1145/00AF 1146/0169,não executado
+A02,52395,alta,risco,CIL,Elencos,B03,reproduzir condição e verificar efeito,Intercalar entrada nula e contrato ausente,1141/005F 1144/00AF 1145/00AF 1146/0169,não executado
+A02,52512,alta,risco,CIL,Elencos,B03,reproduzir condição e verificar efeito,Intercalar entrada nula e contrato ausente,1141/005F 1144/00AF 1145/00AF 1146/0169,não executado
+A03,44497,alta,risco,CIL,Clonagem,,reproduzir condição e verificar efeito,Selecionar técnico e repetir origem,1084/0048 1084/004F 1084/0090,não executado
+A03,48774,alta,risco,CIL,Clonagem,,reproduzir condição e verificar efeito,Selecionar técnico e repetir origem,1084/0048 1084/004F 1084/0090,não executado
+A03,52395,alta,risco,CIL,Clonagem,,reproduzir condição e verificar efeito,Selecionar técnico e repetir origem,1084/0048 1084/004F 1084/0090,não executado
+A03,52512,alta,risco,CIL,Clonagem,,reproduzir condição e verificar efeito,Selecionar técnico e repetir origem,1084/0048 1084/004F 1084/0090,não executado
+A04,44497,alta,risco,CIL,Clonagem,A03,reproduzir condição e verificar efeito,Alternar exclusões em duas operações,1085/0042 1085/004F 1085/0127,não executado
+A04,48774,alta,risco,CIL,Clonagem,A03,reproduzir condição e verificar efeito,Alternar exclusões em duas operações,1085/0042 1085/004F 1085/0127,não executado
+A04,52395,alta,risco,CIL,Clonagem,A03,reproduzir condição e verificar efeito,Alternar exclusões em duas operações,1085/0042 1085/004F 1085/0127,não executado
+A04,52512,alta,risco,CIL,Clonagem,A03,reproduzir condição e verificar efeito,Alternar exclusões em duas operações,1085/0042 1085/004F 1085/0127,não executado
+A05,44497,crítica,divergência,CIL,Clonagem,,medir consequência e persistência,Distinguir origem e destino em contrato e empréstimo,1085/00F7 1085/0304 749/00BC 749/00CF,não executado
+A05,48774,crítica,divergência,CIL,Clonagem,,medir consequência e persistência,Distinguir origem e destino em contrato e empréstimo,1085/00F7 1085/0304 749/00BC 749/00CF,não executado
+A05,52395,crítica,divergência,CIL,Clonagem,,medir consequência e persistência,Distinguir origem e destino em contrato e empréstimo,1085/00F7 1085/0304 749/00BC 749/00CF,não executado
+A05,52512,crítica,divergência,CIL,Clonagem,,medir consequência e persistência,Distinguir origem e destino em contrato e empréstimo,1085/00F7 1085/0304 749/00BC 749/00CF,não executado
+A06,44497,alta,limitação,CIL,Clonagem,A04,delimitar o alcance real,Comparar 15 exclusões e destino original,1085/0304 749/0070,não executado
+A06,48774,alta,limitação,CIL,Clonagem,A04,delimitar o alcance real,Comparar 15 exclusões e destino original,1085/0304 749/0070,não executado
+A06,52395,alta,limitação,CIL,Clonagem,A04,delimitar o alcance real,Comparar 15 exclusões e destino original,1085/0304 749/0070,não executado
+A06,52512,alta,limitação,CIL,Clonagem,A04,delimitar o alcance real,Comparar 15 exclusões e destino original,1085/0304 749/0070,não executado
+B01,44497,média,risco,CIL,Club e Team,,reproduzir condição e verificar efeito,Inverter ordem da lista,1002/001C 1138/0262,não executado
+B01,48774,média,risco,CIL,Club e Team,,reproduzir condição e verificar efeito,Inverter ordem da lista,1002/001C 1138/0262,não executado
+B01,52395,média,risco,CIL,Club e Team,,reproduzir condição e verificar efeito,Inverter ordem da lista,1002/001C 1138/0262,não executado
+B01,52512,média,risco,CIL,Club e Team,,reproduzir condição e verificar efeito,Inverter ordem da lista,1002/001C 1138/0262,não executado
+B02,44497,baixa,divergência,CIL / comparação nativa pendente,Categorias,,medir consequência e persistência,"Comparar 1, 3 e 12",1138/0201,não executado
+B02,48774,baixa,divergência,CIL / comparação nativa pendente,Categorias,,medir consequência e persistência,"Comparar 1, 3 e 12",1138/0201,não executado
+B02,52395,baixa,divergência,CIL + recorte nativo,Categorias,,medir consequência e persistência,"Comparar 1, 3 e 12",1138/0201,não executado
+B02,52512,baixa,divergência,CIL / comparação nativa pendente,Categorias,,medir consequência e persistência,"Comparar 1, 3 e 12",1138/0201,não executado
+B03,44497,média,risco,CIL / comparação nativa pendente,Elenco híbrido,,reproduzir condição e verificar efeito,Comparar referências de objeto e de PERSON,1078/004E 1078/0055 787/000D,não executado
+B03,48774,média,risco,CIL / comparação nativa pendente,Elenco híbrido,,reproduzir condição e verificar efeito,Comparar referências de objeto e de PERSON,1078/004E 1078/0055 787/000D,não executado
+B03,52395,média,risco,CIL + recorte nativo,Elenco híbrido,,reproduzir condição e verificar efeito,Comparar referências de objeto e de PERSON,1078/004E 1078/0055 787/000D,não executado
+B03,52512,média,risco,CIL / comparação nativa pendente,Elenco híbrido,,reproduzir condição e verificar efeito,Comparar referências de objeto e de PERSON,1078/004E 1078/0055 787/000D,não executado
+B04,44497,alta,divergência,CIL / comparação nativa pendente,Finanças,,medir consequência e persistência,Comparar 356 e escrita baixa de 50,1024/0080 1023/0060,não executado
+B04,48774,alta,divergência,CIL / comparação nativa pendente,Finanças,,medir consequência e persistência,Comparar 356 e escrita baixa de 50,1024/0080 1023/0060,não executado
+B04,52395,alta,divergência,CIL + recorte nativo,Finanças,,medir consequência e persistência,Comparar 356 e escrita baixa de 50,1024/0080 1023/0060,não executado
+B04,52512,alta,divergência,CIL / comparação nativa pendente,Finanças,,medir consequência e persistência,Comparar 356 e escrita baixa de 50,1024/0080 1023/0060,não executado
+B05,44497,média,limitação,CIL,Finanças,,delimitar o alcance real,Recarregar gasto salarial,1024/0069 578/0000,não executado
+B05,48774,média,limitação,CIL,Finanças,,delimitar o alcance real,Recarregar gasto salarial,1024/0069 578/0000,não executado
+B05,52395,média,limitação,CIL,Finanças,,delimitar o alcance real,Recarregar gasto salarial,1024/0069 578/0000,não executado
+B05,52512,média,limitação,CIL,Finanças,,delimitar o alcance real,Recarregar gasto salarial,1024/0069 578/0000,não executado
+B06,44497,alta,risco,CIL,Filiações,,reproduzir condição e verificar efeito,Variar bits não editáveis individualmente,1059/0047 1060/0042,não executado
+B06,48774,alta,risco,CIL,Filiações,,reproduzir condição e verificar efeito,Variar bits não editáveis individualmente,1059/0047 1060/0042,não executado
+B06,52395,alta,risco,CIL,Filiações,,reproduzir condição e verificar efeito,Variar bits não editáveis individualmente,1059/0047 1060/0042,não executado
+B06,52512,alta,risco,CIL,Filiações,,reproduzir condição e verificar efeito,Variar bits não editáveis individualmente,1059/0047 1060/0042,não executado
+N01,44497,alta,risco,CIL / comparação nativa pendente,Seleção nacional,,reproduzir condição e verificar efeito,Confrontar campos +244 e +248 sem atribuir função ao byte desconhecido,110/09D7 110/0BA3 120/0076 1138/0019 1053/0058 1053/00A0,não executado
+N01,48774,alta,risco,CIL / comparação nativa pendente,Seleção nacional,,reproduzir condição e verificar efeito,Confrontar campos +244 e +248 sem atribuir função ao byte desconhecido,110/09D7 110/0BA3 120/0076 1138/0019 1053/0058 1053/00A0,não executado
+N01,52395,alta,risco,CIL + recorte nativo,Seleção nacional,,reproduzir condição e verificar efeito,Confrontar campos +244 e +248 sem atribuir função ao byte desconhecido,110/09D7 110/0BA3 120/0076 1138/0019 1053/0058 1053/00A0,não executado
+N01,52512,alta,risco,CIL / comparação nativa pendente,Seleção nacional,,reproduzir condição e verificar efeito,Confrontar campos +244 e +248 sem atribuir função ao byte desconhecido,110/09D7 110/0BA3 120/0076 1138/0019 1053/0058 1053/00A0,não executado
+N02,44497,alta,risco,CIL / comparação nativa pendente,Seleção nacional,N01,reproduzir condição e verificar efeito,Separar leitura especulativa de escrita efetiva,1022/0007 1022/000E,não executado
+N02,48774,alta,risco,CIL / comparação nativa pendente,Seleção nacional,N01,reproduzir condição e verificar efeito,Separar leitura especulativa de escrita efetiva,1022/0007 1022/000E,não executado
+N02,52395,alta,risco,CIL + recorte nativo,Seleção nacional,N01,reproduzir condição e verificar efeito,Separar leitura especulativa de escrita efetiva,1022/0007 1022/000E,não executado
+N02,52512,alta,risco,CIL / comparação nativa pendente,Seleção nacional,N01,reproduzir condição e verificar efeito,Separar leitura especulativa de escrita efetiva,1022/0007 1022/000E,não executado
+N03,44497,alta,risco,CIL / comparação nativa pendente,Seleção nacional,N01,reproduzir condição e verificar efeito,Validar tipo e largura no caminho nacional,1056/001C 1056/0011,não executado
+N03,48774,alta,risco,CIL / comparação nativa pendente,Seleção nacional,N01,reproduzir condição e verificar efeito,Validar tipo e largura no caminho nacional,1056/001C 1056/0011,não executado
+N03,52395,alta,risco,CIL + recorte nativo,Seleção nacional,N01,reproduzir condição e verificar efeito,Validar tipo e largura no caminho nacional,1056/001C 1056/0011,não executado
+N03,52512,alta,risco,CIL / comparação nativa pendente,Seleção nacional,N01,reproduzir condição e verificar efeito,Validar tipo e largura no caminho nacional,1056/001C 1056/0011,não executado
+L01,44497,alta,limitação,CIL / comparação nativa pendente,Competições,,delimitar o alcance real,"Comparar liga, grupo e copa multifásica",305/0032 305/0039 305/0043,não executado
+L01,48774,alta,limitação,CIL / comparação nativa pendente,Competições,,delimitar o alcance real,"Comparar liga, grupo e copa multifásica",305/0032 305/0039 305/0043,não executado
+L01,52395,alta,limitação,CIL + recorte nativo,Competições,,delimitar o alcance real,"Comparar liga, grupo e copa multifásica",305/0032 305/0039 305/0043,não executado
+L01,52512,alta,limitação,CIL / comparação nativa pendente,Competições,,delimitar o alcance real,"Comparar liga, grupo e copa multifásica",305/0032 305/0039 305/0043,não executado
+L02,44497,alta,risco,CIL / comparação nativa pendente,Classificação,L01,reproduzir condição e verificar efeito,Comparar limites distintos e contador acima de 255,305/0059,não executado
+L02,48774,alta,risco,CIL / comparação nativa pendente,Classificação,L01,reproduzir condição e verificar efeito,Comparar limites distintos e contador acima de 255,305/0059,não executado
+L02,52395,alta,risco,CIL + recorte nativo,Classificação,L01,reproduzir condição e verificar efeito,Comparar limites distintos e contador acima de 255,305/0059,não executado
+L02,52512,alta,risco,CIL / comparação nativa pendente,Classificação,L01,reproduzir condição e verificar efeito,Comparar limites distintos e contador acima de 255,305/0059,não executado
+L03,44497,alta,divergência,CIL / comparação nativa pendente,Gols marcados,L02 L07,medir consequência e persistência,Comparar 255 e 256,326/007B 327/008A,não executado
+L03,48774,alta,divergência,CIL / comparação nativa pendente,Gols marcados,L02 L07,medir consequência e persistência,Comparar 255 e 256,326/007B 327/008A,não executado
+L03,52395,alta,divergência,CIL + recorte nativo,Gols marcados,L02 L07,medir consequência e persistência,Comparar 255 e 256,326/007B 327/008A,não executado
+L03,52512,alta,divergência,CIL / comparação nativa pendente,Gols marcados,L02 L07,medir consequência e persistência,Comparar 255 e 256,326/007B 327/008A,não executado
+L04,44497,alta,divergência,CIL / comparação nativa pendente,Gols sofridos,L02 L07,medir consequência e persistência,Comparar 255 e 256,326/0069 327/0072,não executado
+L04,48774,alta,divergência,CIL / comparação nativa pendente,Gols sofridos,L02 L07,medir consequência e persistência,Comparar 255 e 256,326/0069 327/0072,não executado
+L04,52395,alta,divergência,CIL + recorte nativo,Gols sofridos,L02 L07,medir consequência e persistência,Comparar 255 e 256,326/0069 327/0072,não executado
+L04,52512,alta,divergência,CIL / comparação nativa pendente,Gols sofridos,L02 L07,medir consequência e persistência,Comparar 255 e 256,326/0069 327/0072,não executado
+L05,44497,média,risco,CIL / comparação nativa pendente,Vitórias,,reproduzir condição e verificar efeito,Testar 127 e 128 sem presumir ocorrência,326/0033 327/002A,não executado
+L05,48774,média,risco,CIL / comparação nativa pendente,Vitórias,,reproduzir condição e verificar efeito,Testar 127 e 128 sem presumir ocorrência,326/0033 327/002A,não executado
+L05,52395,média,risco,CIL + recorte nativo,Vitórias,,reproduzir condição e verificar efeito,Testar 127 e 128 sem presumir ocorrência,326/0033 327/002A,não executado
+L05,52512,média,risco,CIL / comparação nativa pendente,Vitórias,,reproduzir condição e verificar efeito,Testar 127 e 128 sem presumir ocorrência,326/0033 327/002A,não executado
+L06,44497,baixa,risco,CIL,Tabela,,reproduzir condição e verificar efeito,Incluir seleção na classificação,310/0000 1001/0000 974/0000 980/0000,não executado
+L06,48774,baixa,risco,CIL,Tabela,,reproduzir condição e verificar efeito,Incluir seleção na classificação,310/0000 1001/0000 974/0000 980/0000,não executado
+L06,52395,baixa,risco,CIL,Tabela,,reproduzir condição e verificar efeito,Incluir seleção na classificação,310/0000 1001/0000 974/0000 980/0000,não executado
+L06,52512,baixa,risco,CIL,Tabela,,reproduzir condição e verificar efeito,Incluir seleção na classificação,310/0000 1001/0000 974/0000 980/0000,não executado
+F01,44497,alta,risco,CIL,Configuração,F02 F03,reproduzir condição e verificar efeito,Comparar estado após falha e reinício,68/0076 168/005E 639/0040,não executado
+F01,48774,alta,risco,CIL,Configuração,F02 F03,reproduzir condição e verificar efeito,Comparar estado após falha e reinício,68/0076 168/005E 639/0040,não executado
+F01,52395,alta,risco,CIL,Configuração,F02 F03,reproduzir condição e verificar efeito,Comparar estado após falha e reinício,68/0076 168/005E 639/0040,não executado
+F01,52512,alta,risco,CIL,Configuração,F02 F03,reproduzir condição e verificar efeito,Comparar estado após falha e reinício,68/0076 168/005E 639/0040,não executado
+F02,44497,alta,risco,CIL,Configuração,,reproduzir condição e verificar efeito,Simular falha em cópia temporária,442/001A,não executado
+F02,48774,alta,risco,CIL,Configuração,,reproduzir condição e verificar efeito,Simular falha em cópia temporária,442/001A,não executado
+F02,52395,alta,risco,CIL,Configuração,,reproduzir condição e verificar efeito,Simular falha em cópia temporária,442/001A,não executado
+F02,52512,alta,risco,CIL,Configuração,,reproduzir condição e verificar efeito,Simular falha em cópia temporária,442/001A,não executado
+F03,44497,média,risco,CIL,Opções,F04,reproduzir condição e verificar efeito,Confirmar com índice −1 e cancelar,68/0015 68/0030,não executado
+F03,48774,média,risco,CIL,Opções,F04,reproduzir condição e verificar efeito,Confirmar com índice −1 e cancelar,68/0015 68/0030,não executado
+F03,52395,média,risco,CIL,Opções,F04,reproduzir condição e verificar efeito,Confirmar com índice −1 e cancelar,68/0015 68/0030,não executado
+F03,52512,média,risco,CIL,Opções,F04,reproduzir condição e verificar efeito,Confirmar com índice −1 e cancelar,68/0015 68/0030,não executado
+F04,44497,média,risco,CIL,Idiomas,,reproduzir condição e verificar efeito,Mover idioma ativo ao fim,66/0108,não executado
+F04,48774,média,risco,CIL,Idiomas,,reproduzir condição e verificar efeito,Mover idioma ativo ao fim,66/0108,não executado
+F04,52395,média,risco,CIL,Idiomas,,reproduzir condição e verificar efeito,Mover idioma ativo ao fim,66/0108,não executado
+F04,52512,média,risco,CIL,Idiomas,,reproduzir condição e verificar efeito,Mover idioma ativo ao fim,66/0108,não executado
+F05,44497,baixa,divergência,CIL,Relações,,medir consequência e persistência,Comparar textos com nome em branco,553/01F1 114/0046,não executado
+F05,48774,baixa,divergência,CIL,Relações,,medir consequência e persistência,Comparar textos com nome em branco,553/01F1 114/0046,não executado
+F05,52395,baixa,divergência,CIL,Relações,,medir consequência e persistência,Comparar textos com nome em branco,553/01F1 114/0046,não executado
+F05,52512,baixa,divergência,CIL,Relações,,medir consequência e persistência,Comparar textos com nome em branco,553/01F1 114/0046,não executado
+F06,44497,baixa,risco,CIL,Traduções,,reproduzir condição e verificar efeito,Verificar chave 1002,457/002D 457/003F,não executado
+F06,48774,baixa,risco,CIL,Traduções,,reproduzir condição e verificar efeito,Verificar chave 1002,457/002D 457/003F,não executado
+F06,52395,baixa,risco,CIL,Traduções,,reproduzir condição e verificar efeito,Verificar chave 1002,457/002D 457/003F,não executado
+F06,52512,baixa,risco,CIL,Traduções,,reproduzir condição e verificar efeito,Verificar chave 1002,457/002D 457/003F,não executado
+F07,44497,baixa,limitação,CIL,Traduções,,delimitar o alcance real,Inspecionar label1 e chave 2063,63/03BD,não executado
+F07,48774,baixa,limitação,CIL,Traduções,,delimitar o alcance real,Inspecionar label1 e chave 2063,63/03BD,não executado
+F07,52395,baixa,limitação,CIL,Traduções,,delimitar o alcance real,Inspecionar label1 e chave 2063,63/03BD,não executado
+F07,52512,baixa,limitação,CIL,Traduções,,delimitar o alcance real,Inspecionar label1 e chave 2063,63/03BD,não executado
+Q09,44497,alta,risco,CIL,Pesquisa paralela,S05,reproduzir condição e verificar efeito,Trocar texto entre dois workers,95/00EB 95/00F1 95/00F7 106/0006 107/0006 104/0006,não executado
+Q09,48774,alta,risco,CIL,Pesquisa paralela,S05,reproduzir condição e verificar efeito,Trocar texto entre dois workers,95/00EB 95/00F1 95/00F7 106/0006 107/0006 104/0006,não executado
+Q09,52395,alta,risco,CIL,Pesquisa paralela,S05,reproduzir condição e verificar efeito,Trocar texto entre dois workers,95/00EB 95/00F1 95/00F7 106/0006 107/0006 104/0006,não executado
+Q09,52512,alta,risco,CIL,Pesquisa paralela,S05,reproduzir condição e verificar efeito,Trocar texto entre dois workers,95/00EB 95/00F1 95/00F7 106/0006 107/0006 104/0006,não executado
+Q10,44497,média,risco,CIL,Pesquisa paralela,Q11,reproduzir condição e verificar efeito,Simular um worker com erro,98/0013 99/0013 96/0013,não executado
+Q10,48774,média,risco,CIL,Pesquisa paralela,Q11,reproduzir condição e verificar efeito,Simular um worker com erro,98/0013 99/0013 96/0013,não executado
+Q10,52395,média,risco,CIL,Pesquisa paralela,Q11,reproduzir condição e verificar efeito,Simular um worker com erro,98/0013 99/0013 96/0013,não executado
+Q10,52512,média,risco,CIL,Pesquisa paralela,Q11,reproduzir condição e verificar efeito,Simular um worker com erro,98/0013 99/0013 96/0013,não executado
+Q11,44497,média,risco,CIL,Pesquisa paralela,,reproduzir condição e verificar efeito,Interromper atualização mantendo outra conclusão pendente,98/0006 98/006C 99/006C 96/006C,não executado
+Q11,48774,média,risco,CIL,Pesquisa paralela,,reproduzir condição e verificar efeito,Interromper atualização mantendo outra conclusão pendente,98/0006 98/006C 99/006C 96/006C,não executado
+Q11,52395,média,risco,CIL,Pesquisa paralela,,reproduzir condição e verificar efeito,Interromper atualização mantendo outra conclusão pendente,98/0006 98/006C 99/006C 96/006C,não executado
+Q11,52512,média,risco,CIL,Pesquisa paralela,,reproduzir condição e verificar efeito,Interromper atualização mantendo outra conclusão pendente,98/0006 98/006C 99/006C 96/006C,não executado
+S09,44497,alta,risco,CIL,Conclusão de carga,,reproduzir condição e verificar efeito,Finalizar zona quatro antes de retomar zona três,611/003E 611/0049 611/006D,não executado
+S09,48774,alta,risco,CIL,Conclusão de carga,,reproduzir condição e verificar efeito,Finalizar zona quatro antes de retomar zona três,611/003E 611/0049 611/006D,não executado
+S09,52395,alta,risco,CIL,Conclusão de carga,,reproduzir condição e verificar efeito,Finalizar zona quatro antes de retomar zona três,611/003E 611/0049 611/006D,não executado
+S09,52512,alta,risco,CIL,Conclusão de carga,,reproduzir condição e verificar efeito,Finalizar zona quatro antes de retomar zona três,611/003E 611/0049 611/006D,não executado
+S10,44497,média,limitação,fora do ramo,Lista independente de clubes,,controle negativo,Distinguir seletor isolado de carga por Teams,969/0077 969/0078,não executado
+S10,48774,média,limitação,fora do ramo,Lista independente de clubes,,controle negativo,Distinguir seletor isolado de carga por Teams,969/0077 969/0078,não executado
+S10,52395,média,limitação,CIL,Lista independente de clubes,,distinguir seletor isolado e carga ativa,Distinguir seletor isolado de carga por Teams,969/0077 969/0078,não executado
+S10,52512,média,limitação,fora do ramo,Lista independente de clubes,,controle negativo,Distinguir seletor isolado de carga por Teams,969/0077 969/0078,não executado
+M07,44497,média,risco,CIL,Texto,,reproduzir condição e verificar efeito,Distinguir leitor ativo de 596 sem consumidor,594/0030 596/0000,não executado
+M07,48774,média,risco,CIL,Texto,,reproduzir condição e verificar efeito,Distinguir leitor ativo de 596 sem consumidor,594/0030 596/0000,não executado
+M07,52395,média,risco,CIL,Texto,,reproduzir condição e verificar efeito,Distinguir leitor ativo de 596 sem consumidor,594/0030 596/0000,não executado
+M07,52512,média,risco,CIL,Texto,,reproduzir condição e verificar efeito,Distinguir leitor ativo de 596 sem consumidor,594/0030 596/0000,não executado
+M08,44497,baixa,limitação,CIL,MemoryFreeze,,verificar ativação sem forçar rotina residual,Revalidar ausência de caminho desde Main,1394/005F 1394/00B1 1394/0103,não executado
+M08,48774,baixa,limitação,CIL,MemoryFreeze,,verificar ativação sem forçar rotina residual,Revalidar ausência de caminho desde Main,1394/005F 1394/00B1 1394/0103,não executado
+M08,52395,baixa,limitação,CIL,MemoryFreeze,,verificar ativação sem forçar rotina residual,Revalidar ausência de caminho desde Main,1394/005F 1394/00B1 1394/0103,não executado
+M08,52512,baixa,limitação,CIL,MemoryFreeze,,verificar ativação sem forçar rotina residual,Revalidar ausência de caminho desde Main,1394/005F 1394/00B1 1394/0103,não executado
+L07,44497,baixa,divergência,CIL,Classificação,,medir consequência e persistência,Verificar cabeçalho e vínculo das duas colunas,233/0000,não executado
+L07,48774,baixa,divergência,CIL,Classificação,,medir consequência e persistência,Verificar cabeçalho e vínculo das duas colunas,233/0000,não executado
+L07,52395,baixa,divergência,CIL,Classificação,,medir consequência e persistência,Verificar cabeçalho e vínculo das duas colunas,233/0000,não executado
+L07,52512,baixa,divergência,CIL,Classificação,,medir consequência e persistência,Verificar cabeçalho e vínculo das duas colunas,233/0000,não executado

@@ -1,0 +1,91 @@
+chave,PT,EN
+0014,Informação do Jogador,Player Information
+0018,Contracto,Contract
+0019,Relacionamentos,Relations
+0103,Atributos de Treinador,Coach Attributes
+3015,Introduza o nome do clube a procurar,Enter the club name for search
+3016,Procurar um novo clube mãe,Search for a new Parent Club
+btnPlayerAverage,Médio,Average
+btnPlayerCommonName,,
+btnPlayerCommonName.BackgroundImage,,
+btnPlayerDecOne,-1,-1
+btnPlayerFirstName,,
+btnPlayerFirstName.BackgroundImage,,
+btnPlayerIncOne,+1,+1
+btnPlayerInter,International,International
+btnPlayerLastName,,
+btnPlayerLastName.BackgroundImage,,
+btnPlayerLegend,Lenda,Legend
+btnPlayerPoor,Fraco,Poor
+btnPlayerPro,Pro,Pro
+btnPlayerVeryPoor,Muito Fraco,Very Poor
+btnPlayerWClass,Classe Mundial,World Class
+l101,PlayerID:,PlayerID:
+l102,Data de Nascimento:,Born:
+l103,Int(A):,Int Caps:
+l104,Golos pela Sel(A):,Int Goals:
+l105,Home Reputation:,Home Reputation:
+l106,Reputação Actual:,Current Reputation:
+l107,Reputação Mundial:,World Reputation:
+l108,Hab. Actual(CA):,Current Ability:
+l109,Hab. Pot.(PA):,Potential Ability:
+l117,Int(s21):,Sub21 Caps:
+l118,Golos pela Sel(s21):,Sub21 Goals:
+l120,Primeiro Nome:,First Name:
+l121,Segundo Nome:,Last Name:
+l122,Alcunha:,Nickname:
+l123,ID do País:,Nation ID:
+l124,Adaptabilidade:,Adaptability:
+l125,Ambição:,Ambition:
+l126,Lealdade:,Loyalty:
+l127,Pressão:,Pressure:
+l128,Profissionalismo:,Professional:
+l129,Sportmanship:,Sportmanship:
+l130,Temperamento:,Temperament:
+l131,Controvérsia:,Controversy:
+lblDomesticPlayerBias,,
+lblFinancialControl,,
+lblHandsOnAproach,,
+lblLoaylty,,
+lblSquadDiscipline,,
+lblStaffCoachAttackTrend,AttackTrend,AttackTrend
+lblStaffCoachAttacking,Attacking,Attacking
+lblStaffCoachBusiness,Business,Business
+lblStaffCoachBuyingPlayer,BuyingPlayer,BuyingPlayer
+lblStaffCoachDefending,Defending,Defending
+lblStaffCoachDepth,Depth,Depth
+lblStaffCoachDetermination,Determination,Determination
+lblStaffCoachDirectness,Directness,Directness
+lblStaffCoachDiscipline,Discipline,Discipline
+lblStaffCoachFitness,Fitness,Fitness
+lblStaffCoachFlamboyancy,Flamboyancy,Flamboyancy
+lblStaffCoachFlexibility,Flexibility,Flexibility
+lblStaffCoachFreeRoles,FreeRoles,FreeRoles
+lblStaffCoachGoalkeepers,Goalkeepers,Goalkeepers
+lblStaffCoachInterference,Interference,Interference
+lblStaffCoachJudgingCA,JudgingCA,JudgingCA
+lblStaffCoachJudgingPA,JudgingPA,JudgingPA
+lblStaffCoachManHandle,ManHandle,ManHandle
+lblStaffCoachMarking,Marking,Marking
+lblStaffCoachMental,Mental,Mental
+lblStaffCoachMindGames,MindGames,MindGames
+lblStaffCoachMotivating,Motivating,Motivating
+lblStaffCoachOffside,Offside,Offside
+lblStaffCoachOutfield,Outfield,Outfield
+lblStaffCoachPatience,Patience,Patience
+lblStaffCoachPhysio,Physio,Physio
+lblStaffCoachPlaymaker,Playmaker,Playmaker
+lblStaffCoachPressing,Pressing,Pressing
+lblStaffCoachResources,Resources,Resources
+lblStaffCoachRotation,Rotation,Rotation
+lblStaffCoachSittingBack,SittingBack,SittingBack
+lblStaffCoachTactical,Tactical,Tactical
+lblStaffCoachTactics,Tactics,Tactics
+lblStaffCoachTechnical,Technical,Technical
+lblStaffCoachTechnique,Technique,Technique
+lblStaffCoachTempo,Tempo,Tempo
+lblStaffCoachTrainHard,TrainHard,TrainHard
+lblStaffCoachUseOfSubs,UseOfSubs,UseOfSubs
+lblStaffCoachWidth,Width,Width
+lblStaffCoachYoungsters,Youngsters,Youngsters
+lblTacticalConsitency,,

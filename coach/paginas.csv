@@ -1,0 +1,15 @@
+tipo,IL110,no
+0,IL_0336,staffDetails
+0,IL_0361,staffAttributes
+0,IL_038C,staffContract
+0,IL_03B7,staffRelations
+2,IL_03E7,staffDetails
+2,IL_0412,staffAttributes
+2,IL_043D,staffContract
+1,IL_046D,playerAndStaffDetails
+1,IL_0498,staffAttributes
+1,IL_04C3,playerAndStaffAttributes
+1,IL_04EE,playerAndStaffPositions
+1,IL_0519,playerStaffPrefMoves
+1,IL_0544,staffContract
+1,IL_056F,playerAndStaffRelations

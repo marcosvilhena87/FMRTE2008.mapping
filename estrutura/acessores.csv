@@ -1,0 +1,598 @@
+origem,titular,nome,funcao,metodo,assinatura,acesso,modificadores
+0x17000001,0x02000004,Index,set,0x06000022,instance void set_Index(int32 value),public,hidebysig specialname
+0x17000001,0x02000004,Index,get,0x06000021,instance int32 get_Index(),public,hidebysig specialname
+0x17000002,0x02000004,Type,set,0x06000024,instance void set_Type(char value),public,hidebysig specialname
+0x17000002,0x02000004,Type,get,0x06000023,instance char get_Type(),public,hidebysig specialname
+0x17000003,0x02000004,Clickable,set,0x06000026,instance void set_Clickable(bool value),public,hidebysig specialname
+0x17000003,0x02000004,Clickable,get,0x06000025,instance bool get_Clickable(),public,hidebysig specialname
+0x17000004,0x02000004,LabelText,set,0x06000028,instance void set_LabelText(string value),public,hidebysig specialname
+0x17000004,0x02000004,LabelText,get,0x06000027,instance string get_LabelText(),public,hidebysig specialname
+0x17000005,0x02000004,LabelFont,set,0x0600002A,instance void set_LabelFont(class System.Drawing.Font value),public,hidebysig specialname
+0x17000005,0x02000004,LabelFont,get,0x06000029,instance class System.Drawing.Font get_LabelFont(),public,hidebysig specialname
+0x17000006,0x02000004,LabelForeColor,set,0x0600002C,instance void set_LabelForeColor(valuetype System.Drawing.Color value),public,hidebysig specialname
+0x17000006,0x02000004,LabelForeColor,get,0x0600002B,instance valuetype System.Drawing.Color get_LabelForeColor(),public,hidebysig specialname
+0x17000007,0x02000004,LabelLinkColor,set,0x0600002E,instance void set_LabelLinkColor(valuetype System.Drawing.Color value),public,hidebysig specialname
+0x17000007,0x02000004,LabelLinkColor,get,0x0600002D,instance valuetype System.Drawing.Color get_LabelLinkColor(),public,hidebysig specialname
+0x17000008,0x02000004,LabelMouseHoverColor,set,0x06000030,instance void set_LabelMouseHoverColor(valuetype System.Drawing.Color value),public,hidebysig specialname
+0x17000008,0x02000004,LabelMouseHoverColor,get,0x0600002F,instance valuetype System.Drawing.Color get_LabelMouseHoverColor(),public,hidebysig specialname
+0x17000009,0x02000004,LabelLinkBehavior,get,0x06000031,instance valuetype System.Windows.Forms.LinkBehavior get_LabelLinkBehavior(),public,hidebysig specialname
+0x17000009,0x02000004,LabelLinkBehavior,set,0x06000032,instance void set_LabelLinkBehavior(valuetype System.Windows.Forms.LinkBehavior value),public,hidebysig specialname
+0x1700000A,0x02000004,LabelBackColor,get,0x06000033,instance valuetype System.Drawing.Color get_LabelBackColor(),public,hidebysig specialname
+0x1700000A,0x02000004,LabelBackColor,set,0x06000034,instance void set_LabelBackColor(valuetype System.Drawing.Color value),public,hidebysig specialname
+0x1700000B,0x02000004,LabelTextAlign,get,0x06000035,instance valuetype System.Drawing.ContentAlignment get_LabelTextAlign(),public,hidebysig specialname
+0x1700000B,0x02000004,LabelTextAlign,set,0x06000036,instance void set_LabelTextAlign(valuetype System.Drawing.ContentAlignment value),public,hidebysig specialname
+0x1700000C,0x02000004,LabelLinkArea,set,0x06000039,instance void set_LabelLinkArea(valuetype System.Windows.Forms.LinkArea value),public,hidebysig specialname
+0x1700000C,0x02000004,LabelLinkArea,get,0x06000038,instance valuetype System.Windows.Forms.LinkArea get_LabelLinkArea(),public,hidebysig specialname
+0x1700000D,0x02000004,LabelAutoSize,get,0x0600003A,instance bool get_LabelAutoSize(),public,hidebysig specialname
+0x1700000D,0x02000004,LabelAutoSize,set,0x0600003B,instance void set_LabelAutoSize(bool value),public,hidebysig specialname
+0x1700000E,0x02000006,ResourceManager,get,0x06000049,static class System.Resources.ResourceManager get_ResourceManager(),internal,static hidebysig specialname
+0x1700000F,0x02000006,Culture,get,0x0600004A,static class System.Globalization.CultureInfo get_Culture(),internal,static hidebysig specialname
+0x1700000F,0x02000006,Culture,set,0x0600004B,static void set_Culture(class System.Globalization.CultureInfo value),internal,static hidebysig specialname
+0x17000010,0x02000011,LeaguesListPtr,get,0x0600011F,static int32 get_LeaguesListPtr(),public,static hidebysig specialname
+0x17000010,0x02000011,LeaguesListPtr,set,0x06000120,static void set_LeaguesListPtr(int32 value),public,static hidebysig specialname
+0x17000011,0x02000011,LeaguesListSize,get,0x06000121,static int32 get_LeaguesListSize(),public,static hidebysig specialname
+0x17000011,0x02000011,LeaguesListSize,set,0x06000122,static void set_LeaguesListSize(int32 value),public,static hidebysig specialname
+0x17000012,0x02000012,Id,get,0x0600012E,instance int32 get_Id(),public,hidebysig specialname
+0x17000013,0x02000012,Name,get,0x0600012F,instance string get_Name(),public,hidebysig specialname
+0x17000014,0x02000013,Position,get,0x06000133,instance uint8 get_Position(),public,hidebysig specialname
+0x17000015,0x02000013,TeamPtr,get,0x06000134,instance int32 get_TeamPtr(),public,hidebysig specialname
+0x17000015,0x02000013,TeamPtr,set,0x06000135,instance void set_TeamPtr(int32 value),public,hidebysig specialname
+0x17000016,0x02000013,TeamName,get,0x06000136,instance string get_TeamName(),public,hidebysig specialname
+0x17000017,0x02000013,TotalPts,set,0x06000138,instance void set_TotalPts(int16 value),public,hidebysig specialname
+0x17000017,0x02000013,TotalPts,get,0x06000137,instance int16 get_TotalPts(),public,hidebysig specialname
+0x17000018,0x02000013,GoalsAllowed,set,0x0600013A,instance void set_GoalsAllowed(uint8 value),public,hidebysig specialname
+0x17000018,0x02000013,GoalsAllowed,get,0x06000139,instance uint8 get_GoalsAllowed(),public,hidebysig specialname
+0x17000019,0x02000013,GoalsScored,set,0x0600013C,instance void set_GoalsScored(uint8 value),public,hidebysig specialname
+0x17000019,0x02000013,GoalsScored,get,0x0600013B,instance uint8 get_GoalsScored(),public,hidebysig specialname
+0x1700001A,0x02000013,Draws,get,0x0600013D,instance uint8 get_Draws(),public,hidebysig specialname
+0x1700001A,0x02000013,Draws,set,0x0600013E,instance void set_Draws(uint8 value),public,hidebysig specialname
+0x1700001B,0x02000013,Losts,set,0x06000140,instance void set_Losts(uint8 value),public,hidebysig specialname
+0x1700001B,0x02000013,Losts,get,0x0600013F,instance uint8 get_Losts(),public,hidebysig specialname
+0x1700001C,0x02000013,Wins,get,0x06000141,instance uint8 get_Wins(),public,hidebysig specialname
+0x1700001C,0x02000013,Wins,set,0x06000142,instance void set_Wins(uint8 value),public,hidebysig specialname
+0x1700001D,0x02000013,GamesPlayed,set,0x06000144,instance void set_GamesPlayed(uint8 value),public,hidebysig specialname
+0x1700001D,0x02000013,GamesPlayed,get,0x06000143,instance uint8 get_GamesPlayed(),public,hidebysig specialname
+0x1700001E,0x02000014,Salario,set,0x06000149,instance void set_Salario(int32 value),public,hidebysig specialname
+0x1700001E,0x02000014,Salario,get,0x06000148,instance int32 get_Salario(),public,hidebysig specialname
+0x1700001F,0x02000014,DataInicioDM,get,0x0600014A,instance int16 get_DataInicioDM(),public,hidebysig specialname
+0x1700001F,0x02000014,DataInicioDM,set,0x0600014B,instance void set_DataInicioDM(int16 value),public,hidebysig specialname
+0x17000020,0x02000014,DataInicioAno,get,0x0600014C,instance int16 get_DataInicioAno(),public,hidebysig specialname
+0x17000020,0x02000014,DataInicioAno,set,0x0600014D,instance void set_DataInicioAno(int16 value),public,hidebysig specialname
+0x17000021,0x02000014,DataFimDM,get,0x0600014E,instance int16 get_DataFimDM(),public,hidebysig specialname
+0x17000021,0x02000014,DataFimDM,set,0x0600014F,instance void set_DataFimDM(int16 value),public,hidebysig specialname
+0x17000022,0x02000014,DataFimAno,set,0x06000151,instance void set_DataFimAno(int16 value),public,hidebysig specialname
+0x17000022,0x02000014,DataFimAno,get,0x06000150,instance int16 get_DataFimAno(),public,hidebysig specialname
+0x17000023,0x02000014,SquadStatus,get,0x06000152,instance uint8 get_SquadStatus(),public,hidebysig specialname
+0x17000023,0x02000014,SquadStatus,set,0x06000153,instance void set_SquadStatus(uint8 value),public,hidebysig specialname
+0x17000024,0x02000014,TransfLoanStatus,get,0x06000154,instance uint8 get_TransfLoanStatus(),public,hidebysig specialname
+0x17000024,0x02000014,TransfLoanStatus,set,0x06000155,instance void set_TransfLoanStatus(uint8 value),public,hidebysig specialname
+0x17000025,0x02000014,Unhappy,set,0x06000157,instance void set_Unhappy(int64 value),public,hidebysig specialname
+0x17000025,0x02000014,Unhappy,get,0x06000156,instance int64 get_Unhappy(),public,hidebysig specialname
+0x17000026,0x02000014,Happiness,get,0x06000158,instance uint8 get_Happiness(),public,hidebysig specialname
+0x17000026,0x02000014,Happiness,set,0x06000159,instance void set_Happiness(uint8 value),public,hidebysig specialname
+0x17000027,0x02000014,SquadNumber,set,0x0600015B,instance void set_SquadNumber(uint8 value),public,hidebysig specialname
+0x17000027,0x02000014,SquadNumber,get,0x0600015A,instance uint8 get_SquadNumber(),public,hidebysig specialname
+0x17000028,0x02000014,ApearsBonus,set,0x0600015D,instance void set_ApearsBonus(int32 value),public,hidebysig specialname
+0x17000028,0x02000014,ApearsBonus,get,0x0600015C,instance int32 get_ApearsBonus(),public,hidebysig specialname
+0x17000029,0x02000014,GoalBonus,set,0x0600015F,instance void set_GoalBonus(int32 value),public,hidebysig specialname
+0x17000029,0x02000014,GoalBonus,get,0x0600015E,instance int32 get_GoalBonus(),public,hidebysig specialname
+0x1700002A,0x02000014,CleanSheetBonus,get,0x06000160,instance int32 get_CleanSheetBonus(),public,hidebysig specialname
+0x1700002A,0x02000014,CleanSheetBonus,set,0x06000161,instance void set_CleanSheetBonus(int32 value),public,hidebysig specialname
+0x1700002B,0x02000015,AgreedPrice,set,0x06000168,instance void set_AgreedPrice(int32 value),public,hidebysig specialname
+0x1700002B,0x02000015,AgreedPrice,get,0x06000167,instance int32 get_AgreedPrice(),public,hidebysig specialname
+0x1700002C,0x0200001A,CDataStorage,set,0x060001AB,instance void set_CDataStorage(bool value),public,hidebysig specialname
+0x1700002C,0x0200001A,CDataStorage,get,0x060001AA,instance bool get_CDataStorage(),public,hidebysig specialname
+0x1700002D,0x0200001A,IgnoreWarnings,get,0x060001AC,instance bool get_IgnoreWarnings(),public,hidebysig specialname
+0x1700002D,0x0200001A,IgnoreWarnings,set,0x060001AD,instance void set_IgnoreWarnings(bool value),public,hidebysig specialname
+0x1700002E,0x0200001A,IncludeClassNameAttribute,get,0x060001AE,instance bool get_IncludeClassNameAttribute(),public,hidebysig specialname
+0x1700002E,0x0200001A,IncludeClassNameAttribute,set,0x060001AF,instance void set_IncludeClassNameAttribute(bool value),public,hidebysig specialname
+0x1700002F,0x0200001A,Method,get,0x060001B0,instance valuetype FM_Editor.SerializationMethod get_Method(),public,hidebysig specialname
+0x1700002F,0x0200001A,Method,set,0x060001B1,instance void set_Method(valuetype FM_Editor.SerializationMethod value),public,hidebysig specialname
+0x17000030,0x0200001A,BindingCriteria,get,0x060001B2,instance valuetype System.Reflection.BindingFlags get_BindingCriteria(),private,hidebysig specialname
+0x17000031,0x0200001E,NationsListSize,get,0x060001F4,static int32 get_NationsListSize(),public,static hidebysig specialname
+0x17000031,0x0200001E,NationsListSize,set,0x060001F5,static void set_NationsListSize(int32 value),public,static hidebysig specialname
+0x17000032,0x0200001E,NationsListPtr,set,0x060001F7,static void set_NationsListPtr(int32 value),public,static hidebysig specialname
+0x17000032,0x0200001E,NationsListPtr,get,0x060001F6,static int32 get_NationsListPtr(),public,static hidebysig specialname
+0x17000033,0x02000020,NationName,get,0x06000209,instance string get_NationName(),public,hidebysig specialname
+0x17000033,0x02000020,NationName,set,0x0600020A,instance void set_NationName(string value),public,hidebysig specialname
+0x17000034,0x02000020,NationImportance,set,0x0600020C,instance void set_NationImportance(uint8 value),public,hidebysig specialname
+0x17000034,0x02000020,NationImportance,get,0x0600020B,instance uint8 get_NationImportance(),public,hidebysig specialname
+0x17000035,0x02000020,NationEUMember,get,0x0600020D,instance uint8 get_NationEUMember(),public,hidebysig specialname
+0x17000035,0x02000020,NationEUMember,set,0x0600020E,instance void set_NationEUMember(uint8 value),public,hidebysig specialname
+0x17000036,0x02000020,NationDevelopment,set,0x06000210,instance void set_NationDevelopment(uint8 value),public,hidebysig specialname
+0x17000036,0x02000020,NationDevelopment,get,0x0600020F,instance uint8 get_NationDevelopment(),public,hidebysig specialname
+0x17000037,0x02000020,NationEconomicFactor,set,0x06000212,instance void set_NationEconomicFactor(uint8 value),public,hidebysig specialname
+0x17000037,0x02000020,NationEconomicFactor,get,0x06000211,instance uint8 get_NationEconomicFactor(),public,hidebysig specialname
+0x17000038,0x02000020,NationLeagueStandard,set,0x06000214,instance void set_NationLeagueStandard(uint8 value),public,hidebysig specialname
+0x17000038,0x02000020,NationLeagueStandard,get,0x06000213,instance uint8 get_NationLeagueStandard(),public,hidebysig specialname
+0x17000039,0x02000020,NationRep,set,0x06000216,instance void set_NationRep(int16 value),public,hidebysig specialname
+0x17000039,0x02000020,NationRep,get,0x06000215,instance int16 get_NationRep(),public,hidebysig specialname
+0x1700003A,0x02000020,NationID,get,0x06000217,instance int32 get_NationID(),public,hidebysig specialname
+0x1700003A,0x02000020,NationID,set,0x06000218,instance void set_NationID(int32 value),public,hidebysig specialname
+0x1700003B,0x02000020,Pointer,get,0x06000219,instance int32 get_Pointer(),public,hidebysig specialname
+0x1700003B,0x02000020,Pointer,set,0x0600021A,instance void set_Pointer(int32 value),public,hidebysig specialname
+0x1700003C,0x02000029,Name,set,0x06000278,instance void set_Name(string value),public,hidebysig specialname
+0x1700003C,0x02000029,Name,get,0x06000277,instance string get_Name(),public,hidebysig specialname
+0x1700003D,0x02000029,Strings,set,0x0600027A,instance void set_Strings(class System.Collections.SortedList value),public,hidebysig specialname
+0x1700003D,0x02000029,Strings,get,0x06000279,instance class System.Collections.SortedList get_Strings(),public,hidebysig specialname
+0x1700003E,0x0200002C,LangFile,get,0x06000282,instance string get_LangFile(),public,hidebysig specialname
+0x1700003E,0x0200002C,LangFile,set,0x06000283,instance void set_LangFile(string value),public,hidebysig specialname
+0x1700003F,0x0200002C,Currency,get,0x06000284,instance valuetype FM_Editor.GameCurrencies get_Currency(),public,hidebysig specialname
+0x1700003F,0x0200002C,Currency,set,0x06000285,instance void set_Currency(valuetype FM_Editor.GameCurrencies value),public,hidebysig specialname
+0x17000040,0x0200002C,Debug,set,0x06000287,instance void set_Debug(bool value),public,hidebysig specialname
+0x17000040,0x0200002C,Debug,get,0x06000286,instance bool get_Debug(),public,hidebysig specialname
+0x17000041,0x0200002C,AttributesRangeMultiplier,set,0x06000289,instance void set_AttributesRangeMultiplier(uint8 value),public,hidebysig specialname
+0x17000041,0x0200002C,AttributesRangeMultiplier,get,0x06000288,instance uint8 get_AttributesRangeMultiplier(),public,hidebysig specialname
+0x17000042,0x0200002D,Pointer,get,0x0600028E,instance int32 get_Pointer(),public,hidebysig specialname
+0x17000042,0x0200002D,Pointer,set,0x0600028F,instance void set_Pointer(int32 value),public,hidebysig specialname
+0x17000043,0x0200002D,Adaptability,set,0x06000291,instance void set_Adaptability(uint8 value),public,hidebysig specialname
+0x17000043,0x0200002D,Adaptability,get,0x06000290,instance uint8 get_Adaptability(),public,hidebysig specialname
+0x17000044,0x0200002D,Ambition,set,0x06000293,instance void set_Ambition(uint8 value),public,hidebysig specialname
+0x17000044,0x0200002D,Ambition,get,0x06000292,instance uint8 get_Ambition(),public,hidebysig specialname
+0x17000045,0x0200002D,Loyalty,set,0x06000295,instance void set_Loyalty(uint8 value),public,hidebysig specialname
+0x17000045,0x0200002D,Loyalty,get,0x06000294,instance uint8 get_Loyalty(),public,hidebysig specialname
+0x17000046,0x0200002D,Pressure,set,0x06000297,instance void set_Pressure(uint8 value),public,hidebysig specialname
+0x17000046,0x0200002D,Pressure,get,0x06000296,instance uint8 get_Pressure(),public,hidebysig specialname
+0x17000047,0x0200002D,Professional,get,0x06000298,instance uint8 get_Professional(),public,hidebysig specialname
+0x17000047,0x0200002D,Professional,set,0x06000299,instance void set_Professional(uint8 value),public,hidebysig specialname
+0x17000048,0x0200002D,Sportmanship,set,0x0600029B,instance void set_Sportmanship(uint8 value),public,hidebysig specialname
+0x17000048,0x0200002D,Sportmanship,get,0x0600029A,instance uint8 get_Sportmanship(),public,hidebysig specialname
+0x17000049,0x0200002D,Temperament,set,0x0600029D,instance void set_Temperament(uint8 value),public,hidebysig specialname
+0x17000049,0x0200002D,Temperament,get,0x0600029C,instance uint8 get_Temperament(),public,hidebysig specialname
+0x1700004A,0x0200002D,Controversy,set,0x0600029F,instance void set_Controversy(uint8 value),public,hidebysig specialname
+0x1700004A,0x0200002D,Controversy,get,0x0600029E,instance uint8 get_Controversy(),public,hidebysig specialname
+0x1700004B,0x0200002E,PrefMoves,set,0x060002A3,instance void set_PrefMoves(int64 value),public,hidebysig specialname
+0x1700004B,0x0200002E,PrefMoves,get,0x060002A2,instance int64 get_PrefMoves(),public,hidebysig specialname
+0x1700004C,0x0200002E,Fitness,get,0x060002A4,instance int16 get_Fitness(),public,hidebysig specialname
+0x1700004C,0x0200002E,Fitness,set,0x060002A5,instance void set_Fitness(int16 value),public,hidebysig specialname
+0x1700004D,0x0200002E,MatchEx,get,0x060002A6,instance int16 get_MatchEx(),public,hidebysig specialname
+0x1700004D,0x0200002E,MatchEx,set,0x060002A7,instance void set_MatchEx(int16 value),public,hidebysig specialname
+0x1700004E,0x0200002E,Jadeness,set,0x060002A9,instance void set_Jadeness(int16 value),public,hidebysig specialname
+0x1700004E,0x0200002E,Jadeness,get,0x060002A8,instance int16 get_Jadeness(),public,hidebysig specialname
+0x1700004F,0x0200002E,HomeRep,get,0x060002AA,instance int16 get_HomeRep(),public,hidebysig specialname
+0x1700004F,0x0200002E,HomeRep,set,0x060002AB,instance void set_HomeRep(int16 value),public,hidebysig specialname
+0x17000050,0x0200002E,CurRep,get,0x060002AC,instance int16 get_CurRep(),public,hidebysig specialname
+0x17000050,0x0200002E,CurRep,set,0x060002AD,instance void set_CurRep(int16 value),public,hidebysig specialname
+0x17000051,0x0200002E,WorldRep,set,0x060002AF,instance void set_WorldRep(int16 value),public,hidebysig specialname
+0x17000051,0x0200002E,WorldRep,get,0x060002AE,instance int16 get_WorldRep(),public,hidebysig specialname
+0x17000052,0x0200002E,Ca,get,0x060002B0,instance int16 get_Ca(),public,hidebysig specialname
+0x17000052,0x0200002E,Ca,set,0x060002B1,instance void set_Ca(int16 value),public,hidebysig specialname
+0x17000053,0x0200002E,Pa,get,0x060002B2,instance int16 get_Pa(),public,hidebysig specialname
+0x17000053,0x0200002E,Pa,set,0x060002B3,instance void set_Pa(int16 value),public,hidebysig specialname
+0x17000054,0x0200002E,Peso,set,0x060002B5,instance void set_Peso(int16 value),public,hidebysig specialname
+0x17000054,0x0200002E,Peso,get,0x060002B4,instance int16 get_Peso(),public,hidebysig specialname
+0x17000055,0x0200002E,Altura,get,0x060002B6,instance int16 get_Altura(),public,hidebysig specialname
+0x17000055,0x0200002E,Altura,set,0x060002B7,instance void set_Altura(int16 value),public,hidebysig specialname
+0x17000056,0x0200002E,Morale,set,0x060002B9,instance void set_Morale(uint8 value),public,hidebysig specialname
+0x17000056,0x0200002E,Morale,get,0x060002B8,instance uint8 get_Morale(),public,hidebysig specialname
+0x17000057,0x0200002E,Value,get,0x060002BA,instance int32 get_Value(),public,hidebysig specialname
+0x17000057,0x0200002E,Value,set,0x060002BB,instance void set_Value(int32 value),public,hidebysig specialname
+0x17000058,0x0200002E,AskValue,set,0x060002BD,instance void set_AskValue(int32 value),public,hidebysig specialname
+0x17000058,0x0200002E,AskValue,get,0x060002BC,instance int32 get_AskValue(),public,hidebysig specialname
+0x17000059,0x0200002E,DiaMesNasc,get,0x060002BE,instance int16 get_DiaMesNasc(),public,hidebysig specialname
+0x17000059,0x0200002E,DiaMesNasc,set,0x060002BF,instance void set_DiaMesNasc(int16 value),public,hidebysig specialname
+0x1700005A,0x0200002E,AnoNasc,get,0x060002C0,instance int16 get_AnoNasc(),public,hidebysig specialname
+0x1700005A,0x0200002E,AnoNasc,set,0x060002C1,instance void set_AnoNasc(int16 value),public,hidebysig specialname
+0x1700005B,0x0200002E,IntCaps,set,0x060002C3,instance void set_IntCaps(uint8 value),public,hidebysig specialname
+0x1700005B,0x0200002E,IntCaps,get,0x060002C2,instance uint8 get_IntCaps(),public,hidebysig specialname
+0x1700005C,0x0200002E,IntGoals,set,0x060002C5,instance void set_IntGoals(uint8 value),public,hidebysig specialname
+0x1700005C,0x0200002E,IntGoals,get,0x060002C4,instance uint8 get_IntGoals(),public,hidebysig specialname
+0x1700005D,0x0200002E,SubCaps,get,0x060002C6,instance uint8 get_SubCaps(),public,hidebysig specialname
+0x1700005D,0x0200002E,SubCaps,set,0x060002C7,instance void set_SubCaps(uint8 value),public,hidebysig specialname
+0x1700005E,0x0200002E,SubGoals,set,0x060002C9,instance void set_SubGoals(uint8 value),public,hidebysig specialname
+0x1700005E,0x0200002E,SubGoals,get,0x060002C8,instance uint8 get_SubGoals(),public,hidebysig specialname
+0x1700005F,0x0200002F,IsInjured,get,0x060002CD,instance bool get_IsInjured(),public,hidebysig specialname
+0x1700005F,0x0200002F,IsInjured,set,0x060002CE,instance void set_IsInjured(bool value),public,hidebysig specialname
+0x17000060,0x0200002F,IsBaned,set,0x060002D0,instance void set_IsBaned(bool value),public,hidebysig specialname
+0x17000060,0x0200002F,IsBaned,get,0x060002CF,instance bool get_IsBaned(),public,hidebysig specialname
+0x17000061,0x0200002F,Pointer,get,0x060002D1,instance int32 get_Pointer(),public,hidebysig specialname
+0x17000061,0x0200002F,Pointer,set,0x060002D2,instance void set_Pointer(int32 value),public,hidebysig specialname
+0x17000062,0x0200002F,PlayerID,set,0x060002D4,instance void set_PlayerID(int32 value),public,hidebysig specialname
+0x17000062,0x0200002F,PlayerID,get,0x060002D3,instance int32 get_PlayerID(),public,hidebysig specialname
+0x17000063,0x0200002F,FirstNamePointer,set,0x060002D6,instance void set_FirstNamePointer(int32 value),public,hidebysig specialname
+0x17000063,0x0200002F,FirstNamePointer,get,0x060002D5,instance int32 get_FirstNamePointer(),public,hidebysig specialname
+0x17000064,0x0200002F,SecondNamePointer,set,0x060002D8,instance void set_SecondNamePointer(int32 value),public,hidebysig specialname
+0x17000064,0x0200002F,SecondNamePointer,get,0x060002D7,instance int32 get_SecondNamePointer(),public,hidebysig specialname
+0x17000065,0x0200002F,CommonNamePointer,set,0x060002DA,instance void set_CommonNamePointer(int32 value),public,hidebysig specialname
+0x17000065,0x0200002F,CommonNamePointer,get,0x060002D9,instance int32 get_CommonNamePointer(),public,hidebysig specialname
+0x17000066,0x0200002F,NationPointer,get,0x060002DB,instance int32 get_NationPointer(),public,hidebysig specialname
+0x17000066,0x0200002F,NationPointer,set,0x060002DC,instance void set_NationPointer(int32 value),public,hidebysig specialname
+0x17000067,0x0200002F,NationID,set,0x060002DE,instance void set_NationID(int32 value),public,hidebysig specialname
+0x17000067,0x0200002F,NationID,get,0x060002DD,instance int32 get_NationID(),public,hidebysig specialname
+0x17000068,0x0200002F,FirsName,set,0x060002E0,instance void set_FirsName(string value),public,hidebysig specialname
+0x17000068,0x0200002F,FirsName,get,0x060002DF,instance string get_FirsName(),public,hidebysig specialname
+0x17000069,0x0200002F,SecondName,get,0x060002E1,instance string get_SecondName(),public,hidebysig specialname
+0x17000069,0x0200002F,SecondName,set,0x060002E2,instance void set_SecondName(string value),public,hidebysig specialname
+0x1700006A,0x0200002F,CommonName,get,0x060002E3,instance string get_CommonName(),public,hidebysig specialname
+0x1700006A,0x0200002F,CommonName,set,0x060002E4,instance void set_CommonName(string value),public,hidebysig specialname
+0x1700006B,0x0200002F,RelationsPtr,get,0x060002E5,instance int32 get_RelationsPtr(),public,hidebysig specialname
+0x1700006C,0x0200002F,RelationsTotal,get,0x060002E6,instance int32 get_RelationsTotal(),public,hidebysig specialname
+0x1700006D,0x02000030,PlayersListSize,get,0x060002EE,static int32 get_PlayersListSize(),public,static hidebysig specialname
+0x1700006D,0x02000030,PlayersListSize,set,0x060002EF,static void set_PlayersListSize(int32 value),public,static hidebysig specialname
+0x1700006E,0x02000030,PlayersListPtr,get,0x060002F0,static int32 get_PlayersListPtr(),public,static hidebysig specialname
+0x1700006E,0x02000030,PlayersListPtr,set,0x060002F1,static void set_PlayersListPtr(int32 value),public,static hidebysig specialname
+0x1700006F,0x02000031,Pointer,set,0x06000317,instance void set_Pointer(int32 value),public,hidebysig specialname
+0x1700006F,0x02000031,Pointer,get,0x06000316,instance int32 get_Pointer(),public,hidebysig specialname
+0x17000070,0x02000031,NewPosAtcMidRight,set,0x06000319,instance void set_NewPosAtcMidRight(uint8 value),public,hidebysig specialname
+0x17000070,0x02000031,NewPosAtcMidRight,get,0x06000318,instance uint8 get_NewPosAtcMidRight(),public,hidebysig specialname
+0x17000071,0x02000031,NewPosAtcMidCenter,get,0x0600031A,instance uint8 get_NewPosAtcMidCenter(),public,hidebysig specialname
+0x17000071,0x02000031,NewPosAtcMidCenter,set,0x0600031B,instance void set_NewPosAtcMidCenter(uint8 value),public,hidebysig specialname
+0x17000072,0x02000031,NewPosAtcCenter,set,0x0600031D,instance void set_NewPosAtcCenter(uint8 value),public,hidebysig specialname
+0x17000072,0x02000031,NewPosAtcCenter,get,0x0600031C,instance uint8 get_NewPosAtcCenter(),public,hidebysig specialname
+0x17000073,0x02000031,NewPosWingBL,get,0x0600031E,instance uint8 get_NewPosWingBL(),public,hidebysig specialname
+0x17000073,0x02000031,NewPosWingBL,set,0x0600031F,instance void set_NewPosWingBL(uint8 value),public,hidebysig specialname
+0x17000074,0x02000031,NewPosWingBR,set,0x06000321,instance void set_NewPosWingBR(uint8 value),public,hidebysig specialname
+0x17000074,0x02000031,NewPosWingBR,get,0x06000320,instance uint8 get_NewPosWingBR(),public,hidebysig specialname
+0x17000075,0x02000031,NewPosAtcMidLeft,set,0x06000323,instance void set_NewPosAtcMidLeft(uint8 value),public,hidebysig specialname
+0x17000075,0x02000031,NewPosAtcMidLeft,get,0x06000322,instance uint8 get_NewPosAtcMidLeft(),public,hidebysig specialname
+0x17000076,0x02000031,NewPosMidRight,get,0x06000324,instance uint8 get_NewPosMidRight(),public,hidebysig specialname
+0x17000076,0x02000031,NewPosMidRight,set,0x06000325,instance void set_NewPosMidRight(uint8 value),public,hidebysig specialname
+0x17000077,0x02000031,NewPosMidCenter,set,0x06000327,instance void set_NewPosMidCenter(uint8 value),public,hidebysig specialname
+0x17000077,0x02000031,NewPosMidCenter,get,0x06000326,instance uint8 get_NewPosMidCenter(),public,hidebysig specialname
+0x17000078,0x02000031,NewPosMidLeft,set,0x06000329,instance void set_NewPosMidLeft(uint8 value),public,hidebysig specialname
+0x17000078,0x02000031,NewPosMidLeft,get,0x06000328,instance uint8 get_NewPosMidLeft(),public,hidebysig specialname
+0x17000079,0x02000031,NewPosDefCM,get,0x0600032A,instance uint8 get_NewPosDefCM(),public,hidebysig specialname
+0x17000079,0x02000031,NewPosDefCM,set,0x0600032B,instance void set_NewPosDefCM(uint8 value),public,hidebysig specialname
+0x1700007A,0x02000031,NewPosRightDefender,get,0x0600032C,instance uint8 get_NewPosRightDefender(),public,hidebysig specialname
+0x1700007A,0x02000031,NewPosRightDefender,set,0x0600032D,instance void set_NewPosRightDefender(uint8 value),public,hidebysig specialname
+0x1700007B,0x02000031,NewPosCenterDefender,set,0x0600032F,instance void set_NewPosCenterDefender(uint8 value),public,hidebysig specialname
+0x1700007B,0x02000031,NewPosCenterDefender,get,0x0600032E,instance uint8 get_NewPosCenterDefender(),public,hidebysig specialname
+0x1700007C,0x02000031,NewPosLeftDefender,get,0x06000330,instance uint8 get_NewPosLeftDefender(),public,hidebysig specialname
+0x1700007C,0x02000031,NewPosLeftDefender,set,0x06000331,instance void set_NewPosLeftDefender(uint8 value),public,hidebysig specialname
+0x1700007D,0x02000031,PosCenterSide,set,0x06000333,instance void set_PosCenterSide(uint8 value),public,hidebysig specialname
+0x1700007D,0x02000031,PosCenterSide,get,0x06000332,instance uint8 get_PosCenterSide(),public,hidebysig specialname
+0x1700007E,0x02000031,PosLeftSide,get,0x06000334,instance uint8 get_PosLeftSide(),public,hidebysig specialname
+0x1700007E,0x02000031,PosLeftSide,set,0x06000335,instance void set_PosLeftSide(uint8 value),public,hidebysig specialname
+0x1700007F,0x02000031,PosRightSide,set,0x06000337,instance void set_PosRightSide(uint8 value),public,hidebysig specialname
+0x1700007F,0x02000031,PosRightSide,get,0x06000336,instance uint8 get_PosRightSide(),public,hidebysig specialname
+0x17000080,0x02000031,PosFreeRole,set,0x06000339,instance void set_PosFreeRole(uint8 value),public,hidebysig specialname
+0x17000080,0x02000031,PosFreeRole,get,0x06000338,instance uint8 get_PosFreeRole(),public,hidebysig specialname
+0x17000081,0x02000031,PosWingBack,set,0x0600033B,instance void set_PosWingBack(uint8 value),public,hidebysig specialname
+0x17000081,0x02000031,PosWingBack,get,0x0600033A,instance uint8 get_PosWingBack(),public,hidebysig specialname
+0x17000082,0x02000031,PosAtacker,get,0x0600033C,instance uint8 get_PosAtacker(),public,hidebysig specialname
+0x17000082,0x02000031,PosAtacker,set,0x0600033D,instance void set_PosAtacker(uint8 value),public,hidebysig specialname
+0x17000083,0x02000031,PosAtcMid,set,0x0600033F,instance void set_PosAtcMid(uint8 value),public,hidebysig specialname
+0x17000083,0x02000031,PosAtcMid,get,0x0600033E,instance uint8 get_PosAtcMid(),public,hidebysig specialname
+0x17000084,0x02000031,PosMidfielder,set,0x06000341,instance void set_PosMidfielder(uint8 value),public,hidebysig specialname
+0x17000084,0x02000031,PosMidfielder,get,0x06000340,instance uint8 get_PosMidfielder(),public,hidebysig specialname
+0x17000085,0x02000031,PosDefMid,get,0x06000342,instance uint8 get_PosDefMid(),public,hidebysig specialname
+0x17000085,0x02000031,PosDefMid,set,0x06000343,instance void set_PosDefMid(uint8 value),public,hidebysig specialname
+0x17000086,0x02000031,PosDefender,set,0x06000345,instance void set_PosDefender(uint8 value),public,hidebysig specialname
+0x17000086,0x02000031,PosDefender,get,0x06000344,instance uint8 get_PosDefender(),public,hidebysig specialname
+0x17000087,0x02000031,PosSweeper,get,0x06000346,instance uint8 get_PosSweeper(),public,hidebysig specialname
+0x17000087,0x02000031,PosSweeper,set,0x06000347,instance void set_PosSweeper(uint8 value),public,hidebysig specialname
+0x17000088,0x02000031,PosGK,get,0x06000348,instance uint8 get_PosGK(),public,hidebysig specialname
+0x17000088,0x02000031,PosGK,set,0x06000349,instance void set_PosGK(uint8 value),public,hidebysig specialname
+0x17000089,0x02000032,Concentration,get,0x0600034E,instance uint8 get_Concentration(),public,hidebysig specialname
+0x17000089,0x02000032,Concentration,set,0x0600034F,instance void set_Concentration(uint8 value),public,hidebysig specialname
+0x1700008A,0x02000032,Composure,set,0x06000351,instance void set_Composure(uint8 value),public,hidebysig specialname
+0x1700008A,0x02000032,Composure,get,0x06000350,instance uint8 get_Composure(),public,hidebysig specialname
+0x1700008B,0x02000032,Determination,get,0x06000352,instance uint8 get_Determination(),public,hidebysig specialname
+0x1700008B,0x02000032,Determination,set,0x06000353,instance void set_Determination(uint8 value),public,hidebysig specialname
+0x1700008C,0x02000032,NaturalFitness,get,0x06000354,instance uint8 get_NaturalFitness(),public,hidebysig specialname
+0x1700008C,0x02000032,NaturalFitness,set,0x06000355,instance void set_NaturalFitness(uint8 value),public,hidebysig specialname
+0x1700008D,0x02000032,Versatility,set,0x06000357,instance void set_Versatility(uint8 value),public,hidebysig specialname
+0x1700008D,0x02000032,Versatility,get,0x06000356,instance uint8 get_Versatility(),public,hidebysig specialname
+0x1700008E,0x02000032,InjuryProne,get,0x06000358,instance uint8 get_InjuryProne(),public,hidebysig specialname
+0x1700008E,0x02000032,InjuryProne,set,0x06000359,instance void set_InjuryProne(uint8 value),public,hidebysig specialname
+0x1700008F,0x02000032,ImpMatch,get,0x0600035A,instance uint8 get_ImpMatch(),public,hidebysig specialname
+0x1700008F,0x02000032,ImpMatch,set,0x0600035B,instance void set_ImpMatch(uint8 value),public,hidebysig specialname
+0x17000090,0x02000032,Agility,set,0x0600035D,instance void set_Agility(uint8 value),public,hidebysig specialname
+0x17000090,0x02000032,Agility,get,0x0600035C,instance uint8 get_Agility(),public,hidebysig specialname
+0x17000091,0x02000032,Aggression,get,0x0600035E,instance uint8 get_Aggression(),public,hidebysig specialname
+0x17000091,0x02000032,Aggression,set,0x0600035F,instance void set_Aggression(uint8 value),public,hidebysig specialname
+0x17000092,0x02000032,Consistency,get,0x06000360,instance uint8 get_Consistency(),public,hidebysig specialname
+0x17000092,0x02000032,Consistency,set,0x06000361,instance void set_Consistency(uint8 value),public,hidebysig specialname
+0x17000093,0x02000032,Bravery,get,0x06000362,instance uint8 get_Bravery(),public,hidebysig specialname
+0x17000093,0x02000032,Bravery,set,0x06000363,instance void set_Bravery(uint8 value),public,hidebysig specialname
+0x17000094,0x02000032,Balance,set,0x06000365,instance void set_Balance(uint8 value),public,hidebysig specialname
+0x17000094,0x02000032,Balance,get,0x06000364,instance uint8 get_Balance(),public,hidebysig specialname
+0x17000095,0x02000032,Dirtiness,get,0x06000366,instance uint8 get_Dirtiness(),public,hidebysig specialname
+0x17000095,0x02000032,Dirtiness,set,0x06000367,instance void set_Dirtiness(uint8 value),public,hidebysig specialname
+0x17000096,0x02000032,Influence,set,0x06000369,instance void set_Influence(uint8 value),public,hidebysig specialname
+0x17000096,0x02000032,Influence,get,0x06000368,instance uint8 get_Influence(),public,hidebysig specialname
+0x17000097,0x02000032,Jumping,get,0x0600036A,instance uint8 get_Jumping(),public,hidebysig specialname
+0x17000097,0x02000032,Jumping,set,0x0600036B,instance void set_Jumping(uint8 value),public,hidebysig specialname
+0x17000098,0x02000032,Pace,get,0x0600036C,instance uint8 get_Pace(),public,hidebysig specialname
+0x17000098,0x02000032,Pace,set,0x0600036D,instance void set_Pace(uint8 value),public,hidebysig specialname
+0x17000099,0x02000032,Stamia,set,0x0600036F,instance void set_Stamia(uint8 value),public,hidebysig specialname
+0x17000099,0x02000032,Stamia,get,0x0600036E,instance uint8 get_Stamia(),public,hidebysig specialname
+0x1700009A,0x02000032,Strength,set,0x06000371,instance void set_Strength(uint8 value),public,hidebysig specialname
+0x1700009A,0x02000032,Strength,get,0x06000370,instance uint8 get_Strength(),public,hidebysig specialname
+0x1700009B,0x02000032,SetPieces,get,0x06000372,instance uint8 get_SetPieces(),public,hidebysig specialname
+0x1700009B,0x02000032,SetPieces,set,0x06000373,instance void set_SetPieces(uint8 value),public,hidebysig specialname
+0x1700009C,0x02000032,Acceleration,set,0x06000375,instance void set_Acceleration(uint8 value),public,hidebysig specialname
+0x1700009C,0x02000032,Acceleration,get,0x06000374,instance uint8 get_Acceleration(),public,hidebysig specialname
+0x1700009D,0x02000032,LongThrows,get,0x06000376,instance uint8 get_LongThrows(),public,hidebysig specialname
+0x1700009D,0x02000032,LongThrows,set,0x06000377,instance void set_LongThrows(uint8 value),public,hidebysig specialname
+0x1700009E,0x02000032,WorkRate,set,0x06000379,instance void set_WorkRate(uint8 value),public,hidebysig specialname
+0x1700009E,0x02000032,WorkRate,get,0x06000378,instance uint8 get_WorkRate(),public,hidebysig specialname
+0x1700009F,0x02000032,TeamWork,get,0x0600037A,instance uint8 get_TeamWork(),public,hidebysig specialname
+0x1700009F,0x02000032,TeamWork,set,0x0600037B,instance void set_TeamWork(uint8 value),public,hidebysig specialname
+0x170000A0,0x02000032,Corner,set,0x0600037D,instance void set_Corner(uint8 value),public,hidebysig specialname
+0x170000A0,0x02000032,Corner,get,0x0600037C,instance uint8 get_Corner(),public,hidebysig specialname
+0x170000A1,0x02000032,Flair,set,0x0600037F,instance void set_Flair(uint8 value),public,hidebysig specialname
+0x170000A1,0x02000032,Flair,get,0x0600037E,instance uint8 get_Flair(),public,hidebysig specialname
+0x170000A2,0x02000032,RightFoot,get,0x06000380,instance uint8 get_RightFoot(),public,hidebysig specialname
+0x170000A2,0x02000032,RightFoot,set,0x06000381,instance void set_RightFoot(uint8 value),public,hidebysig specialname
+0x170000A3,0x02000032,LeftFoot,set,0x06000383,instance void set_LeftFoot(uint8 value),public,hidebysig specialname
+0x170000A3,0x02000032,LeftFoot,get,0x06000382,instance uint8 get_LeftFoot(),public,hidebysig specialname
+0x170000A4,0x02000032,Technique,set,0x06000385,instance void set_Technique(uint8 value),public,hidebysig specialname
+0x170000A4,0x02000032,Technique,get,0x06000384,instance uint8 get_Technique(),public,hidebysig specialname
+0x170000A5,0x02000032,FirstTouch,get,0x06000386,instance uint8 get_FirstTouch(),public,hidebysig specialname
+0x170000A5,0x02000032,FirstTouch,set,0x06000387,instance void set_FirstTouch(uint8 value),public,hidebysig specialname
+0x170000A6,0x02000032,Positioning,get,0x06000388,instance uint8 get_Positioning(),public,hidebysig specialname
+0x170000A6,0x02000032,Positioning,set,0x06000389,instance void set_Positioning(uint8 value),public,hidebysig specialname
+0x170000A7,0x02000032,Decision,get,0x0600038A,instance uint8 get_Decision(),public,hidebysig specialname
+0x170000A7,0x02000032,Decision,set,0x0600038B,instance void set_Decision(uint8 value),public,hidebysig specialname
+0x170000A8,0x02000032,Anticipation,get,0x0600038C,instance uint8 get_Anticipation(),public,hidebysig specialname
+0x170000A8,0x02000032,Anticipation,set,0x0600038D,instance void set_Anticipation(uint8 value),public,hidebysig specialname
+0x170000A9,0x02000032,Creativity,get,0x0600038E,instance uint8 get_Creativity(),public,hidebysig specialname
+0x170000A9,0x02000032,Creativity,set,0x0600038F,instance void set_Creativity(uint8 value),public,hidebysig specialname
+0x170000AA,0x02000032,Tackling,set,0x06000391,instance void set_Tackling(uint8 value),public,hidebysig specialname
+0x170000AA,0x02000032,Tackling,get,0x06000390,instance uint8 get_Tackling(),public,hidebysig specialname
+0x170000AB,0x02000032,Penalty,get,0x06000392,instance uint8 get_Penalty(),public,hidebysig specialname
+0x170000AB,0x02000032,Penalty,set,0x06000393,instance void set_Penalty(uint8 value),public,hidebysig specialname
+0x170000AC,0x02000032,Passing,get,0x06000394,instance uint8 get_Passing(),public,hidebysig specialname
+0x170000AC,0x02000032,Passing,set,0x06000395,instance void set_Passing(uint8 value),public,hidebysig specialname
+0x170000AD,0x02000032,OffTheBall,set,0x06000397,instance void set_OffTheBall(uint8 value),public,hidebysig specialname
+0x170000AD,0x02000032,OffTheBall,get,0x06000396,instance uint8 get_OffTheBall(),public,hidebysig specialname
+0x170000AE,0x02000032,Marking,set,0x06000399,instance void set_Marking(uint8 value),public,hidebysig specialname
+0x170000AE,0x02000032,Marking,get,0x06000398,instance uint8 get_Marking(),public,hidebysig specialname
+0x170000AF,0x02000032,LongShots,set,0x0600039B,instance void set_LongShots(uint8 value),public,hidebysig specialname
+0x170000AF,0x02000032,LongShots,get,0x0600039A,instance uint8 get_LongShots(),public,hidebysig specialname
+0x170000B0,0x02000032,Heading,get,0x0600039C,instance uint8 get_Heading(),public,hidebysig specialname
+0x170000B0,0x02000032,Heading,set,0x0600039D,instance void set_Heading(uint8 value),public,hidebysig specialname
+0x170000B1,0x02000032,Finishing,set,0x0600039F,instance void set_Finishing(uint8 value),public,hidebysig specialname
+0x170000B1,0x02000032,Finishing,get,0x0600039E,instance uint8 get_Finishing(),public,hidebysig specialname
+0x170000B2,0x02000032,Dribling,set,0x060003A1,instance void set_Dribling(uint8 value),public,hidebysig specialname
+0x170000B2,0x02000032,Dribling,get,0x060003A0,instance uint8 get_Dribling(),public,hidebysig specialname
+0x170000B3,0x02000032,Crossing,get,0x060003A2,instance uint8 get_Crossing(),public,hidebysig specialname
+0x170000B3,0x02000032,Crossing,set,0x060003A3,instance void set_Crossing(uint8 value),public,hidebysig specialname
+0x170000B4,0x02000032,GkOneOnOnes,get,0x060003A4,instance uint8 get_GkOneOnOnes(),public,hidebysig specialname
+0x170000B4,0x02000032,GkOneOnOnes,set,0x060003A5,instance void set_GkOneOnOnes(uint8 value),public,hidebysig specialname
+0x170000B5,0x02000032,GkReflexes,set,0x060003A7,instance void set_GkReflexes(uint8 value),public,hidebysig specialname
+0x170000B5,0x02000032,GkReflexes,get,0x060003A6,instance uint8 get_GkReflexes(),public,hidebysig specialname
+0x170000B6,0x02000032,GkTendencyToPunch,get,0x060003A8,instance uint8 get_GkTendencyToPunch(),public,hidebysig specialname
+0x170000B6,0x02000032,GkTendencyToPunch,set,0x060003A9,instance void set_GkTendencyToPunch(uint8 value),public,hidebysig specialname
+0x170000B7,0x02000032,GkRushingOut,get,0x060003AA,instance uint8 get_GkRushingOut(),public,hidebysig specialname
+0x170000B7,0x02000032,GkRushingOut,set,0x060003AB,instance void set_GkRushingOut(uint8 value),public,hidebysig specialname
+0x170000B8,0x02000032,GkEccentricity,set,0x060003AD,instance void set_GkEccentricity(uint8 value),public,hidebysig specialname
+0x170000B8,0x02000032,GkEccentricity,get,0x060003AC,instance uint8 get_GkEccentricity(),public,hidebysig specialname
+0x170000B9,0x02000032,GkThrowing,get,0x060003AE,instance uint8 get_GkThrowing(),public,hidebysig specialname
+0x170000B9,0x02000032,GkThrowing,set,0x060003AF,instance void set_GkThrowing(uint8 value),public,hidebysig specialname
+0x170000BA,0x02000032,GkKicking,get,0x060003B0,instance uint8 get_GkKicking(),public,hidebysig specialname
+0x170000BA,0x02000032,GkKicking,set,0x060003B1,instance void set_GkKicking(uint8 value),public,hidebysig specialname
+0x170000BB,0x02000032,GkCommunication,set,0x060003B3,instance void set_GkCommunication(uint8 value),public,hidebysig specialname
+0x170000BB,0x02000032,GkCommunication,get,0x060003B2,instance uint8 get_GkCommunication(),public,hidebysig specialname
+0x170000BC,0x02000032,GkCmdOfArea,get,0x060003B4,instance uint8 get_GkCmdOfArea(),public,hidebysig specialname
+0x170000BC,0x02000032,GkCmdOfArea,set,0x060003B5,instance void set_GkCmdOfArea(uint8 value),public,hidebysig specialname
+0x170000BD,0x02000032,GkAerialAbility,set,0x060003B7,instance void set_GkAerialAbility(uint8 value),public,hidebysig specialname
+0x170000BD,0x02000032,GkAerialAbility,get,0x060003B6,instance uint8 get_GkAerialAbility(),public,hidebysig specialname
+0x170000BE,0x02000032,GkHandling,get,0x060003B8,instance uint8 get_GkHandling(),public,hidebysig specialname
+0x170000BE,0x02000032,GkHandling,set,0x060003B9,instance void set_GkHandling(uint8 value),public,hidebysig specialname
+0x170000BF,0x02000032,PID,set,0x060003BB,instance void set_PID(int32 value),public,hidebysig specialname
+0x170000BF,0x02000032,PID,get,0x060003BA,instance int32 get_PID(),public,hidebysig specialname
+0x170000C0,0x02000035,ClubsListSize,set,0x060003C4,static void set_ClubsListSize(int32 value),public,static hidebysig specialname
+0x170000C0,0x02000035,ClubsListSize,get,0x060003C3,static int32 get_ClubsListSize(),public,static hidebysig specialname
+0x170000C1,0x02000035,ClubsListPtr,get,0x060003C5,static int32 get_ClubsListPtr(),public,static hidebysig specialname
+0x170000C1,0x02000035,ClubsListPtr,set,0x060003C6,static void set_ClubsListPtr(int32 value),public,static hidebysig specialname
+0x170000C2,0x02000036,TeamsListSize,get,0x060003DB,static int32 get_TeamsListSize(),public,static hidebysig specialname
+0x170000C2,0x02000036,TeamsListSize,set,0x060003DC,static void set_TeamsListSize(int32 value),public,static hidebysig specialname
+0x170000C3,0x02000036,TeamsListPtr,get,0x060003DD,static int32 get_TeamsListPtr(),public,static hidebysig specialname
+0x170000C3,0x02000036,TeamsListPtr,set,0x060003DE,static void set_TeamsListPtr(int32 value),public,static hidebysig specialname
+0x170000C4,0x02000037,WageUsed,set,0x060003F1,instance void set_WageUsed(int32 value),public,hidebysig specialname
+0x170000C4,0x02000037,WageUsed,get,0x060003F0,instance int32 get_WageUsed(),public,hidebysig specialname
+0x170000C5,0x02000037,WageBudget,set,0x060003F3,instance void set_WageBudget(int32 value),public,hidebysig specialname
+0x170000C5,0x02000037,WageBudget,get,0x060003F2,instance int32 get_WageBudget(),public,hidebysig specialname
+0x170000C6,0x02000037,AvaiablePercentage,get,0x060003F4,instance uint8 get_AvaiablePercentage(),public,hidebysig specialname
+0x170000C6,0x02000037,AvaiablePercentage,set,0x060003F5,instance void set_AvaiablePercentage(uint8 value),public,hidebysig specialname
+0x170000C7,0x02000037,TransferBudget,set,0x060003F7,instance void set_TransferBudget(int32 value),public,hidebysig specialname
+0x170000C7,0x02000037,TransferBudget,get,0x060003F6,instance int32 get_TransferBudget(),public,hidebysig specialname
+0x170000C8,0x02000037,BudgetRemain,get,0x060003F8,instance int32 get_BudgetRemain(),public,hidebysig specialname
+0x170000C8,0x02000037,BudgetRemain,set,0x060003F9,instance void set_BudgetRemain(int32 value),public,hidebysig specialname
+0x170000C9,0x02000037,Cash,set,0x060003FB,instance void set_Cash(int32 value),public,hidebysig specialname
+0x170000C9,0x02000037,Cash,get,0x060003FA,instance int32 get_Cash(),public,hidebysig specialname
+0x170000CA,0x02000037,Pointer,set,0x060003FD,instance void set_Pointer(int32 value),public,hidebysig specialname
+0x170000CA,0x02000037,Pointer,get,0x060003FC,instance int32 get_Pointer(),public,hidebysig specialname
+0x170000CB,0x02000038,ShortName,get,0x06000402,instance string get_ShortName(),public,hidebysig specialname
+0x170000CC,0x02000038,LongName,get,0x06000403,instance string get_LongName(),public,hidebysig specialname
+0x170000CD,0x02000038,LeagueName,get,0x06000404,instance string get_LeagueName(),public,hidebysig specialname
+0x170000CE,0x02000038,NationName,get,0x06000405,instance string get_NationName(),public,hidebysig specialname
+0x170000CF,0x02000038,LastPosition,set,0x06000407,instance void set_LastPosition(uint8 value),public,hidebysig specialname
+0x170000CF,0x02000038,LastPosition,get,0x06000406,instance uint8 get_LastPosition(),public,hidebysig specialname
+0x170000D0,0x02000038,Reputation,get,0x06000408,instance int16 get_Reputation(),public,hidebysig specialname
+0x170000D0,0x02000038,Reputation,set,0x06000409,instance void set_Reputation(int16 value),public,hidebysig specialname
+0x170000D1,0x02000038,ClubID,set,0x0600040B,instance void set_ClubID(int32 value),public,hidebysig specialname
+0x170000D1,0x02000038,ClubID,get,0x0600040A,instance int32 get_ClubID(),public,hidebysig specialname
+0x170000D2,0x02000038,MaximumAttend,set,0x0600040D,instance void set_MaximumAttend(int32 value),public,hidebysig specialname
+0x170000D2,0x02000038,MaximumAttend,get,0x0600040C,instance int32 get_MaximumAttend(),public,hidebysig specialname
+0x170000D3,0x02000038,MinimumAttend,get,0x0600040E,instance int32 get_MinimumAttend(),public,hidebysig specialname
+0x170000D3,0x02000038,MinimumAttend,set,0x0600040F,instance void set_MinimumAttend(int32 value),public,hidebysig specialname
+0x170000D4,0x02000038,AverageAttend,set,0x06000411,instance void set_AverageAttend(int32 value),public,hidebysig specialname
+0x170000D4,0x02000038,AverageAttend,get,0x06000410,instance int32 get_AverageAttend(),public,hidebysig specialname
+0x170000D5,0x02000038,Facilities,get,0x06000412,instance uint8 get_Facilities(),public,hidebysig specialname
+0x170000D5,0x02000038,Facilities,set,0x06000413,instance void set_Facilities(uint8 value),public,hidebysig specialname
+0x170000D6,0x02000038,ProfessionalStatus,set,0x06000415,instance void set_ProfessionalStatus(uint8 value),public,hidebysig specialname
+0x170000D6,0x02000038,ProfessionalStatus,get,0x06000414,instance uint8 get_ProfessionalStatus(),public,hidebysig specialname
+0x170000D7,0x02000038,Morale,get,0x06000416,instance int16 get_Morale(),public,hidebysig specialname
+0x170000D7,0x02000038,Morale,set,0x06000417,instance void set_Morale(int16 value),public,hidebysig specialname
+0x170000D8,0x02000038,YouthSetup,get,0x06000418,instance uint8 get_YouthSetup(),public,hidebysig specialname
+0x170000D8,0x02000038,YouthSetup,set,0x06000419,instance void set_YouthSetup(uint8 value),public,hidebysig specialname
+0x170000D9,0x02000038,YouthAcademy,set,0x0600041B,instance void set_YouthAcademy(uint8 value),public,hidebysig specialname
+0x170000D9,0x02000038,YouthAcademy,get,0x0600041A,instance uint8 get_YouthAcademy(),public,hidebysig specialname
+0x170000DA,0x0200003B,PitchLength,set,0x06000426,instance void set_PitchLength(uint8 value),public,hidebysig specialname
+0x170000DA,0x0200003B,PitchLength,get,0x06000425,instance uint8 get_PitchLength(),public,hidebysig specialname
+0x170000DB,0x0200003B,PitchWidth,get,0x06000427,instance uint8 get_PitchWidth(),public,hidebysig specialname
+0x170000DB,0x0200003B,PitchWidth,set,0x06000428,instance void set_PitchWidth(uint8 value),public,hidebysig specialname
+0x170000DC,0x0200003B,Name,get,0x06000429,instance string get_Name(),public,hidebysig specialname
+0x170000DD,0x0200003B,ExpCap,get,0x0600042A,instance int32 get_ExpCap(),public,hidebysig specialname
+0x170000DD,0x0200003B,ExpCap,set,0x0600042B,instance void set_ExpCap(int32 value),public,hidebysig specialname
+0x170000DE,0x0200003B,UsedCap,get,0x0600042C,instance int32 get_UsedCap(),public,hidebysig specialname
+0x170000DE,0x0200003B,UsedCap,set,0x0600042D,instance void set_UsedCap(int32 value),public,hidebysig specialname
+0x170000DF,0x0200003B,Seating,get,0x0600042E,instance int32 get_Seating(),public,hidebysig specialname
+0x170000DF,0x0200003B,Seating,set,0x0600042F,instance void set_Seating(int32 value),public,hidebysig specialname
+0x170000E0,0x0200003B,Capacity,get,0x06000430,instance int32 get_Capacity(),public,hidebysig specialname
+0x170000E0,0x0200003B,Capacity,set,0x06000431,instance void set_Capacity(int32 value),public,hidebysig specialname
+0x170000E1,0x02000041,Val,get,0x06000453,instance int32 get_Val(),public,hidebysig specialname
+0x170000E1,0x02000041,Val,set,0x06000454,instance void set_Val(int32 value),public,hidebysig specialname
+0x170000E2,0x02000041,Key,get,0x06000455,instance string get_Key(),public,hidebysig specialname
+0x170000E2,0x02000041,Key,set,0x06000456,instance void set_Key(string value),public,hidebysig specialname
+0x170000E3,0x02000046,Default,get,0x0600048B,static class FMRTE.Properties.Settings get_Default(),public,static hidebysig specialname
+0x170000E4,0x02000047,ListSize,set,0x0600048F,static void set_ListSize(int32 value),public,static hidebysig specialname
+0x170000E4,0x02000047,ListSize,get,0x0600048E,static int32 get_ListSize(),public,static hidebysig specialname
+0x170000E5,0x02000047,ListPtr,set,0x06000491,static void set_ListPtr(int32 value),public,static hidebysig specialname
+0x170000E5,0x02000047,ListPtr,get,0x06000490,static int32 get_ListPtr(),public,static hidebysig specialname
+0x170000E6,0x02000048,FinancialControl,set,0x060004AB,instance void set_FinancialControl(uint8 value),public,hidebysig specialname
+0x170000E6,0x02000048,FinancialControl,get,0x060004AA,instance uint8 get_FinancialControl(),public,hidebysig specialname
+0x170000E7,0x02000048,SquadDiscipline,set,0x060004AD,instance void set_SquadDiscipline(uint8 value),public,hidebysig specialname
+0x170000E7,0x02000048,SquadDiscipline,get,0x060004AC,instance uint8 get_SquadDiscipline(),public,hidebysig specialname
+0x170000E8,0x02000048,Loaylty,set,0x060004AF,instance void set_Loaylty(uint8 value),public,hidebysig specialname
+0x170000E8,0x02000048,Loaylty,get,0x060004AE,instance uint8 get_Loaylty(),public,hidebysig specialname
+0x170000E9,0x02000048,TacticalConsitency,get,0x060004B0,instance uint8 get_TacticalConsitency(),public,hidebysig specialname
+0x170000E9,0x02000048,TacticalConsitency,set,0x060004B1,instance void set_TacticalConsitency(uint8 value),public,hidebysig specialname
+0x170000EA,0x02000048,DomesticPlayerBias,set,0x060004B3,instance void set_DomesticPlayerBias(uint8 value),public,hidebysig specialname
+0x170000EA,0x02000048,DomesticPlayerBias,get,0x060004B2,instance uint8 get_DomesticPlayerBias(),public,hidebysig specialname
+0x170000EB,0x02000048,HandsOnAproach,get,0x060004B4,instance uint8 get_HandsOnAproach(),public,hidebysig specialname
+0x170000EB,0x02000048,HandsOnAproach,set,0x060004B5,instance void set_HandsOnAproach(uint8 value),public,hidebysig specialname
+0x170000EC,0x02000048,HomeRep,get,0x060004B6,instance int16 get_HomeRep(),public,hidebysig specialname
+0x170000EC,0x02000048,HomeRep,set,0x060004B7,instance void set_HomeRep(int16 value),public,hidebysig specialname
+0x170000ED,0x02000048,CurRep,set,0x060004B9,instance void set_CurRep(int16 value),public,hidebysig specialname
+0x170000ED,0x02000048,CurRep,get,0x060004B8,instance int16 get_CurRep(),public,hidebysig specialname
+0x170000EE,0x02000048,WorldRep,get,0x060004BA,instance int16 get_WorldRep(),public,hidebysig specialname
+0x170000EE,0x02000048,WorldRep,set,0x060004BB,instance void set_WorldRep(int16 value),public,hidebysig specialname
+0x170000EF,0x02000048,Ca,set,0x060004BD,instance void set_Ca(int16 value),public,hidebysig specialname
+0x170000EF,0x02000048,Ca,get,0x060004BC,instance int16 get_Ca(),public,hidebysig specialname
+0x170000F0,0x02000048,Pa,get,0x060004BE,instance int16 get_Pa(),public,hidebysig specialname
+0x170000F0,0x02000048,Pa,set,0x060004BF,instance void set_Pa(int16 value),public,hidebysig specialname
+0x170000F1,0x02000048,DiaMesNasc,set,0x060004C1,instance void set_DiaMesNasc(int16 value),public,hidebysig specialname
+0x170000F1,0x02000048,DiaMesNasc,get,0x060004C0,instance int16 get_DiaMesNasc(),public,hidebysig specialname
+0x170000F2,0x02000048,AnoNasc,get,0x060004C2,instance int16 get_AnoNasc(),public,hidebysig specialname
+0x170000F2,0x02000048,AnoNasc,set,0x060004C3,instance void set_AnoNasc(int16 value),public,hidebysig specialname
+0x170000F3,0x02000048,IntCaps,get,0x060004C4,instance uint8 get_IntCaps(),public,hidebysig specialname
+0x170000F3,0x02000048,IntCaps,set,0x060004C5,instance void set_IntCaps(uint8 value),public,hidebysig specialname
+0x170000F4,0x02000048,IntGoals,set,0x060004C7,instance void set_IntGoals(uint8 value),public,hidebysig specialname
+0x170000F4,0x02000048,IntGoals,get,0x060004C6,instance uint8 get_IntGoals(),public,hidebysig specialname
+0x170000F5,0x02000048,SubCaps,get,0x060004C8,instance uint8 get_SubCaps(),public,hidebysig specialname
+0x170000F5,0x02000048,SubCaps,set,0x060004C9,instance void set_SubCaps(uint8 value),public,hidebysig specialname
+0x170000F6,0x02000048,SubGoals,set,0x060004CB,instance void set_SubGoals(uint8 value),public,hidebysig specialname
+0x170000F6,0x02000048,SubGoals,get,0x060004CA,instance uint8 get_SubGoals(),public,hidebysig specialname
+0x170000F7,0x02000048,FirstName,get,0x060004CC,instance string get_FirstName(),public,hidebysig specialname
+0x170000F8,0x02000048,LastName,get,0x060004CD,instance string get_LastName(),public,hidebysig specialname
+0x170000F9,0x02000048,CommonName,get,0x060004CE,instance string get_CommonName(),public,hidebysig specialname
+0x170000FA,0x02000049,CoachAttackTrend,get,0x060004D2,instance uint8 get_CoachAttackTrend(),public,hidebysig specialname
+0x170000FA,0x02000049,CoachAttackTrend,set,0x060004D3,instance void set_CoachAttackTrend(uint8 value),public,hidebysig specialname
+0x170000FB,0x02000049,CoachBusiness,set,0x060004D5,instance void set_CoachBusiness(uint8 value),public,hidebysig specialname
+0x170000FB,0x02000049,CoachBusiness,get,0x060004D4,instance uint8 get_CoachBusiness(),public,hidebysig specialname
+0x170000FC,0x02000049,CoachTechnique,get,0x060004D6,instance uint8 get_CoachTechnique(),public,hidebysig specialname
+0x170000FC,0x02000049,CoachTechnique,set,0x060004D7,instance void set_CoachTechnique(uint8 value),public,hidebysig specialname
+0x170000FD,0x02000049,CoachDirectness,set,0x060004D9,instance void set_CoachDirectness(uint8 value),public,hidebysig specialname
+0x170000FD,0x02000049,CoachDirectness,get,0x060004D8,instance uint8 get_CoachDirectness(),public,hidebysig specialname
+0x170000FE,0x02000049,CoachDiscipline,get,0x060004DA,instance uint8 get_CoachDiscipline(),public,hidebysig specialname
+0x170000FE,0x02000049,CoachDiscipline,set,0x060004DB,instance void set_CoachDiscipline(uint8 value),public,hidebysig specialname
+0x170000FF,0x02000049,CoachFreeRoles,set,0x060004DD,instance void set_CoachFreeRoles(uint8 value),public,hidebysig specialname
+0x170000FF,0x02000049,CoachFreeRoles,get,0x060004DC,instance uint8 get_CoachFreeRoles(),public,hidebysig specialname
+0x17000100,0x02000049,CoachInterference,get,0x060004DE,instance uint8 get_CoachInterference(),public,hidebysig specialname
+0x17000100,0x02000049,CoachInterference,set,0x060004DF,instance void set_CoachInterference(uint8 value),public,hidebysig specialname
+0x17000101,0x02000049,CoachMarking,set,0x060004E1,instance void set_CoachMarking(uint8 value),public,hidebysig specialname
+0x17000101,0x02000049,CoachMarking,get,0x060004E0,instance uint8 get_CoachMarking(),public,hidebysig specialname
+0x17000102,0x02000049,CoachOffside,set,0x060004E3,instance void set_CoachOffside(uint8 value),public,hidebysig specialname
+0x17000102,0x02000049,CoachOffside,get,0x060004E2,instance uint8 get_CoachOffside(),public,hidebysig specialname
+0x17000103,0x02000049,CoachPatience,set,0x060004E5,instance void set_CoachPatience(uint8 value),public,hidebysig specialname
+0x17000103,0x02000049,CoachPatience,get,0x060004E4,instance uint8 get_CoachPatience(),public,hidebysig specialname
+0x17000104,0x02000049,CoachPressing,get,0x060004E6,instance uint8 get_CoachPressing(),public,hidebysig specialname
+0x17000104,0x02000049,CoachPressing,set,0x060004E7,instance void set_CoachPressing(uint8 value),public,hidebysig specialname
+0x17000105,0x02000049,CoachResources,get,0x060004E8,instance uint8 get_CoachResources(),public,hidebysig specialname
+0x17000105,0x02000049,CoachResources,set,0x060004E9,instance void set_CoachResources(uint8 value),public,hidebysig specialname
+0x17000106,0x02000049,CoachYoungsters,set,0x060004EB,instance void set_CoachYoungsters(uint8 value),public,hidebysig specialname
+0x17000106,0x02000049,CoachYoungsters,get,0x060004EA,instance uint8 get_CoachYoungsters(),public,hidebysig specialname
+0x17000107,0x02000049,CoachDetermination,set,0x060004ED,instance void set_CoachDetermination(uint8 value),public,hidebysig specialname
+0x17000107,0x02000049,CoachDetermination,get,0x060004EC,instance uint8 get_CoachDetermination(),public,hidebysig specialname
+0x17000108,0x02000049,CoachBuyingPlayer,get,0x060004EE,instance uint8 get_CoachBuyingPlayer(),public,hidebysig specialname
+0x17000108,0x02000049,CoachBuyingPlayer,set,0x060004EF,instance void set_CoachBuyingPlayer(uint8 value),public,hidebysig specialname
+0x17000109,0x02000049,CoachMindGames,set,0x060004F1,instance void set_CoachMindGames(uint8 value),public,hidebysig specialname
+0x17000109,0x02000049,CoachMindGames,get,0x060004F0,instance uint8 get_CoachMindGames(),public,hidebysig specialname
+0x1700010A,0x02000049,CoachSittingBack,get,0x060004F2,instance uint8 get_CoachSittingBack(),public,hidebysig specialname
+0x1700010A,0x02000049,CoachSittingBack,set,0x060004F3,instance void set_CoachSittingBack(uint8 value),public,hidebysig specialname
+0x1700010B,0x02000049,CoachPlaymaker,set,0x060004F5,instance void set_CoachPlaymaker(uint8 value),public,hidebysig specialname
+0x1700010B,0x02000049,CoachPlaymaker,get,0x060004F4,instance uint8 get_CoachPlaymaker(),public,hidebysig specialname
+0x1700010C,0x02000049,CoachUseOfSubs,set,0x060004F7,instance void set_CoachUseOfSubs(uint8 value),public,hidebysig specialname
+0x1700010C,0x02000049,CoachUseOfSubs,get,0x060004F6,instance uint8 get_CoachUseOfSubs(),public,hidebysig specialname
+0x1700010D,0x02000049,CoachDepth,get,0x060004F8,instance uint8 get_CoachDepth(),public,hidebysig specialname
+0x1700010D,0x02000049,CoachDepth,set,0x060004F9,instance void set_CoachDepth(uint8 value),public,hidebysig specialname
+0x1700010E,0x02000049,CoachFlamboyancy,set,0x060004FB,instance void set_CoachFlamboyancy(uint8 value),public,hidebysig specialname
+0x1700010E,0x02000049,CoachFlamboyancy,get,0x060004FA,instance uint8 get_CoachFlamboyancy(),public,hidebysig specialname
+0x1700010F,0x02000049,CoachFlexibility,get,0x060004FC,instance uint8 get_CoachFlexibility(),public,hidebysig specialname
+0x1700010F,0x02000049,CoachFlexibility,set,0x060004FD,instance void set_CoachFlexibility(uint8 value),public,hidebysig specialname
+0x17000110,0x02000049,CoachTrainHard,set,0x060004FF,instance void set_CoachTrainHard(uint8 value),public,hidebysig specialname
+0x17000110,0x02000049,CoachTrainHard,get,0x060004FE,instance uint8 get_CoachTrainHard(),public,hidebysig specialname
+0x17000111,0x02000049,CoachRotation,set,0x06000501,instance void set_CoachRotation(uint8 value),public,hidebysig specialname
+0x17000111,0x02000049,CoachRotation,get,0x06000500,instance uint8 get_CoachRotation(),public,hidebysig specialname
+0x17000112,0x02000049,CoachTempo,get,0x06000502,instance uint8 get_CoachTempo(),public,hidebysig specialname
+0x17000112,0x02000049,CoachTempo,set,0x06000503,instance void set_CoachTempo(uint8 value),public,hidebysig specialname
+0x17000113,0x02000049,CoachWidth,set,0x06000505,instance void set_CoachWidth(uint8 value),public,hidebysig specialname
+0x17000113,0x02000049,CoachWidth,get,0x06000504,instance uint8 get_CoachWidth(),public,hidebysig specialname
+0x17000114,0x02000049,CoachOutfield,get,0x06000506,instance uint8 get_CoachOutfield(),public,hidebysig specialname
+0x17000114,0x02000049,CoachOutfield,set,0x06000507,instance void set_CoachOutfield(uint8 value),public,hidebysig specialname
+0x17000115,0x02000049,CoachGoalkeepers,set,0x06000509,instance void set_CoachGoalkeepers(uint8 value),public,hidebysig specialname
+0x17000115,0x02000049,CoachGoalkeepers,get,0x06000508,instance uint8 get_CoachGoalkeepers(),public,hidebysig specialname
+0x17000116,0x02000049,CoachJudgingCA,set,0x0600050B,instance void set_CoachJudgingCA(uint8 value),public,hidebysig specialname
+0x17000116,0x02000049,CoachJudgingCA,get,0x0600050A,instance uint8 get_CoachJudgingCA(),public,hidebysig specialname
+0x17000117,0x02000049,CoachJudgingPA,set,0x0600050D,instance void set_CoachJudgingPA(uint8 value),public,hidebysig specialname
+0x17000117,0x02000049,CoachJudgingPA,get,0x0600050C,instance uint8 get_CoachJudgingPA(),public,hidebysig specialname
+0x17000118,0x02000049,CoachManHandle,get,0x0600050E,instance uint8 get_CoachManHandle(),public,hidebysig specialname
+0x17000118,0x02000049,CoachManHandle,set,0x0600050F,instance void set_CoachManHandle(uint8 value),public,hidebysig specialname
+0x17000119,0x02000049,CoachMotivating,set,0x06000511,instance void set_CoachMotivating(uint8 value),public,hidebysig specialname
+0x17000119,0x02000049,CoachMotivating,get,0x06000510,instance uint8 get_CoachMotivating(),public,hidebysig specialname
+0x1700011A,0x02000049,CoachPhysio,set,0x06000513,instance void set_CoachPhysio(uint8 value),public,hidebysig specialname
+0x1700011A,0x02000049,CoachPhysio,get,0x06000512,instance uint8 get_CoachPhysio(),public,hidebysig specialname
+0x1700011B,0x02000049,CoachTactics,get,0x06000514,instance uint8 get_CoachTactics(),public,hidebysig specialname
+0x1700011B,0x02000049,CoachTactics,set,0x06000515,instance void set_CoachTactics(uint8 value),public,hidebysig specialname
+0x1700011C,0x02000049,CoachAttacking,set,0x06000517,instance void set_CoachAttacking(uint8 value),public,hidebysig specialname
+0x1700011C,0x02000049,CoachAttacking,get,0x06000516,instance uint8 get_CoachAttacking(),public,hidebysig specialname
+0x1700011D,0x02000049,CoachDefending,get,0x06000518,instance uint8 get_CoachDefending(),public,hidebysig specialname
+0x1700011D,0x02000049,CoachDefending,set,0x06000519,instance void set_CoachDefending(uint8 value),public,hidebysig specialname
+0x1700011E,0x02000049,CoachFitness,get,0x0600051A,instance uint8 get_CoachFitness(),public,hidebysig specialname
+0x1700011E,0x02000049,CoachFitness,set,0x0600051B,instance void set_CoachFitness(uint8 value),public,hidebysig specialname
+0x1700011F,0x02000049,CoachMental,get,0x0600051C,instance uint8 get_CoachMental(),public,hidebysig specialname
+0x1700011F,0x02000049,CoachMental,set,0x0600051D,instance void set_CoachMental(uint8 value),public,hidebysig specialname
+0x17000120,0x02000049,CoachTechnical,get,0x0600051E,instance uint8 get_CoachTechnical(),public,hidebysig specialname
+0x17000120,0x02000049,CoachTechnical,set,0x0600051F,instance void set_CoachTechnical(uint8 value),public,hidebysig specialname
+0x17000121,0x02000049,CoachTactical,get,0x06000520,instance uint8 get_CoachTactical(),public,hidebysig specialname
+0x17000121,0x02000049,CoachTactical,set,0x06000521,instance void set_CoachTactical(uint8 value),public,hidebysig specialname
+0x17000122,0x0200004A,TotalRelations,set,0x06000526,instance void set_TotalRelations(int32 value),public,hidebysig specialname
+0x17000122,0x0200004A,TotalRelations,get,0x06000525,instance int32 get_TotalRelations(),public,hidebysig specialname
+0x17000123,0x0200004B,Type1,get,0x0600052A,instance uint8 get_Type1(),public,hidebysig specialname
+0x17000123,0x0200004B,Type1,set,0x0600052B,instance void set_Type1(uint8 value),public,hidebysig specialname
+0x17000124,0x0200004B,Type3,get,0x0600052C,instance uint8 get_Type3(),public,hidebysig specialname
+0x17000124,0x0200004B,Type3,set,0x0600052D,instance void set_Type3(uint8 value),public,hidebysig specialname
+0x17000125,0x0200004B,Value,set,0x0600052F,instance void set_Value(uint8 value),public,hidebysig specialname
+0x17000125,0x0200004B,Value,get,0x0600052E,instance uint8 get_Value(),public,hidebysig specialname
+0x17000126,0x0200004B,ReferencePtr,get,0x06000530,instance int32 get_ReferencePtr(),public,hidebysig specialname
+0x17000126,0x0200004B,ReferencePtr,set,0x06000531,instance void set_ReferencePtr(int32 value),public,hidebysig specialname
+0x17000127,0x02000054,FreezedMemoryAddresses,get,0x0600056B,instance valuetype FM_Editor.MemoryScanner.MemoryFreeze+MemoryRecords[] get_FreezedMemoryAddresses(),public,hidebysig specialname
+0x17000128,0x02000055,Address,get,0x06000573,instance int32 get_Address(),public,hidebysig specialname
+0x17000129,0x02000055,Value,get,0x06000574,instance object get_Value(),public,hidebysig specialname
+0x1700012A,0x02000055,Type,get,0x06000575,instance valuetype FM_Editor.MemoryScanner.MemoryFreeze+DataType get_Type(),public,hidebysig specialname
+0x1700012B,0x02000058,Progress,get,0x06000578,instance int32 get_Progress(),public,hidebysig specialname
+0x1700012B,0x02000058,Progress,set,0x06000577,instance void set_Progress(int32 value),public,hidebysig specialname
+0x1700012C,0x02000059,MemoryAddresses,get,0x0600057B,instance int32[] get_MemoryAddresses(),public,hidebysig specialname
+0x1700012C,0x02000059,MemoryAddresses,set,0x0600057A,instance void set_MemoryAddresses(int32[] value),public,hidebysig specialname
+0x1700012D,0x0200005B,ReadProcess,get,0x0600057E,instance class System.Diagnostics.Process get_ReadProcess(),public,hidebysig specialname
+0x1700012D,0x0200005B,ReadProcess,set,0x0600057F,instance void set_ReadProcess(class System.Diagnostics.Process value),public,hidebysig specialname
+0x14000001,0x02000025,ScanProgressChanged,add,0x06000243,static void add_ScanProgressChanged(class FM_Editor.ScanFunctions+ScanProgressedEventHandler value),public,static hidebysig specialname
+0x14000001,0x02000025,ScanProgressChanged,remove,0x06000244,static void remove_ScanProgressChanged(class FM_Editor.ScanFunctions+ScanProgressedEventHandler value),public,static hidebysig specialname
+0x14000002,0x02000025,ScanProgressCompleted,add,0x06000245,static void add_ScanProgressCompleted(class FM_Editor.ScanFunctions+ScanProgressComplete value),public,static hidebysig specialname
+0x14000002,0x02000025,ScanProgressCompleted,remove,0x06000246,static void remove_ScanProgressCompleted(class FM_Editor.ScanFunctions+ScanProgressComplete value),public,static hidebysig specialname
+0x14000003,0x0200004C,ScanProgressChanged,add,0x06000535,instance void add_ScanProgressChanged(class FM_Editor.MemoryScanner.RegularMemoryScan+ScanProgressedEventHandler value),public,hidebysig specialname
+0x14000003,0x0200004C,ScanProgressChanged,remove,0x06000536,instance void remove_ScanProgressChanged(class FM_Editor.MemoryScanner.RegularMemoryScan+ScanProgressedEventHandler value),public,hidebysig specialname
+0x14000004,0x0200004C,ScanCompleted,add,0x06000537,instance void add_ScanCompleted(class FM_Editor.MemoryScanner.RegularMemoryScan+ScanCompletedEventHandler value),public,hidebysig specialname
+0x14000004,0x0200004C,ScanCompleted,remove,0x06000538,instance void remove_ScanCompleted(class FM_Editor.MemoryScanner.RegularMemoryScan+ScanCompletedEventHandler value),public,hidebysig specialname
+0x14000005,0x0200004C,ScanCanceled,add,0x06000539,instance void add_ScanCanceled(class FM_Editor.MemoryScanner.RegularMemoryScan+ScanCanceledEventHandler value),public,hidebysig specialname
+0x14000005,0x0200004C,ScanCanceled,remove,0x0600053A,instance void remove_ScanCanceled(class FM_Editor.MemoryScanner.RegularMemoryScan+ScanCanceledEventHandler value),public,hidebysig specialname
+0x14000006,0x02000050,ScanProgressChanged,add,0x06000551,instance void add_ScanProgressChanged(class FM_Editor.MemoryScanner.IrregularMemoryScan+ScanProgressedEventHandler value),public,hidebysig specialname
+0x14000006,0x02000050,ScanProgressChanged,remove,0x06000552,instance void remove_ScanProgressChanged(class FM_Editor.MemoryScanner.IrregularMemoryScan+ScanProgressedEventHandler value),public,hidebysig specialname
+0x14000007,0x02000050,ScanCompleted,remove,0x06000554,instance void remove_ScanCompleted(class FM_Editor.MemoryScanner.IrregularMemoryScan+ScanCompletedEventHandler value),public,hidebysig specialname
+0x14000007,0x02000050,ScanCompleted,add,0x06000553,instance void add_ScanCompleted(class FM_Editor.MemoryScanner.IrregularMemoryScan+ScanCompletedEventHandler value),public,hidebysig specialname
+0x14000008,0x02000050,ScanCanceled,add,0x06000555,instance void add_ScanCanceled(class FM_Editor.MemoryScanner.IrregularMemoryScan+ScanCanceledEventHandler value),public,hidebysig specialname
+0x14000008,0x02000050,ScanCanceled,remove,0x06000556,instance void remove_ScanCanceled(class FM_Editor.MemoryScanner.IrregularMemoryScan+ScanCanceledEventHandler value),public,hidebysig specialname

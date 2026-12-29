@@ -1,0 +1,80 @@
+rid,token,nome,perfil,simbolo,arquivo,IL
+4,0x06000004,FMRTE.UserControls.commonUserControl::load,ret,,listagens/0001.il,IL_0000
+5,0x06000005,FMRTE.UserControls.commonUserControl::save,ret,,listagens/0001.il,IL_0000
+6,0x06000006,FMRTE.UserControls.commonUserControl::unLoad,ret,,listagens/0001.il,IL_0000
+70,0x06000046,FM_Editor.frmOptions::cmbLang_SelectedIndexChanged,ret UI,,listagens/0051.il,IL_0000
+71,0x06000047,FM_Editor.frmOptions::chkDebug_CheckedChanged,ret UI,,listagens/0051.il,IL_0000
+79,0x0600004F,FM_Editor.frmLoading::frmLoading_Load,ret UI,,listagens/0051.il,IL_0000
+88,0x06000058,FMRTE.frmMain::button3_Click,ret,,listagens/0051.il,IL_0000
+139,0x0600008B,FMRTE.frmMain::clickableNation_Click,ret,,listagens/0101.il,IL_0000
+175,0x060000AF,FMRTE.frmMain+frmLoadingDel::.ctor,runtime,,,
+176,0x060000B0,FMRTE.frmMain+frmLoadingDel::Invoke,runtime,,,
+177,0x060000B1,FMRTE.frmMain+frmLoadingDel::BeginInvoke,runtime,,,
+178,0x060000B2,FMRTE.frmMain+frmLoadingDel::EndInvoke,runtime,,,
+179,0x060000B3,FMRTE.frmMain+Progress::.ctor,runtime,,,
+180,0x060000B4,FMRTE.frmMain+Progress::Invoke,runtime,,,
+181,0x060000B5,FMRTE.frmMain+Progress::BeginInvoke,runtime,,,
+182,0x060000B6,FMRTE.frmMain+Progress::EndInvoke,runtime,,,
+192,0x060000C0,FM_Editor.UserControls.staffAttributes::playersAttributes_Load,ret UI,,listagens/0151.il,IL_0000
+207,0x060000CF,FM_Editor.UserControls.staffAttributes::textBox2_TextChanged,ret UI,,listagens/0201.il,IL_0000
+236,0x060000EC,FMRTE.UserControls.leagueStandings::dataGridView1_CellContentClick,ret UI,,listagens/0201.il,IL_0000
+260,0x06000104,FM_Editor.UserControls.staffInformation::personInformation_Load,ret UI,,listagens/0251.il,IL_0000
+273,0x06000111,FM_Editor.UserControls.contractsInformation::contractsInformation_Load,ret UI,,listagens/0251.il,IL_0000
+285,0x0600011D,FM_Editor.UserControls.contractsInformation::txtContrWage_TextChanged,ret UI,,listagens/0251.il,IL_0000
+286,0x0600011E,FM_Editor.UserControls.contractsInformation::grpContractDetails_Enter,ret UI,,listagens/0251.il,IL_0000
+419,0x060001A3,FM_Editor.UserControls.personInformation::personInformation_Load,ret UI,,listagens/0401.il,IL_0000
+449,0x060001C1,FM_Editor.CustomXmlSerializer::ReadChildren,ramo não suportado,,listagens/0401.il,IL_020A IL_020F IL_0225
+459,0x060001CB,FM_Editor.CustomXmlSerializer::WriteProperties,ramo não suportado,,listagens/0451.il,IL_0080 IL_0085 IL_008C IL_0160
+472,0x060001D8,FM_Editor.CustomXmlSerializer::CreateClass,ramo não suportado,,listagens/0451.il,IL_0049 IL_004E IL_011C
+483,0x060001E3,FM_Editor.searchForm::searchForm_Load,ret UI,,listagens/0451.il,IL_0000
+494,0x060001EE,FM_Editor.searchForm::listSearchResult_SelectedIndexChanged,ret UI,,listagens/0451.il,IL_0000
+547,0x06000223,FM_Editor.UserControls.relation::relation_Load,ret UI,,listagens/0501.il,IL_0000
+570,0x0600023A,FM_Editor.UserControls.clubInformation::txt_enterEvent,ret UI,,listagens/0551.il,IL_0000
+592,0x06000250,FM_Editor.ScanFunctions::scan_ScanCanceled,ret,,listagens/0551.il,IL_0000
+593,0x06000251,FM_Editor.ScanFunctions::scan_ScanProgressChanged,ret,,listagens/0551.il,IL_0000
+612,0x06000264,FM_Editor.ScanFunctions::ScanFunctions_ScanProgressCompleted,ret,,listagens/0601.il,IL_0000
+615,0x06000267,FM_Editor.ScanFunctions+ScanProgressedEventHandler::.ctor,runtime,,,
+616,0x06000268,FM_Editor.ScanFunctions+ScanProgressedEventHandler::Invoke,runtime,,,
+617,0x06000269,FM_Editor.ScanFunctions+ScanProgressedEventHandler::BeginInvoke,runtime,,,
+618,0x0600026A,FM_Editor.ScanFunctions+ScanProgressedEventHandler::EndInvoke,runtime,,,
+619,0x0600026B,FM_Editor.ScanFunctions+ScanProgressComplete::.ctor,runtime,,,
+620,0x0600026C,FM_Editor.ScanFunctions+ScanProgressComplete::Invoke,runtime,,,
+621,0x0600026D,FM_Editor.ScanFunctions+ScanProgressComplete::BeginInvoke,runtime,,,
+622,0x0600026E,FM_Editor.ScanFunctions+ScanProgressComplete::EndInvoke,runtime,,,
+629,0x06000275,FM_Editor.Multilang::.cctor,ret,,listagens/0601.il,IL_0000
+635,0x0600027B,FM_Editor.Language::GetSchema,retorna null,,listagens/0601.il,IL_0001
+650,0x0600028A,FM_Editor.Config::GetSchema,retorna null,,listagens/0601.il,IL_0001
+1120,0x06000460,FM_Editor.UserControls.playersAttributes::playersAttributes_Load,ret UI,,listagens/1101.il,IL_0000
+1139,0x06000473,FMRTE.UserControls.clubsPlayers::dataPlayers_CellContentClick,ret,,listagens/1101.il,IL_0000
+1150,0x0600047E,FM_Editor.UserControls.relations::relations_Load,ret UI,,listagens/1101.il,IL_0000
+1151,0x0600047F,FM_Editor.UserControls.relations::initRelationsScreen,ret,,listagens/1151.il,IL_0000
+1349,0x06000545,FM_Editor.MemoryScanner.RegularMemoryScan+ScanProgressedEventHandler::.ctor,runtime,,,
+1350,0x06000546,FM_Editor.MemoryScanner.RegularMemoryScan+ScanProgressedEventHandler::Invoke,runtime,,,
+1351,0x06000547,FM_Editor.MemoryScanner.RegularMemoryScan+ScanProgressedEventHandler::BeginInvoke,runtime,,,
+1352,0x06000548,FM_Editor.MemoryScanner.RegularMemoryScan+ScanProgressedEventHandler::EndInvoke,runtime,,,
+1353,0x06000549,FM_Editor.MemoryScanner.RegularMemoryScan+ScanCompletedEventHandler::.ctor,runtime,,,
+1354,0x0600054A,FM_Editor.MemoryScanner.RegularMemoryScan+ScanCompletedEventHandler::Invoke,runtime,,,
+1355,0x0600054B,FM_Editor.MemoryScanner.RegularMemoryScan+ScanCompletedEventHandler::BeginInvoke,runtime,,,
+1356,0x0600054C,FM_Editor.MemoryScanner.RegularMemoryScan+ScanCompletedEventHandler::EndInvoke,runtime,,,
+1357,0x0600054D,FM_Editor.MemoryScanner.RegularMemoryScan+ScanCanceledEventHandler::.ctor,runtime,,,
+1358,0x0600054E,FM_Editor.MemoryScanner.RegularMemoryScan+ScanCanceledEventHandler::Invoke,runtime,,,
+1359,0x0600054F,FM_Editor.MemoryScanner.RegularMemoryScan+ScanCanceledEventHandler::BeginInvoke,runtime,,,
+1360,0x06000550,FM_Editor.MemoryScanner.RegularMemoryScan+ScanCanceledEventHandler::EndInvoke,runtime,,,
+1375,0x0600055F,FM_Editor.MemoryScanner.IrregularMemoryScan+ScanProgressedEventHandler::.ctor,runtime,,,
+1376,0x06000560,FM_Editor.MemoryScanner.IrregularMemoryScan+ScanProgressedEventHandler::Invoke,runtime,,,
+1377,0x06000561,FM_Editor.MemoryScanner.IrregularMemoryScan+ScanProgressedEventHandler::BeginInvoke,runtime,,,
+1378,0x06000562,FM_Editor.MemoryScanner.IrregularMemoryScan+ScanProgressedEventHandler::EndInvoke,runtime,,,
+1379,0x06000563,FM_Editor.MemoryScanner.IrregularMemoryScan+ScanCompletedEventHandler::.ctor,runtime,,,
+1380,0x06000564,FM_Editor.MemoryScanner.IrregularMemoryScan+ScanCompletedEventHandler::Invoke,runtime,,,
+1381,0x06000565,FM_Editor.MemoryScanner.IrregularMemoryScan+ScanCompletedEventHandler::BeginInvoke,runtime,,,
+1382,0x06000566,FM_Editor.MemoryScanner.IrregularMemoryScan+ScanCompletedEventHandler::EndInvoke,runtime,,,
+1383,0x06000567,FM_Editor.MemoryScanner.IrregularMemoryScan+ScanCanceledEventHandler::.ctor,runtime,,,
+1384,0x06000568,FM_Editor.MemoryScanner.IrregularMemoryScan+ScanCanceledEventHandler::Invoke,runtime,,,
+1385,0x06000569,FM_Editor.MemoryScanner.IrregularMemoryScan+ScanCanceledEventHandler::BeginInvoke,runtime,,,
+1386,0x0600056A,FM_Editor.MemoryScanner.IrregularMemoryScan+ScanCanceledEventHandler::EndInvoke,runtime,,,
+1415,0x06000587,FM_Editor.MemoryScanner.ProcessMemoryReader+ProcessMemoryReaderApi::OpenProcess,PInvoke,OpenProcess,,
+1416,0x06000588,FM_Editor.MemoryScanner.ProcessMemoryReader+ProcessMemoryReaderApi::CloseHandle,PInvoke,CloseHandle,,
+1417,0x06000589,FM_Editor.MemoryScanner.ProcessMemoryReader+ProcessMemoryReaderApi::ReadProcessMemory,PInvoke,ReadProcessMemory,,
+1418,0x0600058A,FM_Editor.MemoryScanner.ProcessMemoryReader+ProcessMemoryReaderApi::WriteProcessMemory,PInvoke,WriteProcessMemory,,
+1419,0x0600058B,FM_Editor.MemoryScanner.ProcessMemoryReader+ProcessMemoryReaderApi::VirtualQueryEx,PInvoke,VirtualQueryEx,,
+1420,0x0600058C,FM_Editor.MemoryScanner.ProcessMemoryReader+ProcessMemoryReaderApi::GetSystemInfo,PInvoke,GetSystemInfo,,

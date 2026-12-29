@@ -1,0 +1,9 @@
+propriedade,token_prop,tipo,get,set,token_campo,campo,token_offset,offset,v800,v801,v802a,v802b,IL597,IL_stfld672,IL_ldfld673,IL605
+Adaptability,0x17000043,uint8,656,657,0x040002B7,_Adaptability,0x04000323,FMRTE.GameClasses.Players::OffsetAdaptability,28,28,28,28,IL_000F,IL_0014,IL_000D,IL_0012
+Ambition,0x17000044,uint8,658,659,0x040002B8,_Ambition,0x04000324,FMRTE.GameClasses.Players::OffsetAmbition,29,29,29,29,IL_0021,IL_0026,IL_0025,IL_002A
+Loyalty,0x17000045,uint8,660,661,0x040002B9,_Loyalty,0x04000325,FMRTE.GameClasses.Players::OffsetLoyalty,30,30,30,30,IL_0045,IL_004A,IL_0055,IL_005A
+Pressure,0x17000046,uint8,662,663,0x040002BA,_Pressure,0x04000326,FMRTE.GameClasses.Players::OffsetPressure,31,31,31,31,IL_0057,IL_005C,IL_006D,IL_0072
+Professional,0x17000047,uint8,664,665,0x040002BB,_Professional,0x04000327,FMRTE.GameClasses.Players::OffsetProfessional,32,32,32,32,IL_0069,IL_006E,IL_0085,IL_008A
+Sportmanship,0x17000048,uint8,666,667,0x040002BC,_Sportmanship,0x04000328,FMRTE.GameClasses.Players::OffsetSportmanship,33,33,33,33,IL_007B,IL_0080,IL_009D,IL_00A2
+Temperament,0x17000049,uint8,668,669,0x040002BD,_Temperament,0x04000329,FMRTE.GameClasses.Players::OffsetTemperament,34,34,34,34,IL_008D,IL_0092,IL_00B5,IL_00BA
+Controversy,0x1700004A,uint8,670,671,0x040002BE,_Controversy,0x0400032A,FMRTE.GameClasses.Players::OffsetControversy,35,35,35,35,IL_0033,IL_0038,IL_003D,IL_0042

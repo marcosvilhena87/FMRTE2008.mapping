@@ -1,0 +1,90 @@
+rid,token,nome,assinatura,acesso,instrucoes,arquivo,listagem
+20,0x06000014,FM_Editor.UserControls.playersPrefMoves::save,instance void save(),public,10,nucleo,listagens/0001.il
+110,0x0600006E,FMRTE.frmMain::fillTreeView,"instance void fillTreeView(int32 ind, char type)",public,961,nucleo,listagens/0101.il
+114,0x06000072,FMRTE.frmMain::loadControlsStrings,static void loadControlsStrings(class System.Windows.Forms.Control c),public,47,nucleo,listagens/0101.il
+116,0x06000074,FMRTE.frmMain::treeView_AfterSelect,"instance void treeView_AfterSelect(object sender, class System.Windows.Forms.TreeViewEventArgs e)",private,386,nucleo,listagens/0101.il
+117,0x06000075,FMRTE.frmMain::addStaffDetails,instance void addStaffDetails(string ind),private,45,nucleo,listagens/0101.il
+129,0x06000081,FMRTE.frmMain::addPlayerInformation,"instance void addPlayerInformation(string ind, valuetype FM_Editor.UserControls.Type t)",private,44,nucleo,listagens/0101.il
+131,0x06000083,FMRTE.frmMain::btnSave_Click,"instance void btnSave_Click(object sender, class System.EventArgs e)",private,36,nucleo,listagens/0101.il
+205,0x060000CD,FM_Editor.UserControls.staffAttributes::load,instance void load(int32 ind),public,583,nucleo,listagens/0201.il
+206,0x060000CE,FM_Editor.UserControls.staffAttributes::save,instance void save(),public,7,nucleo,listagens/0201.il
+238,0x060000EE,FM_Editor.UserControls.staffInformation::InitializeComponent,instance void InitializeComponent(),private,3335,telas,listagens/0201.il
+242,0x060000F2,FM_Editor.UserControls.staffInformation::txtMAX20_enterEvent,"instance void txtMAX20_enterEvent(object sender, class System.EventArgs e)",private,21,nucleo,listagens/0201.il
+247,0x060000F7,FM_Editor.UserControls.staffInformation::txt_leaveEvent,"instance void txt_leaveEvent(object sender, class System.EventArgs e)",private,18,nucleo,listagens/0201.il
+248,0x060000F8,FM_Editor.UserControls.staffInformation::txtMAX20_validatedEvent,"instance void txtMAX20_validatedEvent(object sender, class System.EventArgs e)",private,32,nucleo,listagens/0201.il
+252,0x060000FC,FM_Editor.UserControls.staffInformation::colorizeAllTexts,instance void colorizeAllTexts(class System.Windows.Forms.Control obj),public,128,nucleo,listagens/0251.il
+253,0x060000FD,FM_Editor.UserControls.staffInformation::colorizeTextBox,instance void colorizeTextBox(object sender),private,45,nucleo,listagens/0251.il
+261,0x06000105,FM_Editor.UserControls.staffInformation::loadLang,instance void loadLang(),public,8,nucleo,listagens/0251.il
+262,0x06000106,FM_Editor.UserControls.staffInformation::unLoad,instance void unLoad(),public,19,nucleo,listagens/0251.il
+263,0x06000107,FM_Editor.UserControls.staffInformation::load,instance void load(int32 ind),public,476,nucleo,listagens/0251.il
+264,0x06000108,FM_Editor.UserControls.staffInformation::save,instance void save(),public,37,nucleo,listagens/0251.il
+397,0x0600018D,FM_Editor.UserControls.personInformation::InitializeComponent,instance void InitializeComponent(),private,3641,telas,listagens/0351.il
+401,0x06000191,FM_Editor.UserControls.personInformation::txtMAX20_enterEvent,"instance void txtMAX20_enterEvent(object sender, class System.EventArgs e)",private,21,nucleo,listagens/0401.il
+406,0x06000196,FM_Editor.UserControls.personInformation::txt_leaveEvent,"instance void txt_leaveEvent(object sender, class System.EventArgs e)",private,18,nucleo,listagens/0401.il
+407,0x06000197,FM_Editor.UserControls.personInformation::txtMAX20_validatedEvent,"instance void txtMAX20_validatedEvent(object sender, class System.EventArgs e)",private,32,nucleo,listagens/0401.il
+411,0x0600019B,FM_Editor.UserControls.personInformation::colorizeAllTexts,instance void colorizeAllTexts(class System.Windows.Forms.Control obj),public,128,nucleo,listagens/0401.il
+412,0x0600019C,FM_Editor.UserControls.personInformation::colorizeTextBox,instance void colorizeTextBox(object sender),private,45,nucleo,listagens/0401.il
+420,0x060001A4,FM_Editor.UserControls.personInformation::loadLang,instance void loadLang(),public,18,nucleo,listagens/0401.il
+421,0x060001A5,FM_Editor.UserControls.personInformation::unLoad,instance void unLoad(),public,26,nucleo,listagens/0401.il
+422,0x060001A6,FM_Editor.UserControls.personInformation::load,instance void load(int32 ind),public,554,nucleo,listagens/0401.il
+423,0x060001A7,FM_Editor.UserControls.personInformation::save,instance void save(),public,105,nucleo,listagens/0401.il
+597,0x06000255,FM_Editor.ScanFunctions::readByteValue,static uint8 readByteValue(int32 ptr),public,26,nucleo,listagens/0551.il
+599,0x06000257,FM_Editor.ScanFunctions::read32BitsValue,static int32 read32BitsValue(int32 ptr),public,26,nucleo,listagens/0551.il
+605,0x0600025D,FM_Editor.ScanFunctions::saveByteValue,"static int32 saveByteValue(int32 ptr, uint8 value)",public,20,nucleo,listagens/0601.il
+653,0x0600028D,FMRTE.GameClasses.Personality::.ctor,instance void .ctor(int32 ptr),public,6,nucleo,listagens/0651.il
+654,0x0600028E,FMRTE.GameClasses.Personality::get_Pointer,instance int32 get_Pointer(),public,3,nucleo,listagens/0651.il
+655,0x0600028F,FMRTE.GameClasses.Personality::set_Pointer,instance void set_Pointer(int32 value),public,4,nucleo,listagens/0651.il
+656,0x06000290,FMRTE.GameClasses.Personality::get_Adaptability,instance uint8 get_Adaptability(),public,3,nucleo,listagens/0651.il
+657,0x06000291,FMRTE.GameClasses.Personality::set_Adaptability,instance void set_Adaptability(uint8 value),public,4,nucleo,listagens/0651.il
+658,0x06000292,FMRTE.GameClasses.Personality::get_Ambition,instance uint8 get_Ambition(),public,3,nucleo,listagens/0651.il
+659,0x06000293,FMRTE.GameClasses.Personality::set_Ambition,instance void set_Ambition(uint8 value),public,4,nucleo,listagens/0651.il
+660,0x06000294,FMRTE.GameClasses.Personality::get_Loyalty,instance uint8 get_Loyalty(),public,3,nucleo,listagens/0651.il
+661,0x06000295,FMRTE.GameClasses.Personality::set_Loyalty,instance void set_Loyalty(uint8 value),public,4,nucleo,listagens/0651.il
+662,0x06000296,FMRTE.GameClasses.Personality::get_Pressure,instance uint8 get_Pressure(),public,3,nucleo,listagens/0651.il
+663,0x06000297,FMRTE.GameClasses.Personality::set_Pressure,instance void set_Pressure(uint8 value),public,4,nucleo,listagens/0651.il
+664,0x06000298,FMRTE.GameClasses.Personality::get_Professional,instance uint8 get_Professional(),public,3,nucleo,listagens/0651.il
+665,0x06000299,FMRTE.GameClasses.Personality::set_Professional,instance void set_Professional(uint8 value),public,4,nucleo,listagens/0651.il
+666,0x0600029A,FMRTE.GameClasses.Personality::get_Sportmanship,instance uint8 get_Sportmanship(),public,3,nucleo,listagens/0651.il
+667,0x0600029B,FMRTE.GameClasses.Personality::set_Sportmanship,instance void set_Sportmanship(uint8 value),public,4,nucleo,listagens/0651.il
+668,0x0600029C,FMRTE.GameClasses.Personality::get_Temperament,instance uint8 get_Temperament(),public,3,nucleo,listagens/0651.il
+669,0x0600029D,FMRTE.GameClasses.Personality::set_Temperament,instance void set_Temperament(uint8 value),public,4,nucleo,listagens/0651.il
+670,0x0600029E,FMRTE.GameClasses.Personality::get_Controversy,instance uint8 get_Controversy(),public,3,nucleo,listagens/0651.il
+671,0x0600029F,FMRTE.GameClasses.Personality::set_Controversy,instance void set_Controversy(uint8 value),public,4,nucleo,listagens/0651.il
+672,0x060002A0,FMRTE.GameClasses.Personality::loadPersonality,instance void loadPersonality(int32 ptr),public,52,nucleo,listagens/0651.il
+673,0x060002A1,FMRTE.GameClasses.Personality::savePersonality,instance void savePersonality(),public,65,nucleo,listagens/0651.il
+743,0x060002E7,FMRTE.GameClasses.Player::Dispose,instance void Dispose(),public,21,nucleo,listagens/0701.il
+744,0x060002E8,FMRTE.GameClasses.Player::.ctor,instance void .ctor(int32 ptr),public,10,nucleo,listagens/0701.il
+745,0x060002E9,FMRTE.GameClasses.Player::.ctor,"instance void .ctor(int32 ptr, bool infoOnly)",public,10,nucleo,listagens/0701.il
+746,0x060002EA,FMRTE.GameClasses.Player::.ctor,"instance void .ctor(int32 ptr, int8 type)",public,10,nucleo,listagens/0701.il
+747,0x060002EB,FMRTE.GameClasses.Player::loadPlayer,"instance void loadPlayer(int32 ptr, bool infoOnly)",public,239,nucleo,listagens/0701.il
+749,0x060002ED,FMRTE.GameClasses.Player::savePlayer,instance void savePlayer(),public,105,nucleo,listagens/0701.il
+754,0x060002F2,FMRTE.GameClasses.Players::loadplayersOffsets_8_0_2v2,static void loadplayersOffsets_8_0_2v2(),public,247,nucleo,listagens/0751.il
+755,0x060002F3,FMRTE.GameClasses.Players::loadplayersOffsets_8_0_1,static void loadplayersOffsets_8_0_1(),public,247,nucleo,listagens/0751.il
+756,0x060002F4,FMRTE.GameClasses.Players::loadplayersOffsets_8_0_0,static void loadplayersOffsets_8_0_0(),public,247,nucleo,listagens/0751.il
+758,0x060002F6,FMRTE.GameClasses.Players::getPlayersListsOffset,static int32 getPlayersListsOffset(valuetype FMRTE.GameClasses.GameVersions version),public,19,nucleo,listagens/0751.il
+773,0x06000305,FMRTE.GameClasses.Players::getPlayerIndexByPlayerUsedPtr,static int32 getPlayerIndexByPlayerUsedPtr(int32 ptr),public,20,nucleo,listagens/0751.il
+780,0x0600030C,FMRTE.GameClasses.Players::getPlayerPtrAtIndex,static int32 getPlayerPtrAtIndex(int32 index),public,9,nucleo,listagens/0751.il
+782,0x0600030E,FMRTE.GameClasses.Players::getPlayerPersonalityPtrAtIndex,static int32 getPlayerPersonalityPtrAtIndex(int32 index),public,14,nucleo,listagens/0751.il
+786,0x06000312,FMRTE.GameClasses.Players::getPlayerPersonalityPtr,static int32 getPlayerPersonalityPtr(int32 ptr),public,7,nucleo,listagens/0751.il
+1080,0x06000438,FM_Editor.UserControls.cloneCenter::cloneCenter_Load,"instance void cloneCenter_Load(object sender, class System.EventArgs e)",private,57,nucleo,listagens/1051.il
+1081,0x06000439,FM_Editor.UserControls.cloneCenter::fillChkSettings,instance void fillChkSettings(),private,131,nucleo,listagens/1051.il
+1082,0x0600043A,FM_Editor.UserControls.cloneCenter::loadLang,instance void loadLang(),public,8,nucleo,listagens/1051.il
+1083,0x0600043B,FM_Editor.UserControls.cloneCenter::load,instance void load(int32 ind),public,12,nucleo,listagens/1051.il
+1084,0x0600043C,FM_Editor.UserControls.cloneCenter::btnCloneCentAddPlayer_Click,"instance void btnCloneCentAddPlayer_Click(object sender, class System.EventArgs e)",private,58,nucleo,listagens/1051.il
+1085,0x0600043D,FM_Editor.UserControls.cloneCenter::btnClone_Click,"instance void btnClone_Click(object sender, class System.EventArgs e)",private,273,nucleo,listagens/1051.il
+1144,0x06000478,FMRTE.UserControls.clubsPlayers::btnHealAll_Click,"instance void btnHealAll_Click(object sender, class System.EventArgs e)",private,63,nucleo,listagens/1101.il
+1145,0x06000479,FMRTE.UserControls.clubsPlayers::btnUnbanAll_Click,"instance void btnUnbanAll_Click(object sender, class System.EventArgs e)",private,63,nucleo,listagens/1101.il
+1146,0x0600047A,FMRTE.UserControls.clubsPlayers::btnInspireTeam_Click,"instance void btnInspireTeam_Click(object sender, class System.EventArgs e)",private,117,nucleo,listagens/1101.il
+1170,0x06000492,FMRTE.GameClasses.Persons::loadOffsets_8_0_2v2,static void loadOffsets_8_0_2v2(),public,213,nucleo,listagens/1151.il
+1171,0x06000493,FMRTE.GameClasses.Persons::loadOffsets_8_0_2v1,static void loadOffsets_8_0_2v1(),public,213,nucleo,listagens/1151.il
+1172,0x06000494,FMRTE.GameClasses.Persons::loadOffsets_8_0_1,static void loadOffsets_8_0_1(),public,213,nucleo,listagens/1151.il
+1173,0x06000495,FMRTE.GameClasses.Persons::loadOffsets_8_0_0,static void loadOffsets_8_0_0(),public,213,nucleo,listagens/1151.il
+1175,0x06000497,FMRTE.GameClasses.Persons::getPersonsListsOffset,static int32 getPersonsListsOffset(valuetype FMRTE.GameClasses.GameVersions version),public,19,nucleo,listagens/1151.il
+1177,0x06000499,FMRTE.GameClasses.Persons::getCoachTypeByIndex,static int8 getCoachTypeByIndex(int32 index),public,29,nucleo,listagens/1151.il
+1178,0x0600049A,FMRTE.GameClasses.Persons::getCoachPersonalityPtr,static int32 getCoachPersonalityPtr(int32 ptr),public,7,nucleo,listagens/1151.il
+1183,0x0600049F,FMRTE.GameClasses.Persons::getCoachPtrAtIndex,static int32 getCoachPtrAtIndex(int32 index),public,9,nucleo,listagens/1151.il
+1231,0x060004CF,FMRTE.GameClasses.Coach::.ctor,"instance void .ctor(int32 ptr, int8 t)",public,7,nucleo,listagens/1201.il
+1232,0x060004D0,FMRTE.GameClasses.Coach::loadCoach,"instance void loadCoach(int32 ptr, int8 t)",public,263,nucleo,listagens/1201.il
+1233,0x060004D1,FMRTE.GameClasses.Coach::saveCoach,instance void saveCoach(),public,234,nucleo,listagens/1201.il
+1411,0x06000583,FM_Editor.MemoryScanner.ProcessMemoryReader::ReadProcessMemory,"instance uint8[] ReadProcessMemory(native int MemoryAddress, uint32 bytesToRead, int32& bytesRead)",public,20,nucleo,listagens/1401.il
+1412,0x06000584,FM_Editor.MemoryScanner.ProcessMemoryReader::WriteProcessMemoryByte,"instance void WriteProcessMemoryByte(native int MemoryAddress, uint8[] bytesToWrite, int32& bytesWritten)",public,17,nucleo,listagens/1401.il

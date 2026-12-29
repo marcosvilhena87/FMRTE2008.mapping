@@ -1,0 +1,17 @@
+init,controle,label,pt,en,load,IL_Personality,propriedade,IL_Add,Enter,Leave,Validated
+238,txtPerAdaptability,l124,Adaptabilidade:,Adaptability:,263,IL_04A4,Adaptability,IL_04B0,242/IL_0932,247/IL_091B,248/IL_0904
+238,txtPerAmbition,l125,Ambição:,Ambition:,263,IL_04DC,Ambition,IL_04E8,242/IL_09F8,247/IL_09E1,248/IL_09CA
+238,txtPerControversy,l131,Controvérsia:,Controversy:,263,IL_0514,Controversy,IL_0520,242/IL_0B8A,247/IL_0B73,248/IL_0B5C
+238,txtPerLoyalty,l126,Lealdade:,Loyalty:,263,IL_054C,Loyalty,IL_0558,242/IL_1262,247/IL_124B,248/IL_1234
+238,txtPerPressure,l127,Pressão:,Pressure:,263,IL_0584,Pressure,IL_0590,242/IL_1328,247/IL_1311,248/IL_12FA
+238,txtPerProfessional,l128,Profissionalismo:,Professional:,263,IL_05BC,Professional,IL_05C8,242/IL_0FE9,247/IL_0FD2,248/IL_0FBB
+238,txtPerSportmanship,l129,Sportmanship:,Sportmanship:,263,IL_05F4,Sportmanship,IL_0600,242/IL_0E90,247/IL_0E79,248/IL_0E62
+238,txtPerTemperament,l130,Temperamento:,Temperament:,263,IL_062C,Temperament,IL_0638,242/IL_0AC1,247/IL_0AAA,248/IL_0A93
+397,txtPerAdaptability,l124,Adaptabilidade:,Adaptability:,422,IL_05FF,Adaptability,IL_060B,401/IL_0AD2,406/IL_0ABB,407/IL_0AA4
+397,txtPerAmbition,l125,Ambição:,Ambition:,422,IL_0637,Ambition,IL_0643,401/IL_0B98,406/IL_0B81,407/IL_0B6A
+397,txtPerControversy,l131,Controvérsia:,Controversy:,422,IL_066F,Controversy,IL_067B,401/IL_0D2A,406/IL_0D13,407/IL_0CFC
+397,txtPerLoyalty,l126,Lealdade:,Loyalty:,422,IL_06A7,Loyalty,IL_06B3,401/IL_1402,406/IL_13EB,407/IL_13D4
+397,txtPerPressure,l127,Pressão:,Pressure:,422,IL_06DF,Pressure,IL_06EB,401/IL_14C8,406/IL_14B1,407/IL_149A
+397,txtPerProfessional,l128,Profissionalismo:,Professional:,422,IL_0717,Professional,IL_0723,401/IL_1189,406/IL_1172,407/IL_115B
+397,txtPerSportmanship,l129,Sportmanship:,Sportmanship:,422,IL_074F,Sportmanship,IL_075B,401/IL_1030,406/IL_1019,407/IL_1002
+397,txtPerTemperament,l130,Temperamento:,Temperament:,422,IL_0787,Temperament,IL_0793,401/IL_0C61,406/IL_0C4A,407/IL_0C33

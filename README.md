@@ -2,6 +2,10 @@
 
 Este repositório documenta como o editor [FMRTE2008](https://github.com/marcosvilhena87/FMRTE2008) se organiza internamente e como suas rotinas se relacionam. O executável original é a fonte primária. A reconstrução modernizada e os testes em partidas pertencem a projetos separados.
 
+## [Fase 04.11 — Jogadores-técnicos](player/hibridos/README.md)
+
+A [hierarquia nativa de 52395](player/hibridos/heranca.csv) explica as bases de Player e Coach. A [auditoria](player/hibridos/auditoria.csv) e os [pares de leitura e escrita](player/hibridos/pares.csv) comparam os quatro perfis.
+
 ## [Fase 04.10 — Identidade e nomes](player/identidade/README.md)
 
 A [auditoria dos quatro perfis](player/identidade/auditoria.csv) compara os destinos de Player e Coach. A [evidência nativa de 52395](player/identidade/nativo.csv) identifica as bases de pessoa e as classes de nomes.

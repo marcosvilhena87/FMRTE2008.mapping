@@ -1,0 +1,865 @@
+build,grupo,campo,base,leitura,escrita,bytes,diferenca,rid_R,IL_R,rid_W,IL_W
+44497,Coach,ID,P,20,,4,,1232,IL_0252,,
+44497,Coach,anoNasc,P,74,74,2,0,1232,IL_02AC,1233,IL_00AB
+44497,Coach,ca,P,-38,,2,,1232,IL_0043,,
+44497,Coach,comum,P,52,52,4,0,1232,IL_0288,1233,IL_007B
+44497,Coach,curRep,P,-42,,2,,1232,IL_0079,,
+44497,Coach,diaMesNasc,P,72,72,2,0,1232,IL_02BE,1233,IL_00C3
+44497,Coach,homeRep,P,-44,,2,,1232,IL_0067,,
+44497,Coach,intCaps,P,91,91,1,0,1232,IL_02D0,1233,IL_00DB
+44497,Coach,intGoals,P,93,93,1,0,1232,IL_02E2,1233,IL_00F3
+44497,Coach,pa,P,-36,,2,,1232,IL_0055,,
+44497,Coach,país,P,80,80,4,0,1232,IL_029A,1233,IL_0093
+44497,Coach,primeiro,P,44,44,4,0,1232,IL_0264,1233,IL_004B
+44497,Coach,sobrenome,P,48,48,4,0,1232,IL_0276,1233,IL_0063
+44497,Coach,subCaps,P,92,92,1,0,1232,IL_02F4,1233,IL_0123
+44497,Coach,subGoals,P,94,94,1,0,1232,IL_0306,1233,IL_010B
+44497,Coach,worldRep,P,-40,,2,,1232,IL_008B,,
+44497,CoachAttributes,coachAttackTrend,T,28,28,1,0,1315,IL_000F,1316,IL_0012
+44497,CoachAttributes,coachAttacking,T,62,62,1,0,1315,IL_0273,1316,IL_0342
+44497,CoachAttributes,coachBusiness,T,29,29,1,0,1315,IL_0021,1316,IL_002A
+44497,CoachAttributes,coachBuyingPlayer,T,42,42,1,0,1315,IL_010B,1316,IL_0162
+44497,CoachAttributes,coachDefending,T,63,63,1,0,1315,IL_0285,1316,IL_035A
+44497,CoachAttributes,coachDepth,T,47,47,1,0,1315,IL_0165,1316,IL_01DA
+44497,CoachAttributes,coachDetermination,T,41,41,1,0,1315,IL_00F9,1316,IL_014A
+44497,CoachAttributes,coachDirectness,T,31,31,1,0,1315,IL_0045,1316,IL_005A
+44497,CoachAttributes,coachDiscipline,T,32,32,1,0,1315,IL_0057,1316,IL_0072
+44497,CoachAttributes,coachFitness,T,64,64,1,0,1315,IL_0297,1316,IL_0372
+44497,CoachAttributes,coachFlamboyancy,T,48,48,1,0,1315,IL_0177,1316,IL_01F2
+44497,CoachAttributes,coachFlexibility,T,49,49,1,0,1315,IL_0189,1316,IL_020A
+44497,CoachAttributes,coachFreeRoles,T,33,33,1,0,1315,IL_0069,1316,IL_008A
+44497,CoachAttributes,coachGoalkeepers,T,55,55,1,0,1315,IL_01F5,1316,IL_029A
+44497,CoachAttributes,coachInterference,T,34,34,1,0,1315,IL_007B,1316,IL_00A2
+44497,CoachAttributes,coachJudgingCA,T,56,56,1,0,1315,IL_0207,1316,IL_02B2
+44497,CoachAttributes,coachJudgingPA,T,57,57,1,0,1315,IL_0219,1316,IL_02CA
+44497,CoachAttributes,coachManHandle,T,58,58,1,0,1315,IL_022B,1316,IL_02E2
+44497,CoachAttributes,coachMarking,T,35,35,1,0,1315,IL_008D,1316,IL_00BA
+44497,CoachAttributes,coachMental,T,65,65,1,0,1315,IL_02A9,1316,IL_038A
+44497,CoachAttributes,coachMindGames,T,43,43,1,0,1315,IL_011D,1316,IL_017A
+44497,CoachAttributes,coachMotivating,T,59,59,1,0,1315,IL_023D,1316,IL_02FA
+44497,CoachAttributes,coachOffside,T,36,36,1,0,1315,IL_009F,1316,IL_00D2
+44497,CoachAttributes,coachOutfield,T,54,54,1,0,1315,IL_01E3,1316,IL_0282
+44497,CoachAttributes,coachPatience,T,37,37,1,0,1315,IL_00B1,1316,IL_00EA
+44497,CoachAttributes,coachPhysio,T,60,60,1,0,1315,IL_024F,1316,IL_0312
+44497,CoachAttributes,coachPlaymaker,T,45,45,1,0,1315,IL_0141,1316,IL_01AA
+44497,CoachAttributes,coachPressing,T,38,38,1,0,1315,IL_00C3,1316,IL_0102
+44497,CoachAttributes,coachResources,T,39,39,1,0,1315,IL_00D5,1316,IL_011A
+44497,CoachAttributes,coachRotation,T,51,51,1,0,1315,IL_01AD,1316,IL_023A
+44497,CoachAttributes,coachSittingBack,T,44,44,1,0,1315,IL_012F,1316,IL_0192
+44497,CoachAttributes,coachTactical,T,67,67,1,0,1315,IL_02CD,1316,IL_03BA
+44497,CoachAttributes,coachTactics,T,61,61,1,0,1315,IL_0261,1316,IL_032A
+44497,CoachAttributes,coachTechnical,T,66,66,1,0,1315,IL_02BB,1316,IL_03A2
+44497,CoachAttributes,coachTechnique,T,30,30,1,0,1315,IL_0033,1316,IL_0042
+44497,CoachAttributes,coachTempo,T,52,52,1,0,1315,IL_01BF,1316,IL_0252
+44497,CoachAttributes,coachTrainHard,T,50,50,1,0,1315,IL_019B,1316,IL_0222
+44497,CoachAttributes,coachUseOfSubs,T,46,46,1,0,1315,IL_0153,1316,IL_01C2
+44497,CoachAttributes,coachWidth,T,53,53,1,0,1315,IL_01D1,1316,IL_026A
+44497,CoachAttributes,coachYoungsters,T,40,40,1,0,1315,IL_00E7,1316,IL_0132
+44497,Contrato Coach,apearsBonus,C,72,72,4,0,356,IL_0015,357,IL_0012
+44497,Contrato Coach,cPointer,C,8,,4,,356,IL_0039,,
+44497,Contrato Coach,cleanSheetBonus,C,80,80,4,0,356,IL_0027,357,IL_002A
+44497,Contrato Coach,contrato,R,0,,4,,1181,IL_0015,,
+44497,Contrato Coach,dataFimAno,C,34,34,2,0,356,IL_00C9,357,IL_00D2
+44497,Contrato Coach,dataFimDM,C,32,32,2,0,356,IL_00DB,357,IL_00EA
+44497,Contrato Coach,dataInicioAno,C,26,26,2,0,356,IL_00ED,357,IL_0102
+44497,Contrato Coach,dataInicioDM,C,24,24,2,0,356,IL_00FF,357,IL_011A
+44497,Contrato Coach,happiness,C,48,48,1,0,356,IL_00B7,357,IL_00BA
+44497,Contrato Coach,pPointer,C,4,,4,,356,IL_004B,,
+44497,Contrato Coach,salario,C,16,16,4,0,356,IL_005D,357,IL_0042
+44497,Contrato Coach,squadNumber,C,49,49,1,0,356,IL_006F,357,IL_005A
+44497,Contrato Coach,squadStatus,C,37,37,1,0,356,IL_0081,357,IL_0072
+44497,Contrato Coach,transfLoanStatus,C,39,39,1,0,356,IL_0093,357,IL_008A
+44497,Contrato Coach,unhappy,C,40,40,8,0,356,IL_00A5,357,IL_00A2
+44497,Contrato Player,apearsBonus,C,72,72,4,0,356,IL_0015,357,IL_0012
+44497,Contrato Player,cPointer,C,8,,4,,356,IL_0039,,
+44497,Contrato Player,cleanSheetBonus,C,80,80,4,0,356,IL_0027,357,IL_002A
+44497,Contrato Player,contrato,R,0,,4,,1181,IL_0015,,
+44497,Contrato Player,dataFimAno,C,34,34,2,0,356,IL_00C9,357,IL_00D2
+44497,Contrato Player,dataFimDM,C,32,32,2,0,356,IL_00DB,357,IL_00EA
+44497,Contrato Player,dataInicioAno,C,26,26,2,0,356,IL_00ED,357,IL_0102
+44497,Contrato Player,dataInicioDM,C,24,24,2,0,356,IL_00FF,357,IL_011A
+44497,Contrato Player,happiness,C,48,48,1,0,356,IL_00B7,357,IL_00BA
+44497,Contrato Player,pPointer,C,4,,4,,356,IL_004B,,
+44497,Contrato Player,salario,C,16,16,4,0,356,IL_005D,357,IL_0042
+44497,Contrato Player,squadNumber,C,49,49,1,0,356,IL_006F,357,IL_005A
+44497,Contrato Player,squadStatus,C,37,37,1,0,356,IL_0081,357,IL_0072
+44497,Contrato Player,transfLoanStatus,C,39,39,1,0,356,IL_0093,357,IL_008A
+44497,Contrato Player,unhappy,C,40,40,8,0,356,IL_00A5,357,IL_00A2
+44497,Personalidade Coach,Adaptability,S,28,28,1,0,672,IL_000F,673,IL_0012
+44497,Personalidade Coach,Ambition,S,29,29,1,0,672,IL_0021,673,IL_002A
+44497,Personalidade Coach,Controversy,S,35,35,1,0,672,IL_0033,673,IL_0042
+44497,Personalidade Coach,Loyalty,S,30,30,1,0,672,IL_0045,673,IL_005A
+44497,Personalidade Coach,Pressure,S,31,31,1,0,672,IL_0057,673,IL_0072
+44497,Personalidade Coach,Professional,S,32,32,1,0,672,IL_0069,673,IL_008A
+44497,Personalidade Coach,Sportmanship,S,33,33,1,0,672,IL_007B,673,IL_00A2
+44497,Personalidade Coach,Temperament,S,34,34,1,0,672,IL_008D,673,IL_00BA
+44497,Personalidade Player,Adaptability,S,28,28,1,0,672,IL_000F,673,IL_0012
+44497,Personalidade Player,Ambition,S,29,29,1,0,672,IL_0021,673,IL_002A
+44497,Personalidade Player,Controversy,S,35,35,1,0,672,IL_0033,673,IL_0042
+44497,Personalidade Player,Loyalty,S,30,30,1,0,672,IL_0045,673,IL_005A
+44497,Personalidade Player,Pressure,S,31,31,1,0,672,IL_0057,673,IL_0072
+44497,Personalidade Player,Professional,S,32,32,1,0,672,IL_0069,673,IL_008A
+44497,Personalidade Player,Sportmanship,S,33,33,1,0,672,IL_007B,673,IL_00A2
+44497,Personalidade Player,Temperament,S,34,34,1,0,672,IL_008D,673,IL_00BA
+44497,Player,ID,P,20,,4,,747,IL_01BE,,
+44497,Player,ID preliminar,P,256,,4,,747,IL_007C,,
+44497,Player,comum,P,52,288,4,236,747,IL_01F4,749,IL_0116
+44497,Player,país,P,80,316,4,236,747,IL_0206,749,IL_012E
+44497,Player,primeiro,P,44,280,4,236,747,IL_01D0,749,IL_00E6
+44497,Player,sobrenome,P,48,284,4,236,747,IL_01E2,749,IL_00FE
+44497,PlayerInfo,Altura,P,-262,-262,2,0,715,IL_003F,716,IL_004E
+44497,PlayerInfo,AnoNasc,P,74,74,2,0,715,IL_00E1,716,IL_0126
+44497,PlayerInfo,AskValue,P,-252,-252,4,0,715,IL_00F3,716,IL_013E
+44497,PlayerInfo,Ca,P,-272,-272,2,0,715,IL_001B,716,IL_001E
+44497,PlayerInfo,CurRep,P,-276,-276,2,0,715,IL_0075,716,IL_0096
+44497,PlayerInfo,DiaMesNasc,P,72,72,2,0,715,IL_00CF,716,IL_010E
+44497,PlayerInfo,Fitness,P,-284,-284,2,0,715,IL_00BD,716,IL_00F6
+44497,PlayerInfo,HomeRep,P,-278,-278,2,0,715,IL_0063,716,IL_007E
+44497,PlayerInfo,IntCaps,P,91,91,1,0,715,IL_0129,716,IL_0186
+44497,PlayerInfo,IntGoals,P,93,93,1,0,715,IL_013B,716,IL_019E
+44497,PlayerInfo,Jadeness,P,-280,-280,2,0,715,IL_0099,716,IL_00C6
+44497,PlayerInfo,MatchEx,P,-282,-282,2,0,715,IL_00AB,716,IL_00DE
+44497,PlayerInfo,Morale,P,-220,-220,1,0,715,IL_0171,716,IL_01E6
+44497,PlayerInfo,Pa,P,-270,-270,2,0,715,IL_002D,716,IL_0036
+44497,PlayerInfo,Peso,P,-264,-264,2,0,715,IL_0051,716,IL_0066
+44497,PlayerInfo,PrefMoves,P,-84,-84,8,0,715,IL_0117,716,IL_016E
+44497,PlayerInfo,SubCaps,P,92,92,1,0,715,IL_014D,716,IL_01B6
+44497,PlayerInfo,SubGoals,P,94,94,1,0,715,IL_015F,716,IL_01CE
+44497,PlayerInfo,Value,P,-256,-256,4,0,715,IL_0105,716,IL_0156
+44497,PlayerInfo,WorldRep,P,-274,-274,2,0,715,IL_0087,716,IL_00AE
+44497,atributos,Acceleration,A,88,88,1,0,958,IL_031B,959,IL_0342
+44497,atributos,Aggression,A,99,99,1,0,958,IL_0418,959,IL_044A
+44497,atributos,Agility,A,100,100,1,0,958,IL_042F,959,IL_0462
+44497,atributos,Anticipation,A,71,71,1,0,958,IL_0207,959,IL_0222
+44497,atributos,Balance,A,96,96,1,0,958,IL_03D3,959,IL_0402
+44497,atributos,Bravery,A,97,97,1,0,958,IL_03EA,959,IL_041A
+44497,atributos,Composure,A,106,106,1,0,958,IL_04B9,959,IL_04F2
+44497,atributos,Concentration,A,107,107,1,0,958,IL_04D0,959,IL_050A
+44497,atributos,Consistency,A,98,98,1,0,958,IL_0401,959,IL_0432
+44497,atributos,Corner,A,81,81,1,0,958,IL_02BF,959,IL_02E2
+44497,atributos,Creativity,A,63,63,1,0,958,IL_01F0,959,IL_020A
+44497,atributos,Crossing,A,53,53,1,0,958,IL_010A,959,IL_011A
+44497,atributos,Decision,A,72,72,1,0,958,IL_021E,959,IL_023A
+44497,atributos,Determination,A,105,105,1,0,958,IL_04A2,959,IL_04DA
+44497,atributos,Dirtiness,A,95,95,1,0,958,IL_03BC,959,IL_03EA
+44497,atributos,Dribling,A,54,54,1,0,958,IL_0121,959,IL_0132
+44497,atributos,Finishing,A,55,55,1,0,958,IL_0138,959,IL_014A
+44497,atributos,FirstTouch,A,76,76,1,0,958,IL_024C,959,IL_026A
+44497,atributos,Flair,A,80,80,1,0,958,IL_02A8,959,IL_02CA
+44497,atributos,GkAerialAbility,A,65,65,1,0,958,IL_0024,959,IL_002A
+44497,atributos,GkCmdOfArea,A,66,66,1,0,958,IL_003B,959,IL_0042
+44497,atributos,GkCommunication,A,67,67,1,0,958,IL_0052,959,IL_005A
+44497,atributos,GkEccentricity,A,85,85,1,0,958,IL_0097,959,IL_00A2
+44497,atributos,GkHandling,A,64,64,1,0,958,IL_000D,959,IL_0012
+44497,atributos,GkKicking,A,68,68,1,0,958,IL_0069,959,IL_0072
+44497,atributos,GkOneOnOnes,A,73,73,1,0,958,IL_00F3,959,IL_0102
+44497,atributos,GkReflexes,A,75,75,1,0,958,IL_00DC,959,IL_00EA
+44497,atributos,GkRushingOut,A,86,86,1,0,958,IL_00AE,959,IL_00BA
+44497,atributos,GkTendencyToPunch,A,87,87,1,0,958,IL_00C5,959,IL_00D2
+44497,atributos,GkThrowing,A,69,69,1,0,958,IL_0080,959,IL_008A
+44497,atributos,Heading,A,56,56,1,0,958,IL_014F,959,IL_0162
+44497,atributos,ImpMatch,A,101,101,1,0,958,IL_0446,959,IL_047A
+44497,atributos,Influence,A,94,94,1,0,958,IL_03A5,959,IL_03D2
+44497,atributos,InjuryProne,A,102,102,1,0,958,IL_045D,959,IL_0492
+44497,atributos,Jumping,A,93,93,1,0,958,IL_038E,959,IL_03BA
+44497,atributos,LeftFoot,A,78,78,1,0,958,IL_027A,959,IL_029A
+44497,atributos,LongShots,A,57,57,1,0,958,IL_0166,959,IL_017A
+44497,atributos,LongThrows,A,84,84,1,0,958,IL_0304,959,IL_032A
+44497,atributos,Marking,A,58,58,1,0,958,IL_017D,959,IL_0192
+44497,atributos,NaturalFitness,A,104,104,1,0,958,IL_048B,959,IL_04C2
+44497,atributos,OffTheBall,A,59,59,1,0,958,IL_0194,959,IL_01AA
+44497,atributos,Pace,A,92,92,1,0,958,IL_0377,959,IL_03A2
+44497,atributos,Passing,A,60,60,1,0,958,IL_01AB,959,IL_01C2
+44497,atributos,Penalty,A,61,61,1,0,958,IL_01C2,959,IL_01DA
+44497,atributos,Positioning,A,74,74,1,0,958,IL_0235,959,IL_0252
+44497,atributos,RightFoot,A,79,79,1,0,958,IL_0291,959,IL_02B2
+44497,atributos,SetPieces,A,89,89,1,0,958,IL_0332,959,IL_035A
+44497,atributos,Stamia,A,91,91,1,0,958,IL_0360,959,IL_038A
+44497,atributos,Strength,A,90,90,1,0,958,IL_0349,959,IL_0372
+44497,atributos,Tackling,A,62,62,1,0,958,IL_01D9,959,IL_01F2
+44497,atributos,TeamWork,A,82,82,1,0,958,IL_02D6,959,IL_02FA
+44497,atributos,Technique,A,77,77,1,0,958,IL_0263,959,IL_0282
+44497,atributos,Versatility,A,103,103,1,0,958,IL_0474,959,IL_04AA
+44497,atributos,WorkRate,A,83,83,1,0,958,IL_02ED,959,IL_0312
+44497,lesoes,B+20,B,20,20,1,0,747,IL_0058,749,IL_005C
+44497,lesoes,B+32,B,32,32,1,0,747,IL_0031,749,IL_0034
+44497,posicoes,NewPosAtcCenter,A,50,50,1,0,844,IL_0207,845,IL_0222
+44497,posicoes,NewPosAtcMidCenter,A,48,49,1,1,844,IL_01F0,845,IL_020A
+44497,posicoes,NewPosAtcMidLeft,A,47,47,1,0,844,IL_01C2,845,IL_01DA
+44497,posicoes,NewPosAtcMidRight,A,49,48,1,-1,844,IL_01D9,845,IL_01F2
+44497,posicoes,NewPosCenterDefender,A,41,41,1,0,844,IL_0138,845,IL_014A
+44497,posicoes,NewPosDefCM,A,43,43,1,0,844,IL_0166,845,IL_017A
+44497,posicoes,NewPosLeftDefender,A,40,40,1,0,844,IL_0121,845,IL_0132
+44497,posicoes,NewPosMidCenter,A,45,45,1,0,844,IL_0194,845,IL_01AA
+44497,posicoes,NewPosMidLeft,A,44,44,1,0,844,IL_017D,845,IL_0192
+44497,posicoes,NewPosMidRight,A,46,46,1,0,844,IL_01AB,845,IL_01C2
+44497,posicoes,NewPosRightDefender,A,42,42,1,0,844,IL_014F,845,IL_0162
+44497,posicoes,NewPosWingBL,A,51,51,1,0,844,IL_021E,845,IL_023A
+44497,posicoes,NewPosWingBR,A,52,52,1,0,844,IL_0235,845,IL_0252
+44497,posicoes,PosAtacker,A,34,34,1,0,844,IL_0097,845,IL_00A2
+44497,posicoes,PosAtcMid,A,33,33,1,0,844,IL_0080,845,IL_008A
+44497,posicoes,PosCenterSide,A,39,39,1,0,844,IL_010A,845,IL_011A
+44497,posicoes,PosDefMid,A,31,31,1,0,844,IL_0052,845,IL_005A
+44497,posicoes,PosDefender,A,30,30,1,0,844,IL_003B,845,IL_0042
+44497,posicoes,PosFreeRole,A,36,36,1,0,844,IL_00C5,845,IL_00D2
+44497,posicoes,PosGK,A,28,28,1,0,844,IL_000D,845,IL_0012
+44497,posicoes,PosLeftSide,A,38,38,1,0,844,IL_00F3,845,IL_0102
+44497,posicoes,PosMidfielder,A,32,32,1,0,844,IL_0069,845,IL_0072
+44497,posicoes,PosRightSide,A,37,37,1,0,844,IL_00DC,845,IL_00EA
+44497,posicoes,PosSweeper,A,29,29,1,0,844,IL_0024,845,IL_002A
+44497,posicoes,PosWingBack,A,35,35,1,0,844,IL_00AE,845,IL_00BA
+44497,relacoes,H+4,H,4,,4,,747,IL_0136,,
+44497,relacoes,H+8,H,8,,4,,747,IL_012D,,
+44497,relacoes,P+208,P,208,,4,,747,IL_0124,,
+44497,relacoes,referencePtr,E,0,0,4,0,1331,IL_0033,1332,IL_0048
+44497,relacoes,type1,E,4,4,1,0,1331,IL_000B,1332,IL_000E
+44497,relacoes,type3,E,6,6,1,0,1331,IL_0019,1332,IL_0022
+44497,relacoes,value,E,7,7,1,0,1331,IL_0027,1332,IL_0036
+48774,Coach,ID,P,20,,4,,1232,IL_0252,,
+48774,Coach,anoNasc,P,74,74,2,0,1232,IL_02AC,1233,IL_00AB
+48774,Coach,ca,P,-38,,2,,1232,IL_0043,,
+48774,Coach,comum,P,52,52,4,0,1232,IL_0288,1233,IL_007B
+48774,Coach,curRep,P,-42,,2,,1232,IL_0079,,
+48774,Coach,diaMesNasc,P,72,72,2,0,1232,IL_02BE,1233,IL_00C3
+48774,Coach,homeRep,P,-44,,2,,1232,IL_0067,,
+48774,Coach,intCaps,P,91,91,1,0,1232,IL_02D0,1233,IL_00DB
+48774,Coach,intGoals,P,93,93,1,0,1232,IL_02E2,1233,IL_00F3
+48774,Coach,pa,P,-36,,2,,1232,IL_0055,,
+48774,Coach,país,P,80,80,4,0,1232,IL_029A,1233,IL_0093
+48774,Coach,primeiro,P,44,44,4,0,1232,IL_0264,1233,IL_004B
+48774,Coach,sobrenome,P,48,48,4,0,1232,IL_0276,1233,IL_0063
+48774,Coach,subCaps,P,92,92,1,0,1232,IL_02F4,1233,IL_0123
+48774,Coach,subGoals,P,94,94,1,0,1232,IL_0306,1233,IL_010B
+48774,Coach,worldRep,P,-40,,2,,1232,IL_008B,,
+48774,CoachAttributes,coachAttackTrend,T,28,28,1,0,1315,IL_000F,1316,IL_0012
+48774,CoachAttributes,coachAttacking,T,62,62,1,0,1315,IL_0273,1316,IL_0342
+48774,CoachAttributes,coachBusiness,T,29,29,1,0,1315,IL_0021,1316,IL_002A
+48774,CoachAttributes,coachBuyingPlayer,T,42,42,1,0,1315,IL_010B,1316,IL_0162
+48774,CoachAttributes,coachDefending,T,63,63,1,0,1315,IL_0285,1316,IL_035A
+48774,CoachAttributes,coachDepth,T,47,47,1,0,1315,IL_0165,1316,IL_01DA
+48774,CoachAttributes,coachDetermination,T,41,41,1,0,1315,IL_00F9,1316,IL_014A
+48774,CoachAttributes,coachDirectness,T,31,31,1,0,1315,IL_0045,1316,IL_005A
+48774,CoachAttributes,coachDiscipline,T,32,32,1,0,1315,IL_0057,1316,IL_0072
+48774,CoachAttributes,coachFitness,T,64,64,1,0,1315,IL_0297,1316,IL_0372
+48774,CoachAttributes,coachFlamboyancy,T,48,48,1,0,1315,IL_0177,1316,IL_01F2
+48774,CoachAttributes,coachFlexibility,T,49,49,1,0,1315,IL_0189,1316,IL_020A
+48774,CoachAttributes,coachFreeRoles,T,33,33,1,0,1315,IL_0069,1316,IL_008A
+48774,CoachAttributes,coachGoalkeepers,T,55,55,1,0,1315,IL_01F5,1316,IL_029A
+48774,CoachAttributes,coachInterference,T,34,34,1,0,1315,IL_007B,1316,IL_00A2
+48774,CoachAttributes,coachJudgingCA,T,56,56,1,0,1315,IL_0207,1316,IL_02B2
+48774,CoachAttributes,coachJudgingPA,T,57,57,1,0,1315,IL_0219,1316,IL_02CA
+48774,CoachAttributes,coachManHandle,T,58,58,1,0,1315,IL_022B,1316,IL_02E2
+48774,CoachAttributes,coachMarking,T,35,35,1,0,1315,IL_008D,1316,IL_00BA
+48774,CoachAttributes,coachMental,T,65,65,1,0,1315,IL_02A9,1316,IL_038A
+48774,CoachAttributes,coachMindGames,T,43,43,1,0,1315,IL_011D,1316,IL_017A
+48774,CoachAttributes,coachMotivating,T,59,59,1,0,1315,IL_023D,1316,IL_02FA
+48774,CoachAttributes,coachOffside,T,36,36,1,0,1315,IL_009F,1316,IL_00D2
+48774,CoachAttributes,coachOutfield,T,54,54,1,0,1315,IL_01E3,1316,IL_0282
+48774,CoachAttributes,coachPatience,T,37,37,1,0,1315,IL_00B1,1316,IL_00EA
+48774,CoachAttributes,coachPhysio,T,60,60,1,0,1315,IL_024F,1316,IL_0312
+48774,CoachAttributes,coachPlaymaker,T,45,45,1,0,1315,IL_0141,1316,IL_01AA
+48774,CoachAttributes,coachPressing,T,38,38,1,0,1315,IL_00C3,1316,IL_0102
+48774,CoachAttributes,coachResources,T,39,39,1,0,1315,IL_00D5,1316,IL_011A
+48774,CoachAttributes,coachRotation,T,51,51,1,0,1315,IL_01AD,1316,IL_023A
+48774,CoachAttributes,coachSittingBack,T,44,44,1,0,1315,IL_012F,1316,IL_0192
+48774,CoachAttributes,coachTactical,T,67,67,1,0,1315,IL_02CD,1316,IL_03BA
+48774,CoachAttributes,coachTactics,T,61,61,1,0,1315,IL_0261,1316,IL_032A
+48774,CoachAttributes,coachTechnical,T,66,66,1,0,1315,IL_02BB,1316,IL_03A2
+48774,CoachAttributes,coachTechnique,T,30,30,1,0,1315,IL_0033,1316,IL_0042
+48774,CoachAttributes,coachTempo,T,52,52,1,0,1315,IL_01BF,1316,IL_0252
+48774,CoachAttributes,coachTrainHard,T,50,50,1,0,1315,IL_019B,1316,IL_0222
+48774,CoachAttributes,coachUseOfSubs,T,46,46,1,0,1315,IL_0153,1316,IL_01C2
+48774,CoachAttributes,coachWidth,T,53,53,1,0,1315,IL_01D1,1316,IL_026A
+48774,CoachAttributes,coachYoungsters,T,40,40,1,0,1315,IL_00E7,1316,IL_0132
+48774,Contrato Coach,apearsBonus,C,72,72,4,0,356,IL_0015,357,IL_0012
+48774,Contrato Coach,cPointer,C,8,,4,,356,IL_0039,,
+48774,Contrato Coach,cleanSheetBonus,C,80,80,4,0,356,IL_0027,357,IL_002A
+48774,Contrato Coach,contrato,R,0,,4,,1181,IL_0015,,
+48774,Contrato Coach,dataFimAno,C,34,34,2,0,356,IL_00C9,357,IL_00D2
+48774,Contrato Coach,dataFimDM,C,32,32,2,0,356,IL_00DB,357,IL_00EA
+48774,Contrato Coach,dataInicioAno,C,26,26,2,0,356,IL_00ED,357,IL_0102
+48774,Contrato Coach,dataInicioDM,C,24,24,2,0,356,IL_00FF,357,IL_011A
+48774,Contrato Coach,happiness,C,48,48,1,0,356,IL_00B7,357,IL_00BA
+48774,Contrato Coach,pPointer,C,4,,4,,356,IL_004B,,
+48774,Contrato Coach,salario,C,16,16,4,0,356,IL_005D,357,IL_0042
+48774,Contrato Coach,squadNumber,C,49,49,1,0,356,IL_006F,357,IL_005A
+48774,Contrato Coach,squadStatus,C,37,37,1,0,356,IL_0081,357,IL_0072
+48774,Contrato Coach,transfLoanStatus,C,39,39,1,0,356,IL_0093,357,IL_008A
+48774,Contrato Coach,unhappy,C,40,40,8,0,356,IL_00A5,357,IL_00A2
+48774,Contrato Player,apearsBonus,C,72,72,4,0,356,IL_0015,357,IL_0012
+48774,Contrato Player,cPointer,C,8,,4,,356,IL_0039,,
+48774,Contrato Player,cleanSheetBonus,C,80,80,4,0,356,IL_0027,357,IL_002A
+48774,Contrato Player,contrato,R,0,,4,,1181,IL_0015,,
+48774,Contrato Player,dataFimAno,C,34,34,2,0,356,IL_00C9,357,IL_00D2
+48774,Contrato Player,dataFimDM,C,32,32,2,0,356,IL_00DB,357,IL_00EA
+48774,Contrato Player,dataInicioAno,C,26,26,2,0,356,IL_00ED,357,IL_0102
+48774,Contrato Player,dataInicioDM,C,24,24,2,0,356,IL_00FF,357,IL_011A
+48774,Contrato Player,happiness,C,48,48,1,0,356,IL_00B7,357,IL_00BA
+48774,Contrato Player,pPointer,C,4,,4,,356,IL_004B,,
+48774,Contrato Player,salario,C,16,16,4,0,356,IL_005D,357,IL_0042
+48774,Contrato Player,squadNumber,C,49,49,1,0,356,IL_006F,357,IL_005A
+48774,Contrato Player,squadStatus,C,37,37,1,0,356,IL_0081,357,IL_0072
+48774,Contrato Player,transfLoanStatus,C,39,39,1,0,356,IL_0093,357,IL_008A
+48774,Contrato Player,unhappy,C,40,40,8,0,356,IL_00A5,357,IL_00A2
+48774,Personalidade Coach,Adaptability,S,28,28,1,0,672,IL_000F,673,IL_0012
+48774,Personalidade Coach,Ambition,S,29,29,1,0,672,IL_0021,673,IL_002A
+48774,Personalidade Coach,Controversy,S,35,35,1,0,672,IL_0033,673,IL_0042
+48774,Personalidade Coach,Loyalty,S,30,30,1,0,672,IL_0045,673,IL_005A
+48774,Personalidade Coach,Pressure,S,31,31,1,0,672,IL_0057,673,IL_0072
+48774,Personalidade Coach,Professional,S,32,32,1,0,672,IL_0069,673,IL_008A
+48774,Personalidade Coach,Sportmanship,S,33,33,1,0,672,IL_007B,673,IL_00A2
+48774,Personalidade Coach,Temperament,S,34,34,1,0,672,IL_008D,673,IL_00BA
+48774,Personalidade Player,Adaptability,S,28,28,1,0,672,IL_000F,673,IL_0012
+48774,Personalidade Player,Ambition,S,29,29,1,0,672,IL_0021,673,IL_002A
+48774,Personalidade Player,Controversy,S,35,35,1,0,672,IL_0033,673,IL_0042
+48774,Personalidade Player,Loyalty,S,30,30,1,0,672,IL_0045,673,IL_005A
+48774,Personalidade Player,Pressure,S,31,31,1,0,672,IL_0057,673,IL_0072
+48774,Personalidade Player,Professional,S,32,32,1,0,672,IL_0069,673,IL_008A
+48774,Personalidade Player,Sportmanship,S,33,33,1,0,672,IL_007B,673,IL_00A2
+48774,Personalidade Player,Temperament,S,34,34,1,0,672,IL_008D,673,IL_00BA
+48774,Player,ID,P,20,,4,,747,IL_01BE,,
+48774,Player,ID preliminar,P,256,,4,,747,IL_007C,,
+48774,Player,comum,P,52,288,4,236,747,IL_01F4,749,IL_0116
+48774,Player,país,P,80,316,4,236,747,IL_0206,749,IL_012E
+48774,Player,primeiro,P,44,280,4,236,747,IL_01D0,749,IL_00E6
+48774,Player,sobrenome,P,48,284,4,236,747,IL_01E2,749,IL_00FE
+48774,PlayerInfo,Altura,P,-262,-262,2,0,715,IL_003F,716,IL_004E
+48774,PlayerInfo,AnoNasc,P,74,74,2,0,715,IL_00E1,716,IL_0126
+48774,PlayerInfo,AskValue,P,-252,-252,4,0,715,IL_00F3,716,IL_013E
+48774,PlayerInfo,Ca,P,-272,-272,2,0,715,IL_001B,716,IL_001E
+48774,PlayerInfo,CurRep,P,-276,-276,2,0,715,IL_0075,716,IL_0096
+48774,PlayerInfo,DiaMesNasc,P,72,72,2,0,715,IL_00CF,716,IL_010E
+48774,PlayerInfo,Fitness,P,-284,-284,2,0,715,IL_00BD,716,IL_00F6
+48774,PlayerInfo,HomeRep,P,-278,-278,2,0,715,IL_0063,716,IL_007E
+48774,PlayerInfo,IntCaps,P,91,91,1,0,715,IL_0129,716,IL_0186
+48774,PlayerInfo,IntGoals,P,93,93,1,0,715,IL_013B,716,IL_019E
+48774,PlayerInfo,Jadeness,P,-280,-280,2,0,715,IL_0099,716,IL_00C6
+48774,PlayerInfo,MatchEx,P,-282,-282,2,0,715,IL_00AB,716,IL_00DE
+48774,PlayerInfo,Morale,P,-220,-220,1,0,715,IL_0171,716,IL_01E6
+48774,PlayerInfo,Pa,P,-270,-270,2,0,715,IL_002D,716,IL_0036
+48774,PlayerInfo,Peso,P,-264,-264,2,0,715,IL_0051,716,IL_0066
+48774,PlayerInfo,PrefMoves,P,-84,-84,8,0,715,IL_0117,716,IL_016E
+48774,PlayerInfo,SubCaps,P,92,92,1,0,715,IL_014D,716,IL_01B6
+48774,PlayerInfo,SubGoals,P,94,94,1,0,715,IL_015F,716,IL_01CE
+48774,PlayerInfo,Value,P,-256,-256,4,0,715,IL_0105,716,IL_0156
+48774,PlayerInfo,WorldRep,P,-274,-274,2,0,715,IL_0087,716,IL_00AE
+48774,atributos,Acceleration,A,88,88,1,0,958,IL_031B,959,IL_0342
+48774,atributos,Aggression,A,99,99,1,0,958,IL_0418,959,IL_044A
+48774,atributos,Agility,A,100,100,1,0,958,IL_042F,959,IL_0462
+48774,atributos,Anticipation,A,71,71,1,0,958,IL_0207,959,IL_0222
+48774,atributos,Balance,A,96,96,1,0,958,IL_03D3,959,IL_0402
+48774,atributos,Bravery,A,97,97,1,0,958,IL_03EA,959,IL_041A
+48774,atributos,Composure,A,106,106,1,0,958,IL_04B9,959,IL_04F2
+48774,atributos,Concentration,A,107,107,1,0,958,IL_04D0,959,IL_050A
+48774,atributos,Consistency,A,98,98,1,0,958,IL_0401,959,IL_0432
+48774,atributos,Corner,A,81,81,1,0,958,IL_02BF,959,IL_02E2
+48774,atributos,Creativity,A,63,63,1,0,958,IL_01F0,959,IL_020A
+48774,atributos,Crossing,A,53,53,1,0,958,IL_010A,959,IL_011A
+48774,atributos,Decision,A,72,72,1,0,958,IL_021E,959,IL_023A
+48774,atributos,Determination,A,105,105,1,0,958,IL_04A2,959,IL_04DA
+48774,atributos,Dirtiness,A,95,95,1,0,958,IL_03BC,959,IL_03EA
+48774,atributos,Dribling,A,54,54,1,0,958,IL_0121,959,IL_0132
+48774,atributos,Finishing,A,55,55,1,0,958,IL_0138,959,IL_014A
+48774,atributos,FirstTouch,A,76,76,1,0,958,IL_024C,959,IL_026A
+48774,atributos,Flair,A,80,80,1,0,958,IL_02A8,959,IL_02CA
+48774,atributos,GkAerialAbility,A,65,65,1,0,958,IL_0024,959,IL_002A
+48774,atributos,GkCmdOfArea,A,66,66,1,0,958,IL_003B,959,IL_0042
+48774,atributos,GkCommunication,A,67,67,1,0,958,IL_0052,959,IL_005A
+48774,atributos,GkEccentricity,A,85,85,1,0,958,IL_0097,959,IL_00A2
+48774,atributos,GkHandling,A,64,64,1,0,958,IL_000D,959,IL_0012
+48774,atributos,GkKicking,A,68,68,1,0,958,IL_0069,959,IL_0072
+48774,atributos,GkOneOnOnes,A,73,73,1,0,958,IL_00F3,959,IL_0102
+48774,atributos,GkReflexes,A,75,75,1,0,958,IL_00DC,959,IL_00EA
+48774,atributos,GkRushingOut,A,86,86,1,0,958,IL_00AE,959,IL_00BA
+48774,atributos,GkTendencyToPunch,A,87,87,1,0,958,IL_00C5,959,IL_00D2
+48774,atributos,GkThrowing,A,69,69,1,0,958,IL_0080,959,IL_008A
+48774,atributos,Heading,A,56,56,1,0,958,IL_014F,959,IL_0162
+48774,atributos,ImpMatch,A,101,101,1,0,958,IL_0446,959,IL_047A
+48774,atributos,Influence,A,94,94,1,0,958,IL_03A5,959,IL_03D2
+48774,atributos,InjuryProne,A,102,102,1,0,958,IL_045D,959,IL_0492
+48774,atributos,Jumping,A,93,93,1,0,958,IL_038E,959,IL_03BA
+48774,atributos,LeftFoot,A,78,78,1,0,958,IL_027A,959,IL_029A
+48774,atributos,LongShots,A,57,57,1,0,958,IL_0166,959,IL_017A
+48774,atributos,LongThrows,A,84,84,1,0,958,IL_0304,959,IL_032A
+48774,atributos,Marking,A,58,58,1,0,958,IL_017D,959,IL_0192
+48774,atributos,NaturalFitness,A,104,104,1,0,958,IL_048B,959,IL_04C2
+48774,atributos,OffTheBall,A,59,59,1,0,958,IL_0194,959,IL_01AA
+48774,atributos,Pace,A,92,92,1,0,958,IL_0377,959,IL_03A2
+48774,atributos,Passing,A,60,60,1,0,958,IL_01AB,959,IL_01C2
+48774,atributos,Penalty,A,61,61,1,0,958,IL_01C2,959,IL_01DA
+48774,atributos,Positioning,A,74,74,1,0,958,IL_0235,959,IL_0252
+48774,atributos,RightFoot,A,79,79,1,0,958,IL_0291,959,IL_02B2
+48774,atributos,SetPieces,A,89,89,1,0,958,IL_0332,959,IL_035A
+48774,atributos,Stamia,A,91,91,1,0,958,IL_0360,959,IL_038A
+48774,atributos,Strength,A,90,90,1,0,958,IL_0349,959,IL_0372
+48774,atributos,Tackling,A,62,62,1,0,958,IL_01D9,959,IL_01F2
+48774,atributos,TeamWork,A,82,82,1,0,958,IL_02D6,959,IL_02FA
+48774,atributos,Technique,A,77,77,1,0,958,IL_0263,959,IL_0282
+48774,atributos,Versatility,A,103,103,1,0,958,IL_0474,959,IL_04AA
+48774,atributos,WorkRate,A,83,83,1,0,958,IL_02ED,959,IL_0312
+48774,lesoes,B+20,B,20,20,1,0,747,IL_0058,749,IL_005C
+48774,lesoes,B+32,B,32,32,1,0,747,IL_0031,749,IL_0034
+48774,posicoes,NewPosAtcCenter,A,50,50,1,0,844,IL_0207,845,IL_0222
+48774,posicoes,NewPosAtcMidCenter,A,48,49,1,1,844,IL_01F0,845,IL_020A
+48774,posicoes,NewPosAtcMidLeft,A,47,47,1,0,844,IL_01C2,845,IL_01DA
+48774,posicoes,NewPosAtcMidRight,A,49,48,1,-1,844,IL_01D9,845,IL_01F2
+48774,posicoes,NewPosCenterDefender,A,41,41,1,0,844,IL_0138,845,IL_014A
+48774,posicoes,NewPosDefCM,A,43,43,1,0,844,IL_0166,845,IL_017A
+48774,posicoes,NewPosLeftDefender,A,40,40,1,0,844,IL_0121,845,IL_0132
+48774,posicoes,NewPosMidCenter,A,45,45,1,0,844,IL_0194,845,IL_01AA
+48774,posicoes,NewPosMidLeft,A,44,44,1,0,844,IL_017D,845,IL_0192
+48774,posicoes,NewPosMidRight,A,46,46,1,0,844,IL_01AB,845,IL_01C2
+48774,posicoes,NewPosRightDefender,A,42,42,1,0,844,IL_014F,845,IL_0162
+48774,posicoes,NewPosWingBL,A,51,51,1,0,844,IL_021E,845,IL_023A
+48774,posicoes,NewPosWingBR,A,52,52,1,0,844,IL_0235,845,IL_0252
+48774,posicoes,PosAtacker,A,34,34,1,0,844,IL_0097,845,IL_00A2
+48774,posicoes,PosAtcMid,A,33,33,1,0,844,IL_0080,845,IL_008A
+48774,posicoes,PosCenterSide,A,39,39,1,0,844,IL_010A,845,IL_011A
+48774,posicoes,PosDefMid,A,31,31,1,0,844,IL_0052,845,IL_005A
+48774,posicoes,PosDefender,A,30,30,1,0,844,IL_003B,845,IL_0042
+48774,posicoes,PosFreeRole,A,36,36,1,0,844,IL_00C5,845,IL_00D2
+48774,posicoes,PosGK,A,28,28,1,0,844,IL_000D,845,IL_0012
+48774,posicoes,PosLeftSide,A,38,38,1,0,844,IL_00F3,845,IL_0102
+48774,posicoes,PosMidfielder,A,32,32,1,0,844,IL_0069,845,IL_0072
+48774,posicoes,PosRightSide,A,37,37,1,0,844,IL_00DC,845,IL_00EA
+48774,posicoes,PosSweeper,A,29,29,1,0,844,IL_0024,845,IL_002A
+48774,posicoes,PosWingBack,A,35,35,1,0,844,IL_00AE,845,IL_00BA
+48774,relacoes,H+4,H,4,,4,,747,IL_0136,,
+48774,relacoes,H+8,H,8,,4,,747,IL_012D,,
+48774,relacoes,P+208,P,208,,4,,747,IL_0124,,
+48774,relacoes,referencePtr,E,0,0,4,0,1331,IL_0033,1332,IL_0048
+48774,relacoes,type1,E,4,4,1,0,1331,IL_000B,1332,IL_000E
+48774,relacoes,type3,E,6,6,1,0,1331,IL_0019,1332,IL_0022
+48774,relacoes,value,E,7,7,1,0,1331,IL_0027,1332,IL_0036
+52395,Coach,ID,P,20,,4,,1232,IL_0252,,
+52395,Coach,anoNasc,P,74,74,2,0,1232,IL_02AC,1233,IL_00AB
+52395,Coach,ca,P,-38,,2,,1232,IL_0043,,
+52395,Coach,comum,P,52,52,4,0,1232,IL_0288,1233,IL_007B
+52395,Coach,curRep,P,-42,,2,,1232,IL_0079,,
+52395,Coach,diaMesNasc,P,72,72,2,0,1232,IL_02BE,1233,IL_00C3
+52395,Coach,homeRep,P,-44,,2,,1232,IL_0067,,
+52395,Coach,intCaps,P,91,91,1,0,1232,IL_02D0,1233,IL_00DB
+52395,Coach,intGoals,P,93,93,1,0,1232,IL_02E2,1233,IL_00F3
+52395,Coach,pa,P,-36,,2,,1232,IL_0055,,
+52395,Coach,país,P,80,80,4,0,1232,IL_029A,1233,IL_0093
+52395,Coach,primeiro,P,44,44,4,0,1232,IL_0264,1233,IL_004B
+52395,Coach,sobrenome,P,48,48,4,0,1232,IL_0276,1233,IL_0063
+52395,Coach,subCaps,P,92,92,1,0,1232,IL_02F4,1233,IL_0123
+52395,Coach,subGoals,P,94,94,1,0,1232,IL_0306,1233,IL_010B
+52395,Coach,worldRep,P,-40,,2,,1232,IL_008B,,
+52395,CoachAttributes,coachAttackTrend,T,28,28,1,0,1315,IL_000F,1316,IL_0012
+52395,CoachAttributes,coachAttacking,T,62,62,1,0,1315,IL_0273,1316,IL_0342
+52395,CoachAttributes,coachBusiness,T,29,29,1,0,1315,IL_0021,1316,IL_002A
+52395,CoachAttributes,coachBuyingPlayer,T,42,42,1,0,1315,IL_010B,1316,IL_0162
+52395,CoachAttributes,coachDefending,T,63,63,1,0,1315,IL_0285,1316,IL_035A
+52395,CoachAttributes,coachDepth,T,47,47,1,0,1315,IL_0165,1316,IL_01DA
+52395,CoachAttributes,coachDetermination,T,41,41,1,0,1315,IL_00F9,1316,IL_014A
+52395,CoachAttributes,coachDirectness,T,31,31,1,0,1315,IL_0045,1316,IL_005A
+52395,CoachAttributes,coachDiscipline,T,32,32,1,0,1315,IL_0057,1316,IL_0072
+52395,CoachAttributes,coachFitness,T,64,64,1,0,1315,IL_0297,1316,IL_0372
+52395,CoachAttributes,coachFlamboyancy,T,48,48,1,0,1315,IL_0177,1316,IL_01F2
+52395,CoachAttributes,coachFlexibility,T,49,49,1,0,1315,IL_0189,1316,IL_020A
+52395,CoachAttributes,coachFreeRoles,T,33,33,1,0,1315,IL_0069,1316,IL_008A
+52395,CoachAttributes,coachGoalkeepers,T,55,55,1,0,1315,IL_01F5,1316,IL_029A
+52395,CoachAttributes,coachInterference,T,34,34,1,0,1315,IL_007B,1316,IL_00A2
+52395,CoachAttributes,coachJudgingCA,T,56,56,1,0,1315,IL_0207,1316,IL_02B2
+52395,CoachAttributes,coachJudgingPA,T,57,57,1,0,1315,IL_0219,1316,IL_02CA
+52395,CoachAttributes,coachManHandle,T,58,58,1,0,1315,IL_022B,1316,IL_02E2
+52395,CoachAttributes,coachMarking,T,35,35,1,0,1315,IL_008D,1316,IL_00BA
+52395,CoachAttributes,coachMental,T,65,65,1,0,1315,IL_02A9,1316,IL_038A
+52395,CoachAttributes,coachMindGames,T,43,43,1,0,1315,IL_011D,1316,IL_017A
+52395,CoachAttributes,coachMotivating,T,59,59,1,0,1315,IL_023D,1316,IL_02FA
+52395,CoachAttributes,coachOffside,T,36,36,1,0,1315,IL_009F,1316,IL_00D2
+52395,CoachAttributes,coachOutfield,T,54,54,1,0,1315,IL_01E3,1316,IL_0282
+52395,CoachAttributes,coachPatience,T,37,37,1,0,1315,IL_00B1,1316,IL_00EA
+52395,CoachAttributes,coachPhysio,T,60,60,1,0,1315,IL_024F,1316,IL_0312
+52395,CoachAttributes,coachPlaymaker,T,45,45,1,0,1315,IL_0141,1316,IL_01AA
+52395,CoachAttributes,coachPressing,T,38,38,1,0,1315,IL_00C3,1316,IL_0102
+52395,CoachAttributes,coachResources,T,39,39,1,0,1315,IL_00D5,1316,IL_011A
+52395,CoachAttributes,coachRotation,T,51,51,1,0,1315,IL_01AD,1316,IL_023A
+52395,CoachAttributes,coachSittingBack,T,44,44,1,0,1315,IL_012F,1316,IL_0192
+52395,CoachAttributes,coachTactical,T,67,67,1,0,1315,IL_02CD,1316,IL_03BA
+52395,CoachAttributes,coachTactics,T,61,61,1,0,1315,IL_0261,1316,IL_032A
+52395,CoachAttributes,coachTechnical,T,66,66,1,0,1315,IL_02BB,1316,IL_03A2
+52395,CoachAttributes,coachTechnique,T,30,30,1,0,1315,IL_0033,1316,IL_0042
+52395,CoachAttributes,coachTempo,T,52,52,1,0,1315,IL_01BF,1316,IL_0252
+52395,CoachAttributes,coachTrainHard,T,50,50,1,0,1315,IL_019B,1316,IL_0222
+52395,CoachAttributes,coachUseOfSubs,T,46,46,1,0,1315,IL_0153,1316,IL_01C2
+52395,CoachAttributes,coachWidth,T,53,53,1,0,1315,IL_01D1,1316,IL_026A
+52395,CoachAttributes,coachYoungsters,T,40,40,1,0,1315,IL_00E7,1316,IL_0132
+52395,Contrato Coach,apearsBonus,C,72,72,4,0,356,IL_0015,357,IL_0012
+52395,Contrato Coach,cPointer,C,8,,4,,356,IL_0039,,
+52395,Contrato Coach,cleanSheetBonus,C,80,80,4,0,356,IL_0027,357,IL_002A
+52395,Contrato Coach,contrato,R,0,,4,,1181,IL_0015,,
+52395,Contrato Coach,dataFimAno,C,34,34,2,0,356,IL_00C9,357,IL_00D2
+52395,Contrato Coach,dataFimDM,C,32,32,2,0,356,IL_00DB,357,IL_00EA
+52395,Contrato Coach,dataInicioAno,C,26,26,2,0,356,IL_00ED,357,IL_0102
+52395,Contrato Coach,dataInicioDM,C,24,24,2,0,356,IL_00FF,357,IL_011A
+52395,Contrato Coach,happiness,C,48,48,1,0,356,IL_00B7,357,IL_00BA
+52395,Contrato Coach,pPointer,C,4,,4,,356,IL_004B,,
+52395,Contrato Coach,salario,C,16,16,4,0,356,IL_005D,357,IL_0042
+52395,Contrato Coach,squadNumber,C,49,49,1,0,356,IL_006F,357,IL_005A
+52395,Contrato Coach,squadStatus,C,37,37,1,0,356,IL_0081,357,IL_0072
+52395,Contrato Coach,transfLoanStatus,C,39,39,1,0,356,IL_0093,357,IL_008A
+52395,Contrato Coach,unhappy,C,40,40,8,0,356,IL_00A5,357,IL_00A2
+52395,Contrato Player,apearsBonus,C,72,72,4,0,356,IL_0015,357,IL_0012
+52395,Contrato Player,cPointer,C,8,,4,,356,IL_0039,,
+52395,Contrato Player,cleanSheetBonus,C,80,80,4,0,356,IL_0027,357,IL_002A
+52395,Contrato Player,contrato,R,0,,4,,1181,IL_0015,,
+52395,Contrato Player,dataFimAno,C,34,34,2,0,356,IL_00C9,357,IL_00D2
+52395,Contrato Player,dataFimDM,C,32,32,2,0,356,IL_00DB,357,IL_00EA
+52395,Contrato Player,dataInicioAno,C,26,26,2,0,356,IL_00ED,357,IL_0102
+52395,Contrato Player,dataInicioDM,C,24,24,2,0,356,IL_00FF,357,IL_011A
+52395,Contrato Player,happiness,C,48,48,1,0,356,IL_00B7,357,IL_00BA
+52395,Contrato Player,pPointer,C,4,,4,,356,IL_004B,,
+52395,Contrato Player,salario,C,16,16,4,0,356,IL_005D,357,IL_0042
+52395,Contrato Player,squadNumber,C,49,49,1,0,356,IL_006F,357,IL_005A
+52395,Contrato Player,squadStatus,C,37,37,1,0,356,IL_0081,357,IL_0072
+52395,Contrato Player,transfLoanStatus,C,39,39,1,0,356,IL_0093,357,IL_008A
+52395,Contrato Player,unhappy,C,40,40,8,0,356,IL_00A5,357,IL_00A2
+52395,Personalidade Coach,Adaptability,S,28,28,1,0,672,IL_000F,673,IL_0012
+52395,Personalidade Coach,Ambition,S,29,29,1,0,672,IL_0021,673,IL_002A
+52395,Personalidade Coach,Controversy,S,35,35,1,0,672,IL_0033,673,IL_0042
+52395,Personalidade Coach,Loyalty,S,30,30,1,0,672,IL_0045,673,IL_005A
+52395,Personalidade Coach,Pressure,S,31,31,1,0,672,IL_0057,673,IL_0072
+52395,Personalidade Coach,Professional,S,32,32,1,0,672,IL_0069,673,IL_008A
+52395,Personalidade Coach,Sportmanship,S,33,33,1,0,672,IL_007B,673,IL_00A2
+52395,Personalidade Coach,Temperament,S,34,34,1,0,672,IL_008D,673,IL_00BA
+52395,Personalidade Player,Adaptability,S,28,28,1,0,672,IL_000F,673,IL_0012
+52395,Personalidade Player,Ambition,S,29,29,1,0,672,IL_0021,673,IL_002A
+52395,Personalidade Player,Controversy,S,35,35,1,0,672,IL_0033,673,IL_0042
+52395,Personalidade Player,Loyalty,S,30,30,1,0,672,IL_0045,673,IL_005A
+52395,Personalidade Player,Pressure,S,31,31,1,0,672,IL_0057,673,IL_0072
+52395,Personalidade Player,Professional,S,32,32,1,0,672,IL_0069,673,IL_008A
+52395,Personalidade Player,Sportmanship,S,33,33,1,0,672,IL_007B,673,IL_00A2
+52395,Personalidade Player,Temperament,S,34,34,1,0,672,IL_008D,673,IL_00BA
+52395,Player,ID,P,20,,4,,747,IL_01BE,,
+52395,Player,ID preliminar,P,256,,4,,747,IL_007C,,
+52395,Player,comum,P,52,288,4,236,747,IL_01F4,749,IL_0116
+52395,Player,país,P,80,316,4,236,747,IL_0206,749,IL_012E
+52395,Player,primeiro,P,44,280,4,236,747,IL_01D0,749,IL_00E6
+52395,Player,sobrenome,P,48,284,4,236,747,IL_01E2,749,IL_00FE
+52395,PlayerInfo,Altura,P,-262,-262,2,0,715,IL_003F,716,IL_004E
+52395,PlayerInfo,AnoNasc,P,74,74,2,0,715,IL_00E1,716,IL_0126
+52395,PlayerInfo,AskValue,P,-252,-252,4,0,715,IL_00F3,716,IL_013E
+52395,PlayerInfo,Ca,P,-272,-272,2,0,715,IL_001B,716,IL_001E
+52395,PlayerInfo,CurRep,P,-276,-276,2,0,715,IL_0075,716,IL_0096
+52395,PlayerInfo,DiaMesNasc,P,72,72,2,0,715,IL_00CF,716,IL_010E
+52395,PlayerInfo,Fitness,P,-284,-284,2,0,715,IL_00BD,716,IL_00F6
+52395,PlayerInfo,HomeRep,P,-278,-278,2,0,715,IL_0063,716,IL_007E
+52395,PlayerInfo,IntCaps,P,91,91,1,0,715,IL_0129,716,IL_0186
+52395,PlayerInfo,IntGoals,P,93,93,1,0,715,IL_013B,716,IL_019E
+52395,PlayerInfo,Jadeness,P,-280,-280,2,0,715,IL_0099,716,IL_00C6
+52395,PlayerInfo,MatchEx,P,-282,-282,2,0,715,IL_00AB,716,IL_00DE
+52395,PlayerInfo,Morale,P,-220,-220,1,0,715,IL_0171,716,IL_01E6
+52395,PlayerInfo,Pa,P,-270,-270,2,0,715,IL_002D,716,IL_0036
+52395,PlayerInfo,Peso,P,-264,-264,2,0,715,IL_0051,716,IL_0066
+52395,PlayerInfo,PrefMoves,P,-84,-84,8,0,715,IL_0117,716,IL_016E
+52395,PlayerInfo,SubCaps,P,92,92,1,0,715,IL_014D,716,IL_01B6
+52395,PlayerInfo,SubGoals,P,94,94,1,0,715,IL_015F,716,IL_01CE
+52395,PlayerInfo,Value,P,-256,-256,4,0,715,IL_0105,716,IL_0156
+52395,PlayerInfo,WorldRep,P,-274,-274,2,0,715,IL_0087,716,IL_00AE
+52395,atributos,Acceleration,A,88,88,1,0,958,IL_031B,959,IL_0342
+52395,atributos,Aggression,A,99,99,1,0,958,IL_0418,959,IL_044A
+52395,atributos,Agility,A,100,100,1,0,958,IL_042F,959,IL_0462
+52395,atributos,Anticipation,A,71,71,1,0,958,IL_0207,959,IL_0222
+52395,atributos,Balance,A,96,96,1,0,958,IL_03D3,959,IL_0402
+52395,atributos,Bravery,A,97,97,1,0,958,IL_03EA,959,IL_041A
+52395,atributos,Composure,A,106,106,1,0,958,IL_04B9,959,IL_04F2
+52395,atributos,Concentration,A,107,107,1,0,958,IL_04D0,959,IL_050A
+52395,atributos,Consistency,A,98,98,1,0,958,IL_0401,959,IL_0432
+52395,atributos,Corner,A,81,81,1,0,958,IL_02BF,959,IL_02E2
+52395,atributos,Creativity,A,63,63,1,0,958,IL_01F0,959,IL_020A
+52395,atributos,Crossing,A,53,53,1,0,958,IL_010A,959,IL_011A
+52395,atributos,Decision,A,72,72,1,0,958,IL_021E,959,IL_023A
+52395,atributos,Determination,A,105,105,1,0,958,IL_04A2,959,IL_04DA
+52395,atributos,Dirtiness,A,95,95,1,0,958,IL_03BC,959,IL_03EA
+52395,atributos,Dribling,A,54,54,1,0,958,IL_0121,959,IL_0132
+52395,atributos,Finishing,A,55,55,1,0,958,IL_0138,959,IL_014A
+52395,atributos,FirstTouch,A,76,76,1,0,958,IL_024C,959,IL_026A
+52395,atributos,Flair,A,80,80,1,0,958,IL_02A8,959,IL_02CA
+52395,atributos,GkAerialAbility,A,65,65,1,0,958,IL_0024,959,IL_002A
+52395,atributos,GkCmdOfArea,A,66,66,1,0,958,IL_003B,959,IL_0042
+52395,atributos,GkCommunication,A,67,67,1,0,958,IL_0052,959,IL_005A
+52395,atributos,GkEccentricity,A,85,85,1,0,958,IL_0097,959,IL_00A2
+52395,atributos,GkHandling,A,64,64,1,0,958,IL_000D,959,IL_0012
+52395,atributos,GkKicking,A,68,68,1,0,958,IL_0069,959,IL_0072
+52395,atributos,GkOneOnOnes,A,73,73,1,0,958,IL_00F3,959,IL_0102
+52395,atributos,GkReflexes,A,75,75,1,0,958,IL_00DC,959,IL_00EA
+52395,atributos,GkRushingOut,A,86,86,1,0,958,IL_00AE,959,IL_00BA
+52395,atributos,GkTendencyToPunch,A,87,87,1,0,958,IL_00C5,959,IL_00D2
+52395,atributos,GkThrowing,A,69,69,1,0,958,IL_0080,959,IL_008A
+52395,atributos,Heading,A,56,56,1,0,958,IL_014F,959,IL_0162
+52395,atributos,ImpMatch,A,101,101,1,0,958,IL_0446,959,IL_047A
+52395,atributos,Influence,A,94,94,1,0,958,IL_03A5,959,IL_03D2
+52395,atributos,InjuryProne,A,102,102,1,0,958,IL_045D,959,IL_0492
+52395,atributos,Jumping,A,93,93,1,0,958,IL_038E,959,IL_03BA
+52395,atributos,LeftFoot,A,78,78,1,0,958,IL_027A,959,IL_029A
+52395,atributos,LongShots,A,57,57,1,0,958,IL_0166,959,IL_017A
+52395,atributos,LongThrows,A,84,84,1,0,958,IL_0304,959,IL_032A
+52395,atributos,Marking,A,58,58,1,0,958,IL_017D,959,IL_0192
+52395,atributos,NaturalFitness,A,104,104,1,0,958,IL_048B,959,IL_04C2
+52395,atributos,OffTheBall,A,59,59,1,0,958,IL_0194,959,IL_01AA
+52395,atributos,Pace,A,92,92,1,0,958,IL_0377,959,IL_03A2
+52395,atributos,Passing,A,60,60,1,0,958,IL_01AB,959,IL_01C2
+52395,atributos,Penalty,A,61,61,1,0,958,IL_01C2,959,IL_01DA
+52395,atributos,Positioning,A,74,74,1,0,958,IL_0235,959,IL_0252
+52395,atributos,RightFoot,A,79,79,1,0,958,IL_0291,959,IL_02B2
+52395,atributos,SetPieces,A,89,89,1,0,958,IL_0332,959,IL_035A
+52395,atributos,Stamia,A,91,91,1,0,958,IL_0360,959,IL_038A
+52395,atributos,Strength,A,90,90,1,0,958,IL_0349,959,IL_0372
+52395,atributos,Tackling,A,62,62,1,0,958,IL_01D9,959,IL_01F2
+52395,atributos,TeamWork,A,82,82,1,0,958,IL_02D6,959,IL_02FA
+52395,atributos,Technique,A,77,77,1,0,958,IL_0263,959,IL_0282
+52395,atributos,Versatility,A,103,103,1,0,958,IL_0474,959,IL_04AA
+52395,atributos,WorkRate,A,83,83,1,0,958,IL_02ED,959,IL_0312
+52395,lesoes,B+20,B,20,20,1,0,747,IL_0058,749,IL_005C
+52395,lesoes,B+32,B,32,32,1,0,747,IL_0031,749,IL_0034
+52395,posicoes,NewPosAtcCenter,A,50,50,1,0,844,IL_0207,845,IL_0222
+52395,posicoes,NewPosAtcMidCenter,A,48,49,1,1,844,IL_01F0,845,IL_020A
+52395,posicoes,NewPosAtcMidLeft,A,47,47,1,0,844,IL_01C2,845,IL_01DA
+52395,posicoes,NewPosAtcMidRight,A,49,48,1,-1,844,IL_01D9,845,IL_01F2
+52395,posicoes,NewPosCenterDefender,A,41,41,1,0,844,IL_0138,845,IL_014A
+52395,posicoes,NewPosDefCM,A,43,43,1,0,844,IL_0166,845,IL_017A
+52395,posicoes,NewPosLeftDefender,A,40,40,1,0,844,IL_0121,845,IL_0132
+52395,posicoes,NewPosMidCenter,A,45,45,1,0,844,IL_0194,845,IL_01AA
+52395,posicoes,NewPosMidLeft,A,44,44,1,0,844,IL_017D,845,IL_0192
+52395,posicoes,NewPosMidRight,A,46,46,1,0,844,IL_01AB,845,IL_01C2
+52395,posicoes,NewPosRightDefender,A,42,42,1,0,844,IL_014F,845,IL_0162
+52395,posicoes,NewPosWingBL,A,51,51,1,0,844,IL_021E,845,IL_023A
+52395,posicoes,NewPosWingBR,A,52,52,1,0,844,IL_0235,845,IL_0252
+52395,posicoes,PosAtacker,A,34,34,1,0,844,IL_0097,845,IL_00A2
+52395,posicoes,PosAtcMid,A,33,33,1,0,844,IL_0080,845,IL_008A
+52395,posicoes,PosCenterSide,A,39,39,1,0,844,IL_010A,845,IL_011A
+52395,posicoes,PosDefMid,A,31,31,1,0,844,IL_0052,845,IL_005A
+52395,posicoes,PosDefender,A,30,30,1,0,844,IL_003B,845,IL_0042
+52395,posicoes,PosFreeRole,A,36,36,1,0,844,IL_00C5,845,IL_00D2
+52395,posicoes,PosGK,A,28,28,1,0,844,IL_000D,845,IL_0012
+52395,posicoes,PosLeftSide,A,38,38,1,0,844,IL_00F3,845,IL_0102
+52395,posicoes,PosMidfielder,A,32,32,1,0,844,IL_0069,845,IL_0072
+52395,posicoes,PosRightSide,A,37,37,1,0,844,IL_00DC,845,IL_00EA
+52395,posicoes,PosSweeper,A,29,29,1,0,844,IL_0024,845,IL_002A
+52395,posicoes,PosWingBack,A,35,35,1,0,844,IL_00AE,845,IL_00BA
+52395,relacoes,H+4,H,4,,4,,747,IL_0136,,
+52395,relacoes,H+8,H,8,,4,,747,IL_012D,,
+52395,relacoes,P+208,P,208,,4,,747,IL_0124,,
+52395,relacoes,referencePtr,E,0,0,4,0,1331,IL_0033,1332,IL_0048
+52395,relacoes,type1,E,4,4,1,0,1331,IL_000B,1332,IL_000E
+52395,relacoes,type3,E,6,6,1,0,1331,IL_0019,1332,IL_0022
+52395,relacoes,value,E,7,7,1,0,1331,IL_0027,1332,IL_0036
+52512,Coach,ID,P,20,,4,,1232,IL_0252,,
+52512,Coach,anoNasc,P,74,74,2,0,1232,IL_02AC,1233,IL_00AB
+52512,Coach,ca,P,-38,,2,,1232,IL_0043,,
+52512,Coach,comum,P,52,52,4,0,1232,IL_0288,1233,IL_007B
+52512,Coach,curRep,P,-42,,2,,1232,IL_0079,,
+52512,Coach,diaMesNasc,P,72,72,2,0,1232,IL_02BE,1233,IL_00C3
+52512,Coach,homeRep,P,-44,,2,,1232,IL_0067,,
+52512,Coach,intCaps,P,91,91,1,0,1232,IL_02D0,1233,IL_00DB
+52512,Coach,intGoals,P,93,93,1,0,1232,IL_02E2,1233,IL_00F3
+52512,Coach,pa,P,-36,,2,,1232,IL_0055,,
+52512,Coach,país,P,80,80,4,0,1232,IL_029A,1233,IL_0093
+52512,Coach,primeiro,P,44,44,4,0,1232,IL_0264,1233,IL_004B
+52512,Coach,sobrenome,P,48,48,4,0,1232,IL_0276,1233,IL_0063
+52512,Coach,subCaps,P,92,92,1,0,1232,IL_02F4,1233,IL_0123
+52512,Coach,subGoals,P,94,94,1,0,1232,IL_0306,1233,IL_010B
+52512,Coach,worldRep,P,-40,,2,,1232,IL_008B,,
+52512,CoachAttributes,coachAttackTrend,T,28,28,1,0,1315,IL_000F,1316,IL_0012
+52512,CoachAttributes,coachAttacking,T,62,62,1,0,1315,IL_0273,1316,IL_0342
+52512,CoachAttributes,coachBusiness,T,29,29,1,0,1315,IL_0021,1316,IL_002A
+52512,CoachAttributes,coachBuyingPlayer,T,42,42,1,0,1315,IL_010B,1316,IL_0162
+52512,CoachAttributes,coachDefending,T,63,63,1,0,1315,IL_0285,1316,IL_035A
+52512,CoachAttributes,coachDepth,T,47,47,1,0,1315,IL_0165,1316,IL_01DA
+52512,CoachAttributes,coachDetermination,T,41,41,1,0,1315,IL_00F9,1316,IL_014A
+52512,CoachAttributes,coachDirectness,T,31,31,1,0,1315,IL_0045,1316,IL_005A
+52512,CoachAttributes,coachDiscipline,T,32,32,1,0,1315,IL_0057,1316,IL_0072
+52512,CoachAttributes,coachFitness,T,64,64,1,0,1315,IL_0297,1316,IL_0372
+52512,CoachAttributes,coachFlamboyancy,T,48,48,1,0,1315,IL_0177,1316,IL_01F2
+52512,CoachAttributes,coachFlexibility,T,49,49,1,0,1315,IL_0189,1316,IL_020A
+52512,CoachAttributes,coachFreeRoles,T,33,33,1,0,1315,IL_0069,1316,IL_008A
+52512,CoachAttributes,coachGoalkeepers,T,55,55,1,0,1315,IL_01F5,1316,IL_029A
+52512,CoachAttributes,coachInterference,T,34,34,1,0,1315,IL_007B,1316,IL_00A2
+52512,CoachAttributes,coachJudgingCA,T,56,56,1,0,1315,IL_0207,1316,IL_02B2
+52512,CoachAttributes,coachJudgingPA,T,57,57,1,0,1315,IL_0219,1316,IL_02CA
+52512,CoachAttributes,coachManHandle,T,58,58,1,0,1315,IL_022B,1316,IL_02E2
+52512,CoachAttributes,coachMarking,T,35,35,1,0,1315,IL_008D,1316,IL_00BA
+52512,CoachAttributes,coachMental,T,65,65,1,0,1315,IL_02A9,1316,IL_038A
+52512,CoachAttributes,coachMindGames,T,43,43,1,0,1315,IL_011D,1316,IL_017A
+52512,CoachAttributes,coachMotivating,T,59,59,1,0,1315,IL_023D,1316,IL_02FA
+52512,CoachAttributes,coachOffside,T,36,36,1,0,1315,IL_009F,1316,IL_00D2
+52512,CoachAttributes,coachOutfield,T,54,54,1,0,1315,IL_01E3,1316,IL_0282
+52512,CoachAttributes,coachPatience,T,37,37,1,0,1315,IL_00B1,1316,IL_00EA
+52512,CoachAttributes,coachPhysio,T,60,60,1,0,1315,IL_024F,1316,IL_0312
+52512,CoachAttributes,coachPlaymaker,T,45,45,1,0,1315,IL_0141,1316,IL_01AA
+52512,CoachAttributes,coachPressing,T,38,38,1,0,1315,IL_00C3,1316,IL_0102
+52512,CoachAttributes,coachResources,T,39,39,1,0,1315,IL_00D5,1316,IL_011A
+52512,CoachAttributes,coachRotation,T,51,51,1,0,1315,IL_01AD,1316,IL_023A
+52512,CoachAttributes,coachSittingBack,T,44,44,1,0,1315,IL_012F,1316,IL_0192
+52512,CoachAttributes,coachTactical,T,67,67,1,0,1315,IL_02CD,1316,IL_03BA
+52512,CoachAttributes,coachTactics,T,61,61,1,0,1315,IL_0261,1316,IL_032A
+52512,CoachAttributes,coachTechnical,T,66,66,1,0,1315,IL_02BB,1316,IL_03A2
+52512,CoachAttributes,coachTechnique,T,30,30,1,0,1315,IL_0033,1316,IL_0042
+52512,CoachAttributes,coachTempo,T,52,52,1,0,1315,IL_01BF,1316,IL_0252
+52512,CoachAttributes,coachTrainHard,T,50,50,1,0,1315,IL_019B,1316,IL_0222
+52512,CoachAttributes,coachUseOfSubs,T,46,46,1,0,1315,IL_0153,1316,IL_01C2
+52512,CoachAttributes,coachWidth,T,53,53,1,0,1315,IL_01D1,1316,IL_026A
+52512,CoachAttributes,coachYoungsters,T,40,40,1,0,1315,IL_00E7,1316,IL_0132
+52512,Contrato Coach,apearsBonus,C,72,72,4,0,356,IL_0015,357,IL_0012
+52512,Contrato Coach,cPointer,C,8,,4,,356,IL_0039,,
+52512,Contrato Coach,cleanSheetBonus,C,80,80,4,0,356,IL_0027,357,IL_002A
+52512,Contrato Coach,contrato,R,0,,4,,1181,IL_0015,,
+52512,Contrato Coach,dataFimAno,C,34,34,2,0,356,IL_00C9,357,IL_00D2
+52512,Contrato Coach,dataFimDM,C,32,32,2,0,356,IL_00DB,357,IL_00EA
+52512,Contrato Coach,dataInicioAno,C,26,26,2,0,356,IL_00ED,357,IL_0102
+52512,Contrato Coach,dataInicioDM,C,24,24,2,0,356,IL_00FF,357,IL_011A
+52512,Contrato Coach,happiness,C,48,48,1,0,356,IL_00B7,357,IL_00BA
+52512,Contrato Coach,pPointer,C,4,,4,,356,IL_004B,,
+52512,Contrato Coach,salario,C,16,16,4,0,356,IL_005D,357,IL_0042
+52512,Contrato Coach,squadNumber,C,49,49,1,0,356,IL_006F,357,IL_005A
+52512,Contrato Coach,squadStatus,C,37,37,1,0,356,IL_0081,357,IL_0072
+52512,Contrato Coach,transfLoanStatus,C,39,39,1,0,356,IL_0093,357,IL_008A
+52512,Contrato Coach,unhappy,C,40,40,8,0,356,IL_00A5,357,IL_00A2
+52512,Contrato Player,apearsBonus,C,72,72,4,0,356,IL_0015,357,IL_0012
+52512,Contrato Player,cPointer,C,8,,4,,356,IL_0039,,
+52512,Contrato Player,cleanSheetBonus,C,80,80,4,0,356,IL_0027,357,IL_002A
+52512,Contrato Player,contrato,R,0,,4,,1181,IL_0015,,
+52512,Contrato Player,dataFimAno,C,34,34,2,0,356,IL_00C9,357,IL_00D2
+52512,Contrato Player,dataFimDM,C,32,32,2,0,356,IL_00DB,357,IL_00EA
+52512,Contrato Player,dataInicioAno,C,26,26,2,0,356,IL_00ED,357,IL_0102
+52512,Contrato Player,dataInicioDM,C,24,24,2,0,356,IL_00FF,357,IL_011A
+52512,Contrato Player,happiness,C,48,48,1,0,356,IL_00B7,357,IL_00BA
+52512,Contrato Player,pPointer,C,4,,4,,356,IL_004B,,
+52512,Contrato Player,salario,C,16,16,4,0,356,IL_005D,357,IL_0042
+52512,Contrato Player,squadNumber,C,49,49,1,0,356,IL_006F,357,IL_005A
+52512,Contrato Player,squadStatus,C,37,37,1,0,356,IL_0081,357,IL_0072
+52512,Contrato Player,transfLoanStatus,C,39,39,1,0,356,IL_0093,357,IL_008A
+52512,Contrato Player,unhappy,C,40,40,8,0,356,IL_00A5,357,IL_00A2
+52512,Personalidade Coach,Adaptability,S,28,28,1,0,672,IL_000F,673,IL_0012
+52512,Personalidade Coach,Ambition,S,29,29,1,0,672,IL_0021,673,IL_002A
+52512,Personalidade Coach,Controversy,S,35,35,1,0,672,IL_0033,673,IL_0042
+52512,Personalidade Coach,Loyalty,S,30,30,1,0,672,IL_0045,673,IL_005A
+52512,Personalidade Coach,Pressure,S,31,31,1,0,672,IL_0057,673,IL_0072
+52512,Personalidade Coach,Professional,S,32,32,1,0,672,IL_0069,673,IL_008A
+52512,Personalidade Coach,Sportmanship,S,33,33,1,0,672,IL_007B,673,IL_00A2
+52512,Personalidade Coach,Temperament,S,34,34,1,0,672,IL_008D,673,IL_00BA
+52512,Personalidade Player,Adaptability,S,28,28,1,0,672,IL_000F,673,IL_0012
+52512,Personalidade Player,Ambition,S,29,29,1,0,672,IL_0021,673,IL_002A
+52512,Personalidade Player,Controversy,S,35,35,1,0,672,IL_0033,673,IL_0042
+52512,Personalidade Player,Loyalty,S,30,30,1,0,672,IL_0045,673,IL_005A
+52512,Personalidade Player,Pressure,S,31,31,1,0,672,IL_0057,673,IL_0072
+52512,Personalidade Player,Professional,S,32,32,1,0,672,IL_0069,673,IL_008A
+52512,Personalidade Player,Sportmanship,S,33,33,1,0,672,IL_007B,673,IL_00A2
+52512,Personalidade Player,Temperament,S,34,34,1,0,672,IL_008D,673,IL_00BA
+52512,Player,ID,P,20,,4,,747,IL_01BE,,
+52512,Player,ID preliminar,P,256,,4,,747,IL_007C,,
+52512,Player,comum,P,52,288,4,236,747,IL_01F4,749,IL_0116
+52512,Player,país,P,80,316,4,236,747,IL_0206,749,IL_012E
+52512,Player,primeiro,P,44,280,4,236,747,IL_01D0,749,IL_00E6
+52512,Player,sobrenome,P,48,284,4,236,747,IL_01E2,749,IL_00FE
+52512,PlayerInfo,Altura,P,-262,-262,2,0,715,IL_003F,716,IL_004E
+52512,PlayerInfo,AnoNasc,P,74,74,2,0,715,IL_00E1,716,IL_0126
+52512,PlayerInfo,AskValue,P,-252,-252,4,0,715,IL_00F3,716,IL_013E
+52512,PlayerInfo,Ca,P,-272,-272,2,0,715,IL_001B,716,IL_001E
+52512,PlayerInfo,CurRep,P,-276,-276,2,0,715,IL_0075,716,IL_0096
+52512,PlayerInfo,DiaMesNasc,P,72,72,2,0,715,IL_00CF,716,IL_010E
+52512,PlayerInfo,Fitness,P,-284,-284,2,0,715,IL_00BD,716,IL_00F6
+52512,PlayerInfo,HomeRep,P,-278,-278,2,0,715,IL_0063,716,IL_007E
+52512,PlayerInfo,IntCaps,P,91,91,1,0,715,IL_0129,716,IL_0186
+52512,PlayerInfo,IntGoals,P,93,93,1,0,715,IL_013B,716,IL_019E
+52512,PlayerInfo,Jadeness,P,-280,-280,2,0,715,IL_0099,716,IL_00C6
+52512,PlayerInfo,MatchEx,P,-282,-282,2,0,715,IL_00AB,716,IL_00DE
+52512,PlayerInfo,Morale,P,-220,-220,1,0,715,IL_0171,716,IL_01E6
+52512,PlayerInfo,Pa,P,-270,-270,2,0,715,IL_002D,716,IL_0036
+52512,PlayerInfo,Peso,P,-264,-264,2,0,715,IL_0051,716,IL_0066
+52512,PlayerInfo,PrefMoves,P,-84,-84,8,0,715,IL_0117,716,IL_016E
+52512,PlayerInfo,SubCaps,P,92,92,1,0,715,IL_014D,716,IL_01B6
+52512,PlayerInfo,SubGoals,P,94,94,1,0,715,IL_015F,716,IL_01CE
+52512,PlayerInfo,Value,P,-256,-256,4,0,715,IL_0105,716,IL_0156
+52512,PlayerInfo,WorldRep,P,-274,-274,2,0,715,IL_0087,716,IL_00AE
+52512,atributos,Acceleration,A,88,88,1,0,958,IL_031B,959,IL_0342
+52512,atributos,Aggression,A,99,99,1,0,958,IL_0418,959,IL_044A
+52512,atributos,Agility,A,100,100,1,0,958,IL_042F,959,IL_0462
+52512,atributos,Anticipation,A,71,71,1,0,958,IL_0207,959,IL_0222
+52512,atributos,Balance,A,96,96,1,0,958,IL_03D3,959,IL_0402
+52512,atributos,Bravery,A,97,97,1,0,958,IL_03EA,959,IL_041A
+52512,atributos,Composure,A,106,106,1,0,958,IL_04B9,959,IL_04F2
+52512,atributos,Concentration,A,107,107,1,0,958,IL_04D0,959,IL_050A
+52512,atributos,Consistency,A,98,98,1,0,958,IL_0401,959,IL_0432
+52512,atributos,Corner,A,81,81,1,0,958,IL_02BF,959,IL_02E2
+52512,atributos,Creativity,A,63,63,1,0,958,IL_01F0,959,IL_020A
+52512,atributos,Crossing,A,53,53,1,0,958,IL_010A,959,IL_011A
+52512,atributos,Decision,A,72,72,1,0,958,IL_021E,959,IL_023A
+52512,atributos,Determination,A,105,105,1,0,958,IL_04A2,959,IL_04DA
+52512,atributos,Dirtiness,A,95,95,1,0,958,IL_03BC,959,IL_03EA
+52512,atributos,Dribling,A,54,54,1,0,958,IL_0121,959,IL_0132
+52512,atributos,Finishing,A,55,55,1,0,958,IL_0138,959,IL_014A
+52512,atributos,FirstTouch,A,76,76,1,0,958,IL_024C,959,IL_026A
+52512,atributos,Flair,A,80,80,1,0,958,IL_02A8,959,IL_02CA
+52512,atributos,GkAerialAbility,A,65,65,1,0,958,IL_0024,959,IL_002A
+52512,atributos,GkCmdOfArea,A,66,66,1,0,958,IL_003B,959,IL_0042
+52512,atributos,GkCommunication,A,67,67,1,0,958,IL_0052,959,IL_005A
+52512,atributos,GkEccentricity,A,85,85,1,0,958,IL_0097,959,IL_00A2
+52512,atributos,GkHandling,A,64,64,1,0,958,IL_000D,959,IL_0012
+52512,atributos,GkKicking,A,68,68,1,0,958,IL_0069,959,IL_0072
+52512,atributos,GkOneOnOnes,A,73,73,1,0,958,IL_00F3,959,IL_0102
+52512,atributos,GkReflexes,A,75,75,1,0,958,IL_00DC,959,IL_00EA
+52512,atributos,GkRushingOut,A,86,86,1,0,958,IL_00AE,959,IL_00BA
+52512,atributos,GkTendencyToPunch,A,87,87,1,0,958,IL_00C5,959,IL_00D2
+52512,atributos,GkThrowing,A,69,69,1,0,958,IL_0080,959,IL_008A
+52512,atributos,Heading,A,56,56,1,0,958,IL_014F,959,IL_0162
+52512,atributos,ImpMatch,A,101,101,1,0,958,IL_0446,959,IL_047A
+52512,atributos,Influence,A,94,94,1,0,958,IL_03A5,959,IL_03D2
+52512,atributos,InjuryProne,A,102,102,1,0,958,IL_045D,959,IL_0492
+52512,atributos,Jumping,A,93,93,1,0,958,IL_038E,959,IL_03BA
+52512,atributos,LeftFoot,A,78,78,1,0,958,IL_027A,959,IL_029A
+52512,atributos,LongShots,A,57,57,1,0,958,IL_0166,959,IL_017A
+52512,atributos,LongThrows,A,84,84,1,0,958,IL_0304,959,IL_032A
+52512,atributos,Marking,A,58,58,1,0,958,IL_017D,959,IL_0192
+52512,atributos,NaturalFitness,A,104,104,1,0,958,IL_048B,959,IL_04C2
+52512,atributos,OffTheBall,A,59,59,1,0,958,IL_0194,959,IL_01AA
+52512,atributos,Pace,A,92,92,1,0,958,IL_0377,959,IL_03A2
+52512,atributos,Passing,A,60,60,1,0,958,IL_01AB,959,IL_01C2
+52512,atributos,Penalty,A,61,61,1,0,958,IL_01C2,959,IL_01DA
+52512,atributos,Positioning,A,74,74,1,0,958,IL_0235,959,IL_0252
+52512,atributos,RightFoot,A,79,79,1,0,958,IL_0291,959,IL_02B2
+52512,atributos,SetPieces,A,89,89,1,0,958,IL_0332,959,IL_035A
+52512,atributos,Stamia,A,91,91,1,0,958,IL_0360,959,IL_038A
+52512,atributos,Strength,A,90,90,1,0,958,IL_0349,959,IL_0372
+52512,atributos,Tackling,A,62,62,1,0,958,IL_01D9,959,IL_01F2
+52512,atributos,TeamWork,A,82,82,1,0,958,IL_02D6,959,IL_02FA
+52512,atributos,Technique,A,77,77,1,0,958,IL_0263,959,IL_0282
+52512,atributos,Versatility,A,103,103,1,0,958,IL_0474,959,IL_04AA
+52512,atributos,WorkRate,A,83,83,1,0,958,IL_02ED,959,IL_0312
+52512,lesoes,B+20,B,20,20,1,0,747,IL_0058,749,IL_005C
+52512,lesoes,B+32,B,32,32,1,0,747,IL_0031,749,IL_0034
+52512,posicoes,NewPosAtcCenter,A,50,50,1,0,844,IL_0207,845,IL_0222
+52512,posicoes,NewPosAtcMidCenter,A,48,49,1,1,844,IL_01F0,845,IL_020A
+52512,posicoes,NewPosAtcMidLeft,A,47,47,1,0,844,IL_01C2,845,IL_01DA
+52512,posicoes,NewPosAtcMidRight,A,49,48,1,-1,844,IL_01D9,845,IL_01F2
+52512,posicoes,NewPosCenterDefender,A,41,41,1,0,844,IL_0138,845,IL_014A
+52512,posicoes,NewPosDefCM,A,43,43,1,0,844,IL_0166,845,IL_017A
+52512,posicoes,NewPosLeftDefender,A,40,40,1,0,844,IL_0121,845,IL_0132
+52512,posicoes,NewPosMidCenter,A,45,45,1,0,844,IL_0194,845,IL_01AA
+52512,posicoes,NewPosMidLeft,A,44,44,1,0,844,IL_017D,845,IL_0192
+52512,posicoes,NewPosMidRight,A,46,46,1,0,844,IL_01AB,845,IL_01C2
+52512,posicoes,NewPosRightDefender,A,42,42,1,0,844,IL_014F,845,IL_0162
+52512,posicoes,NewPosWingBL,A,51,51,1,0,844,IL_021E,845,IL_023A
+52512,posicoes,NewPosWingBR,A,52,52,1,0,844,IL_0235,845,IL_0252
+52512,posicoes,PosAtacker,A,34,34,1,0,844,IL_0097,845,IL_00A2
+52512,posicoes,PosAtcMid,A,33,33,1,0,844,IL_0080,845,IL_008A
+52512,posicoes,PosCenterSide,A,39,39,1,0,844,IL_010A,845,IL_011A
+52512,posicoes,PosDefMid,A,31,31,1,0,844,IL_0052,845,IL_005A
+52512,posicoes,PosDefender,A,30,30,1,0,844,IL_003B,845,IL_0042
+52512,posicoes,PosFreeRole,A,36,36,1,0,844,IL_00C5,845,IL_00D2
+52512,posicoes,PosGK,A,28,28,1,0,844,IL_000D,845,IL_0012
+52512,posicoes,PosLeftSide,A,38,38,1,0,844,IL_00F3,845,IL_0102
+52512,posicoes,PosMidfielder,A,32,32,1,0,844,IL_0069,845,IL_0072
+52512,posicoes,PosRightSide,A,37,37,1,0,844,IL_00DC,845,IL_00EA
+52512,posicoes,PosSweeper,A,29,29,1,0,844,IL_0024,845,IL_002A
+52512,posicoes,PosWingBack,A,35,35,1,0,844,IL_00AE,845,IL_00BA
+52512,relacoes,H+4,H,4,,4,,747,IL_0136,,
+52512,relacoes,H+8,H,8,,4,,747,IL_012D,,
+52512,relacoes,P+208,P,208,,4,,747,IL_0124,,
+52512,relacoes,referencePtr,E,0,0,4,0,1331,IL_0033,1332,IL_0048
+52512,relacoes,type1,E,4,4,1,0,1331,IL_000B,1332,IL_000E
+52512,relacoes,type3,E,6,6,1,0,1331,IL_0019,1332,IL_0022
+52512,relacoes,value,E,7,7,1,0,1331,IL_0027,1332,IL_0036

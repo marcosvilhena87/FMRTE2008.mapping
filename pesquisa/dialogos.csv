@@ -1,0 +1,13 @@
+rid,origem,construtor,atribuicao,modo,tipo,IL485,IL486,retorno,unidade,chamadas_posteriores
+228,FM_Editor.UserControls.clubsAffiliations::btnSearchMainClub_Click,IL_0000,IL_002D,0,ClubsNames,IL_002D,IL_002D,IL_003C,índice Teams,999 1000 1001
+229,FM_Editor.UserControls.clubsAffiliations::btnSearchOtherClub_Click,IL_0000,IL_002D,0,ClubsNames,IL_002D,IL_002D,IL_003C,índice Teams,999 1000 1001
+257,FM_Editor.UserControls.staffInformation::btnPlayerFirstName_Click,IL_0000,IL_002D,1,PlayerFirstName,IL_0037,IL_0052,IL_0042,ponteiro nome,1228
+258,FM_Editor.UserControls.staffInformation::btnPlayerLastName_Click,IL_0000,IL_002D,2,PlayerSecondName,IL_0037,IL_0052,IL_0042,ponteiro nome,1229
+259,FM_Editor.UserControls.staffInformation::btnPlayerCommonName_Click,IL_0000,IL_002D,3,PlayerCommonName,IL_0037,IL_0052,IL_0042,ponteiro nome,1230
+416,FM_Editor.UserControls.personInformation::btnPlayerFirstName_Click,IL_0000,IL_002D,1,PlayerFirstName,IL_0037,IL_0052,IL_0042,ponteiro nome,726 748 735
+417,FM_Editor.UserControls.personInformation::btnPlayerLastName_Click,IL_0000,IL_002D,2,PlayerSecondName,IL_0037,IL_0052,IL_0042,ponteiro nome,728 748 737
+418,FM_Editor.UserControls.personInformation::btnPlayerCommonName_Click,IL_0000,IL_002D,3,PlayerCommonName,IL_0037,IL_0052,IL_0042,ponteiro nome,730 748 739
+550,FM_Editor.UserControls.relation::searchPlayer,IL_0000,IL_0008,4,Players,IL_0041,IL_0037,IL_0042,ponteiro pessoa,1329 1328 1189 1328 1187 1328 1188
+551,FM_Editor.UserControls.relation::searchNation,IL_0000,IL_002D,6,Nations,IL_004B,IL_0041,IL_0042,índice Teams,999 1000 1329 1328 509
+552,FM_Editor.UserControls.relation::searchClub,IL_0000,padrão,0,ClubsNames,IL_002D,IL_002D,IL_003B,índice Teams,999 1000 1329 1328 974
+1084,FM_Editor.UserControls.cloneCenter::btnCloneCentAddPlayer_Click,IL_0000,IL_0008,4,Players,IL_0041,IL_0037,IL_003C,ponteiro pessoa,773 769 760 768

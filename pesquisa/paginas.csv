@@ -1,0 +1,30 @@
+grupo,IL110,chave,idioma,caso,IL116,currentPage,modo,chamada,auxiliar,controle,load
+s técnico,IL_0336,staffDetails,0014,3,IL_0234,staffDetails,,IL_0255,117,FM_Editor.UserControls.staffInformation,263
+s técnico,IL_0361,staffAttributes,0103,4,IL_025B,staffAttributes,,IL_027C,118,FM_Editor.UserControls.staffAttributes,205
+s técnico,IL_038C,staffContract,0018,14,IL_03E7,staffContract,2,IL_0409,126,FM_Editor.UserControls.contractsInformation,279
+s técnico,IL_03B7,staffRelations,0019,0,IL_01BC,staffRelations,2,IL_01DE,122,FM_Editor.UserControls.relations,1154
+s humano,IL_03E7,staffDetails,0014,3,IL_0234,staffDetails,,IL_0255,117,FM_Editor.UserControls.staffInformation,263
+s humano,IL_0412,staffAttributes,0103,4,IL_025B,staffAttributes,,IL_027C,118,FM_Editor.UserControls.staffAttributes,205
+s humano,IL_043D,staffContract,0018,14,IL_03E7,staffContract,2,IL_0409,126,FM_Editor.UserControls.contractsInformation,279
+s híbrido,IL_046D,playerAndStaffDetails,0014,16,IL_0437,playerAndStaffDetails,2,IL_0459,129,FM_Editor.UserControls.personInformation,422
+s híbrido,IL_0498,staffAttributes,0103,4,IL_025B,staffAttributes,,IL_027C,118,FM_Editor.UserControls.staffAttributes,205
+s híbrido,IL_04C3,playerAndStaffAttributes,0015,9,IL_031F,playerAndStaffAttributes,2,IL_0341,123,FM_Editor.UserControls.playersAttributes,1133
+s híbrido,IL_04EE,playerAndStaffPositions,0016,10,IL_0347,playerAndStaffPositions,2,IL_0369,124,FM_Editor.UserControls.playersPositions,394
+s híbrido,IL_0519,playerStaffPrefMoves,0017,12,IL_0397,playersPrefMoves,2,IL_03B9,125,FM_Editor.UserControls.playersPrefMoves,19
+s híbrido,IL_0544,staffContract,0018,14,IL_03E7,staffContract,2,IL_0409,126,FM_Editor.UserControls.contractsInformation,279
+s híbrido,IL_056F,playerAndStaffRelations,0019,1,IL_01E4,playerAndStaffRelations,1,IL_0206,122,FM_Editor.UserControls.relations,1154
+p,IL_082C,playerDetails,0014,17,IL_045F,playerDetails,0,IL_0481,129,FM_Editor.UserControls.personInformation,422
+p,IL_0857,playerAttributes,0015,8,IL_02F7,playerAttributes,0,IL_0319,123,FM_Editor.UserControls.playersAttributes,1133
+p,IL_0882,playerPositions,0016,11,IL_036F,playerPositions,0,IL_0391,124,FM_Editor.UserControls.playersPositions,394
+p,IL_08AD,playersPrefMoves,0017,13,IL_03BF,playersPrefMoves,0,IL_03E1,125,FM_Editor.UserControls.playersPrefMoves,19
+p,IL_08D8,playerContract,0018,15,IL_040F,playerContract,0,IL_0431,126,FM_Editor.UserControls.contractsInformation,279
+p,IL_0903,playerRelations,0019,2,IL_020C,playerRelations,0,IL_022E,122,FM_Editor.UserControls.relations,1154
+p,IL_092E,cloneCenter,5000,7,IL_02D0,cloneCenter,,IL_02F1,121,FM_Editor.UserControls.cloneCenter,1083
+n,IL_09AC,nationDetails,0020,6,IL_02A9,nationDetails,,IL_02CA,127,FM_Editor.UserControls.nationsInformation,1161
+n,IL_09D7,clubPlayers,0100,18,IL_0487,clubPlayers,,IL_04A8,120,FMRTE.UserControls.clubsPlayers,1138
+c clube,IL_0AA4,clubDetails,0021,19,IL_04AE,clubDetails,,IL_04CF,130,FM_Editor.UserControls.clubInformation,577
+c clube,IL_0ACF,clubPlayers,0100,18,IL_0487,clubPlayers,,IL_04A8,120,FMRTE.UserControls.clubsPlayers,1138
+c clube,IL_0AFA,clubAffiliations,0036,20,IL_04D5,clubAffiliations,,IL_04F6,119,FM_Editor.UserControls.clubsAffiliations,216
+c seleção,IL_0B78,nationDetails,0020,6,IL_02A9,nationDetails,,IL_02CA,127,FM_Editor.UserControls.nationsInformation,1161
+c seleção,IL_0BA3,clubPlayers,0100,18,IL_0487,clubPlayers,,IL_04A8,120,FMRTE.UserControls.clubsPlayers,1138
+l,IL_0C1D,leagueStandings,0101,5,IL_0282,leagueStandings,,IL_02A3,128,FMRTE.UserControls.leagueStandings,234

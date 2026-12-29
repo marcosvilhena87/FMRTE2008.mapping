@@ -2,6 +2,10 @@
 
 Este repositório documenta como o editor [FMRTE2008](https://github.com/marcosvilhena87/FMRTE2008) se organiza internamente e como suas rotinas se relacionam. O executável original é a fonte primária. A reconstrução modernizada e os testes em partidas pertencem a projetos separados.
 
+## [Fase 03 — Pesquisa, indexação e resolução de entidades](pesquisa/README.md)
+
+O [inventário de 327 métodos](pesquisa/metodos.csv) acompanha 18.064 instruções. As matrizes de [diálogos](pesquisa/dialogos.csv), [páginas](pesquisa/paginas.csv) e [perfis](pesquisa/perfis.csv) distinguem índices, ponteiros, modos da interface e marcadores de cada build.
+
 ## [Fase 02 — Versões e gerenciamento de memória](memoria/README.md)
 
 A [comparação dos quatro perfis](memoria/comparacao.csv) identifica a origem de cada atribuição. O [inventário dos 320 offsets](memoria/offsets.csv) distingue o caminho principal de seletores alternativos. Consulte também a [rastreabilidade CIL](memoria/instrucoes.csv), os [consumidores de leitura e gravação](memoria/consumidores.csv) e a [auditoria dos recursos](memoria/recursos.csv).

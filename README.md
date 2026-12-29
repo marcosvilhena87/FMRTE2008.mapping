@@ -2,6 +2,10 @@
 
 Este repositório documenta como o editor [FMRTE2008](https://github.com/marcosvilhena87/FMRTE2008) se organiza internamente e como suas rotinas se relacionam. O executável original é a fonte primária. A reconstrução modernizada e os testes em partidas pertencem a projetos separados.
 
+## [Fase 09.1 — Consolidação das preferências](preferencias/consolidacao/README.md)
+
+A auditoria liga as 550 chaves aos usos, verifica 69 pares de acessores e separa dez reconversões com caminho de escrita de duas restritas ao objeto. A [matriz de persistência](preferencias/consolidacao/persistencia.csv) compara dez cenários simulados.
+
 ## [Fase 09 — Configurações, idiomas e preferências globais](preferencias/README.md)
 
 A auditoria reúne 348 métodos, 550 [chaves de idioma](preferencias/idiomas.csv) e 56 [conversões monetárias](preferencias/moedas.csv). Segue a configuração desde o XML até a confirmação, o cancelamento e a recarga.

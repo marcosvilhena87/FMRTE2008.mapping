@@ -84,6 +84,8 @@ O índice zero na matriz significa ausência. Foram preservados espaços externo
 |Jogador|422 → 423|2|Divisão do valor e preço pedido|
 |Clube|577 → 578|5|Divisão de saldo, orçamento restante, transferências, salários e gasto salarial|
 
+A [auditoria da Fase 09.1](consolidacao/README.md) confirmou dez caminhos de escrita entre as doze reconversões. As duas de GoalBonus ficam no objeto gerenciado.
+
 Dos 56 locais de conversão, 12 em 281 reaplicam a conversão de exibição. Afetam bônus de participação, jogo sem sofrer gols, gol, salário contratual, preço acordado e salário do empréstimo. Exemplo aritmético para 10.000 libras sem edição do valor exibido. Em euros, 14.500 → 21.025. Em dólares, 19.300 → 37.249. O resultado indica o valor encaminhado ao setter quando o ramo é atingido. Persistência em partida não foi testada. 244 e 403 apenas informam a moeda via chave 1001.
 
 ## 09.7 — Escala e depuração

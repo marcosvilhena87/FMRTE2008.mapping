@@ -1,0 +1,149 @@
+build,rid,IL,expressao,bytes,simbolo,caminho
+44497,1022,IL_0007,N+284,4,FMRTE.GameClasses.Clubs::OffsetClubInformation,carga Club
+44497,1022,IL_000E,F,4,,carga Club
+44497,1024,IL_000D,F+4,4,FMRTE.GameClasses.Clubs::OffsetCash,condicional
+44497,1024,IL_0024,F+68,4,FMRTE.GameClasses.Clubs::OffsetTransferBudget,condicional
+44497,1024,IL_003B,F+184,4,FMRTE.GameClasses.Clubs::OffsetWageBudget,condicional
+44497,1024,IL_0052,F+64,4,FMRTE.GameClasses.Clubs::OffsetBudgetRemain,condicional
+44497,1024,IL_0069,F+192,4,FMRTE.GameClasses.Clubs::OffsetWageUsed,condicional
+44497,1024,IL_0080,F+72,1,FMRTE.GameClasses.Clubs::OffsetAvaiablePercentage,condicional
+44497,1053,IL_0034,N+56,4,FMRTE.GameClasses.Clubs::OffsetShortName,carga Club
+44497,1053,IL_0046,N+40,4,FMRTE.GameClasses.Clubs::OffsetLongName,carga Club
+44497,1053,IL_0058,N+244,4,FMRTE.GameClasses.Clubs::OffsetAverageAttend,carga Club
+44497,1053,IL_006A,N+20,4,FMRTE.GameClasses.Clubs::OffsetClubID,carga Club
+44497,1053,IL_007C,N+235,1,FMRTE.GameClasses.Clubs::OffsetFacilities,carga Club
+44497,1053,IL_008E,N+252,4,FMRTE.GameClasses.Clubs::OffsetMaximumAttend,carga Club
+44497,1053,IL_00A0,N+248,4,FMRTE.GameClasses.Clubs::OffsetMinimumAttend,carga Club
+44497,1053,IL_00B2,N+232,2,FMRTE.GameClasses.Clubs::OffsetMorale,carga Club
+44497,1053,IL_00C4,N+234,1,FMRTE.GameClasses.Clubs::OffsetProfessionalStatus,carga Club
+44497,1053,IL_00D6,N+224,1,FMRTE.GameClasses.Clubs::OffsetYouthAcademy,carga Club
+44497,1053,IL_00E8,N+225,1,FMRTE.GameClasses.Clubs::OffsetYouthSetup,carga Club
+44497,1053,IL_00FA,N+220,4,FMRTE.GameClasses.Clubs::OffsetClubNationPtr,carga Club
+44497,1053,IL_0118,T+108,4,FMRTE.GameClasses.Teams::OffsetTeamStadiumPtr,carga Club
+44497,1053,IL_0140,T+84,4,FMRTE.GameClasses.Teams::OffsetTeamLeaguePtr,carga Club
+44497,1053,IL_0157,T+112,2,FMRTE.GameClasses.Teams::OffsetTeamReputation,carga Club
+44497,1053,IL_016E,T+96,1,FMRTE.GameClasses.Teams::OffsetTeamLastPosition,carga Club
+44497,1053,IL_0184,N+108,1,FMRTE.GameClasses.Teams::OffsetTeamsTotalTeams,carga Club
+44497,1053,IL_01A2,N+104,4,FMRTE.GameClasses.Teams::OffsetTeamsTeamsListPtr,carga Club
+44497,1053,IL_01BD,D(N+104)+4i,4,,carga Club
+44497,1056,IL_0011,N+308+4,1,FMRTE.GameClasses.Clubs::OffsetClubTotalAffs,carga Club
+44497,1056,IL_001C,N+308,4,,carga Club
+44497,1059,IL_0002,D(N+308)+4i,4,,condicional
+44497,1059,IL_0019,A+0,4,FMRTE.GameClasses.Clubs::OffsetClubAffMainClubPtr,condicional
+44497,1059,IL_0030,A+4,4,FMRTE.GameClasses.Clubs::OffsetClubAffOtherClubPtr,condicional
+44497,1059,IL_0047,A+12,4,FMRTE.GameClasses.Clubs::OffsetClubAffFrindshipType,condicional
+44497,1059,IL_005E,A+44,4,FMRTE.GameClasses.Clubs::OffsetClubAffAnualPayment,condicional
+44497,1059,IL_0075,A+16,2,FMRTE.GameClasses.Clubs::OffsetClubAffBenefitType,condicional
+44497,1059,IL_008C,A+24,2,FMRTE.GameClasses.Clubs::OffsetClubAffDataDay,condicional
+44497,1059,IL_00A3,A+26,2,FMRTE.GameClasses.Clubs::OffsetClubAffDataYear,condicional
+48774,1022,IL_0007,N+284,4,FMRTE.GameClasses.Clubs::OffsetClubInformation,carga Club
+48774,1022,IL_000E,F,4,,carga Club
+48774,1024,IL_000D,F+4,4,FMRTE.GameClasses.Clubs::OffsetCash,condicional
+48774,1024,IL_0024,F+68,4,FMRTE.GameClasses.Clubs::OffsetTransferBudget,condicional
+48774,1024,IL_003B,F+184,4,FMRTE.GameClasses.Clubs::OffsetWageBudget,condicional
+48774,1024,IL_0052,F+64,4,FMRTE.GameClasses.Clubs::OffsetBudgetRemain,condicional
+48774,1024,IL_0069,F+192,4,FMRTE.GameClasses.Clubs::OffsetWageUsed,condicional
+48774,1024,IL_0080,F+72,1,FMRTE.GameClasses.Clubs::OffsetAvaiablePercentage,condicional
+48774,1053,IL_0034,N+56,4,FMRTE.GameClasses.Clubs::OffsetShortName,carga Club
+48774,1053,IL_0046,N+40,4,FMRTE.GameClasses.Clubs::OffsetLongName,carga Club
+48774,1053,IL_0058,N+244,4,FMRTE.GameClasses.Clubs::OffsetAverageAttend,carga Club
+48774,1053,IL_006A,N+20,4,FMRTE.GameClasses.Clubs::OffsetClubID,carga Club
+48774,1053,IL_007C,N+235,1,FMRTE.GameClasses.Clubs::OffsetFacilities,carga Club
+48774,1053,IL_008E,N+252,4,FMRTE.GameClasses.Clubs::OffsetMaximumAttend,carga Club
+48774,1053,IL_00A0,N+248,4,FMRTE.GameClasses.Clubs::OffsetMinimumAttend,carga Club
+48774,1053,IL_00B2,N+232,2,FMRTE.GameClasses.Clubs::OffsetMorale,carga Club
+48774,1053,IL_00C4,N+234,1,FMRTE.GameClasses.Clubs::OffsetProfessionalStatus,carga Club
+48774,1053,IL_00D6,N+224,1,FMRTE.GameClasses.Clubs::OffsetYouthAcademy,carga Club
+48774,1053,IL_00E8,N+225,1,FMRTE.GameClasses.Clubs::OffsetYouthSetup,carga Club
+48774,1053,IL_00FA,N+220,4,FMRTE.GameClasses.Clubs::OffsetClubNationPtr,carga Club
+48774,1053,IL_0118,T+108,4,FMRTE.GameClasses.Teams::OffsetTeamStadiumPtr,carga Club
+48774,1053,IL_0140,T+84,4,FMRTE.GameClasses.Teams::OffsetTeamLeaguePtr,carga Club
+48774,1053,IL_0157,T+112,2,FMRTE.GameClasses.Teams::OffsetTeamReputation,carga Club
+48774,1053,IL_016E,T+96,1,FMRTE.GameClasses.Teams::OffsetTeamLastPosition,carga Club
+48774,1053,IL_0184,N+108,1,FMRTE.GameClasses.Teams::OffsetTeamsTotalTeams,carga Club
+48774,1053,IL_01A2,N+104,4,FMRTE.GameClasses.Teams::OffsetTeamsTeamsListPtr,carga Club
+48774,1053,IL_01BD,D(N+104)+4i,4,,carga Club
+48774,1056,IL_0011,N+308+4,1,FMRTE.GameClasses.Clubs::OffsetClubTotalAffs,carga Club
+48774,1056,IL_001C,N+308,4,,carga Club
+48774,1059,IL_0002,D(N+308)+4i,4,,condicional
+48774,1059,IL_0019,A+0,4,FMRTE.GameClasses.Clubs::OffsetClubAffMainClubPtr,condicional
+48774,1059,IL_0030,A+4,4,FMRTE.GameClasses.Clubs::OffsetClubAffOtherClubPtr,condicional
+48774,1059,IL_0047,A+12,4,FMRTE.GameClasses.Clubs::OffsetClubAffFrindshipType,condicional
+48774,1059,IL_005E,A+44,4,FMRTE.GameClasses.Clubs::OffsetClubAffAnualPayment,condicional
+48774,1059,IL_0075,A+16,2,FMRTE.GameClasses.Clubs::OffsetClubAffBenefitType,condicional
+48774,1059,IL_008C,A+24,2,FMRTE.GameClasses.Clubs::OffsetClubAffDataDay,condicional
+48774,1059,IL_00A3,A+26,2,FMRTE.GameClasses.Clubs::OffsetClubAffDataYear,condicional
+52395,1022,IL_0007,N+284,4,FMRTE.GameClasses.Clubs::OffsetClubInformation,carga Club
+52395,1022,IL_000E,F,4,,carga Club
+52395,1024,IL_000D,F+4,4,FMRTE.GameClasses.Clubs::OffsetCash,condicional
+52395,1024,IL_0024,F+68,4,FMRTE.GameClasses.Clubs::OffsetTransferBudget,condicional
+52395,1024,IL_003B,F+184,4,FMRTE.GameClasses.Clubs::OffsetWageBudget,condicional
+52395,1024,IL_0052,F+64,4,FMRTE.GameClasses.Clubs::OffsetBudgetRemain,condicional
+52395,1024,IL_0069,F+192,4,FMRTE.GameClasses.Clubs::OffsetWageUsed,condicional
+52395,1024,IL_0080,F+72,1,FMRTE.GameClasses.Clubs::OffsetAvaiablePercentage,condicional
+52395,1053,IL_0034,N+56,4,FMRTE.GameClasses.Clubs::OffsetShortName,carga Club
+52395,1053,IL_0046,N+40,4,FMRTE.GameClasses.Clubs::OffsetLongName,carga Club
+52395,1053,IL_0058,N+244,4,FMRTE.GameClasses.Clubs::OffsetAverageAttend,carga Club
+52395,1053,IL_006A,N+20,4,FMRTE.GameClasses.Clubs::OffsetClubID,carga Club
+52395,1053,IL_007C,N+235,1,FMRTE.GameClasses.Clubs::OffsetFacilities,carga Club
+52395,1053,IL_008E,N+252,4,FMRTE.GameClasses.Clubs::OffsetMaximumAttend,carga Club
+52395,1053,IL_00A0,N+248,4,FMRTE.GameClasses.Clubs::OffsetMinimumAttend,carga Club
+52395,1053,IL_00B2,N+232,2,FMRTE.GameClasses.Clubs::OffsetMorale,carga Club
+52395,1053,IL_00C4,N+234,1,FMRTE.GameClasses.Clubs::OffsetProfessionalStatus,carga Club
+52395,1053,IL_00D6,N+224,1,FMRTE.GameClasses.Clubs::OffsetYouthAcademy,carga Club
+52395,1053,IL_00E8,N+225,1,FMRTE.GameClasses.Clubs::OffsetYouthSetup,carga Club
+52395,1053,IL_00FA,N+220,4,FMRTE.GameClasses.Clubs::OffsetClubNationPtr,carga Club
+52395,1053,IL_0118,T+108,4,FMRTE.GameClasses.Teams::OffsetTeamStadiumPtr,carga Club
+52395,1053,IL_0140,T+84,4,FMRTE.GameClasses.Teams::OffsetTeamLeaguePtr,carga Club
+52395,1053,IL_0157,T+112,2,FMRTE.GameClasses.Teams::OffsetTeamReputation,carga Club
+52395,1053,IL_016E,T+96,1,FMRTE.GameClasses.Teams::OffsetTeamLastPosition,carga Club
+52395,1053,IL_0184,N+108,1,FMRTE.GameClasses.Teams::OffsetTeamsTotalTeams,carga Club
+52395,1053,IL_01A2,N+104,4,FMRTE.GameClasses.Teams::OffsetTeamsTeamsListPtr,carga Club
+52395,1053,IL_01BD,D(N+104)+4i,4,,carga Club
+52395,1056,IL_0011,N+308+4,1,FMRTE.GameClasses.Clubs::OffsetClubTotalAffs,carga Club
+52395,1056,IL_001C,N+308,4,,carga Club
+52395,1059,IL_0002,D(N+308)+4i,4,,condicional
+52395,1059,IL_0019,A+0,4,FMRTE.GameClasses.Clubs::OffsetClubAffMainClubPtr,condicional
+52395,1059,IL_0030,A+4,4,FMRTE.GameClasses.Clubs::OffsetClubAffOtherClubPtr,condicional
+52395,1059,IL_0047,A+12,4,FMRTE.GameClasses.Clubs::OffsetClubAffFrindshipType,condicional
+52395,1059,IL_005E,A+44,4,FMRTE.GameClasses.Clubs::OffsetClubAffAnualPayment,condicional
+52395,1059,IL_0075,A+16,2,FMRTE.GameClasses.Clubs::OffsetClubAffBenefitType,condicional
+52395,1059,IL_008C,A+24,2,FMRTE.GameClasses.Clubs::OffsetClubAffDataDay,condicional
+52395,1059,IL_00A3,A+26,2,FMRTE.GameClasses.Clubs::OffsetClubAffDataYear,condicional
+52512,1022,IL_0007,N+284,4,FMRTE.GameClasses.Clubs::OffsetClubInformation,carga Club
+52512,1022,IL_000E,F,4,,carga Club
+52512,1024,IL_000D,F+4,4,FMRTE.GameClasses.Clubs::OffsetCash,condicional
+52512,1024,IL_0024,F+68,4,FMRTE.GameClasses.Clubs::OffsetTransferBudget,condicional
+52512,1024,IL_003B,F+184,4,FMRTE.GameClasses.Clubs::OffsetWageBudget,condicional
+52512,1024,IL_0052,F+64,4,FMRTE.GameClasses.Clubs::OffsetBudgetRemain,condicional
+52512,1024,IL_0069,F+192,4,FMRTE.GameClasses.Clubs::OffsetWageUsed,condicional
+52512,1024,IL_0080,F+72,1,FMRTE.GameClasses.Clubs::OffsetAvaiablePercentage,condicional
+52512,1053,IL_0034,N+56,4,FMRTE.GameClasses.Clubs::OffsetShortName,carga Club
+52512,1053,IL_0046,N+40,4,FMRTE.GameClasses.Clubs::OffsetLongName,carga Club
+52512,1053,IL_0058,N+244,4,FMRTE.GameClasses.Clubs::OffsetAverageAttend,carga Club
+52512,1053,IL_006A,N+20,4,FMRTE.GameClasses.Clubs::OffsetClubID,carga Club
+52512,1053,IL_007C,N+235,1,FMRTE.GameClasses.Clubs::OffsetFacilities,carga Club
+52512,1053,IL_008E,N+252,4,FMRTE.GameClasses.Clubs::OffsetMaximumAttend,carga Club
+52512,1053,IL_00A0,N+248,4,FMRTE.GameClasses.Clubs::OffsetMinimumAttend,carga Club
+52512,1053,IL_00B2,N+232,2,FMRTE.GameClasses.Clubs::OffsetMorale,carga Club
+52512,1053,IL_00C4,N+234,1,FMRTE.GameClasses.Clubs::OffsetProfessionalStatus,carga Club
+52512,1053,IL_00D6,N+224,1,FMRTE.GameClasses.Clubs::OffsetYouthAcademy,carga Club
+52512,1053,IL_00E8,N+225,1,FMRTE.GameClasses.Clubs::OffsetYouthSetup,carga Club
+52512,1053,IL_00FA,N+220,4,FMRTE.GameClasses.Clubs::OffsetClubNationPtr,carga Club
+52512,1053,IL_0118,T+108,4,FMRTE.GameClasses.Teams::OffsetTeamStadiumPtr,carga Club
+52512,1053,IL_0140,T+84,4,FMRTE.GameClasses.Teams::OffsetTeamLeaguePtr,carga Club
+52512,1053,IL_0157,T+112,2,FMRTE.GameClasses.Teams::OffsetTeamReputation,carga Club
+52512,1053,IL_016E,T+96,1,FMRTE.GameClasses.Teams::OffsetTeamLastPosition,carga Club
+52512,1053,IL_0184,N+108,1,FMRTE.GameClasses.Teams::OffsetTeamsTotalTeams,carga Club
+52512,1053,IL_01A2,N+104,4,FMRTE.GameClasses.Teams::OffsetTeamsTeamsListPtr,carga Club
+52512,1053,IL_01BD,D(N+104)+4i,4,,carga Club
+52512,1056,IL_0011,N+308+4,1,FMRTE.GameClasses.Clubs::OffsetClubTotalAffs,carga Club
+52512,1056,IL_001C,N+308,4,,carga Club
+52512,1059,IL_0002,D(N+308)+4i,4,,condicional
+52512,1059,IL_0019,A+0,4,FMRTE.GameClasses.Clubs::OffsetClubAffMainClubPtr,condicional
+52512,1059,IL_0030,A+4,4,FMRTE.GameClasses.Clubs::OffsetClubAffOtherClubPtr,condicional
+52512,1059,IL_0047,A+12,4,FMRTE.GameClasses.Clubs::OffsetClubAffFrindshipType,condicional
+52512,1059,IL_005E,A+44,4,FMRTE.GameClasses.Clubs::OffsetClubAffAnualPayment,condicional
+52512,1059,IL_0075,A+16,2,FMRTE.GameClasses.Clubs::OffsetClubAffBenefitType,condicional
+52512,1059,IL_008C,A+24,2,FMRTE.GameClasses.Clubs::OffsetClubAffDataDay,condicional
+52512,1059,IL_00A3,A+26,2,FMRTE.GameClasses.Clubs::OffsetClubAffDataYear,condicional

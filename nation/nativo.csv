@@ -1,0 +1,37 @@
+VA,bytes,significado
+0x15aa750,a04cca00,tabela 15AA73C índice 5 aponta a CA4CA0
+0x15aa774,c068ca00,tabela 15AA73C índice 14 aponta a CA68C0
+0x15aa770,208eca00,tabela 15AA73C índice 13 aponta a CA8E20
+0x15aa778,509dca00,tabela 15AA73C índice 15 aponta a CA9D50
+0x15ca708,c06ecf00,tabela 15CA6EC índice 7 aponta a CF6EC0
+0x15aa74c,906c0901,tabela 15AA73C índice 4 aponta a 1096C90
+0x15ca564,906c0901,tabela 15CA554 índice 4 aponta a 1096C90
+0x15ca6fc,906c0901,tabela 15CA6EC índice 4 aponta a 1096C90
+0x1096c90,8b4114c3,ID DWORD em +20
+0xcad0e1,e8da7cfcff,NATION chama TEAM_CONTAINER
+0xcf4bce,e84df0faff,NATIONAL_TEAM chama TEAM
+0xca4ca0,8b81c8000000,retorna N+200 desreferenciado
+0xca68ca,8d86c8000000508bcfe888a2f7ff,endereço N+200 para C20B60
+0xc20ba9,8b49188b49043b4108,"coleção +24, vetor +4, tamanho +8"
+0xc20bb4,8b1150ff522c8906,resolve e substitui a referência
+0xcf6ee1,b9d0ecb10133f6e843acf2ff,CONTINENT consulta C21B30
+0xcf6ef5,b9d0ecb101e8d1a7f2ff,CONTINENT enumera por C216D0
+0xc21b30,8b41188b48048b4108c3,tamanho da coleção +24
+0xc216d7,8b4918,entrada da coleção +24
+0xca5f02,80bef500000002,compara UE com 2
+0xca7df8,660fbebef7000000,padrão da liga com sinal
+0xca7e14,660fbe96f6000000,importância com sinal
+0xca9837,8d960c010000528bcfe8abb42900,endereço N+268
+0xcaa5d3,668b860c0100008bcf50e8ceab2900,leitura N+268
+0xca9863,8d8ef4000000518bcfe86fb42900,endereço N+244
+0xcaa604,8a96f40000008bcf52e88eab2900,leitura N+244
+0xca9879,8d96f5000000528bcfe859b42900,endereço N+245
+0xcaa61c,8a86f50000008bcf50e876ab2900,leitura N+245
+0xca988f,8d86f6000000508bcfe843b42900,endereço N+246
+0xcaa634,8a8ef6000000518bcfe85eab2900,leitura N+246
+0xca98a5,8d8ef7000000518bcfe82db42900,endereço N+247
+0xcaa64c,8a96f70000008bcf52e846ab2900,leitura N+247
+0xca98bb,8d96f8000000528bcfe817b42900,endereço N+248
+0xcaa664,8a86f80000008bcf50e82eab2900,leitura N+248
+0xca98d1,8d86f9000000508bcfe801b42900,endereço N+249
+0xcaa67c,8a8ef9000000518bcfe816ab2900,leitura N+249

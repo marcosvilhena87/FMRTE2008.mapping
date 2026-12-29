@@ -1,0 +1,33 @@
+build,propriedade,origem,controle,leitura,gravação
+44497,NationID,N+20,sem controle numérico,540/IL_0045,
+44497,NationName,N+40,txtNationID,540/IL_007B,
+44497,NationDevelopment,N+244,cmbNationDevel,540/IL_000F,541/IL_0012
+44497,NationEUMember,N+245,cmbNationEU,540/IL_0033,541/IL_0042
+44497,NationImportance,N+246,cmbNationImportance,540/IL_0057,541/IL_005A
+44497,NationLeagueStandard,N+247,txtNationLeagueStd,540/IL_0069,541/IL_0072
+44497,NationEconomicFactor,N+249,txtNationEcFactor,540/IL_0021,541/IL_002A
+44497,NationRep,N+268,txtNationRep,540/IL_008D,541/IL_008A
+48774,NationID,N+20,sem controle numérico,540/IL_0045,
+48774,NationName,N+40,txtNationID,540/IL_007B,
+48774,NationDevelopment,N+244,cmbNationDevel,540/IL_000F,541/IL_0012
+48774,NationEUMember,N+245,cmbNationEU,540/IL_0033,541/IL_0042
+48774,NationImportance,N+246,cmbNationImportance,540/IL_0057,541/IL_005A
+48774,NationLeagueStandard,N+247,txtNationLeagueStd,540/IL_0069,541/IL_0072
+48774,NationEconomicFactor,N+249,txtNationEcFactor,540/IL_0021,541/IL_002A
+48774,NationRep,N+268,txtNationRep,540/IL_008D,541/IL_008A
+52395,NationID,N+20,sem controle numérico,540/IL_0045,
+52395,NationName,N+40,txtNationID,540/IL_007B,
+52395,NationDevelopment,N+244,cmbNationDevel,540/IL_000F,541/IL_0012
+52395,NationEUMember,N+245,cmbNationEU,540/IL_0033,541/IL_0042
+52395,NationImportance,N+246,cmbNationImportance,540/IL_0057,541/IL_005A
+52395,NationLeagueStandard,N+247,txtNationLeagueStd,540/IL_0069,541/IL_0072
+52395,NationEconomicFactor,N+249,txtNationEcFactor,540/IL_0021,541/IL_002A
+52395,NationRep,N+268,txtNationRep,540/IL_008D,541/IL_008A
+52512,NationID,N+20,sem controle numérico,540/IL_0045,
+52512,NationName,N+40,txtNationID,540/IL_007B,
+52512,NationDevelopment,N+244,cmbNationDevel,540/IL_000F,541/IL_0012
+52512,NationEUMember,N+245,cmbNationEU,540/IL_0033,541/IL_0042
+52512,NationImportance,N+246,cmbNationImportance,540/IL_0057,541/IL_005A
+52512,NationLeagueStandard,N+247,txtNationLeagueStd,540/IL_0069,541/IL_0072
+52512,NationEconomicFactor,N+249,txtNationEcFactor,540/IL_0021,541/IL_002A
+52512,NationRep,N+268,txtNationRep,540/IL_008D,541/IL_008A

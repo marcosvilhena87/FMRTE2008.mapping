@@ -1,0 +1,11 @@
+IL1161,controle,propriedade
+IL_0091,txtNationEcFactor,NationEconomicFactor
+IL_00ED,txtNationLeagueStd,NationLeagueStandard
+IL_0125,txtNationRep,NationRep
+IL_016D,txtStadiumCap,Capacity
+IL_01A3,txtStadiumExpCap,ExpCap
+IL_01D9,txtStadiumName,Name
+IL_020F,txtStadiumSeating,Seating
+IL_0245,txtStadiumUsedCap,UsedCap
+IL_027B,txtPicthLen,PitchLength
+IL_02B1,txtPitchW,PitchWidth

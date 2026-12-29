@@ -2,6 +2,10 @@
 
 Este repositório documenta como o editor [FMRTE2008](https://github.com/marcosvilhena87/FMRTE2008) se organiza internamente e como suas rotinas se relacionam. O executável original é a fonte primária. A reconstrução modernizada e os testes em partidas pertencem a projetos separados.
 
+## [Fase 07 — Nation e Nations](nation/README.md)
+
+A [matriz funcional](nation/funcional.csv) relaciona os campos nacionais à interface e ao CIL das quatro builds. A análise separa país, seleção e continente e documenta a [segunda carga da aba de elenco](nation/elenco.csv).
+
 ## [Fase 06.1 — Consolidação de Club e Team](club/consolidacao/README.md)
 
 A [matriz funcional](club/consolidacao/funcional.csv) reúne 472 acessos. A análise da 52395 identifica reservas, Sub-18 e a largura nativa do percentual financeiro.

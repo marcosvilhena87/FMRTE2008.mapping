@@ -1,0 +1,28 @@
+rid,IL,controle,valor,chave,PT,EN
+1157,IL_02D8,,,l301,Nome do País:,Nation:
+1157,IL_0368,,,l305,Factor Económico:,Economic Factor:
+1157,IL_03F8,,,l306,Grupo:,Group Member:
+1157,IL_050F,,,l307,Importância:,Importance:
+1157,IL_05A2,,,l310,Reputação:,Reputation:
+1157,IL_0632,,,l308,Importância da Liga:,League Standard:
+1157,IL_0857,,,l309,Desenvolvimento:,Development:
+1157,IL_0A1E,,,grpStadium,Estádio,Stadium
+1157,IL_1382,,,grpNationInfo,Informações,Information
+1159,IL_001B,cmbNationDevel,1,0025,Desenvolvido,Developed
+1159,IL_0036,cmbNationDevel,2,0026,Em desenvolvimento,Developing
+1159,IL_0051,cmbNationDevel,3,0027,Terceiro Mundo,Third World
+1159,IL_007C,cmbNationEU,1,0028,Não pertence UE,Non UE
+1159,IL_0097,cmbNationEU,2,0029,Pertence UE,EU Memeber
+1159,IL_00C2,cmbNationImportance,1,0030,Muito importante,Very Important
+1159,IL_00DD,cmbNationImportance,2,0031,Importante,Important
+1159,IL_00F8,cmbNationImportance,3,0032,Desnecessário,Useless
+1159,IL_0113,cmbNationImportance,4,0033,Desnecessário,Completly useless
+1160,IL_000C,,,grpStadium,Estádio,Stadium
+1160,IL_0021,,,grpNationInfo,Informações,Information
+1160,IL_0036,,,9500,Capacidade:,Capacity:
+1160,IL_004B,,,9501,Cap de Exp.:,Exp. Cap:
+1160,IL_0060,,,9502,Nome:,Name:
+1160,IL_0075,,,9503,Lugares Sentados:,Seating:
+1160,IL_008A,,,9504,Lugares Usados:,Used Cap:
+1160,IL_009F,,,9505,Comp do Relvado:,Pitch length:
+1160,IL_00B4,,,9506,Largura do Relvado:,Pitch width:

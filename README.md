@@ -2,6 +2,10 @@
 
 Este repositório documenta como o editor [FMRTE2008](https://github.com/marcosvilhena87/FMRTE2008) se organiza internamente e como suas rotinas se relacionam. O executável original é a fonte primária. A reconstrução modernizada e os testes em partidas pertencem a projetos separados.
 
+## [Fase 01 — Inicialização e carregamento](inicializacao/README.md)
+
+O [mapa de 230 métodos](inicializacao/metodos.csv) permite seguir a entrada em Program.Main, os [eventos](inicializacao/eventos.csv), os [quatro perfis](inicializacao/perfis.csv) e o ciclo da sessão. O relatório distingue o retorno da tentativa, a contagem das zonas e a disponibilidade da interface. Consulte também as [12.354 instruções rastreadas](inicializacao/instrucoes.csv).
+
 ## [Fase 00.4 — Desassemblagem e rastreabilidade CIL](cil/README.md)
 
 A [matriz de 1.421 métodos](cil/matriz.csv) liga as [76.520 instruções](cil/listagens) aos [chamadores e campos](cil/vinculos.csv), [blocos de controle](cil/blocos.csv) e [tratadores de exceção](cil/excecoes.csv). O relatório documenta a ligação do botão de carregamento e a edição individual e coletiva de lesões e suspensões.

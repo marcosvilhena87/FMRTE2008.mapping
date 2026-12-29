@@ -1,0 +1,8 @@
+IL,controle,rid,evento
+IL_00C8,cmbType,548,System.Windows.Forms.ComboBox::add_SelectedIndexChanged
+IL_023B,btnSelect,549,System.Windows.Forms.Control::add_Click
+IL_02F4,txtVal,559,System.Windows.Forms.Control::add_Validated
+IL_030B,txtVal,558,System.Windows.Forms.Control::add_Enter
+IL_0443,relation,547,System.Windows.Forms.UserControl::add_Load
+IL_0455,relation,543,System.Windows.Forms.Control::add_Leave
+IL_0467,relation,544,System.Windows.Forms.Control::add_Enter

@@ -1,0 +1,22 @@
+chave,pt,en
+6001,Pessoa:,Person:
+6002,Clube:,Club:
+6003,País:,Nation:
+6004,Pessoa favorita,Favoured Person
+6005,Não gosta da Pessoa,Disliked Person
+6006,Clube Favorito,Favoured Club
+6007,Não gosta do Clube,Disliked Club
+6008,País Favorito,Favoured Country
+6009,Favoured Team,Favoured Team
+6010,Outra Nacionalidade,Other Nationality
+6011,Desconhecido,Unknown
+6012,Esse tipo de relacionamento ainda não é suportado,"In this version, that relationship type is not supported"
+6013,Relacionamentos,Relationships
+6014,Introduza o nome do jogador,Enter the name of the player
+6015,Introduza o nome do país,Enter the name of the country
+6016,Introduza o nome do clube,Enter the name of the club
+6017,Tipo:,Type:
+6018,Valor:,Value:
+6019,Pessoa desconhecida,
+6050,Relacionamentos,Relationships
+6051,do Jogador:,Player:

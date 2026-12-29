@@ -1,0 +1,133 @@
+build,rota,rid,IL,sentido,endereço,bytes,auxiliar,campo
+44497,jogador,747,IL_0186,R,P+444,4,599,
+44497,jogador,747,IL_018F,R,H+8,4,599,
+44497,jogador,747,IL_0199,R,H+4,4,599,
+44497,jogador,1331,IL_000B,R,E+4,1,597,type1
+44497,jogador,1331,IL_0019,R,E+6,1,597,type3
+44497,jogador,1331,IL_0027,R,E+7,1,597,value
+44497,jogador,1331,IL_0033,R,E+0,4,599,referencePtr
+44497,jogador,1332,IL_000E,W,E+4,1,605,type1
+44497,jogador,1332,IL_0022,W,E+6,1,605,type3
+44497,jogador,1332,IL_0036,W,E+7,1,605,value
+44497,jogador,1332,IL_0048,W,E+0,4,603,referencePtr
+44497,híbrido via Player,747,IL_0124,R,P+208,4,599,
+44497,híbrido via Player,747,IL_012D,R,H+8,4,599,
+44497,híbrido via Player,747,IL_0136,R,H+4,4,599,
+44497,híbrido via Player,1331,IL_000B,R,E+4,1,597,type1
+44497,híbrido via Player,1331,IL_0019,R,E+6,1,597,type3
+44497,híbrido via Player,1331,IL_0027,R,E+7,1,597,value
+44497,híbrido via Player,1331,IL_0033,R,E+0,4,599,referencePtr
+44497,híbrido via Player,1332,IL_000E,W,E+4,1,605,type1
+44497,híbrido via Player,1332,IL_0022,W,E+6,1,605,type3
+44497,híbrido via Player,1332,IL_0036,W,E+7,1,605,value
+44497,híbrido via Player,1332,IL_0048,W,E+0,4,603,referencePtr
+44497,técnico,1232,IL_010C,R,P+208,4,599,
+44497,técnico,1232,IL_0115,R,H+8,4,599,
+44497,técnico,1232,IL_011E,R,H+4,4,599,
+44497,técnico,1331,IL_000B,R,E+4,1,597,type1
+44497,técnico,1331,IL_0019,R,E+6,1,597,type3
+44497,técnico,1331,IL_0027,R,E+7,1,597,value
+44497,técnico,1331,IL_0033,R,E+0,4,599,referencePtr
+44497,técnico,1332,IL_000E,W,E+4,1,605,type1
+44497,técnico,1332,IL_0022,W,E+6,1,605,type3
+44497,técnico,1332,IL_0036,W,E+7,1,605,value
+44497,técnico,1332,IL_0048,W,E+0,4,603,referencePtr
+48774,jogador,747,IL_0186,R,P+444,4,599,
+48774,jogador,747,IL_018F,R,H+8,4,599,
+48774,jogador,747,IL_0199,R,H+4,4,599,
+48774,jogador,1331,IL_000B,R,E+4,1,597,type1
+48774,jogador,1331,IL_0019,R,E+6,1,597,type3
+48774,jogador,1331,IL_0027,R,E+7,1,597,value
+48774,jogador,1331,IL_0033,R,E+0,4,599,referencePtr
+48774,jogador,1332,IL_000E,W,E+4,1,605,type1
+48774,jogador,1332,IL_0022,W,E+6,1,605,type3
+48774,jogador,1332,IL_0036,W,E+7,1,605,value
+48774,jogador,1332,IL_0048,W,E+0,4,603,referencePtr
+48774,híbrido via Player,747,IL_0124,R,P+208,4,599,
+48774,híbrido via Player,747,IL_012D,R,H+8,4,599,
+48774,híbrido via Player,747,IL_0136,R,H+4,4,599,
+48774,híbrido via Player,1331,IL_000B,R,E+4,1,597,type1
+48774,híbrido via Player,1331,IL_0019,R,E+6,1,597,type3
+48774,híbrido via Player,1331,IL_0027,R,E+7,1,597,value
+48774,híbrido via Player,1331,IL_0033,R,E+0,4,599,referencePtr
+48774,híbrido via Player,1332,IL_000E,W,E+4,1,605,type1
+48774,híbrido via Player,1332,IL_0022,W,E+6,1,605,type3
+48774,híbrido via Player,1332,IL_0036,W,E+7,1,605,value
+48774,híbrido via Player,1332,IL_0048,W,E+0,4,603,referencePtr
+48774,técnico,1232,IL_010C,R,P+208,4,599,
+48774,técnico,1232,IL_0115,R,H+8,4,599,
+48774,técnico,1232,IL_011E,R,H+4,4,599,
+48774,técnico,1331,IL_000B,R,E+4,1,597,type1
+48774,técnico,1331,IL_0019,R,E+6,1,597,type3
+48774,técnico,1331,IL_0027,R,E+7,1,597,value
+48774,técnico,1331,IL_0033,R,E+0,4,599,referencePtr
+48774,técnico,1332,IL_000E,W,E+4,1,605,type1
+48774,técnico,1332,IL_0022,W,E+6,1,605,type3
+48774,técnico,1332,IL_0036,W,E+7,1,605,value
+48774,técnico,1332,IL_0048,W,E+0,4,603,referencePtr
+52395,jogador,747,IL_0186,R,P+444,4,599,
+52395,jogador,747,IL_018F,R,H+8,4,599,
+52395,jogador,747,IL_0199,R,H+4,4,599,
+52395,jogador,1331,IL_000B,R,E+4,1,597,type1
+52395,jogador,1331,IL_0019,R,E+6,1,597,type3
+52395,jogador,1331,IL_0027,R,E+7,1,597,value
+52395,jogador,1331,IL_0033,R,E+0,4,599,referencePtr
+52395,jogador,1332,IL_000E,W,E+4,1,605,type1
+52395,jogador,1332,IL_0022,W,E+6,1,605,type3
+52395,jogador,1332,IL_0036,W,E+7,1,605,value
+52395,jogador,1332,IL_0048,W,E+0,4,603,referencePtr
+52395,híbrido via Player,747,IL_0124,R,P+208,4,599,
+52395,híbrido via Player,747,IL_012D,R,H+8,4,599,
+52395,híbrido via Player,747,IL_0136,R,H+4,4,599,
+52395,híbrido via Player,1331,IL_000B,R,E+4,1,597,type1
+52395,híbrido via Player,1331,IL_0019,R,E+6,1,597,type3
+52395,híbrido via Player,1331,IL_0027,R,E+7,1,597,value
+52395,híbrido via Player,1331,IL_0033,R,E+0,4,599,referencePtr
+52395,híbrido via Player,1332,IL_000E,W,E+4,1,605,type1
+52395,híbrido via Player,1332,IL_0022,W,E+6,1,605,type3
+52395,híbrido via Player,1332,IL_0036,W,E+7,1,605,value
+52395,híbrido via Player,1332,IL_0048,W,E+0,4,603,referencePtr
+52395,técnico,1232,IL_010C,R,P+208,4,599,
+52395,técnico,1232,IL_0115,R,H+8,4,599,
+52395,técnico,1232,IL_011E,R,H+4,4,599,
+52395,técnico,1331,IL_000B,R,E+4,1,597,type1
+52395,técnico,1331,IL_0019,R,E+6,1,597,type3
+52395,técnico,1331,IL_0027,R,E+7,1,597,value
+52395,técnico,1331,IL_0033,R,E+0,4,599,referencePtr
+52395,técnico,1332,IL_000E,W,E+4,1,605,type1
+52395,técnico,1332,IL_0022,W,E+6,1,605,type3
+52395,técnico,1332,IL_0036,W,E+7,1,605,value
+52395,técnico,1332,IL_0048,W,E+0,4,603,referencePtr
+52512,jogador,747,IL_0186,R,P+444,4,599,
+52512,jogador,747,IL_018F,R,H+8,4,599,
+52512,jogador,747,IL_0199,R,H+4,4,599,
+52512,jogador,1331,IL_000B,R,E+4,1,597,type1
+52512,jogador,1331,IL_0019,R,E+6,1,597,type3
+52512,jogador,1331,IL_0027,R,E+7,1,597,value
+52512,jogador,1331,IL_0033,R,E+0,4,599,referencePtr
+52512,jogador,1332,IL_000E,W,E+4,1,605,type1
+52512,jogador,1332,IL_0022,W,E+6,1,605,type3
+52512,jogador,1332,IL_0036,W,E+7,1,605,value
+52512,jogador,1332,IL_0048,W,E+0,4,603,referencePtr
+52512,híbrido via Player,747,IL_0124,R,P+208,4,599,
+52512,híbrido via Player,747,IL_012D,R,H+8,4,599,
+52512,híbrido via Player,747,IL_0136,R,H+4,4,599,
+52512,híbrido via Player,1331,IL_000B,R,E+4,1,597,type1
+52512,híbrido via Player,1331,IL_0019,R,E+6,1,597,type3
+52512,híbrido via Player,1331,IL_0027,R,E+7,1,597,value
+52512,híbrido via Player,1331,IL_0033,R,E+0,4,599,referencePtr
+52512,híbrido via Player,1332,IL_000E,W,E+4,1,605,type1
+52512,híbrido via Player,1332,IL_0022,W,E+6,1,605,type3
+52512,híbrido via Player,1332,IL_0036,W,E+7,1,605,value
+52512,híbrido via Player,1332,IL_0048,W,E+0,4,603,referencePtr
+52512,técnico,1232,IL_010C,R,P+208,4,599,
+52512,técnico,1232,IL_0115,R,H+8,4,599,
+52512,técnico,1232,IL_011E,R,H+4,4,599,
+52512,técnico,1331,IL_000B,R,E+4,1,597,type1
+52512,técnico,1331,IL_0019,R,E+6,1,597,type3
+52512,técnico,1331,IL_0027,R,E+7,1,597,value
+52512,técnico,1331,IL_0033,R,E+0,4,599,referencePtr
+52512,técnico,1332,IL_000E,W,E+4,1,605,type1
+52512,técnico,1332,IL_0022,W,E+6,1,605,type3
+52512,técnico,1332,IL_0036,W,E+7,1,605,value
+52512,técnico,1332,IL_0048,W,E+0,4,603,referencePtr

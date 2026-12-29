@@ -2,6 +2,10 @@
 
 Este repositório documenta como o editor [FMRTE2008](https://github.com/marcosvilhena87/FMRTE2008) se organiza internamente e como suas rotinas se relacionam. O executável original é a fonte primária. A reconstrução modernizada e os testes em partidas pertencem a projetos separados.
 
+## [Fase 11.1 — Auxiliares de Common e cobertura funcional](common/README.md)
+
+[1.421 definições associadas](common/cobertura.csv), incluindo os oito métodos restantes. Os 94 bytes adicionais correspondem a 34 instruções CIL. Comparadores genéricos, nacionalidades e estados contratuais.
+
 ## [Fase 10.1 — Auditoria consolidada da interface](interface/auditoria/README.md)
 
 Conferência das 715 inscrições, 17 destinos vazios, 29 rotas de salvamento, histórico, descarte, concorrência e encerramento.

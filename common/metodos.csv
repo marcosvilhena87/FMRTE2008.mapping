@@ -1,0 +1,10 @@
+rid,token,nome,assinatura,acesso,modificadores,bytes,instrucoes,arquivo,cobertura,uso
+1102,0x0600044E,FMRTE.GameClasses.Common+SortByKeyComparer`2::Compare,"instance int32 Compare(valuetype System.Collections.Generic.KeyValuePair`2<!0, !1> x, valuetype System.Collections.Generic.KeyValuePair`2<!0, !1> y)",public,final virtual hidebysig newslot,25,7,listagens/1101.il,novo,Sort por Key via interface
+1103,0x0600044F,FMRTE.GameClasses.Common+SortByKeyComparer`2::.ctor,instance void .ctor(),public,hidebysig specialname rtspecialname,7,3,listagens/1101.il,novo,MemberRef em 240 e 399
+1104,0x06000450,FMRTE.GameClasses.Common+SortByValueComparer`2::Compare,"instance int32 Compare(valuetype System.Collections.Generic.KeyValuePair`2<!0, !1> x, valuetype System.Collections.Generic.KeyValuePair`2<!0, !1> y)",public,final virtual hidebysig newslot,25,7,listagens/1101.il,novo,sem consumidor localizado
+1105,0x06000451,FMRTE.GameClasses.Common+SortByValueComparer`2::.ctor,instance void .ctor(),public,hidebysig specialname rtspecialname,7,3,listagens/1101.il,novo,sem construção localizada
+1106,0x06000452,FMRTE.GameClasses.Common+ValuePair::.ctor,"instance void .ctor(string key, int32 value)",public,hidebysig specialname rtspecialname,21,9,listagens/1101.il,contrato,sete newobj em 283
+1107,0x06000453,FMRTE.GameClasses.Common+ValuePair::get_Val,instance int32 get_Val(),public,hidebysig specialname,7,3,listagens/1101.il,novo,ValueMember Val
+1108,0x06000454,FMRTE.GameClasses.Common+ValuePair::set_Val,instance void set_Val(int32 value),public,hidebysig specialname,8,4,listagens/1101.il,novo,sem chamada direta
+1109,0x06000455,FMRTE.GameClasses.Common+ValuePair::get_Key,instance string get_Key(),public,hidebysig specialname,7,3,listagens/1101.il,novo,DisplayMember Key
+1110,0x06000456,FMRTE.GameClasses.Common+ValuePair::set_Key,instance void set_Key(string value),public,hidebysig specialname,8,4,listagens/1101.il,novo,sem chamada direta

@@ -1,0 +1,35 @@
+rid,metodo,IL,opcode,operando,simbolo
+1102,FMRTE.GameClasses.Common+SortByKeyComparer`2::Compare,IL_0000,call,0x0A000281,class System.Collections.Generic.Comparer`1<!0>::get_Default
+1102,FMRTE.GameClasses.Common+SortByKeyComparer`2::Compare,IL_0005,ldarga.s,1,
+1102,FMRTE.GameClasses.Common+SortByKeyComparer`2::Compare,IL_0007,call,0x0A000282,"valuetype System.Collections.Generic.KeyValuePair`2<!0, !1>::get_Key"
+1102,FMRTE.GameClasses.Common+SortByKeyComparer`2::Compare,IL_000C,ldarga.s,2,
+1102,FMRTE.GameClasses.Common+SortByKeyComparer`2::Compare,IL_000E,call,0x0A000282,"valuetype System.Collections.Generic.KeyValuePair`2<!0, !1>::get_Key"
+1102,FMRTE.GameClasses.Common+SortByKeyComparer`2::Compare,IL_0013,callvirt,0x0A000283,class System.Collections.Generic.Comparer`1<!0>::Compare
+1102,FMRTE.GameClasses.Common+SortByKeyComparer`2::Compare,IL_0018,ret,,
+1103,FMRTE.GameClasses.Common+SortByKeyComparer`2::.ctor,IL_0000,ldarg.0,,
+1103,FMRTE.GameClasses.Common+SortByKeyComparer`2::.ctor,IL_0001,call,0x0A00008F,System.Object::.ctor
+1103,FMRTE.GameClasses.Common+SortByKeyComparer`2::.ctor,IL_0006,ret,,
+1104,FMRTE.GameClasses.Common+SortByValueComparer`2::Compare,IL_0000,call,0x0A000284,class System.Collections.Generic.Comparer`1<!1>::get_Default
+1104,FMRTE.GameClasses.Common+SortByValueComparer`2::Compare,IL_0005,ldarga.s,1,
+1104,FMRTE.GameClasses.Common+SortByValueComparer`2::Compare,IL_0007,call,0x0A000285,"valuetype System.Collections.Generic.KeyValuePair`2<!0, !1>::get_Value"
+1104,FMRTE.GameClasses.Common+SortByValueComparer`2::Compare,IL_000C,ldarga.s,2,
+1104,FMRTE.GameClasses.Common+SortByValueComparer`2::Compare,IL_000E,call,0x0A000285,"valuetype System.Collections.Generic.KeyValuePair`2<!0, !1>::get_Value"
+1104,FMRTE.GameClasses.Common+SortByValueComparer`2::Compare,IL_0013,callvirt,0x0A000286,class System.Collections.Generic.Comparer`1<!1>::Compare
+1104,FMRTE.GameClasses.Common+SortByValueComparer`2::Compare,IL_0018,ret,,
+1105,FMRTE.GameClasses.Common+SortByValueComparer`2::.ctor,IL_0000,ldarg.0,,
+1105,FMRTE.GameClasses.Common+SortByValueComparer`2::.ctor,IL_0001,call,0x0A00008F,System.Object::.ctor
+1105,FMRTE.GameClasses.Common+SortByValueComparer`2::.ctor,IL_0006,ret,,
+1107,FMRTE.GameClasses.Common+ValuePair::get_Val,IL_0000,ldarg.0,,
+1107,FMRTE.GameClasses.Common+ValuePair::get_Val,IL_0001,ldfld,0x04000439,FMRTE.GameClasses.Common+ValuePair::_value
+1107,FMRTE.GameClasses.Common+ValuePair::get_Val,IL_0006,ret,,
+1108,FMRTE.GameClasses.Common+ValuePair::set_Val,IL_0000,ldarg.0,,
+1108,FMRTE.GameClasses.Common+ValuePair::set_Val,IL_0001,ldarg.1,,
+1108,FMRTE.GameClasses.Common+ValuePair::set_Val,IL_0002,stfld,0x04000439,FMRTE.GameClasses.Common+ValuePair::_value
+1108,FMRTE.GameClasses.Common+ValuePair::set_Val,IL_0007,ret,,
+1109,FMRTE.GameClasses.Common+ValuePair::get_Key,IL_0000,ldarg.0,,
+1109,FMRTE.GameClasses.Common+ValuePair::get_Key,IL_0001,ldfld,0x0400043A,FMRTE.GameClasses.Common+ValuePair::_key
+1109,FMRTE.GameClasses.Common+ValuePair::get_Key,IL_0006,ret,,
+1110,FMRTE.GameClasses.Common+ValuePair::set_Key,IL_0000,ldarg.0,,
+1110,FMRTE.GameClasses.Common+ValuePair::set_Key,IL_0001,ldarg.1,,
+1110,FMRTE.GameClasses.Common+ValuePair::set_Key,IL_0002,stfld,0x0400043A,FMRTE.GameClasses.Common+ValuePair::_key
+1110,FMRTE.GameClasses.Common+ValuePair::set_Key,IL_0007,ret,,

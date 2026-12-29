@@ -1,0 +1,7 @@
+metodo,modulo,biblioteca,simbolo,flags
+0x06000587,0x1A000001,kernel32.dll,OpenProcess,0x100
+0x06000588,0x1A000001,kernel32.dll,CloseHandle,0x100
+0x06000589,0x1A000001,kernel32.dll,ReadProcessMemory,0x140
+0x0600058A,0x1A000001,kernel32.dll,WriteProcessMemory,0x100
+0x0600058B,0x1A000002,Kernel32.dll,VirtualQueryEx,0x100
+0x0600058C,0x1A000001,kernel32.dll,GetSystemInfo,0x100

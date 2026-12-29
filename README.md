@@ -22,6 +22,43 @@ A [Fase 14.4](https://github.com/marcosvilhena87/FM2008.mapping/blob/main/docs/f
 
 Consultar a [matriz de 59 cenários](https://github.com/marcosvilhena87/FM2008.mapping/blob/main/docs/auditoria-fase14-1.csv) apenas para localizar rotinas relevantes. Confirmar cada relação nos metadados ou nas instruções CIL antes de atribuir comportamento ao original. Classes auxiliares modernas e resultados de simulações não comprovam a estrutura original.
 
-## Próxima etapa
+## Fase 00.2 — Inventário integral dos metadados
 
-Mapear propriedades, assinaturas e tipos aninhados. Em seguida, rastrear o carregamento do editor desde o ponto de entrada até a seleção de versão, registrando chamadas e dependências pelos tokens originais.
+Foram extraídas 3.384 definições das cinco tabelas solicitadas. Cada token identifica uma linha dentro deste módulo. Os catálogos preservam nomes, inclusive grafias incomuns. Não há tradução de nomes nem inferência de classes da reconstrução.
+
+| Catálogo | Linhas | Conteúdo |
+| --- | ---: | --- |
+| [Tipos](inventario/definicoes.csv) | 100 | Nome qualificado, tipo externo ou interno de base, visibilidade e titular de tipo aninhado |
+| [Campos](inventario/campos.csv) | 1.554 | Tipo, acesso e modificadores |
+| [Métodos](inventario/metodos.csv) | 1.421 | Retorno, parâmetros, convenção de instância, RVA e flags de implementação |
+| [Propriedades](inventario/propriedades.csv) | 301 | Tipo, índices e acessos individuais de get e set |
+| [Eventos](inventario/eventos.csv) | 8 | Tipo do delegado e tokens de add e remove |
+| [Parâmetros](inventario/parametros.csv) | 1.280 | Token Param, posição, nome e flags, com posição zero reservada ao retorno |
+| [Genéricos](inventario/genericos.csv) | 4 | Índice e titular de GenericParam |
+| [Referências](inventario/referencias.csv) | 287 | 264 TypeRef com escopo, 18 TypeSpec com blob e 5 AssemblyRef com versão |
+| [Importações](inventario/importacoes.csv) | 6 | Vínculos ImplMap com módulo e símbolo nativo |
+| [Relações](inventario/relacoes.csv) | 5.314 | Pares dirigidos de tokens por categoria, sem duplicar ocorrências idênticas |
+
+### Como interpretar
+
+O token começa pelo número da tabela e termina com o RID hexadecimal de seis dígitos. O campo titular aponta para o tipo declarante. O sinal + separa tipos aninhados. A visibilidade é a declarada, sem aplicar restrições do tipo externo. Flags e implFlags conservam as máscaras originais. A coluna blob contém o conteúdo hexadecimal da assinatura CLI sem o prefixo de tamanho. Eventos usam EventType, e tipos usam Extends, sem blob próprio de assinatura. O texto das assinaturas usa nomes CLI, com & para referência e ! para parâmetro genérico de tipo. As assinaturas das propriedades exibem os parâmetros de índice entre parênteses, mesmo quando vazios.
+
+As relações incluem 3.284 declarações de membros, 99 bases, 27 aninhamentos, 5 implementações de interface, 4 parâmetros genéricos, 597 associações de acessores e 1.298 referências distintas de tipo por origem. Primitivos são representados na assinatura. A relação tipo agrega referências da assinatura, sem indicar posição ou multiplicidade. Os tokens dos parâmetros e das importações estão nos respectivos catálogos. Estes vínculos não representam chamadas entre métodos.
+
+### Resultados verificados
+
+- Todas as propriedades têm getter. Há 280 com setter e 21 sem setter. Entre as 280 com ambos, 279 têm acesso público e uma tem acesso interno. Cada evento tem add e remove.
+- Dos 1.421 métodos, 1.375 têm RVA diferente de zero. Os outros 46 são 40 métodos de runtime e seis importações nativas. Isso explica a diferença numérica em relação à Fase 14.4. A contagem por RVA não verifica o conteúdo das instruções.
+- Player (0x0200002F) implementa System.IDisposable (0x01000007). Tem 20 campos, 33 métodos e 14 propriedades. A propriedade IsBaned (0x17000060), com a grafia original, aponta para get_IsBaned (0x060002CF) e set_IsBaned (0x060002D0). A ordem das linhas MethodSemantics não determina a função do acessor.
+
+### Reprodução
+
+Na raiz do repositório, use Python 3.10 ou posterior, sem bibliotecas externas. O extrator aceita exclusivamente o SHA-256 identificado acima e foi escrito para as tabelas e os índices desta imagem. Ele lê bytes sem carregar o programa. O catálogo tipos.csv da fase anterior permanece como controle independente dos intervalos. Execute sem otimização para manter as asserções.
+
+```sh
+python tools/inventario.py caminho/FMRTE.exe
+python tools/verificar.py
+git diff --exit-code -- inventario
+```
+
+O verificador também funciona sozinho com os CSVs versionados. A única referência externa necessária do FM2008.mapping foi a comparação do hash e da contagem de corpos da Fase 14.4. Os dados de cada membro vieram do binário. A análise de chamadas, dos valores em execução e da memória do jogo está fora desta etapa.

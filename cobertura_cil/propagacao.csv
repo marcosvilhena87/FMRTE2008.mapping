@@ -1,0 +1,1376 @@
+rid,efeitos_locais,destinos_internos,efeitos_possiveis
+1,biblioteca,,biblioteca
+2,biblioteca | campo,,biblioteca | campo
+3,biblioteca,2,biblioteca | campo
+4,,,
+5,,,
+6,,,
+7,,114,biblioteca | campo
+8,biblioteca,1,biblioteca
+9,biblioteca | campo,,biblioteca | campo
+10,,3 9,biblioteca | campo
+11,,13,biblioteca
+12,,14,biblioteca
+13,biblioteca,,biblioteca
+14,biblioteca,,biblioteca
+15,biblioteca | memória local ou referenciada,21,biblioteca | memória local ou referenciada
+16,biblioteca,,biblioteca
+17,biblioteca,627,biblioteca | campo
+18,biblioteca,17 627,biblioteca | campo
+19,campo,7 14 16 18 186 233 261 270 373 420 565 674 744 746 780 1082 1114 1140 1153 1160 1183,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+20,,15 675 749,CloseHandle | OpenProcess | ReadProcessMemory | WriteProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+21,biblioteca | memória local ou referenciada,,biblioteca | memória local ou referenciada
+22,,16,biblioteca
+23,,16,biblioteca
+24,,16,biblioteca
+25,,16,biblioteca
+26,,16,biblioteca
+27,,16,biblioteca
+28,,16,biblioteca
+29,,16,biblioteca
+30,,16,biblioteca
+31,biblioteca,,biblioteca
+32,biblioteca | campo,,biblioteca | campo
+33,,,
+34,campo,,campo
+35,,,
+36,campo,,campo
+37,,,
+38,campo,,campo
+39,biblioteca,,biblioteca
+40,biblioteca,,biblioteca
+41,biblioteca,,biblioteca
+42,biblioteca,,biblioteca
+43,biblioteca,,biblioteca
+44,biblioteca,,biblioteca
+45,biblioteca,,biblioteca
+46,biblioteca,,biblioteca
+47,biblioteca,,biblioteca
+48,biblioteca,,biblioteca
+49,biblioteca,,biblioteca
+50,biblioteca,,biblioteca
+51,biblioteca,,biblioteca
+52,biblioteca,,biblioteca
+53,biblioteca,,biblioteca
+54,biblioteca,,biblioteca
+55,biblioteca,32,biblioteca | campo
+56,biblioteca,,biblioteca
+57,biblioteca,,biblioteca
+58,biblioteca,,biblioteca
+59,biblioteca,,biblioteca
+60,biblioteca,33 37 110,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+61,biblioteca,138,biblioteca | campo
+62,biblioteca,,biblioteca
+63,biblioteca | campo,,biblioteca | campo
+64,biblioteca | campo,63,biblioteca | campo
+65,biblioteca,66 67 627 646 648,biblioteca | campo | memória local ou referenciada | throw
+66,biblioteca | campo | memória local ou referenciada,630 631 636 642 646,biblioteca | campo | memória local ou referenciada | throw
+67,biblioteca,644,biblioteca
+68,biblioteca,639 643 645 647 649,biblioteca | campo | memória local ou referenciada | throw
+69,biblioteca,,biblioteca
+70,,,
+71,,,
+72,biblioteca,,biblioteca
+73,biblioteca | campo,,biblioteca | campo
+74,,,
+75,campo,,campo
+76,biblioteca,,biblioteca
+77,biblioteca | campo,,biblioteca | campo
+78,biblioteca,77,biblioteca | campo
+79,,,
+80,biblioteca,,biblioteca
+81,biblioteca,,biblioteca
+82,biblioteca,,biblioteca
+83,biblioteca,,biblioteca
+84,biblioteca | campo | memória local ou referenciada,34 36 38 40 42 44 46 48 50 52 54 55 57 59,biblioteca | campo | memória local ou referenciada
+85,biblioteca,84,biblioteca | campo | memória local ou referenciada
+86,biblioteca,40 113 115 135 164 627 1089,biblioteca | campo | memória local ou referenciada | throw
+87,biblioteca | campo | memória local ou referenciada,585 627 646,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+88,,,
+89,biblioteca,94 95,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+90,biblioteca,514,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+91,biblioteca,627 984,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+92,biblioteca,627 774,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+93,biblioteca,627 1184,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+94,,91 92 93,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+95,biblioteca | campo,627,biblioteca | campo
+96,biblioteca,627,biblioteca | campo
+97,biblioteca,,biblioteca
+98,biblioteca,627,biblioteca | campo
+99,biblioteca,627,biblioteca | campo
+100,,105,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+101,,106,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+102,,107,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+103,,104,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+104,biblioteca,627 1185,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+105,biblioteca,513,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+106,biblioteca,627 775,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+107,biblioteca,627 982,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+108,biblioteca,112,biblioteca
+109,biblioteca,,biblioteca
+110,biblioteca | memória local ou referenciada,39 40 109 294 297 303 304 509 518 521 627 702 704 731 735 737 739 744 780 973 974 999 1002 1005 1026 1027 1028 1029 1052 1090 1091 1092 1097 1099 1177 1183 1216 1218 1228 1229 1230 1231,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+111,biblioteca,,biblioteca
+112,biblioteca,,biblioteca
+113,,638,biblioteca | campo | memória local ou referenciada | throw
+114,biblioteca,114 627,biblioteca | campo
+115,biblioteca,114 625 627 642,biblioteca | campo | memória local ou referenciada | throw
+116,biblioteca | campo,117 118 119 120 121 122 123 124 125 126 127 128 129 130,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+117,biblioteca,4 19 205 216 234 239 263 279 394 422 577 1083 1133 1138 1154 1161,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+118,biblioteca,4 19 185 205 216 234 263 279 394 422 577 1083 1133 1138 1154 1161,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+119,biblioteca,4 19 205 213 216 234 263 279 394 422 577 1083 1133 1138 1154 1161,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+120,biblioteca,4 19 205 216 234 263 279 394 422 577 1083 1133 1137 1138 1154 1161,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+121,biblioteca,4 19 205 216 234 263 279 394 422 577 1079 1083 1133 1138 1154 1161,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+122,biblioteca | campo,4 19 205 216 234 263 279 394 422 577 1083 1133 1138 1149 1154 1161,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+123,biblioteca | campo,4 19 205 216 234 263 279 394 422 577 1083 1113 1133 1138 1154 1161,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+124,biblioteca | campo,4 19 205 216 234 263 279 372 394 422 577 1083 1133 1138 1154 1161,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+125,biblioteca | campo,4 10 19 205 216 234 263 279 394 422 577 1083 1133 1138 1154 1161,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+126,biblioteca | campo,4 19 205 216 234 263 267 279 394 422 577 1083 1133 1138 1154 1161,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+127,biblioteca,4 19 205 216 234 263 279 394 422 577 1083 1133 1138 1154 1158 1161,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+128,biblioteca,4 19 205 216 232 234 263 279 394 422 577 1083 1133 1138 1154 1161,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+129,biblioteca | campo,4 19 205 216 234 263 279 394 398 422 577 1083 1133 1138 1154 1161,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+130,biblioteca,4 19 205 216 234 263 279 394 422 564 577 1083 1133 1138 1154 1161,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+131,biblioteca,5 20 206 217 235 264 281 395 423 557 578 627 1134 1155 1162,CloseHandle | OpenProcess | ReadProcessMemory | WriteProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+132,biblioteca | campo | memória local ou referenciada,134 136 579 581 585 615 619 627 646,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+133,biblioteca,,biblioteca
+134,biblioteca,,biblioteca
+135,biblioteca,,biblioteca
+136,biblioteca | memória local ou referenciada,135 136 179,biblioteca | memória local ou referenciada
+137,biblioteca | campo,135 627,biblioteca | campo
+138,biblioteca | campo,,biblioteca | campo
+139,,,
+140,biblioteca,,biblioteca
+141,biblioteca,,biblioteca
+142,biblioteca,,biblioteca
+143,biblioteca,,biblioteca
+144,biblioteca,,biblioteca
+145,biblioteca,,biblioteca
+146,biblioteca,,biblioteca
+147,biblioteca,,biblioteca
+148,biblioteca,,biblioteca
+149,biblioteca,,biblioteca
+150,biblioteca,,biblioteca
+151,biblioteca,,biblioteca
+152,biblioteca,,biblioteca
+153,biblioteca,,biblioteca
+154,biblioteca,,biblioteca
+155,biblioteca,,biblioteca
+156,biblioteca,,biblioteca
+157,biblioteca,,biblioteca
+158,biblioteca,,biblioteca
+159,biblioteca,,biblioteca
+160,biblioteca,,biblioteca
+161,biblioteca,,biblioteca
+162,biblioteca,,biblioteca
+163,biblioteca,,biblioteca
+164,biblioteca,,biblioteca
+165,biblioteca,,biblioteca
+166,biblioteca,,biblioteca
+167,biblioteca,110 111 112,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+168,biblioteca,64 114 115,biblioteca | campo | memória local ou referenciada | throw
+169,,110 297 515 773 1003 1005 1098,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+170,biblioteca,,biblioteca
+171,biblioteca,,biblioteca
+172,biblioteca,,biblioteca
+173,biblioteca,,biblioteca
+174,biblioteca,,biblioteca
+183,biblioteca,1,biblioteca
+184,biblioteca | campo,,biblioteca | campo
+185,,3 184,biblioteca | campo
+186,,114,biblioteca | campo
+187,biblioteca,627 648,biblioteca | campo
+188,biblioteca,,biblioteca
+189,biblioteca,191 648,biblioteca
+190,biblioteca,190 191,biblioteca
+191,biblioteca,648,biblioteca
+192,,,
+193,biblioteca,193,biblioteca
+194,biblioteca,194,biblioteca
+195,,193 196,biblioteca | campo
+196,,1213 1215,campo
+197,,193 196,biblioteca | campo
+198,,193 196,biblioteca | campo
+199,,193 196,biblioteca | campo
+200,,193 196,biblioteca | campo
+201,,193 196,biblioteca | campo
+202,,193 196,biblioteca | campo
+203,,194,biblioteca
+204,,194,biblioteca
+205,biblioteca | campo,7 186 233 261 270 373 420 565 1082 1114 1140 1153 1160 1177 1183 1231,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+206,,1233,CloseHandle | OpenProcess | WriteProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+207,,,
+208,biblioteca,627,biblioteca | campo
+209,biblioteca,,biblioteca
+210,biblioteca,209,biblioteca
+211,biblioteca,1,biblioteca
+212,biblioteca | campo,,biblioteca | campo
+213,,3 212,biblioteca | campo
+214,biblioteca,215,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+215,biblioteca,220 221 223 224 644 974 1093 1094 1097,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+216,biblioteca | campo,215 974 999 1052,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+217,biblioteca | campo,218 219 644 1057 1095 1096,CloseHandle | OpenProcess | WriteProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+218,biblioteca,,biblioteca
+219,biblioteca,,biblioteca
+220,biblioteca,627,biblioteca | campo
+221,biblioteca,,biblioteca
+222,,628,biblioteca | campo
+223,biblioteca,627,biblioteca | campo
+224,biblioteca,627,biblioteca | campo
+225,biblioteca,,biblioteca
+226,biblioteca,,biblioteca
+227,biblioteca,,biblioteca
+228,biblioteca | campo,482 627 999 1000 1001,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+229,biblioteca | campo,482 627 999 1000 1001,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+230,biblioteca,1,biblioteca
+231,biblioteca | campo | memória local ou referenciada,,biblioteca | campo | memória local ou referenciada
+232,campo,3 231,biblioteca | campo | memória local ou referenciada
+233,biblioteca,627,biblioteca | campo
+234,biblioteca | campo,7 186 233 261 270 294 304 373 420 565 1082 1114 1140 1153 1160,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+235,,306,CloseHandle | OpenProcess | WriteProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+236,,,
+237,biblioteca | campo,1,biblioteca | campo
+238,biblioteca | campo,,biblioteca | campo
+239,,3 238,biblioteca | campo
+240,biblioteca,987 999 1000 1001 1004,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+241,biblioteca,627,biblioteca | campo
+242,biblioteca,627,biblioteca | campo
+243,biblioteca,627,biblioteca | campo
+244,biblioteca,627 644,biblioteca | campo
+245,biblioteca,,biblioteca
+246,biblioteca,627,biblioteca | campo
+247,biblioteca,,biblioteca
+248,biblioteca,,biblioteca
+249,biblioteca,,biblioteca
+250,biblioteca,,biblioteca
+251,biblioteca,,biblioteca
+252,biblioteca,252 253 254 255 256,biblioteca
+253,biblioteca,,biblioteca
+254,biblioteca,,biblioteca
+255,biblioteca,,biblioteca
+256,biblioteca,,biblioteca
+257,biblioteca | campo,482 627 1228,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+258,biblioteca | campo,482 627 1229,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+259,biblioteca | campo,482 627 1230,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+260,,,
+261,biblioteca,114 627,biblioteca | campo
+262,biblioteca | campo,,biblioteca | campo
+263,biblioteca | campo,7 186 233 240 261 270 373 420 565 1082 1097 1114 1140 1153 1160 1177 1183 1216 1218 1228 1229 1230 1231,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+264,biblioteca | campo,1217 1219 1233,CloseHandle | OpenProcess | WriteProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+265,biblioteca,1,biblioteca
+266,biblioteca | campo,,biblioteca | campo
+267,,3 266,biblioteca | campo
+268,,628,biblioteca | campo
+269,biblioteca,627,biblioteca | campo
+270,biblioteca,114 283 627,biblioteca | campo | memória local ou referenciada
+271,biblioteca | memória local ou referenciada,274,biblioteca | memória local ou referenciada
+272,biblioteca,,biblioteca
+273,,,
+274,biblioteca | memória local ou referenciada,,biblioteca | memória local ou referenciada
+275,biblioteca,,biblioteca
+276,biblioteca,,biblioteca
+277,biblioteca,,biblioteca
+278,biblioteca,,biblioteca
+279,biblioteca | campo,7 186 233 261 269 270 272 280 282 328 330 332 334 336 338 340 342 344 346 348 350 352 359 373 420 565 644 744 746 780 974 1082 1093 1094 1097 1114 1140 1153 1160 1177 1183 1231,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+280,biblioteca,,biblioteca
+281,biblioteca,271 329 331 333 335 337 339 343 345 347 349 351 353 357 360 364 644 1093 1094,CloseHandle | OpenProcess | WriteProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+282,biblioteca,,biblioteca
+283,biblioteca | memória local ou referenciada,627 1106,biblioteca | campo | memória local ou referenciada
+284,biblioteca,341,biblioteca | campo
+285,,,
+286,,,
+287,,,
+288,campo,,campo
+289,,,
+290,campo,,campo
+291,campo,,campo
+292,campo,599,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+293,campo,291,campo
+294,,599,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+295,,599,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+296,,299 599,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+297,,289 599,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+298,,299,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+299,,594 599,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+300,biblioteca,,biblioteca
+301,campo,,campo
+302,,,
+303,,298,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+304,biblioteca,305,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+305,campo | memória local ou referenciada,325 597 599,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+306,,327,CloseHandle | OpenProcess | WriteProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+307,,,
+308,,,
+309,campo,,campo
+310,,1001,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+311,,,
+312,campo,,campo
+313,,,
+314,campo,,campo
+315,,,
+316,campo,,campo
+317,,,
+318,campo,,campo
+319,,,
+320,campo,,campo
+321,,,
+322,campo,,campo
+323,,,
+324,campo,,campo
+325,biblioteca,326,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+326,campo,597 598 599,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+327,,604 605,CloseHandle | OpenProcess | WriteProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+328,,,
+329,campo,,campo
+330,,,
+331,campo,,campo
+332,,,
+333,campo,,campo
+334,,,
+335,campo,,campo
+336,,,
+337,campo,,campo
+338,,,
+339,campo,,campo
+340,,,
+341,campo,,campo
+342,,,
+343,campo,,campo
+344,,,
+345,campo,,campo
+346,,,
+347,campo,,campo
+348,,,
+349,campo,,campo
+350,,,
+351,campo,,campo
+352,,,
+353,campo,,campo
+354,biblioteca,,biblioteca
+355,biblioteca,356 363,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+356,campo,597 598 599 601,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+357,,602 603 604 605,CloseHandle | OpenProcess | WriteProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+358,,,
+359,,,
+360,campo,,campo
+361,campo,354 356 363,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+362,,354,biblioteca
+363,campo,329 331 333 335 337 598 599,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+364,,328 330 332 334 336 359 603 604,CloseHandle | OpenProcess | WriteProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+365,campo,,campo
+366,,365,campo
+367,,599,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+368,,599,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+369,biblioteca,,biblioteca
+370,biblioteca,1,biblioteca
+371,biblioteca | campo,,biblioteca | campo
+372,,3 371,biblioteca | campo
+373,biblioteca,114 627,biblioteca | campo
+374,biblioteca,627,biblioteca | campo
+375,biblioteca,,biblioteca
+376,biblioteca,377,biblioteca
+377,biblioteca,,biblioteca
+378,biblioteca,377 378,biblioteca
+379,biblioteca,,biblioteca
+380,biblioteca,,biblioteca
+381,biblioteca,,biblioteca
+382,biblioteca,,biblioteca
+383,biblioteca,,biblioteca
+384,biblioteca,,biblioteca
+385,biblioteca,,biblioteca
+386,biblioteca,,biblioteca
+387,biblioteca,,biblioteca
+388,biblioteca,,biblioteca
+389,biblioteca,,biblioteca
+390,biblioteca,,biblioteca
+391,biblioteca,,biblioteca
+392,biblioteca,,biblioteca
+393,biblioteca,,biblioteca
+394,biblioteca | campo,7 186 233 261 270 373 378 420 565 780 842 843 1082 1114 1140 1153 1160 1177 1183,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+395,,845,CloseHandle | OpenProcess | WriteProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+396,biblioteca | campo,1,biblioteca | campo
+397,biblioteca | campo,,biblioteca | campo
+398,,3 397,biblioteca | campo
+399,biblioteca,987 999 1000 1001 1004,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+400,biblioteca,627,biblioteca | campo
+401,biblioteca,627,biblioteca | campo
+402,biblioteca,627,biblioteca | campo
+403,biblioteca,627 644,biblioteca | campo
+404,biblioteca,,biblioteca
+405,biblioteca,627,biblioteca | campo
+406,biblioteca,,biblioteca
+407,biblioteca,,biblioteca
+408,biblioteca,,biblioteca
+409,biblioteca,,biblioteca
+410,biblioteca,,biblioteca
+411,biblioteca,411 412 413 414 415,biblioteca
+412,biblioteca,,biblioteca
+413,biblioteca,,biblioteca
+414,biblioteca,,biblioteca
+415,biblioteca,,biblioteca
+416,biblioteca | campo,482 627 726 735 748,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+417,biblioteca | campo,482 627 728 737 748,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+418,biblioteca | campo,482 627 730 739 748,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+419,,,
+420,biblioteca,114 627,biblioteca | campo
+421,biblioteca | campo,743,biblioteca | campo
+422,biblioteca | campo,7 186 233 261 270 373 399 420 565 644 698 700 702 704 717 719 723 731 735 737 739 744 746 780 1082 1093 1094 1097 1114 1140 1153 1160 1183,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+423,biblioteca,644 699 701 703 705 732 749 1095 1096,CloseHandle | OpenProcess | ReadProcessMemory | WriteProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+424,biblioteca,720,biblioteca | campo
+425,biblioteca,718,biblioteca | campo
+426,,,
+427,campo,,campo
+428,,,
+429,campo,,campo
+430,,,
+431,campo,,campo
+432,,,
+433,campo,,campo
+434,,432,
+435,biblioteca | throw,447 448 449 451 465 466 467 468 469 470 471 474,biblioteca | campo | memória local ou referenciada | throw
+436,biblioteca,435,biblioteca | campo | memória local ou referenciada | throw
+437,biblioteca,435,biblioteca | campo | memória local ou referenciada | throw
+438,biblioteca,439,biblioteca | campo | memória local ou referenciada | throw
+439,biblioteca,435,biblioteca | campo | memória local ou referenciada | throw
+440,biblioteca,443,biblioteca | campo | memória local ou referenciada | throw
+441,,442,biblioteca | campo | memória local ou referenciada | throw
+442,biblioteca,443,biblioteca | campo | memória local ou referenciada | throw
+443,biblioteca,444,biblioteca | campo | memória local ou referenciada | throw
+444,biblioteca,445,biblioteca | campo | memória local ou referenciada | throw
+445,,446,biblioteca | campo | memória local ou referenciada | throw
+446,biblioteca,426 445 454 455 458 459 460 461 463 470,biblioteca | campo | memória local ou referenciada | throw
+447,biblioteca,434 435 449 452 466 468 469 470 472 475,biblioteca | campo | memória local ou referenciada | throw
+448,biblioteca,434 435 449 452 466 468 469 470 472 476,biblioteca | campo | memória local ou referenciada | throw
+449,biblioteca | throw,435 452 467 468 469 473 477 478 479 480,biblioteca | campo | memória local ou referenciada | throw
+450,biblioteca,,biblioteca
+451,biblioteca,435 452 453 460 461 467 468 469 470 473,biblioteca | campo | memória local ou referenciada | throw
+452,biblioteca | campo | throw,453,biblioteca | campo | memória local ou referenciada | throw
+453,biblioteca | memória local ou referenciada,450,biblioteca | memória local ou referenciada
+454,biblioteca | memória local ou referenciada,,biblioteca | memória local ou referenciada
+455,biblioteca,430,biblioteca
+456,biblioteca,,biblioteca
+457,biblioteca,426,biblioteca
+458,biblioteca,434 445 446 456 457 470,biblioteca | campo | memória local ou referenciada | throw
+459,biblioteca | throw,428 434 445 446 456 457 470,biblioteca | campo | memória local ou referenciada | throw
+460,biblioteca,,biblioteca
+461,biblioteca,,biblioteca
+462,biblioteca,,biblioteca
+463,,464,biblioteca | campo | memória local ou referenciada | throw
+464,biblioteca,445 462 464,biblioteca | campo | memória local ou referenciada | throw
+465,biblioteca,,biblioteca
+466,biblioteca,,biblioteca
+467,biblioteca,,biblioteca
+468,biblioteca,,biblioteca
+469,biblioteca,,biblioteca
+470,,471,biblioteca | campo
+471,biblioteca | campo,,biblioteca | campo
+472,biblioteca | throw,470 473,biblioteca | campo | throw
+473,biblioteca | throw,470 471,biblioteca | campo | throw
+474,biblioteca | campo | memória local ou referenciada | throw,,biblioteca | campo | memória local ou referenciada | throw
+475,biblioteca | campo | memória local ou referenciada | throw,,biblioteca | campo | memória local ou referenciada | throw
+476,biblioteca | campo | memória local ou referenciada | throw,,biblioteca | campo | memória local ou referenciada | throw
+477,biblioteca | memória local ou referenciada,,biblioteca | memória local ou referenciada
+478,biblioteca | memória local ou referenciada,,biblioteca | memória local ou referenciada
+479,biblioteca | memória local ou referenciada,,biblioteca | memória local ou referenciada
+480,biblioteca,,biblioteca
+481,biblioteca | campo,,biblioteca | campo
+482,biblioteca,498,biblioteca | campo
+483,,,
+484,biblioteca,485 486,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+485,biblioteca,488 490 491 493,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+486,biblioteca,487 489 492,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+487,biblioteca | campo,984 1004,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+488,biblioteca | campo,982 1004,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+489,biblioteca | campo,774 781 1183 1184,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+490,biblioteca | campo,775 781 1183 1185,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+491,biblioteca | campo,777 778 779,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+492,biblioteca | campo,984 1004,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+493,biblioteca | campo,982 1004,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+494,,,
+495,biblioteca | campo,,biblioteca | campo
+496,biblioteca,,biblioteca
+497,biblioteca,,biblioteca
+498,biblioteca | campo,,biblioteca | campo
+499,biblioteca,85,biblioteca | campo | memória local ou referenciada
+500,,,
+501,campo,,campo
+502,,,
+503,campo,,campo
+504,campo,,campo
+505,campo,504,campo
+506,campo,599,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+507,,599,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+508,,599,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+509,,512,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+510,,599,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+511,,512 599,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+512,,594 599,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+513,biblioteca | memória local ou referenciada,500 511,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+514,biblioteca,500 507 511,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+515,,500 508,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+516,biblioteca,,biblioteca
+517,campo,,campo
+518,biblioteca | campo,519 1000,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+519,campo | memória local ou referenciada,539 597 599 1074 1077,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+520,,541 1076,CloseHandle | OpenProcess | WriteProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+521,,,
+522,campo,,campo
+523,,,
+524,campo,,campo
+525,,,
+526,campo,,campo
+527,,,
+528,campo,,campo
+529,,,
+530,campo,,campo
+531,,,
+532,campo,,campo
+533,,,
+534,campo,,campo
+535,,,
+536,campo,,campo
+537,,,
+538,campo,,campo
+539,biblioteca,540,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+540,campo,597 598 599 980,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+541,,604 605,CloseHandle | OpenProcess | WriteProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+542,,3 561,biblioteca | campo
+543,biblioteca,,biblioteca
+544,biblioteca,627,biblioteca | campo
+545,,546,biblioteca | campo
+546,biblioteca,627,biblioteca | campo
+547,,,
+548,biblioteca | campo,627,biblioteca | campo
+549,biblioteca,550 551 552,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+550,biblioteca | campo,482 627 1187 1188 1189 1328 1329,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+551,biblioteca | campo,482 509 627 999 1000 1328 1329,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+552,biblioteca,482 627 974 999 1000 1328 1329,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+553,biblioteca | campo,509 545 546 627 974 1001 1003 1004 1187 1188 1189 1322 1324 1326 1328,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+554,biblioteca,,biblioteca
+555,biblioteca,,biblioteca
+556,biblioteca,,biblioteca
+557,,554 555 556 1323 1325 1327 1332,CloseHandle | OpenProcess | WriteProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+558,biblioteca,627,biblioteca | campo
+559,biblioteca,,biblioteca
+560,biblioteca,1,biblioteca
+561,biblioteca | campo,,biblioteca | campo
+562,biblioteca,1,biblioteca
+563,biblioteca | campo,,biblioteca | campo
+564,,3 563,biblioteca | campo
+565,biblioteca,114 627,biblioteca | campo
+566,biblioteca,,biblioteca
+567,biblioteca,,biblioteca
+568,biblioteca,,biblioteca
+569,biblioteca,,biblioteca
+570,,,
+571,biblioteca,,biblioteca
+572,biblioteca,,biblioteca
+573,biblioteca,,biblioteca
+574,biblioteca,,biblioteca
+575,biblioteca,,biblioteca
+576,biblioteca,627,biblioteca | campo
+577,biblioteca | campo,7 186 233 261 270 373 420 565 576 644 999 1008 1010 1014 1016 1018 1044 1052 1082 1093 1094 1114 1140 1153 1160,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+578,biblioteca,644 1009 1011 1015 1017 1019 1045 1054 1095 1096,CloseHandle | OpenProcess | ReadProcessMemory | WriteProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+579,biblioteca | campo,,biblioteca | campo
+580,biblioteca | campo,,biblioteca | campo
+581,biblioteca | campo,,biblioteca | campo
+582,biblioteca | campo,,biblioteca | campo
+583,campo,,campo
+584,biblioteca | campo | memória local ou referenciada,,biblioteca | campo | memória local ou referenciada
+585,biblioteca | campo | memória local ou referenciada,366 583 584 586 587 590 591 960,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+586,biblioteca,1175 1333 1335 1337 1339 1341 1349 1353 1357,biblioteca | campo
+587,,599 611 757 758,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+588,biblioteca,505 1333 1335 1337 1339 1341 1349 1353 1357,biblioteca | campo
+589,biblioteca,969 1333 1335 1337 1339 1341 1349 1353 1357,biblioteca | campo
+590,biblioteca,996 1333 1335 1337 1339 1341 1349 1353 1357,biblioteca | campo
+591,biblioteca,293 1333 1335 1337 1339 1341 1349 1353 1357,biblioteca | campo
+592,,,
+593,,,
+594,biblioteca,1405 1407 1409 1410 1411,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+595,biblioteca,1405 1407 1409 1410 1411,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+596,biblioteca | memória local ou referenciada,1405 1407 1409 1410 1411,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+597,biblioteca,1405 1407 1409 1410 1411,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+598,biblioteca,1405 1407 1409 1410 1411,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+599,biblioteca,1405 1407 1409 1410 1411,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+600,biblioteca,1405 1407 1409 1410 1411,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+601,biblioteca,1405 1407 1409 1410 1411,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+602,biblioteca,1405 1407 1409 1410 1413,CloseHandle | OpenProcess | WriteProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+603,biblioteca,1405 1407 1409 1410 1413,CloseHandle | OpenProcess | WriteProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+604,biblioteca,1405 1407 1409 1410 1413,CloseHandle | OpenProcess | WriteProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+605,biblioteca,1405 1407 1409 1410 1412,CloseHandle | OpenProcess | WriteProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+606,,599 611 968 1403,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+607,,599 611 995 1403,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+608,,292 599 611 1403,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+609,,599 611 1174 1403,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+610,,506 599 611 1403,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+611,biblioteca | campo,133 137 616 620 1398,biblioteca | campo
+612,,,
+613,biblioteca | campo,,biblioteca | campo
+614,biblioteca | campo,,biblioteca | campo
+623,biblioteca | campo,630 636,biblioteca | campo | memória local ou referenciada | throw
+624,biblioteca,442 481 632 637,biblioteca | campo | memória local ou referenciada | throw
+625,,623,biblioteca | campo | memória local ou referenciada | throw
+626,campo,630,biblioteca | campo
+627,biblioteca,626 633,biblioteca | campo
+628,biblioteca,626 633,biblioteca | campo
+629,,,
+630,biblioteca | campo,,biblioteca | campo
+631,,,
+632,campo,,campo
+633,,,
+634,biblioteca | campo,,biblioteca | campo
+635,,,
+636,,435 481,biblioteca | campo | memória local ou referenciada | throw
+637,,445 481,biblioteca | campo | memória local ou referenciada | throw
+638,biblioteca | campo,641 651,biblioteca | campo | memória local ou referenciada | throw
+639,biblioteca,442 481 652,biblioteca | campo | memória local ou referenciada | throw
+640,campo,641,biblioteca | campo
+641,biblioteca | campo,,biblioteca | campo
+642,,,
+643,campo,,campo
+644,,,
+645,campo,,campo
+646,,,
+647,campo,,campo
+648,,,
+649,campo,,campo
+650,,,
+651,,435 481,biblioteca | campo | memória local ou referenciada | throw
+652,,445 481,biblioteca | campo | memória local ou referenciada | throw
+653,biblioteca,672,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+654,,,
+655,campo,,campo
+656,,,
+657,campo,,campo
+658,,,
+659,campo,,campo
+660,,,
+661,campo,,campo
+662,,,
+663,campo,,campo
+664,,,
+665,campo,,campo
+666,,,
+667,campo,,campo
+668,,,
+669,campo,,campo
+670,,,
+671,campo,,campo
+672,campo,597,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+673,,605,CloseHandle | OpenProcess | WriteProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+674,,,
+675,campo,,campo
+676,,,
+677,campo,,campo
+678,,,
+679,campo,,campo
+680,,,
+681,campo,,campo
+682,,,
+683,campo,,campo
+684,,,
+685,campo,,campo
+686,,,
+687,campo,,campo
+688,,,
+689,campo,,campo
+690,,,
+691,campo,,campo
+692,,,
+693,campo,,campo
+694,,,
+695,campo,,campo
+696,,,
+697,campo,,campo
+698,,,
+699,campo,,campo
+700,,,
+701,campo,,campo
+702,,,
+703,campo,,campo
+704,,,
+705,campo,,campo
+706,,,
+707,campo,,campo
+708,,,
+709,campo,,campo
+710,,,
+711,campo,,campo
+712,,,
+713,campo,,campo
+714,biblioteca | campo,715,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+715,campo,597 598 599 601,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+716,,602 603 604 605,CloseHandle | OpenProcess | WriteProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+717,,,
+718,campo,,campo
+719,,,
+720,campo,,campo
+721,,,
+722,campo,,campo
+723,,,
+724,campo,,campo
+725,,,
+726,campo,,campo
+727,,,
+728,campo,,campo
+729,,,
+730,campo,,campo
+731,,,
+732,campo,,campo
+733,,,
+734,campo,,campo
+735,,,
+736,campo,,campo
+737,,,
+738,campo,,campo
+739,,,
+740,campo,,campo
+741,,,
+742,,1317,
+743,biblioteca | campo,,biblioteca | campo
+744,biblioteca | campo,747,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+745,biblioteca | campo,747,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+746,biblioteca | campo,747,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+747,campo,354 356 362 363 367 368 597 599 653 714 736 738 740 761 762 763 771 786 843 957 1178 1181 1319,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+748,,736 738 740 771,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+749,,357 364 599 603 605 673 716 845 959,CloseHandle | OpenProcess | ReadProcessMemory | WriteProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+750,,,
+751,campo,,campo
+752,,,
+753,campo,,campo
+754,campo,,campo
+755,campo,,campo
+756,campo,,campo
+757,campo,599,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+758,,754 755 756,campo
+759,,599,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+760,,599 771,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+761,,599,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+762,,599,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+763,,599,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+764,biblioteca | memória local ou referenciada,599 770,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+765,,599 770,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+766,,599 770,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+767,,599 770,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+768,,599 771,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+769,,599 771,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+770,,595 599,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+771,,594 599,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+772,,750 780,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+773,,750 781,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+774,biblioteca | memória local ou referenciada,750 759 760 768 769,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+775,biblioteca | memória local ou referenciada,750 760 764 768 769,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+776,biblioteca | memória local ou referenciada,750 760 764 768 769 780,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+777,biblioteca,750 760 761 765 780,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+778,biblioteca,750 762 766 768 780,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+779,biblioteca,750 763 767 769 780,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+780,,599,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+781,,599,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+782,,599,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+783,,599,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+784,,599,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+785,,599,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+786,,599,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+787,,599,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+788,biblioteca,,biblioteca
+789,campo,,campo
+790,,,
+791,campo,,campo
+792,,,
+793,campo,,campo
+794,,,
+795,campo,,campo
+796,,,
+797,campo,,campo
+798,,,
+799,campo,,campo
+800,,,
+801,campo,,campo
+802,,,
+803,campo,,campo
+804,,,
+805,campo,,campo
+806,,,
+807,campo,,campo
+808,,,
+809,campo,,campo
+810,,,
+811,campo,,campo
+812,,,
+813,campo,,campo
+814,,,
+815,campo,,campo
+816,,,
+817,campo,,campo
+818,,,
+819,campo,,campo
+820,,,
+821,campo,,campo
+822,,,
+823,campo,,campo
+824,,,
+825,campo,,campo
+826,,,
+827,campo,,campo
+828,,,
+829,campo,,campo
+830,,,
+831,campo,,campo
+832,,,
+833,campo,,campo
+834,,,
+835,campo,,campo
+836,,,
+837,campo,,campo
+838,,,
+839,campo,,campo
+840,,,
+841,campo,,campo
+842,biblioteca | campo,785 844,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+843,biblioteca | campo,784 785 844,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+844,campo,597,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+845,,605,CloseHandle | OpenProcess | WriteProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+846,,648,
+847,campo,648,campo
+848,,648,
+849,campo,648,campo
+850,,648,
+851,campo,648,campo
+852,,648,
+853,campo,648,campo
+854,,648,
+855,campo,648,campo
+856,,648,
+857,campo,648,campo
+858,,648,
+859,campo,648,campo
+860,,648,
+861,campo,648,campo
+862,,648,
+863,campo,648,campo
+864,,648,
+865,campo,648,campo
+866,,648,
+867,campo,648,campo
+868,,648,
+869,campo,648,campo
+870,,648,
+871,campo,648,campo
+872,,648,
+873,campo,648,campo
+874,,648,
+875,campo,648,campo
+876,,648,
+877,campo,648,campo
+878,,648,
+879,campo,648,campo
+880,,648,
+881,campo,648,campo
+882,,648,
+883,campo,648,campo
+884,,648,
+885,campo,648,campo
+886,,648,
+887,campo,648,campo
+888,,648,
+889,campo,648,campo
+890,,648,
+891,campo,648,campo
+892,,648,
+893,campo,648,campo
+894,,648,
+895,campo,648,campo
+896,,648,
+897,campo,648,campo
+898,,648,
+899,campo,648,campo
+900,,648,
+901,campo,648,campo
+902,,648,
+903,campo,648,campo
+904,,648,
+905,campo,648,campo
+906,,648,
+907,campo,648,campo
+908,,648,
+909,campo,648,campo
+910,,648,
+911,campo,648,campo
+912,,648,
+913,campo,648,campo
+914,,648,
+915,campo,648,campo
+916,,648,
+917,campo,648,campo
+918,,648,
+919,campo,648,campo
+920,,648,
+921,campo,648,campo
+922,,648,
+923,campo,648,campo
+924,,648,
+925,campo,648,campo
+926,,648,
+927,campo,648,campo
+928,,648,
+929,campo,648,campo
+930,,648,
+931,campo,648,campo
+932,,648,
+933,campo,648,campo
+934,,648,
+935,campo,648,campo
+936,,648,
+937,campo,648,campo
+938,,648,
+939,campo,648,campo
+940,,648,
+941,campo,648,campo
+942,,648,
+943,campo,648,campo
+944,,648,
+945,campo,648,campo
+946,,648,
+947,campo,648,campo
+948,,648,
+949,campo,648,campo
+950,,648,
+951,campo,648,campo
+952,,648,
+953,campo,648,campo
+954,,,
+955,campo,,campo
+956,biblioteca | campo,785 958,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+957,biblioteca | campo,784 785 958,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+958,campo,597,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+959,,605,CloseHandle | OpenProcess | WriteProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+960,biblioteca | campo,,biblioteca | campo
+961,biblioteca,,biblioteca
+962,campo,,campo
+963,,,
+964,campo,,campo
+965,,,
+966,campo,,campo
+967,campo,,campo
+968,campo,599,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+969,campo,967,campo
+970,,963 972,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+971,,599,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+972,,599,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+973,,980,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+974,,980,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+975,,599,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+976,,599 980,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+977,,599 980 989,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+978,,599 980 989,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+979,,599 980,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+980,,594 599,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+981,biblioteca | memória local ou referenciada,963 972 976 979,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+982,biblioteca | memória local ou referenciada,977 978 987 999 1000 1002,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+983,biblioteca,963 971 972 976 979,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+984,biblioteca,977 978 987 997,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+985,biblioteca,,biblioteca
+986,campo,,campo
+987,,,
+988,campo,,campo
+989,,,
+990,campo,,campo
+991,campo,504 967,campo
+992,campo,504 967,campo
+993,campo,504 967,campo
+994,campo,504 967,campo
+995,campo,599,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+996,campo,991 992 993 994,campo
+997,,599,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+998,,997,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+999,,599,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+1000,,599,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+1001,,599 974,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+1002,,599,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+1003,,599,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+1004,,599,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+1005,,599,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+1006,biblioteca,,biblioteca
+1007,campo,,campo
+1008,,,
+1009,campo,,campo
+1010,,,
+1011,campo,,campo
+1012,,,
+1013,campo,,campo
+1014,,,
+1015,campo,,campo
+1016,,,
+1017,campo,,campo
+1018,,,
+1019,campo,,campo
+1020,,,
+1021,campo,,campo
+1022,biblioteca | campo,599 1024,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+1023,,603 605 1020,CloseHandle | OpenProcess | WriteProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+1024,campo,597 599,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+1025,biblioteca,,biblioteca
+1026,,974,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+1027,,973,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+1028,,298,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+1029,,509,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+1030,,,
+1031,campo,,campo
+1032,,,
+1033,campo,,campo
+1034,,,
+1035,campo,,campo
+1036,,,
+1037,campo,,campo
+1038,,,
+1039,campo,,campo
+1040,,,
+1041,campo,,campo
+1042,,,
+1043,campo,,campo
+1044,,,
+1045,campo,,campo
+1046,,,
+1047,campo,,campo
+1048,,,
+1049,campo,,campo
+1050,,,
+1051,campo,,campo
+1052,biblioteca | campo,1000 1053,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+1053,campo | memória local ou referenciada,597 598 599 1022 1025 1055 1074 1077,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+1054,campo,598 603 604 605 1023 1057 1076,CloseHandle | OpenProcess | ReadProcessMemory | WriteProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+1055,biblioteca,1056,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+1056,campo | memória local ou referenciada,597 599 1058,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+1057,,1060,CloseHandle | OpenProcess | WriteProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+1058,biblioteca,1059,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+1059,campo,598 599,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+1060,,603 604,CloseHandle | OpenProcess | WriteProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+1061,,,
+1062,campo,,campo
+1063,,,
+1064,campo,,campo
+1065,,980,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+1066,,,
+1067,campo,,campo
+1068,,,
+1069,campo,,campo
+1070,,,
+1071,campo,,campo
+1072,,,
+1073,campo,,campo
+1074,biblioteca,1075,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+1075,campo,597 599,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+1076,,603 605,CloseHandle | OpenProcess | WriteProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+1077,biblioteca,1078,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+1078,campo | memória local ou referenciada,597 599 744 787,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+1079,,3 1088,biblioteca | campo
+1080,biblioteca,627 1081,biblioteca | campo
+1081,biblioteca,627,biblioteca | campo
+1082,biblioteca,114 627,biblioteca | campo
+1083,campo,7 186 233 261 270 373 420 565 744 780 1082 1114 1140 1153 1160,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+1084,biblioteca | campo,482 627 760 768 769 773,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+1085,biblioteca | campo | memória local ou referenciada,627 654 655 692 693 694 695 698 699 700 701 702 703 704 705 706 707 708 709 710 711 712 713 721 722 725 726 727 728 729 730 731 732 733 734 744 749 780 790 791,CloseHandle | OpenProcess | ReadProcessMemory | WriteProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+1086,biblioteca,,biblioteca
+1087,biblioteca,1,biblioteca
+1088,biblioteca | campo,,biblioteca | campo
+1089,biblioteca,39 40 46 48 50 57,biblioteca
+1090,biblioteca,38 39 40 46 48 50 57,biblioteca | campo
+1091,biblioteca,34 36 38 39 40 46 48 50 57,biblioteca | campo
+1092,biblioteca,34 36 38 39 40 46 48 50 57,biblioteca | campo
+1093,biblioteca,,biblioteca
+1094,biblioteca,,biblioteca
+1095,biblioteca,,biblioteca
+1096,biblioteca,,biblioteca
+1097,biblioteca | memória local ou referenciada,,biblioteca | memória local ou referenciada
+1098,biblioteca,599,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+1099,biblioteca,598 1097,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+1100,biblioteca,,biblioteca
+1101,campo,,campo
+1102,biblioteca,,biblioteca
+1103,biblioteca,,biblioteca
+1104,biblioteca,,biblioteca
+1105,biblioteca,,biblioteca
+1106,biblioteca | campo,,biblioteca | campo
+1107,,,
+1108,campo,,campo
+1109,,,
+1110,campo,,campo
+1111,biblioteca,1,biblioteca
+1112,biblioteca | campo,,biblioteca | campo
+1113,,3 1112,biblioteca | campo
+1114,biblioteca,114 627,biblioteca | campo
+1115,biblioteca,627 648,biblioteca | campo
+1116,biblioteca,,biblioteca
+1117,biblioteca,648 1119,biblioteca
+1118,biblioteca,1118 1119,biblioteca
+1119,biblioteca,648,biblioteca
+1120,,,
+1121,biblioteca,1121,biblioteca
+1122,biblioteca,1122,biblioteca
+1123,biblioteca,648 1121 1124,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+1124,,689 691 744 780 1177 1183 1231,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+1125,biblioteca,648 1121 1124,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+1126,biblioteca,648 1121 1124,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+1127,biblioteca,648 1121 1124,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+1128,biblioteca,648 1121 1124,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+1129,,648 1121 1124,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+1130,,648 1121 1124,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+1131,,1122,biblioteca
+1132,,1122,biblioteca
+1133,biblioteca | campo,7 186 233 261 270 373 420 565 780 956 957 1082 1114 1118 1140 1153 1160 1177 1183,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+1134,,959,CloseHandle | OpenProcess | WriteProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+1135,biblioteca,1,biblioteca
+1136,biblioteca | campo | memória local ou referenciada,,biblioteca | campo | memória local ou referenciada
+1137,,3 1136,biblioteca | campo | memória local ou referenciada
+1138,biblioteca | campo,7 186 233 261 270 373 420 565 627 999 1027 1052 1082 1114 1140 1153 1160,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+1139,,,
+1140,biblioteca,627,biblioteca | campo
+1141,biblioteca | memória local ou referenciada,509 688 690 702 704 706 708 710 712 721 731 735 737 739 1097 1099,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+1142,biblioteca,772,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+1143,biblioteca,772,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+1144,biblioteca,718 749,CloseHandle | OpenProcess | ReadProcessMemory | WriteProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+1145,biblioteca,720 749,CloseHandle | OpenProcess | ReadProcessMemory | WriteProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+1146,biblioteca,343 345 677 679 697 749,CloseHandle | OpenProcess | ReadProcessMemory | WriteProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+1147,biblioteca,1,biblioteca
+1148,biblioteca | campo,,biblioteca | campo
+1149,,3 1148,biblioteca | campo
+1150,,,
+1151,,,
+1152,biblioteca,5 20 206 217 235 264 281 395 423 557 578 1134 1155 1162,CloseHandle | OpenProcess | ReadProcessMemory | WriteProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+1153,biblioteca,627,biblioteca | campo
+1154,biblioteca | campo,7 186 233 261 270 373 420 542 553 565 744 746 780 1082 1114 1140 1153 1160 1177 1183 1231 1317,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+1155,,1152,CloseHandle | OpenProcess | ReadProcessMemory | WriteProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+1156,biblioteca,1,biblioteca
+1157,biblioteca | campo,,biblioteca | campo
+1158,,3 1157,biblioteca | campo
+1159,biblioteca,627,biblioteca | campo
+1160,biblioteca,114 627,biblioteca | campo
+1161,biblioteca | campo,7 186 233 261 270 373 420 518 521 523 525 527 565 999 1082 1114 1140 1153 1159 1160,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+1162,biblioteca,520 524 526 528,CloseHandle | OpenProcess | WriteProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+1163,,,
+1164,biblioteca,,biblioteca
+1165,biblioteca | campo,1164,biblioteca | campo
+1166,,,
+1167,campo,,campo
+1168,,,
+1169,campo,,campo
+1170,campo,,campo
+1171,campo,,campo
+1172,campo,,campo
+1173,campo,,campo
+1174,campo,599 1176,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+1175,,1170 1171 1172 1173,campo
+1176,biblioteca | campo,599,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+1177,,599,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+1178,,599,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+1179,,599,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+1180,,599,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+1181,,599,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+1182,,599,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+1183,,599,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+1184,biblioteca | memória local ou referenciada,1182 1186 1190 1191,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+1185,biblioteca | memória local ou referenciada,1186 1190 1191,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+1186,,599 771,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+1187,,599 771,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+1188,,599 771,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+1189,,599 771,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+1190,,599 771,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+1191,,599 771,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+1192,biblioteca,,biblioteca
+1193,biblioteca | campo,,biblioteca | campo
+1194,,,
+1195,campo,,campo
+1196,,,
+1197,campo,,campo
+1198,,,
+1199,campo,,campo
+1200,,,
+1201,campo,,campo
+1202,,,
+1203,campo,,campo
+1204,,,
+1205,campo,,campo
+1206,,,
+1207,campo,,campo
+1208,,,
+1209,campo,,campo
+1210,,,
+1211,campo,,campo
+1212,,,
+1213,campo,,campo
+1214,,,
+1215,campo,,campo
+1216,,,
+1217,campo,,campo
+1218,,,
+1219,campo,,campo
+1220,,,
+1221,campo,,campo
+1222,,,
+1223,campo,,campo
+1224,,,
+1225,campo,,campo
+1226,,,
+1227,campo,,campo
+1228,,771,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+1229,,771,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+1230,,771,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+1231,biblioteca,1232,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+1232,campo,354 356 363 597 598 599 653 1178 1179 1180 1181 1205 1314 1319,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+1233,,357 364 603 604 605 673 1204 1316,CloseHandle | OpenProcess | WriteProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+1234,,,
+1235,campo,,campo
+1236,,,
+1237,campo,,campo
+1238,,,
+1239,campo,,campo
+1240,,,
+1241,campo,,campo
+1242,,,
+1243,campo,,campo
+1244,,,
+1245,campo,,campo
+1246,,,
+1247,campo,,campo
+1248,,,
+1249,campo,,campo
+1250,,,
+1251,campo,,campo
+1252,,,
+1253,campo,,campo
+1254,,,
+1255,campo,,campo
+1256,,,
+1257,campo,,campo
+1258,,,
+1259,campo,,campo
+1260,,648,
+1261,campo,648,campo
+1262,,,
+1263,campo,,campo
+1264,,,
+1265,campo,,campo
+1266,,,
+1267,campo,,campo
+1268,,,
+1269,campo,,campo
+1270,,,
+1271,campo,,campo
+1272,,,
+1273,campo,,campo
+1274,,,
+1275,campo,,campo
+1276,,,
+1277,campo,,campo
+1278,,,
+1279,campo,,campo
+1280,,,
+1281,campo,,campo
+1282,,,
+1283,campo,,campo
+1284,,,
+1285,campo,,campo
+1286,,648,
+1287,campo,648,campo
+1288,,648,
+1289,campo,648,campo
+1290,,648,
+1291,campo,648,campo
+1292,,648,
+1293,campo,648,campo
+1294,,648,
+1295,campo,648,campo
+1296,,648,
+1297,campo,648,campo
+1298,,648,
+1299,campo,648,campo
+1300,,648,
+1301,campo,648,campo
+1302,,648,
+1303,campo,648,campo
+1304,,648,
+1305,campo,648,campo
+1306,,648,
+1307,campo,648,campo
+1308,,648,
+1309,campo,648,campo
+1310,,648,
+1311,campo,648,campo
+1312,,648,
+1313,campo,648,campo
+1314,biblioteca,1315,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+1315,campo,597,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+1316,,605,CloseHandle | OpenProcess | WriteProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+1317,,,
+1318,campo,,campo
+1319,biblioteca | campo,1320,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+1320,campo | memória local ou referenciada,1330,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+1321,,1332,CloseHandle | OpenProcess | WriteProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+1322,,,
+1323,campo,,campo
+1324,,,
+1325,campo,,campo
+1326,,,
+1327,campo,,campo
+1328,,,
+1329,campo,,campo
+1330,biblioteca,1331,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+1331,campo,597 599,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+1332,,603 605,CloseHandle | OpenProcess | WriteProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+1333,biblioteca | campo,,biblioteca | campo
+1334,biblioteca | campo,,biblioteca | campo
+1335,biblioteca | campo,,biblioteca | campo
+1336,biblioteca | campo,,biblioteca | campo
+1337,biblioteca | campo,,biblioteca | campo
+1338,biblioteca | campo,,biblioteca | campo
+1339,biblioteca | campo,1405 1407,biblioteca | campo
+1340,biblioteca | campo,592 1358 1404,biblioteca | campo
+1341,biblioteca | campo,592 1358 1404,biblioteca | campo
+1342,biblioteca | campo,592 1358 1404,biblioteca | campo
+1343,biblioteca,592 1358 1404,biblioteca
+1344,biblioteca,593 606 607 608 609 610 1350 1354 1398 1401 1409 1410 1411,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+1345,biblioteca | campo,593 606 607 608 609 610 646 1350 1354 1398 1401 1408 1409 1410 1411,CloseHandle | OpenProcess | ReadProcessMemory | VirtualQueryEx | biblioteca | campo | memória local ou referenciada | throw
+1346,biblioteca | campo,593 606 607 608 609 610 1350 1354 1398 1401 1408 1409 1410 1411,CloseHandle | OpenProcess | ReadProcessMemory | VirtualQueryEx | biblioteca | campo | memória local ou referenciada | throw
+1347,biblioteca | campo,593 606 607 608 609 610 646 1350 1354 1398 1401 1408 1409 1410 1411,CloseHandle | OpenProcess | ReadProcessMemory | VirtualQueryEx | biblioteca | campo | memória local ou referenciada | throw
+1348,biblioteca | campo,593 606 607 608 609 610 1350 1354 1398 1401 1408 1409 1410 1411,CloseHandle | OpenProcess | ReadProcessMemory | VirtualQueryEx | biblioteca | campo | memória local ou referenciada | throw
+1361,biblioteca | campo,,biblioteca | campo
+1362,biblioteca | campo,,biblioteca | campo
+1363,biblioteca | campo,,biblioteca | campo
+1364,biblioteca | campo,,biblioteca | campo
+1365,biblioteca | campo,,biblioteca | campo
+1366,biblioteca | campo,,biblioteca | campo
+1367,biblioteca | campo,1405 1407,biblioteca | campo
+1368,biblioteca | campo | delegado sem alvo interno,1384 1404,biblioteca | campo | delegado sem alvo interno
+1369,biblioteca | campo | delegado sem alvo interno,1384 1404,biblioteca | campo | delegado sem alvo interno
+1370,biblioteca | campo | delegado sem alvo interno,1384 1404,biblioteca | campo | delegado sem alvo interno
+1371,biblioteca | delegado sem alvo interno,1384 1404,biblioteca | delegado sem alvo interno
+1372,biblioteca | delegado sem alvo interno,1376 1380 1398 1401 1409 1410 1411,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | delegado sem alvo interno | memória local ou referenciada | throw
+1373,biblioteca | delegado sem alvo interno,1376 1380 1398 1401 1409 1410 1411,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | delegado sem alvo interno | memória local ou referenciada | throw
+1374,biblioteca | delegado sem alvo interno,1376 1380 1398 1401 1409 1410 1411,CloseHandle | OpenProcess | ReadProcessMemory | biblioteca | campo | delegado sem alvo interno | memória local ou referenciada | throw
+1387,biblioteca | campo,,biblioteca | campo
+1388,biblioteca | campo,1405 1407,biblioteca | campo
+1389,biblioteca | campo,,biblioteca | campo
+1390,biblioteca | campo,,biblioteca | campo
+1391,biblioteca | campo,,biblioteca | campo
+1392,biblioteca,,biblioteca
+1393,biblioteca,,biblioteca
+1394,biblioteca,1409 1410 1413,CloseHandle | OpenProcess | WriteProcessMemory | biblioteca | campo | memória local ou referenciada | throw
+1395,,,
+1396,,,
+1397,,,
+1398,biblioteca | campo,,biblioteca | campo
+1399,campo,,campo
+1400,,,
+1401,biblioteca | campo,,biblioteca | campo
+1402,campo,,campo
+1403,,,
+1404,biblioteca,,biblioteca
+1405,biblioteca | campo,,biblioteca | campo
+1406,,,
+1407,campo,,campo
+1408,VirtualQueryEx | biblioteca | campo | memória local ou referenciada,1419,VirtualQueryEx | biblioteca | campo | memória local ou referenciada
+1409,OpenProcess | biblioteca | campo,1415,OpenProcess | biblioteca | campo
+1410,CloseHandle | biblioteca | throw,1416,CloseHandle | biblioteca | throw
+1411,ReadProcessMemory | memória local ou referenciada,1417,ReadProcessMemory | memória local ou referenciada
+1412,WriteProcessMemory | biblioteca | memória local ou referenciada,1418,WriteProcessMemory | biblioteca | memória local ou referenciada
+1413,WriteProcessMemory | biblioteca | memória local ou referenciada,1418,WriteProcessMemory | biblioteca | memória local ou referenciada
+1414,biblioteca | campo,,biblioteca | campo
+1421,biblioteca,,biblioteca

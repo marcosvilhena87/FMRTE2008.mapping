@@ -1,0 +1,4 @@
+arquivo,linhas,rid_inicio,IL_inicio,rid_fim,IL_fim
+chamadas_01.csv,9000,1,0011,371,1731
+chamadas_02.csv,9000,371,173C,1112,4A75
+chamadas_03.csv,2678,1112,4A8A,1421,0001

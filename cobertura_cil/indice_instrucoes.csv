@@ -1,0 +1,10 @@
+arquivo,linhas,rid_inicio,IL_inicio,rid_fim,IL_fim
+instrucoes_01.csv,9000,1,0000,184,0187
+instrucoes_02.csv,9000,184,018C,238,05A3
+instrucoes_03.csv,9000,238,05A8,356,00E6
+instrucoes_04.csv,9000,356,00E7,407,001C
+instrucoes_05.csv,9000,407,001E,561,02AA
+instrucoes_06.csv,9000,561,02AC,853,0001
+instrucoes_07.csv,9000,853,0002,1112,37F3
+instrucoes_08.csv,9000,1112,37F4,1173,02F4
+instrucoes_09.csv,4520,1173,02F9,1421,0006

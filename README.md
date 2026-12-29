@@ -2,6 +2,10 @@
 
 Este repositório documenta como o editor [FMRTE2008](https://github.com/marcosvilhena87/FMRTE2008) se organiza internamente e como suas rotinas se relacionam. O executável original é a fonte primária. A reconstrução modernizada e os testes em partidas pertencem a projetos separados.
 
+## [Fase 11.3 — Fluxo e pilha das 76.520 instruções](cobertura_cil/README.md)
+
+[Índice da matriz individual](cobertura_cil/indice_instrucoes.csv), [1.375 corpos](cobertura_cil/metodos.csv), [despacho](cobertura_cil/despacho.csv) e [retornos das gravações](cobertura_cil/gravacoes.csv). A cobertura é estática e intraprocedural.
+
 ## [Fase 11.2 — Auditoria estrutural](estrutura/README.md)
 
 [Matriz de 3.384 registros](estrutura/matriz.csv) com os 100 tipos e seus 3.284 membros. Inclui [acessos aos campos](estrutura/campos.csv), [597 vínculos de acessores](estrutura/acessores.csv) e [triagem de implementações](estrutura/revisao.csv).

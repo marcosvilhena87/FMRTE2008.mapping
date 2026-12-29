@@ -1,6 +1,6 @@
 # Fase 05 — Coach, CoachAttributes e Persons
 
-O editor parte de PERSON para os três subtipos. Na imagem 52395, a referência dos 40 atributos fica no mesmo ponto relativo a ACTUAL_NON_PLAYER nos três casos. A leitura de CA, PA e reputações do híbrido fica oito bytes adiante em relação à mesma base. O desvio relativo é verificável. A interpretação dos cinco valores pelo jogo continua em aberto.
+O editor parte de PERSON para os três subtipos. Na imagem 52395, a referência dos 40 atributos fica no mesmo ponto relativo a ACTUAL_NON_PLAYER nos três casos. A leitura de CA, PA e reputações do híbrido fica oito bytes adiante em relação à mesma base. A [Fase 05.1](consolidacao/README.md) confirmou a diferença nas funções nativas de leitura e escrita da 52395.
 
 ## Evidência e reprodução
 
@@ -54,7 +54,7 @@ A classe humana estende ACTUAL_NON_PLAYER, que inclui NON_PLAYER e ACTUAL_PERSON
 |CA|−38|−38|−654|
 |PA|−36|−36|−652|
 
-**Comparação com Q.** Em todos os casos T = D(Q+44). Para comum e humano as cinco leituras Int16 correspondem a Q+8, +10, +12, +14 e +16. Para o híbrido correspondem a Q+16, +18, +20, +22 e +24. A diferença decorre de P−Q = 60 no híbrido e do uso dos mesmos cinco offsets de P do técnico comum. A intenção nativa desses bytes requer confirmação independente. O conjunto de jogador em PlayerInfo permanece separado. Nenhum endereço foi ajustado.
+**Comparação com Q.** Em todos os casos T = D(Q+44). Para comum e humano as cinco leituras Int16 correspondem a Q+8, +10, +12, +14 e +16. Para o híbrido correspondem a Q+16, +18, +20, +22 e +24. A diferença decorre de P−Q = 60 no híbrido e do uso dos mesmos cinco offsets de P do técnico comum. Os [acessores nativos](consolidacao/nativo.csv) usam Q+8 a Q+16 também no híbrido. O conjunto de jogador em PlayerInfo permanece separado. Nenhum endereço foi ajustado.
 
 ## 3. Construção, dados pessoais e salvamento
 

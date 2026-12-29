@@ -1,0 +1,217 @@
+build,tipo,marcador,funcao,RIDs,comportamento,achados
+44497,0,22501220,Localizar e inicializar,586 1175 1173 609 1174,22395140 / 22403224,C01
+44497,0,22501220,Indexar e classificar,1176 1177 1183,"Índice original em V, subtipo 0",C01 C02
+44497,0,22501220,Busca por ID,93 489 1184 1182,Primeira correspondência,C01
+44497,0,22501220,Busca por nome,104 490 1185 1186 1190 1191 771 594,Prefixos e nome comum,C03
+44497,0,22501220,Pessoa da tela atual,169 1098 773,Sem tentativa direta por Persons,C04
+44497,0,22501220,Navegação,110 116,staffDetails staffAttributes staffContract staffRelations,
+44497,0,22501220,Construção,1231 1232 1314 1315,P e T por subtipo,C02
+44497,0,22501220,Identidade e país,240 257 258 259 263 264 1232 1233,Coach,C06
+44497,0,22501220,Nascimento e seleções,263 264 1097 1232 1233,"Dia relativo e ano, quatro contadores",
+44497,0,22501220,"CA, PA e reputações técnicas",1232 1233 196,Cinco pares Int16,
+44497,0,22501220,Atributos técnicos,118 205 206 1315 1316,"40 bytes, T = D(P-8)",C09
+44497,0,22501220,Predefinições e ajustes,193 194 195 196 197 198 199 200 201 202 203 204,Sete perfis e dois ajustes,C09
+44497,0,22501220,Campos do humano,248 263 1232 1233,Sem operação nesses seis bytes,
+44497,0,22501220,Personalidade,1178 672 673 1232 1233,"S = D(P+204), oito bytes",C10
+44497,0,22501220,Contrato,1181 279 281 356 357 1233,"R = D(P+160), C = D(R) se válido",C11 C12
+44497,0,22501220,Relações,1232 1154 1155 1152 557 1331 1332,Coach,C13
+44497,0,22501220,Salvamento geral,131 206 1233 1413,Reenvio dos componentes disponíveis,C14
+44497,1,22721572,Localizar e inicializar,586 1175 1173 609 1174,22395140 / 22403224,C01
+44497,1,22721572,Indexar e classificar,1176 1177 1183,"Índice original em V, subtipo 1",C01 C02
+44497,1,22721572,Busca por ID,93 489 1184 1182,Primeira correspondência,C01
+44497,1,22721572,Busca por nome,104 490 1185 1186 1190 1191 771 594,Prefixos e nome comum,C03
+44497,1,22721572,Pessoa da tela atual,169 1098 773,Sem tentativa direta por Persons,C04
+44497,1,22721572,Navegação,110 116,playerAndStaffDetails staffAttributes playerAndStaffAttributes playerAndStaffPositions playerStaffPrefMoves staffContract playerAndStaffRelations,
+44497,1,22721572,Construção,1231 1232 1314 1315,P e T por subtipo,C02
+44497,1,22721572,Identidade e país,422 423 747 749 1232 1233,Player na tela pessoal,C05
+44497,1,22721572,Nascimento e seleções,422 423 715 716,"Dia relativo e ano, quatro contadores",
+44497,1,22721572,"CA, PA e reputações técnicas",1232 1233 196,"Sem gravação, base nativa pendente",C07 C08
+44497,1,22721572,Atributos técnicos,118 205 206 1315 1316,"40 bytes, T = D(P-16)",C09
+44497,1,22721572,Predefinições e ajustes,193 194 195 196 197 198 199 200 201 202 203 204,Sete perfis e dois ajustes,C09 C08
+44497,1,22721572,Campos do humano,248 263 1232 1233,Sem operação nesses seis bytes,
+44497,1,22721572,Personalidade,1178 672 673 1232 1233,"S = D(P+204), oito bytes",C10
+44497,1,22721572,Contrato,1181 279 281 356 357 1233,"R = D(P+160), C = D(R) se válido",C11 C12
+44497,1,22721572,Relações,747 1154 1155 1152 557 1331 1332,Player,C13
+44497,1,22721572,Salvamento geral,131 206 1233 1413,Reenvio dos componentes disponíveis,C14
+44497,1,22721572,Conjunto de jogador,715 716 747 749,CA e PA de jogador separadas das técnicas,C05
+44497,1,22721572,Atributos e posições de jogador,784 1133 1134 394 395 844 845 958 959,Base de Player separada de T,C15
+44497,1,22721572,Movimentos de jogador,15 19 20 749,Página específica de Player,C15
+44497,2,22491308,Localizar e inicializar,586 1175 1173 609 1174,22395140 / 22403224,C01
+44497,2,22491308,Indexar e classificar,1176 1177 1183,"Índice original em V, subtipo 2",C01 C02
+44497,2,22491308,Busca por ID,93 489 1184 1182,Primeira correspondência,C01
+44497,2,22491308,Busca por nome,104 490 1185 1186 1190 1191 771 594,Prefixos e nome comum,C03
+44497,2,22491308,Pessoa da tela atual,169 1098 773,Sem tentativa direta por Persons,C04
+44497,2,22491308,Navegação,110 116,staffDetails staffAttributes staffContract,
+44497,2,22491308,Construção,1231 1232 1314 1315,P e T por subtipo,C02
+44497,2,22491308,Identidade e país,240 257 258 259 263 264 1232 1233,Coach,C06
+44497,2,22491308,Nascimento e seleções,263 264 1097 1232 1233,"Dia relativo e ano, quatro contadores",
+44497,2,22491308,"CA, PA e reputações técnicas",1232 1233 196,Cinco pares Int16,
+44497,2,22491308,Atributos técnicos,118 205 206 1315 1316,"40 bytes, T = D(P-624)",C09
+44497,2,22491308,Predefinições e ajustes,193 194 195 196 197 198 199 200 201 202 203 204,Sete perfis e dois ajustes,C09
+44497,2,22491308,Campos do humano,248 263 1232 1233,Seis bytes ativos,
+44497,2,22491308,Personalidade,1178 672 673 1232 1233,"S = D(P+204), oito bytes",C10
+44497,2,22491308,Contrato,1181 279 281 356 357 1233,"R = D(P+160), C = D(R) se válido",C11 C12
+44497,2,22491308,Relações,1232,"Nulas, página ausente",
+44497,2,22491308,Salvamento geral,131 206 1233 1413,Reenvio dos componentes disponíveis,C14
+48774,0,22661292,Localizar e inicializar,586 1175 1172 609 1174,22553460 / 22561544,C01
+48774,0,22661292,Indexar e classificar,1176 1177 1183,"Índice original em V, subtipo 0",C01 C02
+48774,0,22661292,Busca por ID,93 489 1184 1182,Primeira correspondência,C01
+48774,0,22661292,Busca por nome,104 490 1185 1186 1190 1191 771 594,Prefixos e nome comum,C03
+48774,0,22661292,Pessoa da tela atual,169 1098 773,Sem tentativa direta por Persons,C04
+48774,0,22661292,Navegação,110 116,staffDetails staffAttributes staffContract staffRelations,
+48774,0,22661292,Construção,1231 1232 1314 1315,P e T por subtipo,C02
+48774,0,22661292,Identidade e país,240 257 258 259 263 264 1232 1233,Coach,C06
+48774,0,22661292,Nascimento e seleções,263 264 1097 1232 1233,"Dia relativo e ano, quatro contadores",
+48774,0,22661292,"CA, PA e reputações técnicas",1232 1233 196,Cinco pares Int16,
+48774,0,22661292,Atributos técnicos,118 205 206 1315 1316,"40 bytes, T = D(P-8)",C09
+48774,0,22661292,Predefinições e ajustes,193 194 195 196 197 198 199 200 201 202 203 204,Sete perfis e dois ajustes,C09
+48774,0,22661292,Campos do humano,248 263 1232 1233,Sem operação nesses seis bytes,
+48774,0,22661292,Personalidade,1178 672 673 1232 1233,"S = D(P+204), oito bytes",C10
+48774,0,22661292,Contrato,1181 279 281 356 357 1233,"R = D(P+160), C = D(R) se válido",C11 C12
+48774,0,22661292,Relações,1232 1154 1155 1152 557 1331 1332,Coach,C13
+48774,0,22661292,Salvamento geral,131 206 1233 1413,Reenvio dos componentes disponíveis,C14
+48774,1,22882132,Localizar e inicializar,586 1175 1172 609 1174,22553460 / 22561544,C01
+48774,1,22882132,Indexar e classificar,1176 1177 1183,"Índice original em V, subtipo 1",C01 C02
+48774,1,22882132,Busca por ID,93 489 1184 1182,Primeira correspondência,C01
+48774,1,22882132,Busca por nome,104 490 1185 1186 1190 1191 771 594,Prefixos e nome comum,C03
+48774,1,22882132,Pessoa da tela atual,169 1098 773,Sem tentativa direta por Persons,C04
+48774,1,22882132,Navegação,110 116,playerAndStaffDetails staffAttributes playerAndStaffAttributes playerAndStaffPositions playerStaffPrefMoves staffContract playerAndStaffRelations,
+48774,1,22882132,Construção,1231 1232 1314 1315,P e T por subtipo,C02
+48774,1,22882132,Identidade e país,422 423 747 749 1232 1233,Player na tela pessoal,C05
+48774,1,22882132,Nascimento e seleções,422 423 715 716,"Dia relativo e ano, quatro contadores",
+48774,1,22882132,"CA, PA e reputações técnicas",1232 1233 196,"Sem gravação, base nativa pendente",C07 C08
+48774,1,22882132,Atributos técnicos,118 205 206 1315 1316,"40 bytes, T = D(P-16)",C09
+48774,1,22882132,Predefinições e ajustes,193 194 195 196 197 198 199 200 201 202 203 204,Sete perfis e dois ajustes,C09 C08
+48774,1,22882132,Campos do humano,248 263 1232 1233,Sem operação nesses seis bytes,
+48774,1,22882132,Personalidade,1178 672 673 1232 1233,"S = D(P+204), oito bytes",C10
+48774,1,22882132,Contrato,1181 279 281 356 357 1233,"R = D(P+160), C = D(R) se válido",C11 C12
+48774,1,22882132,Relações,747 1154 1155 1152 557 1331 1332,Player,C13
+48774,1,22882132,Salvamento geral,131 206 1233 1413,Reenvio dos componentes disponíveis,C14
+48774,1,22882132,Conjunto de jogador,715 716 747 749,CA e PA de jogador separadas das técnicas,C05
+48774,1,22882132,Atributos e posições de jogador,784 1133 1134 394 395 844 845 958 959,Base de Player separada de T,C15
+48774,1,22882132,Movimentos de jogador,15 19 20 749,Página específica de Player,C15
+48774,2,22651372,Localizar e inicializar,586 1175 1172 609 1174,22553460 / 22561544,C01
+48774,2,22651372,Indexar e classificar,1176 1177 1183,"Índice original em V, subtipo 2",C01 C02
+48774,2,22651372,Busca por ID,93 489 1184 1182,Primeira correspondência,C01
+48774,2,22651372,Busca por nome,104 490 1185 1186 1190 1191 771 594,Prefixos e nome comum,C03
+48774,2,22651372,Pessoa da tela atual,169 1098 773,Sem tentativa direta por Persons,C04
+48774,2,22651372,Navegação,110 116,staffDetails staffAttributes staffContract,
+48774,2,22651372,Construção,1231 1232 1314 1315,P e T por subtipo,C02
+48774,2,22651372,Identidade e país,240 257 258 259 263 264 1232 1233,Coach,C06
+48774,2,22651372,Nascimento e seleções,263 264 1097 1232 1233,"Dia relativo e ano, quatro contadores",
+48774,2,22651372,"CA, PA e reputações técnicas",1232 1233 196,Cinco pares Int16,
+48774,2,22651372,Atributos técnicos,118 205 206 1315 1316,"40 bytes, T = D(P-624)",C09
+48774,2,22651372,Predefinições e ajustes,193 194 195 196 197 198 199 200 201 202 203 204,Sete perfis e dois ajustes,C09
+48774,2,22651372,Campos do humano,248 263 1232 1233,Seis bytes ativos,
+48774,2,22651372,Personalidade,1178 672 673 1232 1233,"S = D(P+204), oito bytes",C10
+48774,2,22651372,Contrato,1181 279 281 356 357 1233,"R = D(P+160), C = D(R) se válido",C11 C12
+48774,2,22651372,Relações,1232,"Nulas, página ausente",
+48774,2,22651372,Salvamento geral,131 206 1233 1413,Reenvio dos componentes disponíveis,C14
+52395,0,22742756,Localizar e inicializar,586 1175 1171 609 1174,22634196 / 22642280,C01
+52395,0,22742756,Indexar e classificar,1176 1177 1183,"Índice original em V, subtipo 0",C01 C02
+52395,0,22742756,Busca por ID,93 489 1184 1182,Primeira correspondência,C01
+52395,0,22742756,Busca por nome,104 490 1185 1186 1190 1191 771 594,Prefixos e nome comum,C03
+52395,0,22742756,Pessoa da tela atual,169 1098 773,Sem tentativa direta por Persons,C04
+52395,0,22742756,Navegação,110 116,staffDetails staffAttributes staffContract staffRelations,
+52395,0,22742756,Construção,1231 1232 1314 1315,P e T por subtipo,C02
+52395,0,22742756,Identidade e país,240 257 258 259 263 264 1232 1233,Coach,C06
+52395,0,22742756,Nascimento e seleções,263 264 1097 1232 1233,"Dia relativo e ano, quatro contadores",
+52395,0,22742756,"CA, PA e reputações técnicas",1232 1233 196,Cinco pares Int16,
+52395,0,22742756,Atributos técnicos,118 205 206 1315 1316,"40 bytes, T = D(P-8)",C09
+52395,0,22742756,Predefinições e ajustes,193 194 195 196 197 198 199 200 201 202 203 204,Sete perfis e dois ajustes,C09
+52395,0,22742756,Campos do humano,248 263 1232 1233,Sem operação nesses seis bytes,
+52395,0,22742756,Personalidade,1178 672 673 1232 1233,"S = D(P+204), oito bytes",C10
+52395,0,22742756,Contrato,1181 279 281 356 357 1233,"R = D(P+160), C = D(R) se válido",C11 C12
+52395,0,22742756,Relações,1232 1154 1155 1152 557 1331 1332,Coach,C13
+52395,0,22742756,Salvamento geral,131 206 1233 1413,Reenvio dos componentes disponíveis,C14
+52395,1,22977756,Localizar e inicializar,586 1175 1171 609 1174,22634196 / 22642280,C01
+52395,1,22977756,Indexar e classificar,1176 1177 1183,"Índice original em V, subtipo 1",C01 C02
+52395,1,22977756,Busca por ID,93 489 1184 1182,Primeira correspondência,C01
+52395,1,22977756,Busca por nome,104 490 1185 1186 1190 1191 771 594,Prefixos e nome comum,C03
+52395,1,22977756,Pessoa da tela atual,169 1098 773,Sem tentativa direta por Persons,C04
+52395,1,22977756,Navegação,110 116,playerAndStaffDetails staffAttributes playerAndStaffAttributes playerAndStaffPositions playerStaffPrefMoves staffContract playerAndStaffRelations,
+52395,1,22977756,Construção,1231 1232 1314 1315,P e T por subtipo,C02
+52395,1,22977756,Identidade e país,422 423 747 749 1232 1233,Player na tela pessoal,C05
+52395,1,22977756,Nascimento e seleções,422 423 715 716,"Dia relativo e ano, quatro contadores",
+52395,1,22977756,"CA, PA e reputações técnicas",1232 1233 196,"Leitura deslocada demonstrada na 52395, sem gravação",C07 C08
+52395,1,22977756,Atributos técnicos,118 205 206 1315 1316,"40 bytes, T = D(P-16)",C09
+52395,1,22977756,Predefinições e ajustes,193 194 195 196 197 198 199 200 201 202 203 204,Sete perfis e dois ajustes,C09 C08
+52395,1,22977756,Campos do humano,248 263 1232 1233,Sem operação nesses seis bytes,
+52395,1,22977756,Personalidade,1178 672 673 1232 1233,"S = D(P+204), oito bytes",C10
+52395,1,22977756,Contrato,1181 279 281 356 357 1233,"R = D(P+160), C = D(R) se válido",C11 C12
+52395,1,22977756,Relações,747 1154 1155 1152 557 1331 1332,Player,C13
+52395,1,22977756,Salvamento geral,131 206 1233 1413,Reenvio dos componentes disponíveis,C14
+52395,1,22977756,Conjunto de jogador,715 716 747 749,CA e PA de jogador separadas das técnicas,C05
+52395,1,22977756,Atributos e posições de jogador,784 1133 1134 394 395 844 845 958 959,Base de Player separada de T,C15
+52395,1,22977756,Movimentos de jogador,15 19 20 749,Página específica de Player,C15
+52395,2,22732836,Localizar e inicializar,586 1175 1171 609 1174,22634196 / 22642280,C01
+52395,2,22732836,Indexar e classificar,1176 1177 1183,"Índice original em V, subtipo 2",C01 C02
+52395,2,22732836,Busca por ID,93 489 1184 1182,Primeira correspondência,C01
+52395,2,22732836,Busca por nome,104 490 1185 1186 1190 1191 771 594,Prefixos e nome comum,C03
+52395,2,22732836,Pessoa da tela atual,169 1098 773,Sem tentativa direta por Persons,C04
+52395,2,22732836,Navegação,110 116,staffDetails staffAttributes staffContract,
+52395,2,22732836,Construção,1231 1232 1314 1315,P e T por subtipo,C02
+52395,2,22732836,Identidade e país,240 257 258 259 263 264 1232 1233,Coach,C06
+52395,2,22732836,Nascimento e seleções,263 264 1097 1232 1233,"Dia relativo e ano, quatro contadores",
+52395,2,22732836,"CA, PA e reputações técnicas",1232 1233 196,Cinco pares Int16,
+52395,2,22732836,Atributos técnicos,118 205 206 1315 1316,"40 bytes, T = D(P-624)",C09
+52395,2,22732836,Predefinições e ajustes,193 194 195 196 197 198 199 200 201 202 203 204,Sete perfis e dois ajustes,C09
+52395,2,22732836,Campos do humano,248 263 1232 1233,Seis bytes ativos,
+52395,2,22732836,Personalidade,1178 672 673 1232 1233,"S = D(P+204), oito bytes",C10
+52395,2,22732836,Contrato,1181 279 281 356 357 1233,"R = D(P+160), C = D(R) se válido",C11 C12
+52395,2,22732836,Relações,1232,"Nulas, página ausente",
+52395,2,22732836,Salvamento geral,131 206 1233 1413,Reenvio dos componentes disponíveis,C14
+52512,0,22742772,Localizar e inicializar,586 1175 1170 609 1174,22634196 / 22642280,C01
+52512,0,22742772,Indexar e classificar,1176 1177 1183,"Índice original em V, subtipo 0",C01 C02
+52512,0,22742772,Busca por ID,93 489 1184 1182,Primeira correspondência,C01
+52512,0,22742772,Busca por nome,104 490 1185 1186 1190 1191 771 594,Prefixos e nome comum,C03
+52512,0,22742772,Pessoa da tela atual,169 1098 773,Sem tentativa direta por Persons,C04
+52512,0,22742772,Navegação,110 116,staffDetails staffAttributes staffContract staffRelations,
+52512,0,22742772,Construção,1231 1232 1314 1315,P e T por subtipo,C02
+52512,0,22742772,Identidade e país,240 257 258 259 263 264 1232 1233,Coach,C06
+52512,0,22742772,Nascimento e seleções,263 264 1097 1232 1233,"Dia relativo e ano, quatro contadores",
+52512,0,22742772,"CA, PA e reputações técnicas",1232 1233 196,Cinco pares Int16,
+52512,0,22742772,Atributos técnicos,118 205 206 1315 1316,"40 bytes, T = D(P-8)",C09
+52512,0,22742772,Predefinições e ajustes,193 194 195 196 197 198 199 200 201 202 203 204,Sete perfis e dois ajustes,C09
+52512,0,22742772,Campos do humano,248 263 1232 1233,Sem operação nesses seis bytes,
+52512,0,22742772,Personalidade,1178 672 673 1232 1233,"S = D(P+204), oito bytes",C10
+52512,0,22742772,Contrato,1181 279 281 356 357 1233,"R = D(P+160), C = D(R) se válido",C11 C12
+52512,0,22742772,Relações,1232 1154 1155 1152 557 1331 1332,Coach,C13
+52512,0,22742772,Salvamento geral,131 206 1233 1413,Reenvio dos componentes disponíveis,C14
+52512,1,22977772,Localizar e inicializar,586 1175 1170 609 1174,22634196 / 22642280,C01
+52512,1,22977772,Indexar e classificar,1176 1177 1183,"Índice original em V, subtipo 1",C01 C02
+52512,1,22977772,Busca por ID,93 489 1184 1182,Primeira correspondência,C01
+52512,1,22977772,Busca por nome,104 490 1185 1186 1190 1191 771 594,Prefixos e nome comum,C03
+52512,1,22977772,Pessoa da tela atual,169 1098 773,Sem tentativa direta por Persons,C04
+52512,1,22977772,Navegação,110 116,playerAndStaffDetails staffAttributes playerAndStaffAttributes playerAndStaffPositions playerStaffPrefMoves staffContract playerAndStaffRelations,
+52512,1,22977772,Construção,1231 1232 1314 1315,P e T por subtipo,C02
+52512,1,22977772,Identidade e país,422 423 747 749 1232 1233,Player na tela pessoal,C05
+52512,1,22977772,Nascimento e seleções,422 423 715 716,"Dia relativo e ano, quatro contadores",
+52512,1,22977772,"CA, PA e reputações técnicas",1232 1233 196,"Sem gravação, base nativa pendente",C07 C08
+52512,1,22977772,Atributos técnicos,118 205 206 1315 1316,"40 bytes, T = D(P-16)",C09
+52512,1,22977772,Predefinições e ajustes,193 194 195 196 197 198 199 200 201 202 203 204,Sete perfis e dois ajustes,C09 C08
+52512,1,22977772,Campos do humano,248 263 1232 1233,Sem operação nesses seis bytes,
+52512,1,22977772,Personalidade,1178 672 673 1232 1233,"S = D(P+204), oito bytes",C10
+52512,1,22977772,Contrato,1181 279 281 356 357 1233,"R = D(P+160), C = D(R) se válido",C11 C12
+52512,1,22977772,Relações,747 1154 1155 1152 557 1331 1332,Player,C13
+52512,1,22977772,Salvamento geral,131 206 1233 1413,Reenvio dos componentes disponíveis,C14
+52512,1,22977772,Conjunto de jogador,715 716 747 749,CA e PA de jogador separadas das técnicas,C05
+52512,1,22977772,Atributos e posições de jogador,784 1133 1134 394 395 844 845 958 959,Base de Player separada de T,C15
+52512,1,22977772,Movimentos de jogador,15 19 20 749,Página específica de Player,C15
+52512,2,22732852,Localizar e inicializar,586 1175 1170 609 1174,22634196 / 22642280,C01
+52512,2,22732852,Indexar e classificar,1176 1177 1183,"Índice original em V, subtipo 2",C01 C02
+52512,2,22732852,Busca por ID,93 489 1184 1182,Primeira correspondência,C01
+52512,2,22732852,Busca por nome,104 490 1185 1186 1190 1191 771 594,Prefixos e nome comum,C03
+52512,2,22732852,Pessoa da tela atual,169 1098 773,Sem tentativa direta por Persons,C04
+52512,2,22732852,Navegação,110 116,staffDetails staffAttributes staffContract,
+52512,2,22732852,Construção,1231 1232 1314 1315,P e T por subtipo,C02
+52512,2,22732852,Identidade e país,240 257 258 259 263 264 1232 1233,Coach,C06
+52512,2,22732852,Nascimento e seleções,263 264 1097 1232 1233,"Dia relativo e ano, quatro contadores",
+52512,2,22732852,"CA, PA e reputações técnicas",1232 1233 196,Cinco pares Int16,
+52512,2,22732852,Atributos técnicos,118 205 206 1315 1316,"40 bytes, T = D(P-624)",C09
+52512,2,22732852,Predefinições e ajustes,193 194 195 196 197 198 199 200 201 202 203 204,Sete perfis e dois ajustes,C09
+52512,2,22732852,Campos do humano,248 263 1232 1233,Seis bytes ativos,
+52512,2,22732852,Personalidade,1178 672 673 1232 1233,"S = D(P+204), oito bytes",C10
+52512,2,22732852,Contrato,1181 279 281 356 357 1233,"R = D(P+160), C = D(R) se válido",C11 C12
+52512,2,22732852,Relações,1232,"Nulas, página ausente",
+52512,2,22732852,Salvamento geral,131 206 1233 1413,Reenvio dos componentes disponíveis,C14

@@ -1,0 +1,16 @@
+id,alcance,evidencia,RID_IL,resultado,limite
+C01,todos,CIL e modelo,1176/0073 1184/00CC 1185/0161,Último índice do vetor original excluído antes das buscas,Confirmar se é sentinela
+C02,todos,CIL,1177/0036 1232/0022 1233/0131,Tipo desconhecido retorna menos um e ainda existe caminho comum no modelo,Não comprova chegada pela interface
+C03,todos,modelo ASCII,1185/004E 1185/00E1 1185/00F9 1185/0150,Termos repetidos ou vazios podem duplicar o resultado,Sem emulação da comparação Unicode do CLR
+C04,todos,CIL,169/0030 773/001B,Navegação atual não resolve Persons diretamente,Depende do ponteiro da tela
+C05,híbrido,CIL,747/01D0 749/00E6 1233/004B,Player grava quatro referências 236 bytes além da leitura e Coach conserva o endereço,Efeito na memória real não observado
+C06,comum e humano,CIL e XML,257/000C 258/001C 259/002D,Pesquisa de nomes usa textos de clube nas chaves 3015 e 3016,Modos de pesquisa continuam distintos
+C07,híbrido,PE e CIL 52395,1232/0043 1232/0055 1232/0067 1232/0079 1232/008B,Cinco leituras técnicas oito bytes adiante dos acessores nativos,Outras imagens pendentes
+C08,híbrido,CIL,196/0007 196/0013 1233/0131 1233/02C4,CA e PA alteradas em currentS e cinco valores técnicos sem gravação,Não afeta diretamente CA e PA de PlayerInfo
+C09,todos,CIL e modelo,189/0023 193/0049 194/006B 1312/0010 1313/000C,15 propriedades escaladas com truncamento e sete perfis com literais fixos,Depende do reenvio pelo vínculo
+C10,todos,CIL,1178/0009 672/000F 673/0012 1233/0021,Oito bytes reenviados em conjunto sem guarda local de S,Cópias antigas podem sobrescrever alterações
+C11,todos,CIL,279/00CF 281/002B 281/0283,Controles ocultos na rota técnica podem ser submetidos a Parse,Conferir textos e eventos da tela
+C12,todos,CIL,281/0090 365/0065 357/0012,Conversão monetária repetida e bônus por gol sem transferência,Separar 281 da gravação direta por 1233
+C13,comum e híbrido,CIL,548/0000 557/0039 1320/000E 1332/0048,Troca de categoria pode conservar ponteiro anterior e coleções grandes são descartadas,Sem prova de inclusão ou exclusão nativa
+C14,todos,CIL e modelo,1233/000E 1233/0034 1316/0012 1413/0000,Gravações amplas com descartes de retorno e sem reversão,Falha simulada por retorno normal
+C15,híbrido via Player,CIL,844/01F0 845/020A 15/006D 20/001C,Posições MAC e MAD invertidas e bits altos sem controles,Não atribuir estes efeitos a saveCoach

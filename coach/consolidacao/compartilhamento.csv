@@ -1,0 +1,153 @@
+build,grupo,campo,coach_R,player_R,coach_W,player_W,IL_R_C,IL_R_P,IL_W_C,IL_W_P,resultado
+44497,Coach,ID,P+20,P+20,,,IL_0252,IL_01BE,,,coincide
+44497,Coach,anoNasc,P+74,P+74,P+74,P+74,IL_02AC,IL_00E1,IL_00AB,IL_0126,coincide
+44497,Coach,ca,P-38,P-272,,P-272,IL_0043,IL_001B,,IL_001E,bases distintas
+44497,Coach,comum,P+52,P+52,P+52,P+288,IL_0288,IL_01F4,IL_007B,IL_0116,escrita distinta
+44497,Coach,curRep,P-42,P-276,,P-276,IL_0079,IL_0075,,IL_0096,bases distintas
+44497,Coach,diaMesNasc,P+72,P+72,P+72,P+72,IL_02BE,IL_00CF,IL_00C3,IL_010E,coincide
+44497,Coach,homeRep,P-44,P-278,,P-278,IL_0067,IL_0063,,IL_007E,bases distintas
+44497,Coach,intCaps,P+91,P+91,P+91,P+91,IL_02D0,IL_0129,IL_00DB,IL_0186,coincide
+44497,Coach,intGoals,P+93,P+93,P+93,P+93,IL_02E2,IL_013B,IL_00F3,IL_019E,coincide
+44497,Coach,pa,P-36,P-270,,P-270,IL_0055,IL_002D,,IL_0036,bases distintas
+44497,Coach,país,P+80,P+80,P+80,P+316,IL_029A,IL_0206,IL_0093,IL_012E,escrita distinta
+44497,Coach,primeiro,P+44,P+44,P+44,P+280,IL_0264,IL_01D0,IL_004B,IL_00E6,escrita distinta
+44497,Coach,sobrenome,P+48,P+48,P+48,P+284,IL_0276,IL_01E2,IL_0063,IL_00FE,escrita distinta
+44497,Coach,subCaps,P+92,P+92,P+92,P+92,IL_02F4,IL_014D,IL_0123,IL_01B6,coincide
+44497,Coach,subGoals,P+94,P+94,P+94,P+94,IL_0306,IL_015F,IL_010B,IL_01CE,coincide
+44497,Coach,worldRep,P-40,P-274,,P-274,IL_008B,IL_0087,,IL_00AE,bases distintas
+44497,Contrato Coach,apearsBonus,C+72,C+72,C+72,C+72,IL_0015,IL_0015,IL_0012,IL_0012,coincide
+44497,Contrato Coach,cPointer,C+8,C+8,,,IL_0039,IL_0039,,,coincide
+44497,Contrato Coach,cleanSheetBonus,C+80,C+80,C+80,C+80,IL_0027,IL_0027,IL_002A,IL_002A,coincide
+44497,Contrato Coach,dataFimAno,C+34,C+34,C+34,C+34,IL_00C9,IL_00C9,IL_00D2,IL_00D2,coincide
+44497,Contrato Coach,dataFimDM,C+32,C+32,C+32,C+32,IL_00DB,IL_00DB,IL_00EA,IL_00EA,coincide
+44497,Contrato Coach,dataInicioAno,C+26,C+26,C+26,C+26,IL_00ED,IL_00ED,IL_0102,IL_0102,coincide
+44497,Contrato Coach,dataInicioDM,C+24,C+24,C+24,C+24,IL_00FF,IL_00FF,IL_011A,IL_011A,coincide
+44497,Contrato Coach,happiness,C+48,C+48,C+48,C+48,IL_00B7,IL_00B7,IL_00BA,IL_00BA,coincide
+44497,Contrato Coach,pPointer,C+4,C+4,,,IL_004B,IL_004B,,,coincide
+44497,Contrato Coach,salario,C+16,C+16,C+16,C+16,IL_005D,IL_005D,IL_0042,IL_0042,coincide
+44497,Contrato Coach,squadNumber,C+49,C+49,C+49,C+49,IL_006F,IL_006F,IL_005A,IL_005A,coincide
+44497,Contrato Coach,squadStatus,C+37,C+37,C+37,C+37,IL_0081,IL_0081,IL_0072,IL_0072,coincide
+44497,Contrato Coach,transfLoanStatus,C+39,C+39,C+39,C+39,IL_0093,IL_0093,IL_008A,IL_008A,coincide
+44497,Contrato Coach,unhappy,C+40,C+40,C+40,C+40,IL_00A5,IL_00A5,IL_00A2,IL_00A2,coincide
+44497,Personalidade Coach,Adaptability,S+28,S+28,S+28,S+28,IL_000F,IL_000F,IL_0012,IL_0012,coincide
+44497,Personalidade Coach,Ambition,S+29,S+29,S+29,S+29,IL_0021,IL_0021,IL_002A,IL_002A,coincide
+44497,Personalidade Coach,Controversy,S+35,S+35,S+35,S+35,IL_0033,IL_0033,IL_0042,IL_0042,coincide
+44497,Personalidade Coach,Loyalty,S+30,S+30,S+30,S+30,IL_0045,IL_0045,IL_005A,IL_005A,coincide
+44497,Personalidade Coach,Pressure,S+31,S+31,S+31,S+31,IL_0057,IL_0057,IL_0072,IL_0072,coincide
+44497,Personalidade Coach,Professional,S+32,S+32,S+32,S+32,IL_0069,IL_0069,IL_008A,IL_008A,coincide
+44497,Personalidade Coach,Sportmanship,S+33,S+33,S+33,S+33,IL_007B,IL_007B,IL_00A2,IL_00A2,coincide
+44497,Personalidade Coach,Temperament,S+34,S+34,S+34,S+34,IL_008D,IL_008D,IL_00BA,IL_00BA,coincide
+48774,Coach,ID,P+20,P+20,,,IL_0252,IL_01BE,,,coincide
+48774,Coach,anoNasc,P+74,P+74,P+74,P+74,IL_02AC,IL_00E1,IL_00AB,IL_0126,coincide
+48774,Coach,ca,P-38,P-272,,P-272,IL_0043,IL_001B,,IL_001E,bases distintas
+48774,Coach,comum,P+52,P+52,P+52,P+288,IL_0288,IL_01F4,IL_007B,IL_0116,escrita distinta
+48774,Coach,curRep,P-42,P-276,,P-276,IL_0079,IL_0075,,IL_0096,bases distintas
+48774,Coach,diaMesNasc,P+72,P+72,P+72,P+72,IL_02BE,IL_00CF,IL_00C3,IL_010E,coincide
+48774,Coach,homeRep,P-44,P-278,,P-278,IL_0067,IL_0063,,IL_007E,bases distintas
+48774,Coach,intCaps,P+91,P+91,P+91,P+91,IL_02D0,IL_0129,IL_00DB,IL_0186,coincide
+48774,Coach,intGoals,P+93,P+93,P+93,P+93,IL_02E2,IL_013B,IL_00F3,IL_019E,coincide
+48774,Coach,pa,P-36,P-270,,P-270,IL_0055,IL_002D,,IL_0036,bases distintas
+48774,Coach,país,P+80,P+80,P+80,P+316,IL_029A,IL_0206,IL_0093,IL_012E,escrita distinta
+48774,Coach,primeiro,P+44,P+44,P+44,P+280,IL_0264,IL_01D0,IL_004B,IL_00E6,escrita distinta
+48774,Coach,sobrenome,P+48,P+48,P+48,P+284,IL_0276,IL_01E2,IL_0063,IL_00FE,escrita distinta
+48774,Coach,subCaps,P+92,P+92,P+92,P+92,IL_02F4,IL_014D,IL_0123,IL_01B6,coincide
+48774,Coach,subGoals,P+94,P+94,P+94,P+94,IL_0306,IL_015F,IL_010B,IL_01CE,coincide
+48774,Coach,worldRep,P-40,P-274,,P-274,IL_008B,IL_0087,,IL_00AE,bases distintas
+48774,Contrato Coach,apearsBonus,C+72,C+72,C+72,C+72,IL_0015,IL_0015,IL_0012,IL_0012,coincide
+48774,Contrato Coach,cPointer,C+8,C+8,,,IL_0039,IL_0039,,,coincide
+48774,Contrato Coach,cleanSheetBonus,C+80,C+80,C+80,C+80,IL_0027,IL_0027,IL_002A,IL_002A,coincide
+48774,Contrato Coach,dataFimAno,C+34,C+34,C+34,C+34,IL_00C9,IL_00C9,IL_00D2,IL_00D2,coincide
+48774,Contrato Coach,dataFimDM,C+32,C+32,C+32,C+32,IL_00DB,IL_00DB,IL_00EA,IL_00EA,coincide
+48774,Contrato Coach,dataInicioAno,C+26,C+26,C+26,C+26,IL_00ED,IL_00ED,IL_0102,IL_0102,coincide
+48774,Contrato Coach,dataInicioDM,C+24,C+24,C+24,C+24,IL_00FF,IL_00FF,IL_011A,IL_011A,coincide
+48774,Contrato Coach,happiness,C+48,C+48,C+48,C+48,IL_00B7,IL_00B7,IL_00BA,IL_00BA,coincide
+48774,Contrato Coach,pPointer,C+4,C+4,,,IL_004B,IL_004B,,,coincide
+48774,Contrato Coach,salario,C+16,C+16,C+16,C+16,IL_005D,IL_005D,IL_0042,IL_0042,coincide
+48774,Contrato Coach,squadNumber,C+49,C+49,C+49,C+49,IL_006F,IL_006F,IL_005A,IL_005A,coincide
+48774,Contrato Coach,squadStatus,C+37,C+37,C+37,C+37,IL_0081,IL_0081,IL_0072,IL_0072,coincide
+48774,Contrato Coach,transfLoanStatus,C+39,C+39,C+39,C+39,IL_0093,IL_0093,IL_008A,IL_008A,coincide
+48774,Contrato Coach,unhappy,C+40,C+40,C+40,C+40,IL_00A5,IL_00A5,IL_00A2,IL_00A2,coincide
+48774,Personalidade Coach,Adaptability,S+28,S+28,S+28,S+28,IL_000F,IL_000F,IL_0012,IL_0012,coincide
+48774,Personalidade Coach,Ambition,S+29,S+29,S+29,S+29,IL_0021,IL_0021,IL_002A,IL_002A,coincide
+48774,Personalidade Coach,Controversy,S+35,S+35,S+35,S+35,IL_0033,IL_0033,IL_0042,IL_0042,coincide
+48774,Personalidade Coach,Loyalty,S+30,S+30,S+30,S+30,IL_0045,IL_0045,IL_005A,IL_005A,coincide
+48774,Personalidade Coach,Pressure,S+31,S+31,S+31,S+31,IL_0057,IL_0057,IL_0072,IL_0072,coincide
+48774,Personalidade Coach,Professional,S+32,S+32,S+32,S+32,IL_0069,IL_0069,IL_008A,IL_008A,coincide
+48774,Personalidade Coach,Sportmanship,S+33,S+33,S+33,S+33,IL_007B,IL_007B,IL_00A2,IL_00A2,coincide
+48774,Personalidade Coach,Temperament,S+34,S+34,S+34,S+34,IL_008D,IL_008D,IL_00BA,IL_00BA,coincide
+52395,Coach,ID,P+20,P+20,,,IL_0252,IL_01BE,,,coincide
+52395,Coach,anoNasc,P+74,P+74,P+74,P+74,IL_02AC,IL_00E1,IL_00AB,IL_0126,coincide
+52395,Coach,ca,P-38,P-272,,P-272,IL_0043,IL_001B,,IL_001E,bases distintas
+52395,Coach,comum,P+52,P+52,P+52,P+288,IL_0288,IL_01F4,IL_007B,IL_0116,escrita distinta
+52395,Coach,curRep,P-42,P-276,,P-276,IL_0079,IL_0075,,IL_0096,bases distintas
+52395,Coach,diaMesNasc,P+72,P+72,P+72,P+72,IL_02BE,IL_00CF,IL_00C3,IL_010E,coincide
+52395,Coach,homeRep,P-44,P-278,,P-278,IL_0067,IL_0063,,IL_007E,bases distintas
+52395,Coach,intCaps,P+91,P+91,P+91,P+91,IL_02D0,IL_0129,IL_00DB,IL_0186,coincide
+52395,Coach,intGoals,P+93,P+93,P+93,P+93,IL_02E2,IL_013B,IL_00F3,IL_019E,coincide
+52395,Coach,pa,P-36,P-270,,P-270,IL_0055,IL_002D,,IL_0036,bases distintas
+52395,Coach,país,P+80,P+80,P+80,P+316,IL_029A,IL_0206,IL_0093,IL_012E,escrita distinta
+52395,Coach,primeiro,P+44,P+44,P+44,P+280,IL_0264,IL_01D0,IL_004B,IL_00E6,escrita distinta
+52395,Coach,sobrenome,P+48,P+48,P+48,P+284,IL_0276,IL_01E2,IL_0063,IL_00FE,escrita distinta
+52395,Coach,subCaps,P+92,P+92,P+92,P+92,IL_02F4,IL_014D,IL_0123,IL_01B6,coincide
+52395,Coach,subGoals,P+94,P+94,P+94,P+94,IL_0306,IL_015F,IL_010B,IL_01CE,coincide
+52395,Coach,worldRep,P-40,P-274,,P-274,IL_008B,IL_0087,,IL_00AE,bases distintas
+52395,Contrato Coach,apearsBonus,C+72,C+72,C+72,C+72,IL_0015,IL_0015,IL_0012,IL_0012,coincide
+52395,Contrato Coach,cPointer,C+8,C+8,,,IL_0039,IL_0039,,,coincide
+52395,Contrato Coach,cleanSheetBonus,C+80,C+80,C+80,C+80,IL_0027,IL_0027,IL_002A,IL_002A,coincide
+52395,Contrato Coach,dataFimAno,C+34,C+34,C+34,C+34,IL_00C9,IL_00C9,IL_00D2,IL_00D2,coincide
+52395,Contrato Coach,dataFimDM,C+32,C+32,C+32,C+32,IL_00DB,IL_00DB,IL_00EA,IL_00EA,coincide
+52395,Contrato Coach,dataInicioAno,C+26,C+26,C+26,C+26,IL_00ED,IL_00ED,IL_0102,IL_0102,coincide
+52395,Contrato Coach,dataInicioDM,C+24,C+24,C+24,C+24,IL_00FF,IL_00FF,IL_011A,IL_011A,coincide
+52395,Contrato Coach,happiness,C+48,C+48,C+48,C+48,IL_00B7,IL_00B7,IL_00BA,IL_00BA,coincide
+52395,Contrato Coach,pPointer,C+4,C+4,,,IL_004B,IL_004B,,,coincide
+52395,Contrato Coach,salario,C+16,C+16,C+16,C+16,IL_005D,IL_005D,IL_0042,IL_0042,coincide
+52395,Contrato Coach,squadNumber,C+49,C+49,C+49,C+49,IL_006F,IL_006F,IL_005A,IL_005A,coincide
+52395,Contrato Coach,squadStatus,C+37,C+37,C+37,C+37,IL_0081,IL_0081,IL_0072,IL_0072,coincide
+52395,Contrato Coach,transfLoanStatus,C+39,C+39,C+39,C+39,IL_0093,IL_0093,IL_008A,IL_008A,coincide
+52395,Contrato Coach,unhappy,C+40,C+40,C+40,C+40,IL_00A5,IL_00A5,IL_00A2,IL_00A2,coincide
+52395,Personalidade Coach,Adaptability,S+28,S+28,S+28,S+28,IL_000F,IL_000F,IL_0012,IL_0012,coincide
+52395,Personalidade Coach,Ambition,S+29,S+29,S+29,S+29,IL_0021,IL_0021,IL_002A,IL_002A,coincide
+52395,Personalidade Coach,Controversy,S+35,S+35,S+35,S+35,IL_0033,IL_0033,IL_0042,IL_0042,coincide
+52395,Personalidade Coach,Loyalty,S+30,S+30,S+30,S+30,IL_0045,IL_0045,IL_005A,IL_005A,coincide
+52395,Personalidade Coach,Pressure,S+31,S+31,S+31,S+31,IL_0057,IL_0057,IL_0072,IL_0072,coincide
+52395,Personalidade Coach,Professional,S+32,S+32,S+32,S+32,IL_0069,IL_0069,IL_008A,IL_008A,coincide
+52395,Personalidade Coach,Sportmanship,S+33,S+33,S+33,S+33,IL_007B,IL_007B,IL_00A2,IL_00A2,coincide
+52395,Personalidade Coach,Temperament,S+34,S+34,S+34,S+34,IL_008D,IL_008D,IL_00BA,IL_00BA,coincide
+52512,Coach,ID,P+20,P+20,,,IL_0252,IL_01BE,,,coincide
+52512,Coach,anoNasc,P+74,P+74,P+74,P+74,IL_02AC,IL_00E1,IL_00AB,IL_0126,coincide
+52512,Coach,ca,P-38,P-272,,P-272,IL_0043,IL_001B,,IL_001E,bases distintas
+52512,Coach,comum,P+52,P+52,P+52,P+288,IL_0288,IL_01F4,IL_007B,IL_0116,escrita distinta
+52512,Coach,curRep,P-42,P-276,,P-276,IL_0079,IL_0075,,IL_0096,bases distintas
+52512,Coach,diaMesNasc,P+72,P+72,P+72,P+72,IL_02BE,IL_00CF,IL_00C3,IL_010E,coincide
+52512,Coach,homeRep,P-44,P-278,,P-278,IL_0067,IL_0063,,IL_007E,bases distintas
+52512,Coach,intCaps,P+91,P+91,P+91,P+91,IL_02D0,IL_0129,IL_00DB,IL_0186,coincide
+52512,Coach,intGoals,P+93,P+93,P+93,P+93,IL_02E2,IL_013B,IL_00F3,IL_019E,coincide
+52512,Coach,pa,P-36,P-270,,P-270,IL_0055,IL_002D,,IL_0036,bases distintas
+52512,Coach,país,P+80,P+80,P+80,P+316,IL_029A,IL_0206,IL_0093,IL_012E,escrita distinta
+52512,Coach,primeiro,P+44,P+44,P+44,P+280,IL_0264,IL_01D0,IL_004B,IL_00E6,escrita distinta
+52512,Coach,sobrenome,P+48,P+48,P+48,P+284,IL_0276,IL_01E2,IL_0063,IL_00FE,escrita distinta
+52512,Coach,subCaps,P+92,P+92,P+92,P+92,IL_02F4,IL_014D,IL_0123,IL_01B6,coincide
+52512,Coach,subGoals,P+94,P+94,P+94,P+94,IL_0306,IL_015F,IL_010B,IL_01CE,coincide
+52512,Coach,worldRep,P-40,P-274,,P-274,IL_008B,IL_0087,,IL_00AE,bases distintas
+52512,Contrato Coach,apearsBonus,C+72,C+72,C+72,C+72,IL_0015,IL_0015,IL_0012,IL_0012,coincide
+52512,Contrato Coach,cPointer,C+8,C+8,,,IL_0039,IL_0039,,,coincide
+52512,Contrato Coach,cleanSheetBonus,C+80,C+80,C+80,C+80,IL_0027,IL_0027,IL_002A,IL_002A,coincide
+52512,Contrato Coach,dataFimAno,C+34,C+34,C+34,C+34,IL_00C9,IL_00C9,IL_00D2,IL_00D2,coincide
+52512,Contrato Coach,dataFimDM,C+32,C+32,C+32,C+32,IL_00DB,IL_00DB,IL_00EA,IL_00EA,coincide
+52512,Contrato Coach,dataInicioAno,C+26,C+26,C+26,C+26,IL_00ED,IL_00ED,IL_0102,IL_0102,coincide
+52512,Contrato Coach,dataInicioDM,C+24,C+24,C+24,C+24,IL_00FF,IL_00FF,IL_011A,IL_011A,coincide
+52512,Contrato Coach,happiness,C+48,C+48,C+48,C+48,IL_00B7,IL_00B7,IL_00BA,IL_00BA,coincide
+52512,Contrato Coach,pPointer,C+4,C+4,,,IL_004B,IL_004B,,,coincide
+52512,Contrato Coach,salario,C+16,C+16,C+16,C+16,IL_005D,IL_005D,IL_0042,IL_0042,coincide
+52512,Contrato Coach,squadNumber,C+49,C+49,C+49,C+49,IL_006F,IL_006F,IL_005A,IL_005A,coincide
+52512,Contrato Coach,squadStatus,C+37,C+37,C+37,C+37,IL_0081,IL_0081,IL_0072,IL_0072,coincide
+52512,Contrato Coach,transfLoanStatus,C+39,C+39,C+39,C+39,IL_0093,IL_0093,IL_008A,IL_008A,coincide
+52512,Contrato Coach,unhappy,C+40,C+40,C+40,C+40,IL_00A5,IL_00A5,IL_00A2,IL_00A2,coincide
+52512,Personalidade Coach,Adaptability,S+28,S+28,S+28,S+28,IL_000F,IL_000F,IL_0012,IL_0012,coincide
+52512,Personalidade Coach,Ambition,S+29,S+29,S+29,S+29,IL_0021,IL_0021,IL_002A,IL_002A,coincide
+52512,Personalidade Coach,Controversy,S+35,S+35,S+35,S+35,IL_0033,IL_0033,IL_0042,IL_0042,coincide
+52512,Personalidade Coach,Loyalty,S+30,S+30,S+30,S+30,IL_0045,IL_0045,IL_005A,IL_005A,coincide
+52512,Personalidade Coach,Pressure,S+31,S+31,S+31,S+31,IL_0057,IL_0057,IL_0072,IL_0072,coincide
+52512,Personalidade Coach,Professional,S+32,S+32,S+32,S+32,IL_0069,IL_0069,IL_008A,IL_008A,coincide
+52512,Personalidade Coach,Sportmanship,S+33,S+33,S+33,S+33,IL_007B,IL_007B,IL_00A2,IL_00A2,coincide
+52512,Personalidade Coach,Temperament,S+34,S+34,S+34,S+34,IL_008D,IL_008D,IL_00BA,IL_00BA,coincide

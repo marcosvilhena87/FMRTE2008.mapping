@@ -1,0 +1,30 @@
+VA,bytes,significado
+0xd2a7d2,8dbee8000000538bcf,Q = O + 232 e ECX = Q
+0xd2a7e3,e8c8b2fbff,construtor comum 0xCE5AB0
+0xcdc451,e85a960000,construtor comum 0xCE5AB0
+0xce5acd,33db,EBX = 0
+0xce5ad2,8bf1,ESI = ECX
+0xce5bde,895e18,DWORD em Q+24
+0xce5bff,885e14,byte em Q+20
+0xce5c02,885e15,byte em Q+21
+0xce5c05,885e13,byte em Q+19
+0xce5c08,885e12,byte em Q+18
+0xce5beb,66895e08,WORD em Q+8
+0xce5bef,66895e0a,WORD em Q+10
+0xce5bf3,66895e0c,WORD em Q+12
+0xce5bf7,66895e0e,WORD em Q+14
+0xce5bfb,66895e10,WORD em Q+16
+0xcdb610,8a4112c3,leitor de byte Q+18
+0xcdb620,8a4113c3,leitor de byte Q+19
+0xcdb630,8a4114c3,leitor de byte Q+20
+0xcdb640,8a4115c3,leitor de byte Q+21
+0xcba270,668b4114,Player slot 0 tabela 0x15ab414
+0xcae920,668b4116,Player slot 1 tabela 0x15ab414
+0xd3f3d0,668b4112,Player slot 2 tabela 0x15ab414
+0xcba280,668b4110,Player slot 3 tabela 0x15ab414
+0xcdb3c0,668b410e,Player slot 4 tabela 0x15ab414
+0xcba270,668b4114,Player slot 0 tabela 0x15ea0d4
+0xcae920,668b4116,Player slot 1 tabela 0x15ea0d4
+0xd3f3d0,668b4112,Player slot 2 tabela 0x15ea0d4
+0xcba280,668b4110,Player slot 3 tabela 0x15ea0d4
+0xcdb3c0,668b410e,Player slot 4 tabela 0x15ea0d4

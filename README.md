@@ -2,6 +2,10 @@
 
 Este repositório documenta como o editor [FMRTE2008](https://github.com/marcosvilhena87/FMRTE2008) se organiza internamente e como suas rotinas se relacionam. O executável original é a fonte primária. A reconstrução modernizada e os testes em partidas pertencem a projetos separados.
 
+## [Fase 05.1 — Consolidação da comissão técnica](coach/consolidacao/README.md)
+
+Os [acessores nativos da 52395](coach/consolidacao/nativo.csv) confirmam o desvio de oito bytes em cinco leituras do híbrido. A [matriz funcional](coach/consolidacao/funcional.csv) cobre os três subtipos nas quatro builds.
+
 ## [Fase 05 — Coach e comissão técnica](coach/README.md)
 
 O [inventário de Persons, Coach e CoachAttributes](coach/inventario.csv) e a [auditoria das operações](coach/auditoria.csv) comparam técnicos, jogadores-técnicos e treinadores humanos nas quatro builds. A [hierarquia nativa](coach/heranca.csv) corresponde à imagem 52395.

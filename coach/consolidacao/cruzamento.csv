@@ -1,0 +1,341 @@
+build,grupo,fase05,fase04,endereco,RID_R,IL_R,RID_W,IL_W
+44497,Coach,CoachCA,ca,P-38,1232,IL_0043,,
+44497,Coach,CoachPA,pa,P-36,1232,IL_0055,,
+44497,Coach,CoachHomeRep,homeRep,P-44,1232,IL_0067,,
+44497,Coach,CoachCurRep,curRep,P-42,1232,IL_0079,,
+44497,Coach,CoachWorldRep,worldRep,P-40,1232,IL_008B,,
+44497,Coach,CoachID,ID,P+20,1232,IL_0252,,
+44497,Coach,CoachFirstNamePTR,primeiro,P+44,1232,IL_0264,1233,IL_004B
+44497,Coach,CoachLastNamePTR,sobrenome,P+48,1232,IL_0276,1233,IL_0063
+44497,Coach,CoachCommonNamePTR,comum,P+52,1232,IL_0288,1233,IL_007B
+44497,Coach,CoachNationPTR,país,P+80,1232,IL_029A,1233,IL_0093
+44497,Coach,CoachAnoNasc,anoNasc,P+74,1232,IL_02AC,1233,IL_00AB
+44497,Coach,CoachDiaNasc,diaMesNasc,P+72,1232,IL_02BE,1233,IL_00C3
+44497,Coach,CoachIntCaps,intCaps,P+91,1232,IL_02D0,1233,IL_00DB
+44497,Coach,CoachIntGoals,intGoals,P+93,1232,IL_02E2,1233,IL_00F3
+44497,Coach,CoachSubCaps,subCaps,P+92,1232,IL_02F4,1233,IL_0123
+44497,Coach,CoachSubGoals,subGoals,P+94,1232,IL_0306,1233,IL_010B
+44497,CoachAttributes,CoachAttackTrend,coachAttackTrend,T+28,1315,IL_000F,1316,IL_0012
+44497,CoachAttributes,CoachBusiness,coachBusiness,T+29,1315,IL_0021,1316,IL_002A
+44497,CoachAttributes,CoachTechnique,coachTechnique,T+30,1315,IL_0033,1316,IL_0042
+44497,CoachAttributes,CoachDirectness,coachDirectness,T+31,1315,IL_0045,1316,IL_005A
+44497,CoachAttributes,CoachDiscipline,coachDiscipline,T+32,1315,IL_0057,1316,IL_0072
+44497,CoachAttributes,CoachFreeRoles,coachFreeRoles,T+33,1315,IL_0069,1316,IL_008A
+44497,CoachAttributes,CoachInterference,coachInterference,T+34,1315,IL_007B,1316,IL_00A2
+44497,CoachAttributes,CoachMarking,coachMarking,T+35,1315,IL_008D,1316,IL_00BA
+44497,CoachAttributes,CoachOffside,coachOffside,T+36,1315,IL_009F,1316,IL_00D2
+44497,CoachAttributes,CoachPatience,coachPatience,T+37,1315,IL_00B1,1316,IL_00EA
+44497,CoachAttributes,CoachPressing,coachPressing,T+38,1315,IL_00C3,1316,IL_0102
+44497,CoachAttributes,CoachResources,coachResources,T+39,1315,IL_00D5,1316,IL_011A
+44497,CoachAttributes,CoachYoungsters,coachYoungsters,T+40,1315,IL_00E7,1316,IL_0132
+44497,CoachAttributes,CoachDetermination,coachDetermination,T+41,1315,IL_00F9,1316,IL_014A
+44497,CoachAttributes,CoachBuyingPlayer,coachBuyingPlayer,T+42,1315,IL_010B,1316,IL_0162
+44497,CoachAttributes,CoachMindGames,coachMindGames,T+43,1315,IL_011D,1316,IL_017A
+44497,CoachAttributes,CoachSittingBack,coachSittingBack,T+44,1315,IL_012F,1316,IL_0192
+44497,CoachAttributes,CoachPlaymaker,coachPlaymaker,T+45,1315,IL_0141,1316,IL_01AA
+44497,CoachAttributes,CoachUseOfSubs,coachUseOfSubs,T+46,1315,IL_0153,1316,IL_01C2
+44497,CoachAttributes,CoachDepth,coachDepth,T+47,1315,IL_0165,1316,IL_01DA
+44497,CoachAttributes,CoachFlamboyancy,coachFlamboyancy,T+48,1315,IL_0177,1316,IL_01F2
+44497,CoachAttributes,CoachFlexibility,coachFlexibility,T+49,1315,IL_0189,1316,IL_020A
+44497,CoachAttributes,CoachTrainHard,coachTrainHard,T+50,1315,IL_019B,1316,IL_0222
+44497,CoachAttributes,CoachRotation,coachRotation,T+51,1315,IL_01AD,1316,IL_023A
+44497,CoachAttributes,CoachTempo,coachTempo,T+52,1315,IL_01BF,1316,IL_0252
+44497,CoachAttributes,CoachWidth,coachWidth,T+53,1315,IL_01D1,1316,IL_026A
+44497,CoachAttributes,CoachOutfield,coachOutfield,T+54,1315,IL_01E3,1316,IL_0282
+44497,CoachAttributes,CoachGoalkeepers,coachGoalkeepers,T+55,1315,IL_01F5,1316,IL_029A
+44497,CoachAttributes,CoachJudgingCA,coachJudgingCA,T+56,1315,IL_0207,1316,IL_02B2
+44497,CoachAttributes,CoachJudgingPA,coachJudgingPA,T+57,1315,IL_0219,1316,IL_02CA
+44497,CoachAttributes,CoachManHandle,coachManHandle,T+58,1315,IL_022B,1316,IL_02E2
+44497,CoachAttributes,CoachMotivating,coachMotivating,T+59,1315,IL_023D,1316,IL_02FA
+44497,CoachAttributes,CoachPhysio,coachPhysio,T+60,1315,IL_024F,1316,IL_0312
+44497,CoachAttributes,CoachTactics,coachTactics,T+61,1315,IL_0261,1316,IL_032A
+44497,CoachAttributes,CoachAttacking,coachAttacking,T+62,1315,IL_0273,1316,IL_0342
+44497,CoachAttributes,CoachDefending,coachDefending,T+63,1315,IL_0285,1316,IL_035A
+44497,CoachAttributes,CoachFitness,coachFitness,T+64,1315,IL_0297,1316,IL_0372
+44497,CoachAttributes,CoachMental,coachMental,T+65,1315,IL_02A9,1316,IL_038A
+44497,CoachAttributes,CoachTechnical,coachTechnical,T+66,1315,IL_02BB,1316,IL_03A2
+44497,CoachAttributes,CoachTactical,coachTactical,T+67,1315,IL_02CD,1316,IL_03BA
+44497,Personalidade Coach,Adaptability,Adaptability,S+28,672,IL_000F,673,IL_0012
+44497,Personalidade Coach,Ambition,Ambition,S+29,672,IL_0021,673,IL_002A
+44497,Personalidade Coach,Loyalty,Loyalty,S+30,672,IL_0045,673,IL_005A
+44497,Personalidade Coach,Pressure,Pressure,S+31,672,IL_0057,673,IL_0072
+44497,Personalidade Coach,Professional,Professional,S+32,672,IL_0069,673,IL_008A
+44497,Personalidade Coach,Sportmanship,Sportmanship,S+33,672,IL_007B,673,IL_00A2
+44497,Personalidade Coach,Temperament,Temperament,S+34,672,IL_008D,673,IL_00BA
+44497,Personalidade Coach,Controversy,Controversy,S+35,672,IL_0033,673,IL_0042
+44497,Contrato Coach,apearsBonus,apearsBonus,C+72,356,IL_0015,357,IL_0012
+44497,Contrato Coach,cleanSheetBonus,cleanSheetBonus,C+80,356,IL_0027,357,IL_002A
+44497,Contrato Coach,cPointer,cPointer,C+8,356,IL_0039,,
+44497,Contrato Coach,pPointer,pPointer,C+4,356,IL_004B,,
+44497,Contrato Coach,salario,salario,C+16,356,IL_005D,357,IL_0042
+44497,Contrato Coach,squadNumber,squadNumber,C+49,356,IL_006F,357,IL_005A
+44497,Contrato Coach,squadStatus,squadStatus,C+37,356,IL_0081,357,IL_0072
+44497,Contrato Coach,transfLoanStatus,transfLoanStatus,C+39,356,IL_0093,357,IL_008A
+44497,Contrato Coach,unhappy,unhappy,C+40,356,IL_00A5,357,IL_00A2
+44497,Contrato Coach,happiness,happiness,C+48,356,IL_00B7,357,IL_00BA
+44497,Contrato Coach,dataFimAno,dataFimAno,C+34,356,IL_00C9,357,IL_00D2
+44497,Contrato Coach,dataFimDM,dataFimDM,C+32,356,IL_00DB,357,IL_00EA
+44497,Contrato Coach,dataInicioAno,dataInicioAno,C+26,356,IL_00ED,357,IL_0102
+44497,Contrato Coach,dataInicioDM,dataInicioDM,C+24,356,IL_00FF,357,IL_011A
+44497,relacoes,P+208,P+208,P+208,747,IL_0124,,
+44497,relacoes,H+8,H+8,H+8,747,IL_012D,,
+44497,relacoes,H+4,H+4,H+4,747,IL_0136,,
+44497,relacoes,type1,type1,E+4,1331,IL_000B,1332,IL_000E
+44497,relacoes,type3,type3,E+6,1331,IL_0019,1332,IL_0022
+44497,relacoes,value,value,E+7,1331,IL_0027,1332,IL_0036
+44497,relacoes,referencePtr,referencePtr,E+0,1331,IL_0033,1332,IL_0048
+48774,Coach,CoachCA,ca,P-38,1232,IL_0043,,
+48774,Coach,CoachPA,pa,P-36,1232,IL_0055,,
+48774,Coach,CoachHomeRep,homeRep,P-44,1232,IL_0067,,
+48774,Coach,CoachCurRep,curRep,P-42,1232,IL_0079,,
+48774,Coach,CoachWorldRep,worldRep,P-40,1232,IL_008B,,
+48774,Coach,CoachID,ID,P+20,1232,IL_0252,,
+48774,Coach,CoachFirstNamePTR,primeiro,P+44,1232,IL_0264,1233,IL_004B
+48774,Coach,CoachLastNamePTR,sobrenome,P+48,1232,IL_0276,1233,IL_0063
+48774,Coach,CoachCommonNamePTR,comum,P+52,1232,IL_0288,1233,IL_007B
+48774,Coach,CoachNationPTR,país,P+80,1232,IL_029A,1233,IL_0093
+48774,Coach,CoachAnoNasc,anoNasc,P+74,1232,IL_02AC,1233,IL_00AB
+48774,Coach,CoachDiaNasc,diaMesNasc,P+72,1232,IL_02BE,1233,IL_00C3
+48774,Coach,CoachIntCaps,intCaps,P+91,1232,IL_02D0,1233,IL_00DB
+48774,Coach,CoachIntGoals,intGoals,P+93,1232,IL_02E2,1233,IL_00F3
+48774,Coach,CoachSubCaps,subCaps,P+92,1232,IL_02F4,1233,IL_0123
+48774,Coach,CoachSubGoals,subGoals,P+94,1232,IL_0306,1233,IL_010B
+48774,CoachAttributes,CoachAttackTrend,coachAttackTrend,T+28,1315,IL_000F,1316,IL_0012
+48774,CoachAttributes,CoachBusiness,coachBusiness,T+29,1315,IL_0021,1316,IL_002A
+48774,CoachAttributes,CoachTechnique,coachTechnique,T+30,1315,IL_0033,1316,IL_0042
+48774,CoachAttributes,CoachDirectness,coachDirectness,T+31,1315,IL_0045,1316,IL_005A
+48774,CoachAttributes,CoachDiscipline,coachDiscipline,T+32,1315,IL_0057,1316,IL_0072
+48774,CoachAttributes,CoachFreeRoles,coachFreeRoles,T+33,1315,IL_0069,1316,IL_008A
+48774,CoachAttributes,CoachInterference,coachInterference,T+34,1315,IL_007B,1316,IL_00A2
+48774,CoachAttributes,CoachMarking,coachMarking,T+35,1315,IL_008D,1316,IL_00BA
+48774,CoachAttributes,CoachOffside,coachOffside,T+36,1315,IL_009F,1316,IL_00D2
+48774,CoachAttributes,CoachPatience,coachPatience,T+37,1315,IL_00B1,1316,IL_00EA
+48774,CoachAttributes,CoachPressing,coachPressing,T+38,1315,IL_00C3,1316,IL_0102
+48774,CoachAttributes,CoachResources,coachResources,T+39,1315,IL_00D5,1316,IL_011A
+48774,CoachAttributes,CoachYoungsters,coachYoungsters,T+40,1315,IL_00E7,1316,IL_0132
+48774,CoachAttributes,CoachDetermination,coachDetermination,T+41,1315,IL_00F9,1316,IL_014A
+48774,CoachAttributes,CoachBuyingPlayer,coachBuyingPlayer,T+42,1315,IL_010B,1316,IL_0162
+48774,CoachAttributes,CoachMindGames,coachMindGames,T+43,1315,IL_011D,1316,IL_017A
+48774,CoachAttributes,CoachSittingBack,coachSittingBack,T+44,1315,IL_012F,1316,IL_0192
+48774,CoachAttributes,CoachPlaymaker,coachPlaymaker,T+45,1315,IL_0141,1316,IL_01AA
+48774,CoachAttributes,CoachUseOfSubs,coachUseOfSubs,T+46,1315,IL_0153,1316,IL_01C2
+48774,CoachAttributes,CoachDepth,coachDepth,T+47,1315,IL_0165,1316,IL_01DA
+48774,CoachAttributes,CoachFlamboyancy,coachFlamboyancy,T+48,1315,IL_0177,1316,IL_01F2
+48774,CoachAttributes,CoachFlexibility,coachFlexibility,T+49,1315,IL_0189,1316,IL_020A
+48774,CoachAttributes,CoachTrainHard,coachTrainHard,T+50,1315,IL_019B,1316,IL_0222
+48774,CoachAttributes,CoachRotation,coachRotation,T+51,1315,IL_01AD,1316,IL_023A
+48774,CoachAttributes,CoachTempo,coachTempo,T+52,1315,IL_01BF,1316,IL_0252
+48774,CoachAttributes,CoachWidth,coachWidth,T+53,1315,IL_01D1,1316,IL_026A
+48774,CoachAttributes,CoachOutfield,coachOutfield,T+54,1315,IL_01E3,1316,IL_0282
+48774,CoachAttributes,CoachGoalkeepers,coachGoalkeepers,T+55,1315,IL_01F5,1316,IL_029A
+48774,CoachAttributes,CoachJudgingCA,coachJudgingCA,T+56,1315,IL_0207,1316,IL_02B2
+48774,CoachAttributes,CoachJudgingPA,coachJudgingPA,T+57,1315,IL_0219,1316,IL_02CA
+48774,CoachAttributes,CoachManHandle,coachManHandle,T+58,1315,IL_022B,1316,IL_02E2
+48774,CoachAttributes,CoachMotivating,coachMotivating,T+59,1315,IL_023D,1316,IL_02FA
+48774,CoachAttributes,CoachPhysio,coachPhysio,T+60,1315,IL_024F,1316,IL_0312
+48774,CoachAttributes,CoachTactics,coachTactics,T+61,1315,IL_0261,1316,IL_032A
+48774,CoachAttributes,CoachAttacking,coachAttacking,T+62,1315,IL_0273,1316,IL_0342
+48774,CoachAttributes,CoachDefending,coachDefending,T+63,1315,IL_0285,1316,IL_035A
+48774,CoachAttributes,CoachFitness,coachFitness,T+64,1315,IL_0297,1316,IL_0372
+48774,CoachAttributes,CoachMental,coachMental,T+65,1315,IL_02A9,1316,IL_038A
+48774,CoachAttributes,CoachTechnical,coachTechnical,T+66,1315,IL_02BB,1316,IL_03A2
+48774,CoachAttributes,CoachTactical,coachTactical,T+67,1315,IL_02CD,1316,IL_03BA
+48774,Personalidade Coach,Adaptability,Adaptability,S+28,672,IL_000F,673,IL_0012
+48774,Personalidade Coach,Ambition,Ambition,S+29,672,IL_0021,673,IL_002A
+48774,Personalidade Coach,Loyalty,Loyalty,S+30,672,IL_0045,673,IL_005A
+48774,Personalidade Coach,Pressure,Pressure,S+31,672,IL_0057,673,IL_0072
+48774,Personalidade Coach,Professional,Professional,S+32,672,IL_0069,673,IL_008A
+48774,Personalidade Coach,Sportmanship,Sportmanship,S+33,672,IL_007B,673,IL_00A2
+48774,Personalidade Coach,Temperament,Temperament,S+34,672,IL_008D,673,IL_00BA
+48774,Personalidade Coach,Controversy,Controversy,S+35,672,IL_0033,673,IL_0042
+48774,Contrato Coach,apearsBonus,apearsBonus,C+72,356,IL_0015,357,IL_0012
+48774,Contrato Coach,cleanSheetBonus,cleanSheetBonus,C+80,356,IL_0027,357,IL_002A
+48774,Contrato Coach,cPointer,cPointer,C+8,356,IL_0039,,
+48774,Contrato Coach,pPointer,pPointer,C+4,356,IL_004B,,
+48774,Contrato Coach,salario,salario,C+16,356,IL_005D,357,IL_0042
+48774,Contrato Coach,squadNumber,squadNumber,C+49,356,IL_006F,357,IL_005A
+48774,Contrato Coach,squadStatus,squadStatus,C+37,356,IL_0081,357,IL_0072
+48774,Contrato Coach,transfLoanStatus,transfLoanStatus,C+39,356,IL_0093,357,IL_008A
+48774,Contrato Coach,unhappy,unhappy,C+40,356,IL_00A5,357,IL_00A2
+48774,Contrato Coach,happiness,happiness,C+48,356,IL_00B7,357,IL_00BA
+48774,Contrato Coach,dataFimAno,dataFimAno,C+34,356,IL_00C9,357,IL_00D2
+48774,Contrato Coach,dataFimDM,dataFimDM,C+32,356,IL_00DB,357,IL_00EA
+48774,Contrato Coach,dataInicioAno,dataInicioAno,C+26,356,IL_00ED,357,IL_0102
+48774,Contrato Coach,dataInicioDM,dataInicioDM,C+24,356,IL_00FF,357,IL_011A
+48774,relacoes,P+208,P+208,P+208,747,IL_0124,,
+48774,relacoes,H+8,H+8,H+8,747,IL_012D,,
+48774,relacoes,H+4,H+4,H+4,747,IL_0136,,
+48774,relacoes,type1,type1,E+4,1331,IL_000B,1332,IL_000E
+48774,relacoes,type3,type3,E+6,1331,IL_0019,1332,IL_0022
+48774,relacoes,value,value,E+7,1331,IL_0027,1332,IL_0036
+48774,relacoes,referencePtr,referencePtr,E+0,1331,IL_0033,1332,IL_0048
+52395,Coach,CoachCA,ca,P-38,1232,IL_0043,,
+52395,Coach,CoachPA,pa,P-36,1232,IL_0055,,
+52395,Coach,CoachHomeRep,homeRep,P-44,1232,IL_0067,,
+52395,Coach,CoachCurRep,curRep,P-42,1232,IL_0079,,
+52395,Coach,CoachWorldRep,worldRep,P-40,1232,IL_008B,,
+52395,Coach,CoachID,ID,P+20,1232,IL_0252,,
+52395,Coach,CoachFirstNamePTR,primeiro,P+44,1232,IL_0264,1233,IL_004B
+52395,Coach,CoachLastNamePTR,sobrenome,P+48,1232,IL_0276,1233,IL_0063
+52395,Coach,CoachCommonNamePTR,comum,P+52,1232,IL_0288,1233,IL_007B
+52395,Coach,CoachNationPTR,país,P+80,1232,IL_029A,1233,IL_0093
+52395,Coach,CoachAnoNasc,anoNasc,P+74,1232,IL_02AC,1233,IL_00AB
+52395,Coach,CoachDiaNasc,diaMesNasc,P+72,1232,IL_02BE,1233,IL_00C3
+52395,Coach,CoachIntCaps,intCaps,P+91,1232,IL_02D0,1233,IL_00DB
+52395,Coach,CoachIntGoals,intGoals,P+93,1232,IL_02E2,1233,IL_00F3
+52395,Coach,CoachSubCaps,subCaps,P+92,1232,IL_02F4,1233,IL_0123
+52395,Coach,CoachSubGoals,subGoals,P+94,1232,IL_0306,1233,IL_010B
+52395,CoachAttributes,CoachAttackTrend,coachAttackTrend,T+28,1315,IL_000F,1316,IL_0012
+52395,CoachAttributes,CoachBusiness,coachBusiness,T+29,1315,IL_0021,1316,IL_002A
+52395,CoachAttributes,CoachTechnique,coachTechnique,T+30,1315,IL_0033,1316,IL_0042
+52395,CoachAttributes,CoachDirectness,coachDirectness,T+31,1315,IL_0045,1316,IL_005A
+52395,CoachAttributes,CoachDiscipline,coachDiscipline,T+32,1315,IL_0057,1316,IL_0072
+52395,CoachAttributes,CoachFreeRoles,coachFreeRoles,T+33,1315,IL_0069,1316,IL_008A
+52395,CoachAttributes,CoachInterference,coachInterference,T+34,1315,IL_007B,1316,IL_00A2
+52395,CoachAttributes,CoachMarking,coachMarking,T+35,1315,IL_008D,1316,IL_00BA
+52395,CoachAttributes,CoachOffside,coachOffside,T+36,1315,IL_009F,1316,IL_00D2
+52395,CoachAttributes,CoachPatience,coachPatience,T+37,1315,IL_00B1,1316,IL_00EA
+52395,CoachAttributes,CoachPressing,coachPressing,T+38,1315,IL_00C3,1316,IL_0102
+52395,CoachAttributes,CoachResources,coachResources,T+39,1315,IL_00D5,1316,IL_011A
+52395,CoachAttributes,CoachYoungsters,coachYoungsters,T+40,1315,IL_00E7,1316,IL_0132
+52395,CoachAttributes,CoachDetermination,coachDetermination,T+41,1315,IL_00F9,1316,IL_014A
+52395,CoachAttributes,CoachBuyingPlayer,coachBuyingPlayer,T+42,1315,IL_010B,1316,IL_0162
+52395,CoachAttributes,CoachMindGames,coachMindGames,T+43,1315,IL_011D,1316,IL_017A
+52395,CoachAttributes,CoachSittingBack,coachSittingBack,T+44,1315,IL_012F,1316,IL_0192
+52395,CoachAttributes,CoachPlaymaker,coachPlaymaker,T+45,1315,IL_0141,1316,IL_01AA
+52395,CoachAttributes,CoachUseOfSubs,coachUseOfSubs,T+46,1315,IL_0153,1316,IL_01C2
+52395,CoachAttributes,CoachDepth,coachDepth,T+47,1315,IL_0165,1316,IL_01DA
+52395,CoachAttributes,CoachFlamboyancy,coachFlamboyancy,T+48,1315,IL_0177,1316,IL_01F2
+52395,CoachAttributes,CoachFlexibility,coachFlexibility,T+49,1315,IL_0189,1316,IL_020A
+52395,CoachAttributes,CoachTrainHard,coachTrainHard,T+50,1315,IL_019B,1316,IL_0222
+52395,CoachAttributes,CoachRotation,coachRotation,T+51,1315,IL_01AD,1316,IL_023A
+52395,CoachAttributes,CoachTempo,coachTempo,T+52,1315,IL_01BF,1316,IL_0252
+52395,CoachAttributes,CoachWidth,coachWidth,T+53,1315,IL_01D1,1316,IL_026A
+52395,CoachAttributes,CoachOutfield,coachOutfield,T+54,1315,IL_01E3,1316,IL_0282
+52395,CoachAttributes,CoachGoalkeepers,coachGoalkeepers,T+55,1315,IL_01F5,1316,IL_029A
+52395,CoachAttributes,CoachJudgingCA,coachJudgingCA,T+56,1315,IL_0207,1316,IL_02B2
+52395,CoachAttributes,CoachJudgingPA,coachJudgingPA,T+57,1315,IL_0219,1316,IL_02CA
+52395,CoachAttributes,CoachManHandle,coachManHandle,T+58,1315,IL_022B,1316,IL_02E2
+52395,CoachAttributes,CoachMotivating,coachMotivating,T+59,1315,IL_023D,1316,IL_02FA
+52395,CoachAttributes,CoachPhysio,coachPhysio,T+60,1315,IL_024F,1316,IL_0312
+52395,CoachAttributes,CoachTactics,coachTactics,T+61,1315,IL_0261,1316,IL_032A
+52395,CoachAttributes,CoachAttacking,coachAttacking,T+62,1315,IL_0273,1316,IL_0342
+52395,CoachAttributes,CoachDefending,coachDefending,T+63,1315,IL_0285,1316,IL_035A
+52395,CoachAttributes,CoachFitness,coachFitness,T+64,1315,IL_0297,1316,IL_0372
+52395,CoachAttributes,CoachMental,coachMental,T+65,1315,IL_02A9,1316,IL_038A
+52395,CoachAttributes,CoachTechnical,coachTechnical,T+66,1315,IL_02BB,1316,IL_03A2
+52395,CoachAttributes,CoachTactical,coachTactical,T+67,1315,IL_02CD,1316,IL_03BA
+52395,Personalidade Coach,Adaptability,Adaptability,S+28,672,IL_000F,673,IL_0012
+52395,Personalidade Coach,Ambition,Ambition,S+29,672,IL_0021,673,IL_002A
+52395,Personalidade Coach,Loyalty,Loyalty,S+30,672,IL_0045,673,IL_005A
+52395,Personalidade Coach,Pressure,Pressure,S+31,672,IL_0057,673,IL_0072
+52395,Personalidade Coach,Professional,Professional,S+32,672,IL_0069,673,IL_008A
+52395,Personalidade Coach,Sportmanship,Sportmanship,S+33,672,IL_007B,673,IL_00A2
+52395,Personalidade Coach,Temperament,Temperament,S+34,672,IL_008D,673,IL_00BA
+52395,Personalidade Coach,Controversy,Controversy,S+35,672,IL_0033,673,IL_0042
+52395,Contrato Coach,apearsBonus,apearsBonus,C+72,356,IL_0015,357,IL_0012
+52395,Contrato Coach,cleanSheetBonus,cleanSheetBonus,C+80,356,IL_0027,357,IL_002A
+52395,Contrato Coach,cPointer,cPointer,C+8,356,IL_0039,,
+52395,Contrato Coach,pPointer,pPointer,C+4,356,IL_004B,,
+52395,Contrato Coach,salario,salario,C+16,356,IL_005D,357,IL_0042
+52395,Contrato Coach,squadNumber,squadNumber,C+49,356,IL_006F,357,IL_005A
+52395,Contrato Coach,squadStatus,squadStatus,C+37,356,IL_0081,357,IL_0072
+52395,Contrato Coach,transfLoanStatus,transfLoanStatus,C+39,356,IL_0093,357,IL_008A
+52395,Contrato Coach,unhappy,unhappy,C+40,356,IL_00A5,357,IL_00A2
+52395,Contrato Coach,happiness,happiness,C+48,356,IL_00B7,357,IL_00BA
+52395,Contrato Coach,dataFimAno,dataFimAno,C+34,356,IL_00C9,357,IL_00D2
+52395,Contrato Coach,dataFimDM,dataFimDM,C+32,356,IL_00DB,357,IL_00EA
+52395,Contrato Coach,dataInicioAno,dataInicioAno,C+26,356,IL_00ED,357,IL_0102
+52395,Contrato Coach,dataInicioDM,dataInicioDM,C+24,356,IL_00FF,357,IL_011A
+52395,relacoes,P+208,P+208,P+208,747,IL_0124,,
+52395,relacoes,H+8,H+8,H+8,747,IL_012D,,
+52395,relacoes,H+4,H+4,H+4,747,IL_0136,,
+52395,relacoes,type1,type1,E+4,1331,IL_000B,1332,IL_000E
+52395,relacoes,type3,type3,E+6,1331,IL_0019,1332,IL_0022
+52395,relacoes,value,value,E+7,1331,IL_0027,1332,IL_0036
+52395,relacoes,referencePtr,referencePtr,E+0,1331,IL_0033,1332,IL_0048
+52512,Coach,CoachCA,ca,P-38,1232,IL_0043,,
+52512,Coach,CoachPA,pa,P-36,1232,IL_0055,,
+52512,Coach,CoachHomeRep,homeRep,P-44,1232,IL_0067,,
+52512,Coach,CoachCurRep,curRep,P-42,1232,IL_0079,,
+52512,Coach,CoachWorldRep,worldRep,P-40,1232,IL_008B,,
+52512,Coach,CoachID,ID,P+20,1232,IL_0252,,
+52512,Coach,CoachFirstNamePTR,primeiro,P+44,1232,IL_0264,1233,IL_004B
+52512,Coach,CoachLastNamePTR,sobrenome,P+48,1232,IL_0276,1233,IL_0063
+52512,Coach,CoachCommonNamePTR,comum,P+52,1232,IL_0288,1233,IL_007B
+52512,Coach,CoachNationPTR,país,P+80,1232,IL_029A,1233,IL_0093
+52512,Coach,CoachAnoNasc,anoNasc,P+74,1232,IL_02AC,1233,IL_00AB
+52512,Coach,CoachDiaNasc,diaMesNasc,P+72,1232,IL_02BE,1233,IL_00C3
+52512,Coach,CoachIntCaps,intCaps,P+91,1232,IL_02D0,1233,IL_00DB
+52512,Coach,CoachIntGoals,intGoals,P+93,1232,IL_02E2,1233,IL_00F3
+52512,Coach,CoachSubCaps,subCaps,P+92,1232,IL_02F4,1233,IL_0123
+52512,Coach,CoachSubGoals,subGoals,P+94,1232,IL_0306,1233,IL_010B
+52512,CoachAttributes,CoachAttackTrend,coachAttackTrend,T+28,1315,IL_000F,1316,IL_0012
+52512,CoachAttributes,CoachBusiness,coachBusiness,T+29,1315,IL_0021,1316,IL_002A
+52512,CoachAttributes,CoachTechnique,coachTechnique,T+30,1315,IL_0033,1316,IL_0042
+52512,CoachAttributes,CoachDirectness,coachDirectness,T+31,1315,IL_0045,1316,IL_005A
+52512,CoachAttributes,CoachDiscipline,coachDiscipline,T+32,1315,IL_0057,1316,IL_0072
+52512,CoachAttributes,CoachFreeRoles,coachFreeRoles,T+33,1315,IL_0069,1316,IL_008A
+52512,CoachAttributes,CoachInterference,coachInterference,T+34,1315,IL_007B,1316,IL_00A2
+52512,CoachAttributes,CoachMarking,coachMarking,T+35,1315,IL_008D,1316,IL_00BA
+52512,CoachAttributes,CoachOffside,coachOffside,T+36,1315,IL_009F,1316,IL_00D2
+52512,CoachAttributes,CoachPatience,coachPatience,T+37,1315,IL_00B1,1316,IL_00EA
+52512,CoachAttributes,CoachPressing,coachPressing,T+38,1315,IL_00C3,1316,IL_0102
+52512,CoachAttributes,CoachResources,coachResources,T+39,1315,IL_00D5,1316,IL_011A
+52512,CoachAttributes,CoachYoungsters,coachYoungsters,T+40,1315,IL_00E7,1316,IL_0132
+52512,CoachAttributes,CoachDetermination,coachDetermination,T+41,1315,IL_00F9,1316,IL_014A
+52512,CoachAttributes,CoachBuyingPlayer,coachBuyingPlayer,T+42,1315,IL_010B,1316,IL_0162
+52512,CoachAttributes,CoachMindGames,coachMindGames,T+43,1315,IL_011D,1316,IL_017A
+52512,CoachAttributes,CoachSittingBack,coachSittingBack,T+44,1315,IL_012F,1316,IL_0192
+52512,CoachAttributes,CoachPlaymaker,coachPlaymaker,T+45,1315,IL_0141,1316,IL_01AA
+52512,CoachAttributes,CoachUseOfSubs,coachUseOfSubs,T+46,1315,IL_0153,1316,IL_01C2
+52512,CoachAttributes,CoachDepth,coachDepth,T+47,1315,IL_0165,1316,IL_01DA
+52512,CoachAttributes,CoachFlamboyancy,coachFlamboyancy,T+48,1315,IL_0177,1316,IL_01F2
+52512,CoachAttributes,CoachFlexibility,coachFlexibility,T+49,1315,IL_0189,1316,IL_020A
+52512,CoachAttributes,CoachTrainHard,coachTrainHard,T+50,1315,IL_019B,1316,IL_0222
+52512,CoachAttributes,CoachRotation,coachRotation,T+51,1315,IL_01AD,1316,IL_023A
+52512,CoachAttributes,CoachTempo,coachTempo,T+52,1315,IL_01BF,1316,IL_0252
+52512,CoachAttributes,CoachWidth,coachWidth,T+53,1315,IL_01D1,1316,IL_026A
+52512,CoachAttributes,CoachOutfield,coachOutfield,T+54,1315,IL_01E3,1316,IL_0282
+52512,CoachAttributes,CoachGoalkeepers,coachGoalkeepers,T+55,1315,IL_01F5,1316,IL_029A
+52512,CoachAttributes,CoachJudgingCA,coachJudgingCA,T+56,1315,IL_0207,1316,IL_02B2
+52512,CoachAttributes,CoachJudgingPA,coachJudgingPA,T+57,1315,IL_0219,1316,IL_02CA
+52512,CoachAttributes,CoachManHandle,coachManHandle,T+58,1315,IL_022B,1316,IL_02E2
+52512,CoachAttributes,CoachMotivating,coachMotivating,T+59,1315,IL_023D,1316,IL_02FA
+52512,CoachAttributes,CoachPhysio,coachPhysio,T+60,1315,IL_024F,1316,IL_0312
+52512,CoachAttributes,CoachTactics,coachTactics,T+61,1315,IL_0261,1316,IL_032A
+52512,CoachAttributes,CoachAttacking,coachAttacking,T+62,1315,IL_0273,1316,IL_0342
+52512,CoachAttributes,CoachDefending,coachDefending,T+63,1315,IL_0285,1316,IL_035A
+52512,CoachAttributes,CoachFitness,coachFitness,T+64,1315,IL_0297,1316,IL_0372
+52512,CoachAttributes,CoachMental,coachMental,T+65,1315,IL_02A9,1316,IL_038A
+52512,CoachAttributes,CoachTechnical,coachTechnical,T+66,1315,IL_02BB,1316,IL_03A2
+52512,CoachAttributes,CoachTactical,coachTactical,T+67,1315,IL_02CD,1316,IL_03BA
+52512,Personalidade Coach,Adaptability,Adaptability,S+28,672,IL_000F,673,IL_0012
+52512,Personalidade Coach,Ambition,Ambition,S+29,672,IL_0021,673,IL_002A
+52512,Personalidade Coach,Loyalty,Loyalty,S+30,672,IL_0045,673,IL_005A
+52512,Personalidade Coach,Pressure,Pressure,S+31,672,IL_0057,673,IL_0072
+52512,Personalidade Coach,Professional,Professional,S+32,672,IL_0069,673,IL_008A
+52512,Personalidade Coach,Sportmanship,Sportmanship,S+33,672,IL_007B,673,IL_00A2
+52512,Personalidade Coach,Temperament,Temperament,S+34,672,IL_008D,673,IL_00BA
+52512,Personalidade Coach,Controversy,Controversy,S+35,672,IL_0033,673,IL_0042
+52512,Contrato Coach,apearsBonus,apearsBonus,C+72,356,IL_0015,357,IL_0012
+52512,Contrato Coach,cleanSheetBonus,cleanSheetBonus,C+80,356,IL_0027,357,IL_002A
+52512,Contrato Coach,cPointer,cPointer,C+8,356,IL_0039,,
+52512,Contrato Coach,pPointer,pPointer,C+4,356,IL_004B,,
+52512,Contrato Coach,salario,salario,C+16,356,IL_005D,357,IL_0042
+52512,Contrato Coach,squadNumber,squadNumber,C+49,356,IL_006F,357,IL_005A
+52512,Contrato Coach,squadStatus,squadStatus,C+37,356,IL_0081,357,IL_0072
+52512,Contrato Coach,transfLoanStatus,transfLoanStatus,C+39,356,IL_0093,357,IL_008A
+52512,Contrato Coach,unhappy,unhappy,C+40,356,IL_00A5,357,IL_00A2
+52512,Contrato Coach,happiness,happiness,C+48,356,IL_00B7,357,IL_00BA
+52512,Contrato Coach,dataFimAno,dataFimAno,C+34,356,IL_00C9,357,IL_00D2
+52512,Contrato Coach,dataFimDM,dataFimDM,C+32,356,IL_00DB,357,IL_00EA
+52512,Contrato Coach,dataInicioAno,dataInicioAno,C+26,356,IL_00ED,357,IL_0102
+52512,Contrato Coach,dataInicioDM,dataInicioDM,C+24,356,IL_00FF,357,IL_011A
+52512,relacoes,P+208,P+208,P+208,747,IL_0124,,
+52512,relacoes,H+8,H+8,H+8,747,IL_012D,,
+52512,relacoes,H+4,H+4,H+4,747,IL_0136,,
+52512,relacoes,type1,type1,E+4,1331,IL_000B,1332,IL_000E
+52512,relacoes,type3,type3,E+6,1331,IL_0019,1332,IL_0022
+52512,relacoes,value,value,E+7,1331,IL_0027,1332,IL_0036
+52512,relacoes,referencePtr,referencePtr,E+0,1331,IL_0033,1332,IL_0048

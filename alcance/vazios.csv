@@ -1,0 +1,29 @@
+rid,token,metodo,corpo,instrucoes,classe,vazio,origens,destinos,ciclo,predecessor,IL,mecanismo,requisitos,caminho
+4,0x06000004,FMRTE.UserControls.commonUserControl::load,CIL,1,slot substituído,1,,,,,,,,
+5,0x06000005,FMRTE.UserControls.commonUserControl::save,CIL,1,ativação,1,131,,,131,IL_003A,virtual,,499 85 84 131 5
+6,0x06000006,FMRTE.UserControls.commonUserControl::unLoad,CIL,1,sem entrada,1,,,,,,,,
+70,0x06000046,FM_Editor.frmOptions::cmbLang_SelectedIndexChanged,CIL,1,ativação,1,63,,,63,IL_0121,WinForms,,499 85 84 168 64 63 70
+71,0x06000047,FM_Editor.frmOptions::chkDebug_CheckedChanged,CIL,1,ativação,1,63,,,63,IL_036F,WinForms,,499 85 84 168 64 63 71
+79,0x0600004F,FM_Editor.frmLoading::frmLoading_Load,CIL,1,cadeia sem raiz,1,77,,,,,,,
+88,0x06000058,FMRTE.frmMain::button3_Click,CIL,1,sem entrada,1,,,,,,,,
+139,0x0600008B,FMRTE.frmMain::clickableNation_Click,CIL,1,sem entrada,1,,,,,,,,
+192,0x060000C0,FM_Editor.UserControls.staffAttributes::playersAttributes_Load,CIL,1,ativação,1,184,,,184,IL_49AF,WinForms,,499 85 84 116 118 185 184 192
+207,0x060000CF,FM_Editor.UserControls.staffAttributes::textBox2_TextChanged,CIL,1,ativação,1,184,,,184,IL_0F58,WinForms,,499 85 84 116 118 185 184 207
+236,0x060000EC,FMRTE.UserControls.leagueStandings::dataGridView1_CellContentClick,CIL,1,ativação,1,231,,,231,IL_0428,WinForms,,499 85 84 116 128 232 231 236
+260,0x06000104,FM_Editor.UserControls.staffInformation::personInformation_Load,CIL,1,ativação,1,238,,,238,IL_2E7D,WinForms,,499 85 84 116 117 239 238 260
+273,0x06000111,FM_Editor.UserControls.contractsInformation::contractsInformation_Load,CIL,1,ativação,1,266,,,266,IL_1D6B,WinForms,,499 85 84 116 126 267 266 273
+285,0x0600011D,FM_Editor.UserControls.contractsInformation::txtContrWage_TextChanged,CIL,1,ativação,1,266,,,266,IL_0B40,WinForms,,499 85 84 116 126 267 266 285
+286,0x0600011E,FM_Editor.UserControls.contractsInformation::grpContractDetails_Enter,CIL,1,ativação,1,266,,,266,IL_04F8,WinForms,,499 85 84 116 126 267 266 286
+419,0x060001A3,FM_Editor.UserControls.personInformation::personInformation_Load,CIL,1,ativação,1,397,,,397,IL_32C0,WinForms,,499 85 84 116 129 398 397 419
+483,0x060001E3,FM_Editor.searchForm::searchForm_Load,CIL,1,ativação,1,498,,,498,IL_04AE,WinForms,,499 85 84 116 119 213 212 228 482 498 483
+494,0x060001EE,FM_Editor.searchForm::listSearchResult_SelectedIndexChanged,CIL,1,ativação,1,498,,,498,IL_0393,WinForms,,499 85 84 116 119 213 212 228 482 498 494
+547,0x06000223,FM_Editor.UserControls.relation::relation_Load,CIL,1,ativação,1,561,,,561,IL_044E,WinForms,,499 85 84 116 122 1154 542 561 547
+570,0x0600023A,FM_Editor.UserControls.clubInformation::txt_enterEvent,CIL,1,ativação,1,563,,,563,IL_1257,WinForms,,499 85 84 116 130 564 563 570
+592,0x06000250,FM_Editor.ScanFunctions::scan_ScanCanceled,CIL,1,ativação,1,586 588 589 590 591,,,586,IL_005E,evento.interno,1358,499 85 84 132 585 586 592
+593,0x06000251,FM_Editor.ScanFunctions::scan_ScanProgressChanged,CIL,1,ativação,1,586 588 589 590 591,,,586,IL_003A,evento.interno,1350,499 85 84 132 585 586 593
+612,0x06000264,FM_Editor.ScanFunctions::ScanFunctions_ScanProgressCompleted,CIL,1,sem entrada,1,,,,,,,,
+629,0x06000275,FM_Editor.Multilang::.cctor,CIL,1,ativação,1,623 624 626 627 628,,,627,IL_0000,CLR.cctor,,499 85 84 86 627 629
+1120,0x06000460,FM_Editor.UserControls.playersAttributes::playersAttributes_Load,CIL,1,ativação,1,1112,,,1112,IL_6336,WinForms,,499 85 84 116 123 1113 1112 1120
+1139,0x06000473,FMRTE.UserControls.clubsPlayers::dataPlayers_CellContentClick,CIL,1,sem entrada,1,,,,,,,,
+1150,0x0600047E,FM_Editor.UserControls.relations::relations_Load,CIL,1,ativação,1,1148,,,1148,IL_01FE,WinForms,,499 85 84 116 122 1149 1148 1150
+1151,0x0600047F,FM_Editor.UserControls.relations::initRelationsScreen,CIL,1,sem entrada,1,,,,,,,,

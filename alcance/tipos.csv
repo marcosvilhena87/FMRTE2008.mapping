@@ -1,0 +1,101 @@
+token,tipo,metodos,com_caminho,sem_caminho,rids_sem_caminho
+0x02000001,<Module>,0,0,0,
+0x02000002,FMRTE.UserControls.commonUserControl,7,5,2,4 6
+0x02000003,FM_Editor.UserControls.playersPrefMoves,23,23,0,
+0x02000004,FMRTE.UserControls.clickableLabel,31,21,10,35 41 43 45 47 49 51 53 56 58
+0x02000005,FM_Editor.frmOptions,10,10,0,
+0x02000006,FMRTE.Properties.Resources,4,0,4,72 73 74 75
+0x02000007,FM_Editor.frmLoading,7,0,7,76 77 78 79 80 81 82
+0x02000008,FMRTE.frmMain,92,85,7,87 88 90 97 100 105 139
+0x02000009,FMRTE.frmMain+frmLoadingDel,4,0,4,175 176 177 178
+0x0200000A,FMRTE.frmMain+Progress,4,2,2,181 182
+0x0200000B,FM_Editor.UserControls.staffAttributes,28,27,1,190
+0x0200000C,FM_Editor.UserControls.clubsAffiliations,19,18,1,222
+0x0200000D,FMRTE.UserControls.leagueStandings,7,7,0,
+0x0200000E,FM_Editor.UserControls.staffInformation,28,19,9,243 244 250 252 253 254 255 256 262
+0x0200000F,FM_Editor.UserControls.contractsInformation,22,21,1,268
+0x02000010,FM_Editor.UserControls.contractsInformation+TransfStatus,0,0,0,
+0x02000011,FMRTE.GameClasses.Leagues,15,9,6,287 288 290 295 296 300
+0x02000012,FMRTE.GameClasses.League,5,4,1,302
+0x02000013,FMRTE.GameClasses.Standing,21,20,1,309
+0x02000014,FMRTE.GameClasses.Contract,31,29,2,355 358
+0x02000015,FMRTE.GameClasses.LoanContract,6,5,1,361
+0x02000016,FMRTE.GameClasses.Contracts,5,4,1,369
+0x02000017,FM_Editor.UserControls.playersPositions,26,26,0,
+0x02000018,FM_Editor.UserControls.personInformation,30,24,6,411 412 413 414 415 421
+0x02000019,FM_Editor.SerializationMethod,0,0,0,
+0x0200001A,FM_Editor.CustomXmlSerializer,56,46,10,427 429 431 433 436 437 438 439 440 441
+0x0200001B,FM_Editor.searchForm,17,17,0,
+0x0200001C,FM_Editor.searchForm+SearchType,0,0,0,
+0x0200001D,FMRTE.Program,1,1,0,
+0x0200001E,FMRTE.GameClasses.Nations,18,7,11,501 502 503 505 506 507 510 511 513 514 516
+0x0200001F,FMRTE.GameClasses.Nation,3,3,0,
+0x02000020,FMRTE.GameClasses.NationInformation,21,16,5,522 535 536 537 538
+0x02000021,FM_Editor.UserControls.relation,20,20,0,
+0x02000022,FM_Editor.UserControls.relation+RelType,0,0,0,
+0x02000023,FM_Editor.UserControls.Type,0,0,0,
+0x02000024,FM_Editor.UserControls.clubInformation,17,17,0,
+0x02000025,FM_Editor.ScanFunctions,36,26,10,580 582 588 589 596 600 606 610 612 613
+0x02000026,FM_Editor.ScanFunctions+ScanProgressedEventHandler,4,2,2,617 618
+0x02000027,FM_Editor.ScanFunctions+ScanProgressComplete,4,2,2,621 622
+0x02000028,FM_Editor.Multilang,7,5,2,624 628
+0x02000029,FM_Editor.Language,8,5,3,634 635 637
+0x0200002A,FM_Editor.AppConfig,3,3,0,
+0x0200002B,FM_Editor.GameCurrencies,0,0,0,
+0x0200002C,FM_Editor.Config,12,11,1,650
+0x0200002D,FMRTE.GameClasses.Personality,21,21,0,
+0x0200002E,FMRTE.GameClasses.PlayerInfo,43,43,0,
+0x0200002F,FMRTE.GameClasses.Player,33,28,5,724 741 742 743 745
+0x02000030,FMRTE.GameClasses.Players,40,33,7,751 752 753 776 782 783 788
+0x02000031,FMRTE.GameClasses.Positions,56,56,0,
+0x02000032,FMRTE.GameClasses.PlayerAttributes,114,112,2,954 955
+0x02000033,FMRTE.GameClasses.GameVersions,0,0,0,
+0x02000034,FMRTE.GameClasses.GameSetup,3,2,1,961
+0x02000035,FMRTE.GameClasses.Clubs,24,9,15,963 964 965 966 968 969 970 971 972 975 976 979 981 983 985
+0x02000036,FMRTE.GameClasses.Teams,21,17,4,988 990 998 1006
+0x02000037,FMRTE.GameClasses.ClubFinances,18,17,1,1021
+0x02000038,FMRTE.GameClasses.Club,29,27,2,1034 1035
+0x02000039,FMRTE.GameClasses.Affiliations,3,3,0,
+0x0200003A,FMRTE.GameClasses.Affiliation,3,3,0,
+0x0200003B,FMRTE.GameClasses.Stadium,16,16,0,
+0x0200003C,FMRTE.GameClasses.PlayersList,2,2,0,
+0x0200003D,FM_Editor.UserControls.cloneCenter,10,10,0,
+0x0200003E,FMRTE.GameClasses.Common,13,12,1,1100
+0x0200003F,FMRTE.GameClasses.Common+SortByKeyComparer`2,2,2,0,
+0x02000040,FMRTE.GameClasses.Common+SortByValueComparer`2,2,0,2,1104 1105
+0x02000041,FMRTE.GameClasses.Common+ValuePair,5,3,2,1108 1110
+0x02000042,FM_Editor.UserControls.playersAttributes,24,24,0,
+0x02000043,FMRTE.UserControls.clubsPlayers,12,11,1,1139
+0x02000044,FM_Editor.UserControls.relations,9,8,1,1151
+0x02000045,FM_Editor.UserControls.nationsInformation,7,7,0,
+0x02000046,FMRTE.Properties.Settings,3,0,3,1163 1164 1165
+0x02000047,FMRTE.GameClasses.Persons,28,23,5,1166 1167 1168 1169 1192
+0x02000048,FMRTE.GameClasses.Coach,40,40,0,
+0x02000049,FMRTE.GameClasses.CoachAttributes,83,83,0,
+0x0200004A,FMRTE.GameClasses.Relations,5,3,2,1318 1321
+0x0200004B,FMRTE.GameClasses.Relation,11,11,0,
+0x0200004C,FM_Editor.MemoryScanner.RegularMemoryScan,16,6,10,1334 1336 1338 1340 1342 1343 1344 1346 1347 1348
+0x0200004D,FM_Editor.MemoryScanner.RegularMemoryScan+ScanProgressedEventHandler,4,2,2,1351 1352
+0x0200004E,FM_Editor.MemoryScanner.RegularMemoryScan+ScanCompletedEventHandler,4,2,2,1355 1356
+0x0200004F,FM_Editor.MemoryScanner.RegularMemoryScan+ScanCanceledEventHandler,4,2,2,1359 1360
+0x02000050,FM_Editor.MemoryScanner.IrregularMemoryScan,14,0,14,1361 1362 1363 1364 1365 1366 1367 1368 1369 1370 1371 1372 1373 1374
+0x02000051,FM_Editor.MemoryScanner.IrregularMemoryScan+ScanProgressedEventHandler,4,0,4,1375 1376 1377 1378
+0x02000052,FM_Editor.MemoryScanner.IrregularMemoryScan+ScanCompletedEventHandler,4,0,4,1379 1380 1381 1382
+0x02000053,FM_Editor.MemoryScanner.IrregularMemoryScan+ScanCanceledEventHandler,4,0,4,1383 1384 1385 1386
+0x02000054,FM_Editor.MemoryScanner.MemoryFreeze,8,0,8,1387 1388 1389 1390 1391 1392 1393 1394
+0x02000055,FM_Editor.MemoryScanner.MemoryFreeze+MemoryRecords,3,0,3,1395 1396 1397
+0x02000056,FM_Editor.MemoryScanner.MemoryFreeze+memoryRecord,0,0,0,
+0x02000057,FM_Editor.MemoryScanner.MemoryFreeze+DataType,0,0,0,
+0x02000058,FM_Editor.MemoryScanner.ScanProgressChangedEventArgs,3,1,2,1399 1400
+0x02000059,FM_Editor.MemoryScanner.ScanCompletedEventArgs,3,2,1,1402
+0x0200005A,FM_Editor.MemoryScanner.ScanCanceledEventArgs,1,1,0,
+0x0200005B,FM_Editor.MemoryScanner.ProcessMemoryReader,10,9,1,1406
+0x0200005C,FM_Editor.MemoryScanner.ProcessMemoryReader+ProcessMemoryReaderApi,7,5,2,1420 1421
+0x0200005D,FM_Editor.MemoryScanner.ProcessMemoryReader+ProcessMemoryReaderApi+ProcessAccessType,0,0,0,
+0x0200005E,FM_Editor.MemoryScanner.ProcessMemoryReader+ProcessMemoryReaderApi+_PROCESSOR_INFO_UNION,0,0,0,
+0x0200005F,FM_Editor.MemoryScanner.ProcessMemoryReader+ProcessMemoryReaderApi+MEMORY_BASIC_INFORMATION,0,0,0,
+0x02000060,FM_Editor.MemoryScanner.ProcessMemoryReader+ProcessMemoryReaderApi+SYSTEM_INFO,0,0,0,
+0x02000061,FM_Editor.MemoryScanner.ProcessMemoryReader+ProcessMemoryReaderApi+MEMORY_STATE,0,0,0,
+0x02000062,FM_Editor.MemoryScanner.ProcessMemoryReader+ProcessMemoryReaderApi+MEMORY_TYPE,0,0,0,
+0x02000063,FM_Editor.MemoryScanner.ProcessMemoryReader+ProcessMemoryReaderApi+MEMORY_PROTECT,0,0,0,
+0x02000064,<PrivateImplementationDetails>{D2B4A5D9-985D-4492-9603-7AFF23790645},0,0,0,

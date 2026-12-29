@@ -1,0 +1,646 @@
+rid,metodo,classe,IL,opcode,operando,simbolo
+1361,FM_Editor.MemoryScanner.IrregularMemoryScan::add_ScanProgressChanged,sem entrada,IL_0000,ldarg.0,,
+1361,FM_Editor.MemoryScanner.IrregularMemoryScan::add_ScanProgressChanged,sem entrada,IL_0001,ldarg.0,,
+1361,FM_Editor.MemoryScanner.IrregularMemoryScan::add_ScanProgressChanged,sem entrada,IL_0002,ldfld,0x040005C1,FM_Editor.MemoryScanner.IrregularMemoryScan::ScanProgressChanged
+1361,FM_Editor.MemoryScanner.IrregularMemoryScan::add_ScanProgressChanged,sem entrada,IL_0007,ldarg.1,,
+1361,FM_Editor.MemoryScanner.IrregularMemoryScan::add_ScanProgressChanged,sem entrada,IL_0008,call,0x0A000246,System.Delegate::Combine
+1361,FM_Editor.MemoryScanner.IrregularMemoryScan::add_ScanProgressChanged,sem entrada,IL_000D,castclass,0x02000051,FM_Editor.MemoryScanner.IrregularMemoryScan+ScanProgressedEventHandler
+1361,FM_Editor.MemoryScanner.IrregularMemoryScan::add_ScanProgressChanged,sem entrada,IL_0012,stfld,0x040005C1,FM_Editor.MemoryScanner.IrregularMemoryScan::ScanProgressChanged
+1361,FM_Editor.MemoryScanner.IrregularMemoryScan::add_ScanProgressChanged,sem entrada,IL_0017,ret,,
+1362,FM_Editor.MemoryScanner.IrregularMemoryScan::remove_ScanProgressChanged,sem entrada,IL_0000,ldarg.0,,
+1362,FM_Editor.MemoryScanner.IrregularMemoryScan::remove_ScanProgressChanged,sem entrada,IL_0001,ldarg.0,,
+1362,FM_Editor.MemoryScanner.IrregularMemoryScan::remove_ScanProgressChanged,sem entrada,IL_0002,ldfld,0x040005C1,FM_Editor.MemoryScanner.IrregularMemoryScan::ScanProgressChanged
+1362,FM_Editor.MemoryScanner.IrregularMemoryScan::remove_ScanProgressChanged,sem entrada,IL_0007,ldarg.1,,
+1362,FM_Editor.MemoryScanner.IrregularMemoryScan::remove_ScanProgressChanged,sem entrada,IL_0008,call,0x0A000247,System.Delegate::Remove
+1362,FM_Editor.MemoryScanner.IrregularMemoryScan::remove_ScanProgressChanged,sem entrada,IL_000D,castclass,0x02000051,FM_Editor.MemoryScanner.IrregularMemoryScan+ScanProgressedEventHandler
+1362,FM_Editor.MemoryScanner.IrregularMemoryScan::remove_ScanProgressChanged,sem entrada,IL_0012,stfld,0x040005C1,FM_Editor.MemoryScanner.IrregularMemoryScan::ScanProgressChanged
+1362,FM_Editor.MemoryScanner.IrregularMemoryScan::remove_ScanProgressChanged,sem entrada,IL_0017,ret,,
+1363,FM_Editor.MemoryScanner.IrregularMemoryScan::add_ScanCompleted,sem entrada,IL_0000,ldarg.0,,
+1363,FM_Editor.MemoryScanner.IrregularMemoryScan::add_ScanCompleted,sem entrada,IL_0001,ldarg.0,,
+1363,FM_Editor.MemoryScanner.IrregularMemoryScan::add_ScanCompleted,sem entrada,IL_0002,ldfld,0x040005C2,FM_Editor.MemoryScanner.IrregularMemoryScan::ScanCompleted
+1363,FM_Editor.MemoryScanner.IrregularMemoryScan::add_ScanCompleted,sem entrada,IL_0007,ldarg.1,,
+1363,FM_Editor.MemoryScanner.IrregularMemoryScan::add_ScanCompleted,sem entrada,IL_0008,call,0x0A000246,System.Delegate::Combine
+1363,FM_Editor.MemoryScanner.IrregularMemoryScan::add_ScanCompleted,sem entrada,IL_000D,castclass,0x02000052,FM_Editor.MemoryScanner.IrregularMemoryScan+ScanCompletedEventHandler
+1363,FM_Editor.MemoryScanner.IrregularMemoryScan::add_ScanCompleted,sem entrada,IL_0012,stfld,0x040005C2,FM_Editor.MemoryScanner.IrregularMemoryScan::ScanCompleted
+1363,FM_Editor.MemoryScanner.IrregularMemoryScan::add_ScanCompleted,sem entrada,IL_0017,ret,,
+1364,FM_Editor.MemoryScanner.IrregularMemoryScan::remove_ScanCompleted,sem entrada,IL_0000,ldarg.0,,
+1364,FM_Editor.MemoryScanner.IrregularMemoryScan::remove_ScanCompleted,sem entrada,IL_0001,ldarg.0,,
+1364,FM_Editor.MemoryScanner.IrregularMemoryScan::remove_ScanCompleted,sem entrada,IL_0002,ldfld,0x040005C2,FM_Editor.MemoryScanner.IrregularMemoryScan::ScanCompleted
+1364,FM_Editor.MemoryScanner.IrregularMemoryScan::remove_ScanCompleted,sem entrada,IL_0007,ldarg.1,,
+1364,FM_Editor.MemoryScanner.IrregularMemoryScan::remove_ScanCompleted,sem entrada,IL_0008,call,0x0A000247,System.Delegate::Remove
+1364,FM_Editor.MemoryScanner.IrregularMemoryScan::remove_ScanCompleted,sem entrada,IL_000D,castclass,0x02000052,FM_Editor.MemoryScanner.IrregularMemoryScan+ScanCompletedEventHandler
+1364,FM_Editor.MemoryScanner.IrregularMemoryScan::remove_ScanCompleted,sem entrada,IL_0012,stfld,0x040005C2,FM_Editor.MemoryScanner.IrregularMemoryScan::ScanCompleted
+1364,FM_Editor.MemoryScanner.IrregularMemoryScan::remove_ScanCompleted,sem entrada,IL_0017,ret,,
+1365,FM_Editor.MemoryScanner.IrregularMemoryScan::add_ScanCanceled,sem entrada,IL_0000,ldarg.0,,
+1365,FM_Editor.MemoryScanner.IrregularMemoryScan::add_ScanCanceled,sem entrada,IL_0001,ldarg.0,,
+1365,FM_Editor.MemoryScanner.IrregularMemoryScan::add_ScanCanceled,sem entrada,IL_0002,ldfld,0x040005C3,FM_Editor.MemoryScanner.IrregularMemoryScan::ScanCanceled
+1365,FM_Editor.MemoryScanner.IrregularMemoryScan::add_ScanCanceled,sem entrada,IL_0007,ldarg.1,,
+1365,FM_Editor.MemoryScanner.IrregularMemoryScan::add_ScanCanceled,sem entrada,IL_0008,call,0x0A000246,System.Delegate::Combine
+1365,FM_Editor.MemoryScanner.IrregularMemoryScan::add_ScanCanceled,sem entrada,IL_000D,castclass,0x02000053,FM_Editor.MemoryScanner.IrregularMemoryScan+ScanCanceledEventHandler
+1365,FM_Editor.MemoryScanner.IrregularMemoryScan::add_ScanCanceled,sem entrada,IL_0012,stfld,0x040005C3,FM_Editor.MemoryScanner.IrregularMemoryScan::ScanCanceled
+1365,FM_Editor.MemoryScanner.IrregularMemoryScan::add_ScanCanceled,sem entrada,IL_0017,ret,,
+1366,FM_Editor.MemoryScanner.IrregularMemoryScan::remove_ScanCanceled,sem entrada,IL_0000,ldarg.0,,
+1366,FM_Editor.MemoryScanner.IrregularMemoryScan::remove_ScanCanceled,sem entrada,IL_0001,ldarg.0,,
+1366,FM_Editor.MemoryScanner.IrregularMemoryScan::remove_ScanCanceled,sem entrada,IL_0002,ldfld,0x040005C3,FM_Editor.MemoryScanner.IrregularMemoryScan::ScanCanceled
+1366,FM_Editor.MemoryScanner.IrregularMemoryScan::remove_ScanCanceled,sem entrada,IL_0007,ldarg.1,,
+1366,FM_Editor.MemoryScanner.IrregularMemoryScan::remove_ScanCanceled,sem entrada,IL_0008,call,0x0A000247,System.Delegate::Remove
+1366,FM_Editor.MemoryScanner.IrregularMemoryScan::remove_ScanCanceled,sem entrada,IL_000D,castclass,0x02000053,FM_Editor.MemoryScanner.IrregularMemoryScan+ScanCanceledEventHandler
+1366,FM_Editor.MemoryScanner.IrregularMemoryScan::remove_ScanCanceled,sem entrada,IL_0012,stfld,0x040005C3,FM_Editor.MemoryScanner.IrregularMemoryScan::ScanCanceled
+1366,FM_Editor.MemoryScanner.IrregularMemoryScan::remove_ScanCanceled,sem entrada,IL_0017,ret,,
+1367,FM_Editor.MemoryScanner.IrregularMemoryScan::.ctor,sem entrada,IL_0000,ldarg.0,,
+1367,FM_Editor.MemoryScanner.IrregularMemoryScan::.ctor,sem entrada,IL_0001,call,0x0A00008F,System.Object::.ctor
+1367,FM_Editor.MemoryScanner.IrregularMemoryScan::.ctor,sem entrada,IL_0006,ldarg.0,,
+1367,FM_Editor.MemoryScanner.IrregularMemoryScan::.ctor,sem entrada,IL_0007,newobj,0x0600057D,FM_Editor.MemoryScanner.ProcessMemoryReader::.ctor
+1367,FM_Editor.MemoryScanner.IrregularMemoryScan::.ctor,sem entrada,IL_000C,stfld,0x040005BE,FM_Editor.MemoryScanner.IrregularMemoryScan::reader
+1367,FM_Editor.MemoryScanner.IrregularMemoryScan::.ctor,sem entrada,IL_0011,ldarg.0,,
+1367,FM_Editor.MemoryScanner.IrregularMemoryScan::.ctor,sem entrada,IL_0012,ldfld,0x040005BE,FM_Editor.MemoryScanner.IrregularMemoryScan::reader
+1367,FM_Editor.MemoryScanner.IrregularMemoryScan::.ctor,sem entrada,IL_0017,ldarg.1,,
+1367,FM_Editor.MemoryScanner.IrregularMemoryScan::.ctor,sem entrada,IL_0018,callvirt,0x0600057F,FM_Editor.MemoryScanner.ProcessMemoryReader::set_ReadProcess
+1367,FM_Editor.MemoryScanner.IrregularMemoryScan::.ctor,sem entrada,IL_001D,ldarg.0,,
+1367,FM_Editor.MemoryScanner.IrregularMemoryScan::.ctor,sem entrada,IL_001E,ldarg.2,,
+1367,FM_Editor.MemoryScanner.IrregularMemoryScan::.ctor,sem entrada,IL_001F,stfld,0x040005C0,FM_Editor.MemoryScanner.IrregularMemoryScan::addresses
+1367,FM_Editor.MemoryScanner.IrregularMemoryScan::.ctor,sem entrada,IL_0024,ret,,
+1368,FM_Editor.MemoryScanner.IrregularMemoryScan::StartScanForInt16,sem entrada,IL_0000,ldarg.0,,
+1368,FM_Editor.MemoryScanner.IrregularMemoryScan::StartScanForInt16,sem entrada,IL_0001,ldfld,0x040005BF,FM_Editor.MemoryScanner.IrregularMemoryScan::thread
+1368,FM_Editor.MemoryScanner.IrregularMemoryScan::StartScanForInt16,sem entrada,IL_0006,brfalse.s,IL_0033,
+1368,FM_Editor.MemoryScanner.IrregularMemoryScan::StartScanForInt16,sem entrada,IL_0008,ldarg.0,,
+1368,FM_Editor.MemoryScanner.IrregularMemoryScan::StartScanForInt16,sem entrada,IL_0009,ldfld,0x040005BF,FM_Editor.MemoryScanner.IrregularMemoryScan::thread
+1368,FM_Editor.MemoryScanner.IrregularMemoryScan::StartScanForInt16,sem entrada,IL_000E,callvirt,0x0A00029C,System.Threading.Thread::get_IsAlive
+1368,FM_Editor.MemoryScanner.IrregularMemoryScan::StartScanForInt16,sem entrada,IL_0013,brfalse.s,IL_0033,
+1368,FM_Editor.MemoryScanner.IrregularMemoryScan::StartScanForInt16,sem entrada,IL_0015,newobj,0x0600057C,FM_Editor.MemoryScanner.ScanCanceledEventArgs::.ctor
+1368,FM_Editor.MemoryScanner.IrregularMemoryScan::StartScanForInt16,sem entrada,IL_001A,stloc.0,,
+1368,FM_Editor.MemoryScanner.IrregularMemoryScan::StartScanForInt16,sem entrada,IL_001B,ldarg.0,,
+1368,FM_Editor.MemoryScanner.IrregularMemoryScan::StartScanForInt16,sem entrada,IL_001C,ldfld,0x040005C3,FM_Editor.MemoryScanner.IrregularMemoryScan::ScanCanceled
+1368,FM_Editor.MemoryScanner.IrregularMemoryScan::StartScanForInt16,sem entrada,IL_0021,ldarg.0,,
+1368,FM_Editor.MemoryScanner.IrregularMemoryScan::StartScanForInt16,sem entrada,IL_0022,ldloc.0,,
+1368,FM_Editor.MemoryScanner.IrregularMemoryScan::StartScanForInt16,sem entrada,IL_0023,callvirt,0x06000568,FM_Editor.MemoryScanner.IrregularMemoryScan+ScanCanceledEventHandler::Invoke
+1368,FM_Editor.MemoryScanner.IrregularMemoryScan::StartScanForInt16,sem entrada,IL_0028,ldarg.0,,
+1368,FM_Editor.MemoryScanner.IrregularMemoryScan::StartScanForInt16,sem entrada,IL_0029,ldfld,0x040005BF,FM_Editor.MemoryScanner.IrregularMemoryScan::thread
+1368,FM_Editor.MemoryScanner.IrregularMemoryScan::StartScanForInt16,sem entrada,IL_002E,callvirt,0x0A00029D,System.Threading.Thread::Abort
+1368,FM_Editor.MemoryScanner.IrregularMemoryScan::StartScanForInt16,sem entrada,IL_0033,ldarg.0,,
+1368,FM_Editor.MemoryScanner.IrregularMemoryScan::StartScanForInt16,sem entrada,IL_0034,ldarg.0,,
+1368,FM_Editor.MemoryScanner.IrregularMemoryScan::StartScanForInt16,sem entrada,IL_0035,ldftn,0x0600055C,FM_Editor.MemoryScanner.IrregularMemoryScan::Int16Scaner
+1368,FM_Editor.MemoryScanner.IrregularMemoryScan::StartScanForInt16,sem entrada,IL_003B,newobj,0x0A00029E,System.Threading.ParameterizedThreadStart::.ctor
+1368,FM_Editor.MemoryScanner.IrregularMemoryScan::StartScanForInt16,sem entrada,IL_0040,newobj,0x0A00029F,System.Threading.Thread::.ctor
+1368,FM_Editor.MemoryScanner.IrregularMemoryScan::StartScanForInt16,sem entrada,IL_0045,stfld,0x040005BF,FM_Editor.MemoryScanner.IrregularMemoryScan::thread
+1368,FM_Editor.MemoryScanner.IrregularMemoryScan::StartScanForInt16,sem entrada,IL_004A,ldarg.0,,
+1368,FM_Editor.MemoryScanner.IrregularMemoryScan::StartScanForInt16,sem entrada,IL_004B,ldfld,0x040005BF,FM_Editor.MemoryScanner.IrregularMemoryScan::thread
+1368,FM_Editor.MemoryScanner.IrregularMemoryScan::StartScanForInt16,sem entrada,IL_0050,ldarg.1,,
+1368,FM_Editor.MemoryScanner.IrregularMemoryScan::StartScanForInt16,sem entrada,IL_0051,box,0x010000A9,System.Int16
+1368,FM_Editor.MemoryScanner.IrregularMemoryScan::StartScanForInt16,sem entrada,IL_0056,callvirt,0x0A0002A0,System.Threading.Thread::Start
+1368,FM_Editor.MemoryScanner.IrregularMemoryScan::StartScanForInt16,sem entrada,IL_005B,ret,,
+1369,FM_Editor.MemoryScanner.IrregularMemoryScan::StartScanForInt32,sem entrada,IL_0000,ldarg.0,,
+1369,FM_Editor.MemoryScanner.IrregularMemoryScan::StartScanForInt32,sem entrada,IL_0001,ldfld,0x040005BF,FM_Editor.MemoryScanner.IrregularMemoryScan::thread
+1369,FM_Editor.MemoryScanner.IrregularMemoryScan::StartScanForInt32,sem entrada,IL_0006,brfalse.s,IL_0033,
+1369,FM_Editor.MemoryScanner.IrregularMemoryScan::StartScanForInt32,sem entrada,IL_0008,ldarg.0,,
+1369,FM_Editor.MemoryScanner.IrregularMemoryScan::StartScanForInt32,sem entrada,IL_0009,ldfld,0x040005BF,FM_Editor.MemoryScanner.IrregularMemoryScan::thread
+1369,FM_Editor.MemoryScanner.IrregularMemoryScan::StartScanForInt32,sem entrada,IL_000E,callvirt,0x0A00029C,System.Threading.Thread::get_IsAlive
+1369,FM_Editor.MemoryScanner.IrregularMemoryScan::StartScanForInt32,sem entrada,IL_0013,brfalse.s,IL_0033,
+1369,FM_Editor.MemoryScanner.IrregularMemoryScan::StartScanForInt32,sem entrada,IL_0015,newobj,0x0600057C,FM_Editor.MemoryScanner.ScanCanceledEventArgs::.ctor
+1369,FM_Editor.MemoryScanner.IrregularMemoryScan::StartScanForInt32,sem entrada,IL_001A,stloc.0,,
+1369,FM_Editor.MemoryScanner.IrregularMemoryScan::StartScanForInt32,sem entrada,IL_001B,ldarg.0,,
+1369,FM_Editor.MemoryScanner.IrregularMemoryScan::StartScanForInt32,sem entrada,IL_001C,ldfld,0x040005C3,FM_Editor.MemoryScanner.IrregularMemoryScan::ScanCanceled
+1369,FM_Editor.MemoryScanner.IrregularMemoryScan::StartScanForInt32,sem entrada,IL_0021,ldarg.0,,
+1369,FM_Editor.MemoryScanner.IrregularMemoryScan::StartScanForInt32,sem entrada,IL_0022,ldloc.0,,
+1369,FM_Editor.MemoryScanner.IrregularMemoryScan::StartScanForInt32,sem entrada,IL_0023,callvirt,0x06000568,FM_Editor.MemoryScanner.IrregularMemoryScan+ScanCanceledEventHandler::Invoke
+1369,FM_Editor.MemoryScanner.IrregularMemoryScan::StartScanForInt32,sem entrada,IL_0028,ldarg.0,,
+1369,FM_Editor.MemoryScanner.IrregularMemoryScan::StartScanForInt32,sem entrada,IL_0029,ldfld,0x040005BF,FM_Editor.MemoryScanner.IrregularMemoryScan::thread
+1369,FM_Editor.MemoryScanner.IrregularMemoryScan::StartScanForInt32,sem entrada,IL_002E,callvirt,0x0A00029D,System.Threading.Thread::Abort
+1369,FM_Editor.MemoryScanner.IrregularMemoryScan::StartScanForInt32,sem entrada,IL_0033,ldarg.0,,
+1369,FM_Editor.MemoryScanner.IrregularMemoryScan::StartScanForInt32,sem entrada,IL_0034,ldarg.0,,
+1369,FM_Editor.MemoryScanner.IrregularMemoryScan::StartScanForInt32,sem entrada,IL_0035,ldftn,0x0600055D,FM_Editor.MemoryScanner.IrregularMemoryScan::Int32Scaner
+1369,FM_Editor.MemoryScanner.IrregularMemoryScan::StartScanForInt32,sem entrada,IL_003B,newobj,0x0A00029E,System.Threading.ParameterizedThreadStart::.ctor
+1369,FM_Editor.MemoryScanner.IrregularMemoryScan::StartScanForInt32,sem entrada,IL_0040,newobj,0x0A00029F,System.Threading.Thread::.ctor
+1369,FM_Editor.MemoryScanner.IrregularMemoryScan::StartScanForInt32,sem entrada,IL_0045,stfld,0x040005BF,FM_Editor.MemoryScanner.IrregularMemoryScan::thread
+1369,FM_Editor.MemoryScanner.IrregularMemoryScan::StartScanForInt32,sem entrada,IL_004A,ldarg.0,,
+1369,FM_Editor.MemoryScanner.IrregularMemoryScan::StartScanForInt32,sem entrada,IL_004B,ldfld,0x040005BF,FM_Editor.MemoryScanner.IrregularMemoryScan::thread
+1369,FM_Editor.MemoryScanner.IrregularMemoryScan::StartScanForInt32,sem entrada,IL_0050,ldarg.1,,
+1369,FM_Editor.MemoryScanner.IrregularMemoryScan::StartScanForInt32,sem entrada,IL_0051,box,0x010000A2,System.Int32
+1369,FM_Editor.MemoryScanner.IrregularMemoryScan::StartScanForInt32,sem entrada,IL_0056,callvirt,0x0A0002A0,System.Threading.Thread::Start
+1369,FM_Editor.MemoryScanner.IrregularMemoryScan::StartScanForInt32,sem entrada,IL_005B,ret,,
+1370,FM_Editor.MemoryScanner.IrregularMemoryScan::StartScanForInt64,sem entrada,IL_0000,ldarg.0,,
+1370,FM_Editor.MemoryScanner.IrregularMemoryScan::StartScanForInt64,sem entrada,IL_0001,ldfld,0x040005BF,FM_Editor.MemoryScanner.IrregularMemoryScan::thread
+1370,FM_Editor.MemoryScanner.IrregularMemoryScan::StartScanForInt64,sem entrada,IL_0006,brfalse.s,IL_0033,
+1370,FM_Editor.MemoryScanner.IrregularMemoryScan::StartScanForInt64,sem entrada,IL_0008,ldarg.0,,
+1370,FM_Editor.MemoryScanner.IrregularMemoryScan::StartScanForInt64,sem entrada,IL_0009,ldfld,0x040005BF,FM_Editor.MemoryScanner.IrregularMemoryScan::thread
+1370,FM_Editor.MemoryScanner.IrregularMemoryScan::StartScanForInt64,sem entrada,IL_000E,callvirt,0x0A00029C,System.Threading.Thread::get_IsAlive
+1370,FM_Editor.MemoryScanner.IrregularMemoryScan::StartScanForInt64,sem entrada,IL_0013,brfalse.s,IL_0033,
+1370,FM_Editor.MemoryScanner.IrregularMemoryScan::StartScanForInt64,sem entrada,IL_0015,newobj,0x0600057C,FM_Editor.MemoryScanner.ScanCanceledEventArgs::.ctor
+1370,FM_Editor.MemoryScanner.IrregularMemoryScan::StartScanForInt64,sem entrada,IL_001A,stloc.0,,
+1370,FM_Editor.MemoryScanner.IrregularMemoryScan::StartScanForInt64,sem entrada,IL_001B,ldarg.0,,
+1370,FM_Editor.MemoryScanner.IrregularMemoryScan::StartScanForInt64,sem entrada,IL_001C,ldfld,0x040005C3,FM_Editor.MemoryScanner.IrregularMemoryScan::ScanCanceled
+1370,FM_Editor.MemoryScanner.IrregularMemoryScan::StartScanForInt64,sem entrada,IL_0021,ldarg.0,,
+1370,FM_Editor.MemoryScanner.IrregularMemoryScan::StartScanForInt64,sem entrada,IL_0022,ldloc.0,,
+1370,FM_Editor.MemoryScanner.IrregularMemoryScan::StartScanForInt64,sem entrada,IL_0023,callvirt,0x06000568,FM_Editor.MemoryScanner.IrregularMemoryScan+ScanCanceledEventHandler::Invoke
+1370,FM_Editor.MemoryScanner.IrregularMemoryScan::StartScanForInt64,sem entrada,IL_0028,ldarg.0,,
+1370,FM_Editor.MemoryScanner.IrregularMemoryScan::StartScanForInt64,sem entrada,IL_0029,ldfld,0x040005BF,FM_Editor.MemoryScanner.IrregularMemoryScan::thread
+1370,FM_Editor.MemoryScanner.IrregularMemoryScan::StartScanForInt64,sem entrada,IL_002E,callvirt,0x0A00029D,System.Threading.Thread::Abort
+1370,FM_Editor.MemoryScanner.IrregularMemoryScan::StartScanForInt64,sem entrada,IL_0033,ldarg.0,,
+1370,FM_Editor.MemoryScanner.IrregularMemoryScan::StartScanForInt64,sem entrada,IL_0034,ldarg.0,,
+1370,FM_Editor.MemoryScanner.IrregularMemoryScan::StartScanForInt64,sem entrada,IL_0035,ldftn,0x0600055E,FM_Editor.MemoryScanner.IrregularMemoryScan::Int64Scaner
+1370,FM_Editor.MemoryScanner.IrregularMemoryScan::StartScanForInt64,sem entrada,IL_003B,newobj,0x0A00029E,System.Threading.ParameterizedThreadStart::.ctor
+1370,FM_Editor.MemoryScanner.IrregularMemoryScan::StartScanForInt64,sem entrada,IL_0040,newobj,0x0A00029F,System.Threading.Thread::.ctor
+1370,FM_Editor.MemoryScanner.IrregularMemoryScan::StartScanForInt64,sem entrada,IL_0045,stfld,0x040005BF,FM_Editor.MemoryScanner.IrregularMemoryScan::thread
+1370,FM_Editor.MemoryScanner.IrregularMemoryScan::StartScanForInt64,sem entrada,IL_004A,ldarg.0,,
+1370,FM_Editor.MemoryScanner.IrregularMemoryScan::StartScanForInt64,sem entrada,IL_004B,ldfld,0x040005BF,FM_Editor.MemoryScanner.IrregularMemoryScan::thread
+1370,FM_Editor.MemoryScanner.IrregularMemoryScan::StartScanForInt64,sem entrada,IL_0050,ldarg.1,,
+1370,FM_Editor.MemoryScanner.IrregularMemoryScan::StartScanForInt64,sem entrada,IL_0051,box,0x010000E2,System.Int64
+1370,FM_Editor.MemoryScanner.IrregularMemoryScan::StartScanForInt64,sem entrada,IL_0056,callvirt,0x0A0002A0,System.Threading.Thread::Start
+1370,FM_Editor.MemoryScanner.IrregularMemoryScan::StartScanForInt64,sem entrada,IL_005B,ret,,
+1371,FM_Editor.MemoryScanner.IrregularMemoryScan::CancelScan,sem entrada,IL_0000,newobj,0x0600057C,FM_Editor.MemoryScanner.ScanCanceledEventArgs::.ctor
+1371,FM_Editor.MemoryScanner.IrregularMemoryScan::CancelScan,sem entrada,IL_0005,stloc.0,,
+1371,FM_Editor.MemoryScanner.IrregularMemoryScan::CancelScan,sem entrada,IL_0006,ldarg.0,,
+1371,FM_Editor.MemoryScanner.IrregularMemoryScan::CancelScan,sem entrada,IL_0007,ldfld,0x040005C3,FM_Editor.MemoryScanner.IrregularMemoryScan::ScanCanceled
+1371,FM_Editor.MemoryScanner.IrregularMemoryScan::CancelScan,sem entrada,IL_000C,ldarg.0,,
+1371,FM_Editor.MemoryScanner.IrregularMemoryScan::CancelScan,sem entrada,IL_000D,ldloc.0,,
+1371,FM_Editor.MemoryScanner.IrregularMemoryScan::CancelScan,sem entrada,IL_000E,callvirt,0x06000568,FM_Editor.MemoryScanner.IrregularMemoryScan+ScanCanceledEventHandler::Invoke
+1371,FM_Editor.MemoryScanner.IrregularMemoryScan::CancelScan,sem entrada,IL_0013,ldarg.0,,
+1371,FM_Editor.MemoryScanner.IrregularMemoryScan::CancelScan,sem entrada,IL_0014,ldfld,0x040005BF,FM_Editor.MemoryScanner.IrregularMemoryScan::thread
+1371,FM_Editor.MemoryScanner.IrregularMemoryScan::CancelScan,sem entrada,IL_0019,callvirt,0x0A00029D,System.Threading.Thread::Abort
+1371,FM_Editor.MemoryScanner.IrregularMemoryScan::CancelScan,sem entrada,IL_001E,ret,,
+1372,FM_Editor.MemoryScanner.IrregularMemoryScan::Int16Scaner,cadeia sem raiz,IL_0000,ldarg.1,,
+1372,FM_Editor.MemoryScanner.IrregularMemoryScan::Int16Scaner,cadeia sem raiz,IL_0001,unbox.any,0x010000A9,System.Int16
+1372,FM_Editor.MemoryScanner.IrregularMemoryScan::Int16Scaner,cadeia sem raiz,IL_0006,stloc.0,,
+1372,FM_Editor.MemoryScanner.IrregularMemoryScan::Int16Scaner,cadeia sem raiz,IL_0007,newobj,0x0A000236,class System.Collections.Generic.List`1<int32>::.ctor
+1372,FM_Editor.MemoryScanner.IrregularMemoryScan::Int16Scaner,cadeia sem raiz,IL_000C,stloc.1,,
+1372,FM_Editor.MemoryScanner.IrregularMemoryScan::Int16Scaner,cadeia sem raiz,IL_000D,ldarg.0,,
+1372,FM_Editor.MemoryScanner.IrregularMemoryScan::Int16Scaner,cadeia sem raiz,IL_000E,ldfld,0x040005BE,FM_Editor.MemoryScanner.IrregularMemoryScan::reader
+1372,FM_Editor.MemoryScanner.IrregularMemoryScan::Int16Scaner,cadeia sem raiz,IL_0013,callvirt,0x06000581,FM_Editor.MemoryScanner.ProcessMemoryReader::OpenProcess
+1372,FM_Editor.MemoryScanner.IrregularMemoryScan::Int16Scaner,cadeia sem raiz,IL_0018,ldc.i4.0,,
+1372,FM_Editor.MemoryScanner.IrregularMemoryScan::Int16Scaner,cadeia sem raiz,IL_0019,stloc.s,6,
+1372,FM_Editor.MemoryScanner.IrregularMemoryScan::Int16Scaner,cadeia sem raiz,IL_001B,br.s,IL_008D,
+1372,FM_Editor.MemoryScanner.IrregularMemoryScan::Int16Scaner,cadeia sem raiz,IL_001D,ldloc.s,6,
+1372,FM_Editor.MemoryScanner.IrregularMemoryScan::Int16Scaner,cadeia sem raiz,IL_001F,conv.r8,,
+1372,FM_Editor.MemoryScanner.IrregularMemoryScan::Int16Scaner,cadeia sem raiz,IL_0020,ldarg.0,,
+1372,FM_Editor.MemoryScanner.IrregularMemoryScan::Int16Scaner,cadeia sem raiz,IL_0021,ldfld,0x040005C0,FM_Editor.MemoryScanner.IrregularMemoryScan::addresses
+1372,FM_Editor.MemoryScanner.IrregularMemoryScan::Int16Scaner,cadeia sem raiz,IL_0026,ldlen,,
+1372,FM_Editor.MemoryScanner.IrregularMemoryScan::Int16Scaner,cadeia sem raiz,IL_0027,conv.i4,,
+1372,FM_Editor.MemoryScanner.IrregularMemoryScan::Int16Scaner,cadeia sem raiz,IL_0028,conv.r8,,
+1372,FM_Editor.MemoryScanner.IrregularMemoryScan::Int16Scaner,cadeia sem raiz,IL_0029,div,,
+1372,FM_Editor.MemoryScanner.IrregularMemoryScan::Int16Scaner,cadeia sem raiz,IL_002A,ldc.r8,100.0,
+1372,FM_Editor.MemoryScanner.IrregularMemoryScan::Int16Scaner,cadeia sem raiz,IL_0033,mul,,
+1372,FM_Editor.MemoryScanner.IrregularMemoryScan::Int16Scaner,cadeia sem raiz,IL_0034,conv.i4,,
+1372,FM_Editor.MemoryScanner.IrregularMemoryScan::Int16Scaner,cadeia sem raiz,IL_0035,stloc.3,,
+1372,FM_Editor.MemoryScanner.IrregularMemoryScan::Int16Scaner,cadeia sem raiz,IL_0036,ldloc.3,,
+1372,FM_Editor.MemoryScanner.IrregularMemoryScan::Int16Scaner,cadeia sem raiz,IL_0037,newobj,0x06000576,FM_Editor.MemoryScanner.ScanProgressChangedEventArgs::.ctor
+1372,FM_Editor.MemoryScanner.IrregularMemoryScan::Int16Scaner,cadeia sem raiz,IL_003C,stloc.2,,
+1372,FM_Editor.MemoryScanner.IrregularMemoryScan::Int16Scaner,cadeia sem raiz,IL_003D,ldarg.0,,
+1372,FM_Editor.MemoryScanner.IrregularMemoryScan::Int16Scaner,cadeia sem raiz,IL_003E,ldfld,0x040005C1,FM_Editor.MemoryScanner.IrregularMemoryScan::ScanProgressChanged
+1372,FM_Editor.MemoryScanner.IrregularMemoryScan::Int16Scaner,cadeia sem raiz,IL_0043,ldarg.0,,
+1372,FM_Editor.MemoryScanner.IrregularMemoryScan::Int16Scaner,cadeia sem raiz,IL_0044,ldloc.2,,
+1372,FM_Editor.MemoryScanner.IrregularMemoryScan::Int16Scaner,cadeia sem raiz,IL_0045,callvirt,0x06000560,FM_Editor.MemoryScanner.IrregularMemoryScan+ScanProgressedEventHandler::Invoke
+1372,FM_Editor.MemoryScanner.IrregularMemoryScan::Int16Scaner,cadeia sem raiz,IL_004A,ldarg.0,,
+1372,FM_Editor.MemoryScanner.IrregularMemoryScan::Int16Scaner,cadeia sem raiz,IL_004B,ldfld,0x040005BE,FM_Editor.MemoryScanner.IrregularMemoryScan::reader
+1372,FM_Editor.MemoryScanner.IrregularMemoryScan::Int16Scaner,cadeia sem raiz,IL_0050,ldarg.0,,
+1372,FM_Editor.MemoryScanner.IrregularMemoryScan::Int16Scaner,cadeia sem raiz,IL_0051,ldfld,0x040005C0,FM_Editor.MemoryScanner.IrregularMemoryScan::addresses
+1372,FM_Editor.MemoryScanner.IrregularMemoryScan::Int16Scaner,cadeia sem raiz,IL_0056,ldloc.s,6,
+1372,FM_Editor.MemoryScanner.IrregularMemoryScan::Int16Scaner,cadeia sem raiz,IL_0058,ldelem.i4,,
+1372,FM_Editor.MemoryScanner.IrregularMemoryScan::Int16Scaner,cadeia sem raiz,IL_0059,call,0x0A00029B,System.IntPtr::op_Explicit
+1372,FM_Editor.MemoryScanner.IrregularMemoryScan::Int16Scaner,cadeia sem raiz,IL_005E,ldc.i4.2,,
+1372,FM_Editor.MemoryScanner.IrregularMemoryScan::Int16Scaner,cadeia sem raiz,IL_005F,ldloca.s,4,
+1372,FM_Editor.MemoryScanner.IrregularMemoryScan::Int16Scaner,cadeia sem raiz,IL_0061,callvirt,0x06000583,FM_Editor.MemoryScanner.ProcessMemoryReader::ReadProcessMemory
+1372,FM_Editor.MemoryScanner.IrregularMemoryScan::Int16Scaner,cadeia sem raiz,IL_0066,stloc.s,5,
+1372,FM_Editor.MemoryScanner.IrregularMemoryScan::Int16Scaner,cadeia sem raiz,IL_0068,ldloc.s,4,
+1372,FM_Editor.MemoryScanner.IrregularMemoryScan::Int16Scaner,cadeia sem raiz,IL_006A,ldc.i4.0,,
+1372,FM_Editor.MemoryScanner.IrregularMemoryScan::Int16Scaner,cadeia sem raiz,IL_006B,ble.s,IL_0087,
+1372,FM_Editor.MemoryScanner.IrregularMemoryScan::Int16Scaner,cadeia sem raiz,IL_006D,ldloc.s,5,
+1372,FM_Editor.MemoryScanner.IrregularMemoryScan::Int16Scaner,cadeia sem raiz,IL_006F,ldc.i4.0,,
+1372,FM_Editor.MemoryScanner.IrregularMemoryScan::Int16Scaner,cadeia sem raiz,IL_0070,call,0x0A00025D,System.BitConverter::ToInt16
+1372,FM_Editor.MemoryScanner.IrregularMemoryScan::Int16Scaner,cadeia sem raiz,IL_0075,ldloc.0,,
+1372,FM_Editor.MemoryScanner.IrregularMemoryScan::Int16Scaner,cadeia sem raiz,IL_0076,bne.un.s,IL_0087,
+1372,FM_Editor.MemoryScanner.IrregularMemoryScan::Int16Scaner,cadeia sem raiz,IL_0078,ldloc.1,,
+1372,FM_Editor.MemoryScanner.IrregularMemoryScan::Int16Scaner,cadeia sem raiz,IL_0079,ldarg.0,,
+1372,FM_Editor.MemoryScanner.IrregularMemoryScan::Int16Scaner,cadeia sem raiz,IL_007A,ldfld,0x040005C0,FM_Editor.MemoryScanner.IrregularMemoryScan::addresses
+1372,FM_Editor.MemoryScanner.IrregularMemoryScan::Int16Scaner,cadeia sem raiz,IL_007F,ldloc.s,6,
+1372,FM_Editor.MemoryScanner.IrregularMemoryScan::Int16Scaner,cadeia sem raiz,IL_0081,ldelem.i4,,
+1372,FM_Editor.MemoryScanner.IrregularMemoryScan::Int16Scaner,cadeia sem raiz,IL_0082,callvirt,0x0A000237,class System.Collections.Generic.List`1<int32>::Add
+1372,FM_Editor.MemoryScanner.IrregularMemoryScan::Int16Scaner,cadeia sem raiz,IL_0087,ldloc.s,6,
+1372,FM_Editor.MemoryScanner.IrregularMemoryScan::Int16Scaner,cadeia sem raiz,IL_0089,ldc.i4.1,,
+1372,FM_Editor.MemoryScanner.IrregularMemoryScan::Int16Scaner,cadeia sem raiz,IL_008A,add,,
+1372,FM_Editor.MemoryScanner.IrregularMemoryScan::Int16Scaner,cadeia sem raiz,IL_008B,stloc.s,6,
+1372,FM_Editor.MemoryScanner.IrregularMemoryScan::Int16Scaner,cadeia sem raiz,IL_008D,ldloc.s,6,
+1372,FM_Editor.MemoryScanner.IrregularMemoryScan::Int16Scaner,cadeia sem raiz,IL_008F,ldarg.0,,
+1372,FM_Editor.MemoryScanner.IrregularMemoryScan::Int16Scaner,cadeia sem raiz,IL_0090,ldfld,0x040005C0,FM_Editor.MemoryScanner.IrregularMemoryScan::addresses
+1372,FM_Editor.MemoryScanner.IrregularMemoryScan::Int16Scaner,cadeia sem raiz,IL_0095,ldlen,,
+1372,FM_Editor.MemoryScanner.IrregularMemoryScan::Int16Scaner,cadeia sem raiz,IL_0096,conv.i4,,
+1372,FM_Editor.MemoryScanner.IrregularMemoryScan::Int16Scaner,cadeia sem raiz,IL_0097,blt.s,IL_001D,
+1372,FM_Editor.MemoryScanner.IrregularMemoryScan::Int16Scaner,cadeia sem raiz,IL_0099,ldarg.0,,
+1372,FM_Editor.MemoryScanner.IrregularMemoryScan::Int16Scaner,cadeia sem raiz,IL_009A,ldfld,0x040005BE,FM_Editor.MemoryScanner.IrregularMemoryScan::reader
+1372,FM_Editor.MemoryScanner.IrregularMemoryScan::Int16Scaner,cadeia sem raiz,IL_009F,callvirt,0x06000582,FM_Editor.MemoryScanner.ProcessMemoryReader::CloseHandle
+1372,FM_Editor.MemoryScanner.IrregularMemoryScan::Int16Scaner,cadeia sem raiz,IL_00A4,ldc.i4.s,100,
+1372,FM_Editor.MemoryScanner.IrregularMemoryScan::Int16Scaner,cadeia sem raiz,IL_00A6,newobj,0x06000576,FM_Editor.MemoryScanner.ScanProgressChangedEventArgs::.ctor
+1372,FM_Editor.MemoryScanner.IrregularMemoryScan::Int16Scaner,cadeia sem raiz,IL_00AB,stloc.2,,
+1372,FM_Editor.MemoryScanner.IrregularMemoryScan::Int16Scaner,cadeia sem raiz,IL_00AC,ldarg.0,,
+1372,FM_Editor.MemoryScanner.IrregularMemoryScan::Int16Scaner,cadeia sem raiz,IL_00AD,ldfld,0x040005C1,FM_Editor.MemoryScanner.IrregularMemoryScan::ScanProgressChanged
+1372,FM_Editor.MemoryScanner.IrregularMemoryScan::Int16Scaner,cadeia sem raiz,IL_00B2,ldarg.0,,
+1372,FM_Editor.MemoryScanner.IrregularMemoryScan::Int16Scaner,cadeia sem raiz,IL_00B3,ldloc.2,,
+1372,FM_Editor.MemoryScanner.IrregularMemoryScan::Int16Scaner,cadeia sem raiz,IL_00B4,callvirt,0x06000560,FM_Editor.MemoryScanner.IrregularMemoryScan+ScanProgressedEventHandler::Invoke
+1372,FM_Editor.MemoryScanner.IrregularMemoryScan::Int16Scaner,cadeia sem raiz,IL_00B9,ldloc.1,,
+1372,FM_Editor.MemoryScanner.IrregularMemoryScan::Int16Scaner,cadeia sem raiz,IL_00BA,callvirt,0x0A0002A2,class System.Collections.Generic.List`1<int32>::ToArray
+1372,FM_Editor.MemoryScanner.IrregularMemoryScan::Int16Scaner,cadeia sem raiz,IL_00BF,newobj,0x06000579,FM_Editor.MemoryScanner.ScanCompletedEventArgs::.ctor
+1372,FM_Editor.MemoryScanner.IrregularMemoryScan::Int16Scaner,cadeia sem raiz,IL_00C4,stloc.s,7,
+1372,FM_Editor.MemoryScanner.IrregularMemoryScan::Int16Scaner,cadeia sem raiz,IL_00C6,ldarg.0,,
+1372,FM_Editor.MemoryScanner.IrregularMemoryScan::Int16Scaner,cadeia sem raiz,IL_00C7,ldfld,0x040005C2,FM_Editor.MemoryScanner.IrregularMemoryScan::ScanCompleted
+1372,FM_Editor.MemoryScanner.IrregularMemoryScan::Int16Scaner,cadeia sem raiz,IL_00CC,ldarg.0,,
+1372,FM_Editor.MemoryScanner.IrregularMemoryScan::Int16Scaner,cadeia sem raiz,IL_00CD,ldloc.s,7,
+1372,FM_Editor.MemoryScanner.IrregularMemoryScan::Int16Scaner,cadeia sem raiz,IL_00CF,callvirt,0x06000564,FM_Editor.MemoryScanner.IrregularMemoryScan+ScanCompletedEventHandler::Invoke
+1372,FM_Editor.MemoryScanner.IrregularMemoryScan::Int16Scaner,cadeia sem raiz,IL_00D4,ret,,
+1373,FM_Editor.MemoryScanner.IrregularMemoryScan::Int32Scaner,cadeia sem raiz,IL_0000,ldarg.1,,
+1373,FM_Editor.MemoryScanner.IrregularMemoryScan::Int32Scaner,cadeia sem raiz,IL_0001,unbox.any,0x010000A2,System.Int32
+1373,FM_Editor.MemoryScanner.IrregularMemoryScan::Int32Scaner,cadeia sem raiz,IL_0006,stloc.0,,
+1373,FM_Editor.MemoryScanner.IrregularMemoryScan::Int32Scaner,cadeia sem raiz,IL_0007,newobj,0x0A000236,class System.Collections.Generic.List`1<int32>::.ctor
+1373,FM_Editor.MemoryScanner.IrregularMemoryScan::Int32Scaner,cadeia sem raiz,IL_000C,stloc.1,,
+1373,FM_Editor.MemoryScanner.IrregularMemoryScan::Int32Scaner,cadeia sem raiz,IL_000D,ldarg.0,,
+1373,FM_Editor.MemoryScanner.IrregularMemoryScan::Int32Scaner,cadeia sem raiz,IL_000E,ldfld,0x040005BE,FM_Editor.MemoryScanner.IrregularMemoryScan::reader
+1373,FM_Editor.MemoryScanner.IrregularMemoryScan::Int32Scaner,cadeia sem raiz,IL_0013,callvirt,0x06000581,FM_Editor.MemoryScanner.ProcessMemoryReader::OpenProcess
+1373,FM_Editor.MemoryScanner.IrregularMemoryScan::Int32Scaner,cadeia sem raiz,IL_0018,ldc.i4.0,,
+1373,FM_Editor.MemoryScanner.IrregularMemoryScan::Int32Scaner,cadeia sem raiz,IL_0019,stloc.s,6,
+1373,FM_Editor.MemoryScanner.IrregularMemoryScan::Int32Scaner,cadeia sem raiz,IL_001B,br.s,IL_008D,
+1373,FM_Editor.MemoryScanner.IrregularMemoryScan::Int32Scaner,cadeia sem raiz,IL_001D,ldloc.s,6,
+1373,FM_Editor.MemoryScanner.IrregularMemoryScan::Int32Scaner,cadeia sem raiz,IL_001F,conv.r8,,
+1373,FM_Editor.MemoryScanner.IrregularMemoryScan::Int32Scaner,cadeia sem raiz,IL_0020,ldarg.0,,
+1373,FM_Editor.MemoryScanner.IrregularMemoryScan::Int32Scaner,cadeia sem raiz,IL_0021,ldfld,0x040005C0,FM_Editor.MemoryScanner.IrregularMemoryScan::addresses
+1373,FM_Editor.MemoryScanner.IrregularMemoryScan::Int32Scaner,cadeia sem raiz,IL_0026,ldlen,,
+1373,FM_Editor.MemoryScanner.IrregularMemoryScan::Int32Scaner,cadeia sem raiz,IL_0027,conv.i4,,
+1373,FM_Editor.MemoryScanner.IrregularMemoryScan::Int32Scaner,cadeia sem raiz,IL_0028,conv.r8,,
+1373,FM_Editor.MemoryScanner.IrregularMemoryScan::Int32Scaner,cadeia sem raiz,IL_0029,div,,
+1373,FM_Editor.MemoryScanner.IrregularMemoryScan::Int32Scaner,cadeia sem raiz,IL_002A,ldc.r8,100.0,
+1373,FM_Editor.MemoryScanner.IrregularMemoryScan::Int32Scaner,cadeia sem raiz,IL_0033,mul,,
+1373,FM_Editor.MemoryScanner.IrregularMemoryScan::Int32Scaner,cadeia sem raiz,IL_0034,conv.i4,,
+1373,FM_Editor.MemoryScanner.IrregularMemoryScan::Int32Scaner,cadeia sem raiz,IL_0035,stloc.3,,
+1373,FM_Editor.MemoryScanner.IrregularMemoryScan::Int32Scaner,cadeia sem raiz,IL_0036,ldloc.3,,
+1373,FM_Editor.MemoryScanner.IrregularMemoryScan::Int32Scaner,cadeia sem raiz,IL_0037,newobj,0x06000576,FM_Editor.MemoryScanner.ScanProgressChangedEventArgs::.ctor
+1373,FM_Editor.MemoryScanner.IrregularMemoryScan::Int32Scaner,cadeia sem raiz,IL_003C,stloc.2,,
+1373,FM_Editor.MemoryScanner.IrregularMemoryScan::Int32Scaner,cadeia sem raiz,IL_003D,ldarg.0,,
+1373,FM_Editor.MemoryScanner.IrregularMemoryScan::Int32Scaner,cadeia sem raiz,IL_003E,ldfld,0x040005C1,FM_Editor.MemoryScanner.IrregularMemoryScan::ScanProgressChanged
+1373,FM_Editor.MemoryScanner.IrregularMemoryScan::Int32Scaner,cadeia sem raiz,IL_0043,ldarg.0,,
+1373,FM_Editor.MemoryScanner.IrregularMemoryScan::Int32Scaner,cadeia sem raiz,IL_0044,ldloc.2,,
+1373,FM_Editor.MemoryScanner.IrregularMemoryScan::Int32Scaner,cadeia sem raiz,IL_0045,callvirt,0x06000560,FM_Editor.MemoryScanner.IrregularMemoryScan+ScanProgressedEventHandler::Invoke
+1373,FM_Editor.MemoryScanner.IrregularMemoryScan::Int32Scaner,cadeia sem raiz,IL_004A,ldarg.0,,
+1373,FM_Editor.MemoryScanner.IrregularMemoryScan::Int32Scaner,cadeia sem raiz,IL_004B,ldfld,0x040005BE,FM_Editor.MemoryScanner.IrregularMemoryScan::reader
+1373,FM_Editor.MemoryScanner.IrregularMemoryScan::Int32Scaner,cadeia sem raiz,IL_0050,ldarg.0,,
+1373,FM_Editor.MemoryScanner.IrregularMemoryScan::Int32Scaner,cadeia sem raiz,IL_0051,ldfld,0x040005C0,FM_Editor.MemoryScanner.IrregularMemoryScan::addresses
+1373,FM_Editor.MemoryScanner.IrregularMemoryScan::Int32Scaner,cadeia sem raiz,IL_0056,ldloc.s,6,
+1373,FM_Editor.MemoryScanner.IrregularMemoryScan::Int32Scaner,cadeia sem raiz,IL_0058,ldelem.i4,,
+1373,FM_Editor.MemoryScanner.IrregularMemoryScan::Int32Scaner,cadeia sem raiz,IL_0059,call,0x0A00029B,System.IntPtr::op_Explicit
+1373,FM_Editor.MemoryScanner.IrregularMemoryScan::Int32Scaner,cadeia sem raiz,IL_005E,ldc.i4.4,,
+1373,FM_Editor.MemoryScanner.IrregularMemoryScan::Int32Scaner,cadeia sem raiz,IL_005F,ldloca.s,4,
+1373,FM_Editor.MemoryScanner.IrregularMemoryScan::Int32Scaner,cadeia sem raiz,IL_0061,callvirt,0x06000583,FM_Editor.MemoryScanner.ProcessMemoryReader::ReadProcessMemory
+1373,FM_Editor.MemoryScanner.IrregularMemoryScan::Int32Scaner,cadeia sem raiz,IL_0066,stloc.s,5,
+1373,FM_Editor.MemoryScanner.IrregularMemoryScan::Int32Scaner,cadeia sem raiz,IL_0068,ldloc.s,4,
+1373,FM_Editor.MemoryScanner.IrregularMemoryScan::Int32Scaner,cadeia sem raiz,IL_006A,ldc.i4.0,,
+1373,FM_Editor.MemoryScanner.IrregularMemoryScan::Int32Scaner,cadeia sem raiz,IL_006B,ble.s,IL_0087,
+1373,FM_Editor.MemoryScanner.IrregularMemoryScan::Int32Scaner,cadeia sem raiz,IL_006D,ldloc.s,5,
+1373,FM_Editor.MemoryScanner.IrregularMemoryScan::Int32Scaner,cadeia sem raiz,IL_006F,ldc.i4.0,,
+1373,FM_Editor.MemoryScanner.IrregularMemoryScan::Int32Scaner,cadeia sem raiz,IL_0070,call,0x0A00025E,System.BitConverter::ToInt32
+1373,FM_Editor.MemoryScanner.IrregularMemoryScan::Int32Scaner,cadeia sem raiz,IL_0075,ldloc.0,,
+1373,FM_Editor.MemoryScanner.IrregularMemoryScan::Int32Scaner,cadeia sem raiz,IL_0076,bne.un.s,IL_0087,
+1373,FM_Editor.MemoryScanner.IrregularMemoryScan::Int32Scaner,cadeia sem raiz,IL_0078,ldloc.1,,
+1373,FM_Editor.MemoryScanner.IrregularMemoryScan::Int32Scaner,cadeia sem raiz,IL_0079,ldarg.0,,
+1373,FM_Editor.MemoryScanner.IrregularMemoryScan::Int32Scaner,cadeia sem raiz,IL_007A,ldfld,0x040005C0,FM_Editor.MemoryScanner.IrregularMemoryScan::addresses
+1373,FM_Editor.MemoryScanner.IrregularMemoryScan::Int32Scaner,cadeia sem raiz,IL_007F,ldloc.s,6,
+1373,FM_Editor.MemoryScanner.IrregularMemoryScan::Int32Scaner,cadeia sem raiz,IL_0081,ldelem.i4,,
+1373,FM_Editor.MemoryScanner.IrregularMemoryScan::Int32Scaner,cadeia sem raiz,IL_0082,callvirt,0x0A000237,class System.Collections.Generic.List`1<int32>::Add
+1373,FM_Editor.MemoryScanner.IrregularMemoryScan::Int32Scaner,cadeia sem raiz,IL_0087,ldloc.s,6,
+1373,FM_Editor.MemoryScanner.IrregularMemoryScan::Int32Scaner,cadeia sem raiz,IL_0089,ldc.i4.1,,
+1373,FM_Editor.MemoryScanner.IrregularMemoryScan::Int32Scaner,cadeia sem raiz,IL_008A,add,,
+1373,FM_Editor.MemoryScanner.IrregularMemoryScan::Int32Scaner,cadeia sem raiz,IL_008B,stloc.s,6,
+1373,FM_Editor.MemoryScanner.IrregularMemoryScan::Int32Scaner,cadeia sem raiz,IL_008D,ldloc.s,6,
+1373,FM_Editor.MemoryScanner.IrregularMemoryScan::Int32Scaner,cadeia sem raiz,IL_008F,ldarg.0,,
+1373,FM_Editor.MemoryScanner.IrregularMemoryScan::Int32Scaner,cadeia sem raiz,IL_0090,ldfld,0x040005C0,FM_Editor.MemoryScanner.IrregularMemoryScan::addresses
+1373,FM_Editor.MemoryScanner.IrregularMemoryScan::Int32Scaner,cadeia sem raiz,IL_0095,ldlen,,
+1373,FM_Editor.MemoryScanner.IrregularMemoryScan::Int32Scaner,cadeia sem raiz,IL_0096,conv.i4,,
+1373,FM_Editor.MemoryScanner.IrregularMemoryScan::Int32Scaner,cadeia sem raiz,IL_0097,blt.s,IL_001D,
+1373,FM_Editor.MemoryScanner.IrregularMemoryScan::Int32Scaner,cadeia sem raiz,IL_0099,ldarg.0,,
+1373,FM_Editor.MemoryScanner.IrregularMemoryScan::Int32Scaner,cadeia sem raiz,IL_009A,ldfld,0x040005BE,FM_Editor.MemoryScanner.IrregularMemoryScan::reader
+1373,FM_Editor.MemoryScanner.IrregularMemoryScan::Int32Scaner,cadeia sem raiz,IL_009F,callvirt,0x06000582,FM_Editor.MemoryScanner.ProcessMemoryReader::CloseHandle
+1373,FM_Editor.MemoryScanner.IrregularMemoryScan::Int32Scaner,cadeia sem raiz,IL_00A4,ldc.i4.s,100,
+1373,FM_Editor.MemoryScanner.IrregularMemoryScan::Int32Scaner,cadeia sem raiz,IL_00A6,newobj,0x06000576,FM_Editor.MemoryScanner.ScanProgressChangedEventArgs::.ctor
+1373,FM_Editor.MemoryScanner.IrregularMemoryScan::Int32Scaner,cadeia sem raiz,IL_00AB,stloc.2,,
+1373,FM_Editor.MemoryScanner.IrregularMemoryScan::Int32Scaner,cadeia sem raiz,IL_00AC,ldarg.0,,
+1373,FM_Editor.MemoryScanner.IrregularMemoryScan::Int32Scaner,cadeia sem raiz,IL_00AD,ldfld,0x040005C1,FM_Editor.MemoryScanner.IrregularMemoryScan::ScanProgressChanged
+1373,FM_Editor.MemoryScanner.IrregularMemoryScan::Int32Scaner,cadeia sem raiz,IL_00B2,ldarg.0,,
+1373,FM_Editor.MemoryScanner.IrregularMemoryScan::Int32Scaner,cadeia sem raiz,IL_00B3,ldloc.2,,
+1373,FM_Editor.MemoryScanner.IrregularMemoryScan::Int32Scaner,cadeia sem raiz,IL_00B4,callvirt,0x06000560,FM_Editor.MemoryScanner.IrregularMemoryScan+ScanProgressedEventHandler::Invoke
+1373,FM_Editor.MemoryScanner.IrregularMemoryScan::Int32Scaner,cadeia sem raiz,IL_00B9,ldloc.1,,
+1373,FM_Editor.MemoryScanner.IrregularMemoryScan::Int32Scaner,cadeia sem raiz,IL_00BA,callvirt,0x0A0002A2,class System.Collections.Generic.List`1<int32>::ToArray
+1373,FM_Editor.MemoryScanner.IrregularMemoryScan::Int32Scaner,cadeia sem raiz,IL_00BF,newobj,0x06000579,FM_Editor.MemoryScanner.ScanCompletedEventArgs::.ctor
+1373,FM_Editor.MemoryScanner.IrregularMemoryScan::Int32Scaner,cadeia sem raiz,IL_00C4,stloc.s,7,
+1373,FM_Editor.MemoryScanner.IrregularMemoryScan::Int32Scaner,cadeia sem raiz,IL_00C6,ldarg.0,,
+1373,FM_Editor.MemoryScanner.IrregularMemoryScan::Int32Scaner,cadeia sem raiz,IL_00C7,ldfld,0x040005C2,FM_Editor.MemoryScanner.IrregularMemoryScan::ScanCompleted
+1373,FM_Editor.MemoryScanner.IrregularMemoryScan::Int32Scaner,cadeia sem raiz,IL_00CC,ldarg.0,,
+1373,FM_Editor.MemoryScanner.IrregularMemoryScan::Int32Scaner,cadeia sem raiz,IL_00CD,ldloc.s,7,
+1373,FM_Editor.MemoryScanner.IrregularMemoryScan::Int32Scaner,cadeia sem raiz,IL_00CF,callvirt,0x06000564,FM_Editor.MemoryScanner.IrregularMemoryScan+ScanCompletedEventHandler::Invoke
+1373,FM_Editor.MemoryScanner.IrregularMemoryScan::Int32Scaner,cadeia sem raiz,IL_00D4,ret,,
+1374,FM_Editor.MemoryScanner.IrregularMemoryScan::Int64Scaner,cadeia sem raiz,IL_0000,ldarg.1,,
+1374,FM_Editor.MemoryScanner.IrregularMemoryScan::Int64Scaner,cadeia sem raiz,IL_0001,unbox.any,0x010000E2,System.Int64
+1374,FM_Editor.MemoryScanner.IrregularMemoryScan::Int64Scaner,cadeia sem raiz,IL_0006,stloc.0,,
+1374,FM_Editor.MemoryScanner.IrregularMemoryScan::Int64Scaner,cadeia sem raiz,IL_0007,newobj,0x0A000236,class System.Collections.Generic.List`1<int32>::.ctor
+1374,FM_Editor.MemoryScanner.IrregularMemoryScan::Int64Scaner,cadeia sem raiz,IL_000C,stloc.1,,
+1374,FM_Editor.MemoryScanner.IrregularMemoryScan::Int64Scaner,cadeia sem raiz,IL_000D,ldarg.0,,
+1374,FM_Editor.MemoryScanner.IrregularMemoryScan::Int64Scaner,cadeia sem raiz,IL_000E,ldfld,0x040005BE,FM_Editor.MemoryScanner.IrregularMemoryScan::reader
+1374,FM_Editor.MemoryScanner.IrregularMemoryScan::Int64Scaner,cadeia sem raiz,IL_0013,callvirt,0x06000581,FM_Editor.MemoryScanner.ProcessMemoryReader::OpenProcess
+1374,FM_Editor.MemoryScanner.IrregularMemoryScan::Int64Scaner,cadeia sem raiz,IL_0018,ldc.i4.0,,
+1374,FM_Editor.MemoryScanner.IrregularMemoryScan::Int64Scaner,cadeia sem raiz,IL_0019,stloc.s,6,
+1374,FM_Editor.MemoryScanner.IrregularMemoryScan::Int64Scaner,cadeia sem raiz,IL_001B,br.s,IL_008D,
+1374,FM_Editor.MemoryScanner.IrregularMemoryScan::Int64Scaner,cadeia sem raiz,IL_001D,ldloc.s,6,
+1374,FM_Editor.MemoryScanner.IrregularMemoryScan::Int64Scaner,cadeia sem raiz,IL_001F,conv.r8,,
+1374,FM_Editor.MemoryScanner.IrregularMemoryScan::Int64Scaner,cadeia sem raiz,IL_0020,ldarg.0,,
+1374,FM_Editor.MemoryScanner.IrregularMemoryScan::Int64Scaner,cadeia sem raiz,IL_0021,ldfld,0x040005C0,FM_Editor.MemoryScanner.IrregularMemoryScan::addresses
+1374,FM_Editor.MemoryScanner.IrregularMemoryScan::Int64Scaner,cadeia sem raiz,IL_0026,ldlen,,
+1374,FM_Editor.MemoryScanner.IrregularMemoryScan::Int64Scaner,cadeia sem raiz,IL_0027,conv.i4,,
+1374,FM_Editor.MemoryScanner.IrregularMemoryScan::Int64Scaner,cadeia sem raiz,IL_0028,conv.r8,,
+1374,FM_Editor.MemoryScanner.IrregularMemoryScan::Int64Scaner,cadeia sem raiz,IL_0029,div,,
+1374,FM_Editor.MemoryScanner.IrregularMemoryScan::Int64Scaner,cadeia sem raiz,IL_002A,ldc.r8,100.0,
+1374,FM_Editor.MemoryScanner.IrregularMemoryScan::Int64Scaner,cadeia sem raiz,IL_0033,mul,,
+1374,FM_Editor.MemoryScanner.IrregularMemoryScan::Int64Scaner,cadeia sem raiz,IL_0034,conv.i4,,
+1374,FM_Editor.MemoryScanner.IrregularMemoryScan::Int64Scaner,cadeia sem raiz,IL_0035,stloc.3,,
+1374,FM_Editor.MemoryScanner.IrregularMemoryScan::Int64Scaner,cadeia sem raiz,IL_0036,ldloc.3,,
+1374,FM_Editor.MemoryScanner.IrregularMemoryScan::Int64Scaner,cadeia sem raiz,IL_0037,newobj,0x06000576,FM_Editor.MemoryScanner.ScanProgressChangedEventArgs::.ctor
+1374,FM_Editor.MemoryScanner.IrregularMemoryScan::Int64Scaner,cadeia sem raiz,IL_003C,stloc.2,,
+1374,FM_Editor.MemoryScanner.IrregularMemoryScan::Int64Scaner,cadeia sem raiz,IL_003D,ldarg.0,,
+1374,FM_Editor.MemoryScanner.IrregularMemoryScan::Int64Scaner,cadeia sem raiz,IL_003E,ldfld,0x040005C1,FM_Editor.MemoryScanner.IrregularMemoryScan::ScanProgressChanged
+1374,FM_Editor.MemoryScanner.IrregularMemoryScan::Int64Scaner,cadeia sem raiz,IL_0043,ldarg.0,,
+1374,FM_Editor.MemoryScanner.IrregularMemoryScan::Int64Scaner,cadeia sem raiz,IL_0044,ldloc.2,,
+1374,FM_Editor.MemoryScanner.IrregularMemoryScan::Int64Scaner,cadeia sem raiz,IL_0045,callvirt,0x06000560,FM_Editor.MemoryScanner.IrregularMemoryScan+ScanProgressedEventHandler::Invoke
+1374,FM_Editor.MemoryScanner.IrregularMemoryScan::Int64Scaner,cadeia sem raiz,IL_004A,ldarg.0,,
+1374,FM_Editor.MemoryScanner.IrregularMemoryScan::Int64Scaner,cadeia sem raiz,IL_004B,ldfld,0x040005BE,FM_Editor.MemoryScanner.IrregularMemoryScan::reader
+1374,FM_Editor.MemoryScanner.IrregularMemoryScan::Int64Scaner,cadeia sem raiz,IL_0050,ldarg.0,,
+1374,FM_Editor.MemoryScanner.IrregularMemoryScan::Int64Scaner,cadeia sem raiz,IL_0051,ldfld,0x040005C0,FM_Editor.MemoryScanner.IrregularMemoryScan::addresses
+1374,FM_Editor.MemoryScanner.IrregularMemoryScan::Int64Scaner,cadeia sem raiz,IL_0056,ldloc.s,6,
+1374,FM_Editor.MemoryScanner.IrregularMemoryScan::Int64Scaner,cadeia sem raiz,IL_0058,ldelem.i4,,
+1374,FM_Editor.MemoryScanner.IrregularMemoryScan::Int64Scaner,cadeia sem raiz,IL_0059,call,0x0A00029B,System.IntPtr::op_Explicit
+1374,FM_Editor.MemoryScanner.IrregularMemoryScan::Int64Scaner,cadeia sem raiz,IL_005E,ldc.i4.8,,
+1374,FM_Editor.MemoryScanner.IrregularMemoryScan::Int64Scaner,cadeia sem raiz,IL_005F,ldloca.s,4,
+1374,FM_Editor.MemoryScanner.IrregularMemoryScan::Int64Scaner,cadeia sem raiz,IL_0061,callvirt,0x06000583,FM_Editor.MemoryScanner.ProcessMemoryReader::ReadProcessMemory
+1374,FM_Editor.MemoryScanner.IrregularMemoryScan::Int64Scaner,cadeia sem raiz,IL_0066,stloc.s,5,
+1374,FM_Editor.MemoryScanner.IrregularMemoryScan::Int64Scaner,cadeia sem raiz,IL_0068,ldloc.s,4,
+1374,FM_Editor.MemoryScanner.IrregularMemoryScan::Int64Scaner,cadeia sem raiz,IL_006A,ldc.i4.0,,
+1374,FM_Editor.MemoryScanner.IrregularMemoryScan::Int64Scaner,cadeia sem raiz,IL_006B,ble.s,IL_0087,
+1374,FM_Editor.MemoryScanner.IrregularMemoryScan::Int64Scaner,cadeia sem raiz,IL_006D,ldloc.s,5,
+1374,FM_Editor.MemoryScanner.IrregularMemoryScan::Int64Scaner,cadeia sem raiz,IL_006F,ldc.i4.0,,
+1374,FM_Editor.MemoryScanner.IrregularMemoryScan::Int64Scaner,cadeia sem raiz,IL_0070,call,0x0A000041,System.BitConverter::ToInt64
+1374,FM_Editor.MemoryScanner.IrregularMemoryScan::Int64Scaner,cadeia sem raiz,IL_0075,ldloc.0,,
+1374,FM_Editor.MemoryScanner.IrregularMemoryScan::Int64Scaner,cadeia sem raiz,IL_0076,bne.un.s,IL_0087,
+1374,FM_Editor.MemoryScanner.IrregularMemoryScan::Int64Scaner,cadeia sem raiz,IL_0078,ldloc.1,,
+1374,FM_Editor.MemoryScanner.IrregularMemoryScan::Int64Scaner,cadeia sem raiz,IL_0079,ldarg.0,,
+1374,FM_Editor.MemoryScanner.IrregularMemoryScan::Int64Scaner,cadeia sem raiz,IL_007A,ldfld,0x040005C0,FM_Editor.MemoryScanner.IrregularMemoryScan::addresses
+1374,FM_Editor.MemoryScanner.IrregularMemoryScan::Int64Scaner,cadeia sem raiz,IL_007F,ldloc.s,6,
+1374,FM_Editor.MemoryScanner.IrregularMemoryScan::Int64Scaner,cadeia sem raiz,IL_0081,ldelem.i4,,
+1374,FM_Editor.MemoryScanner.IrregularMemoryScan::Int64Scaner,cadeia sem raiz,IL_0082,callvirt,0x0A000237,class System.Collections.Generic.List`1<int32>::Add
+1374,FM_Editor.MemoryScanner.IrregularMemoryScan::Int64Scaner,cadeia sem raiz,IL_0087,ldloc.s,6,
+1374,FM_Editor.MemoryScanner.IrregularMemoryScan::Int64Scaner,cadeia sem raiz,IL_0089,ldc.i4.1,,
+1374,FM_Editor.MemoryScanner.IrregularMemoryScan::Int64Scaner,cadeia sem raiz,IL_008A,add,,
+1374,FM_Editor.MemoryScanner.IrregularMemoryScan::Int64Scaner,cadeia sem raiz,IL_008B,stloc.s,6,
+1374,FM_Editor.MemoryScanner.IrregularMemoryScan::Int64Scaner,cadeia sem raiz,IL_008D,ldloc.s,6,
+1374,FM_Editor.MemoryScanner.IrregularMemoryScan::Int64Scaner,cadeia sem raiz,IL_008F,ldarg.0,,
+1374,FM_Editor.MemoryScanner.IrregularMemoryScan::Int64Scaner,cadeia sem raiz,IL_0090,ldfld,0x040005C0,FM_Editor.MemoryScanner.IrregularMemoryScan::addresses
+1374,FM_Editor.MemoryScanner.IrregularMemoryScan::Int64Scaner,cadeia sem raiz,IL_0095,ldlen,,
+1374,FM_Editor.MemoryScanner.IrregularMemoryScan::Int64Scaner,cadeia sem raiz,IL_0096,conv.i4,,
+1374,FM_Editor.MemoryScanner.IrregularMemoryScan::Int64Scaner,cadeia sem raiz,IL_0097,blt.s,IL_001D,
+1374,FM_Editor.MemoryScanner.IrregularMemoryScan::Int64Scaner,cadeia sem raiz,IL_0099,ldarg.0,,
+1374,FM_Editor.MemoryScanner.IrregularMemoryScan::Int64Scaner,cadeia sem raiz,IL_009A,ldfld,0x040005BE,FM_Editor.MemoryScanner.IrregularMemoryScan::reader
+1374,FM_Editor.MemoryScanner.IrregularMemoryScan::Int64Scaner,cadeia sem raiz,IL_009F,callvirt,0x06000582,FM_Editor.MemoryScanner.ProcessMemoryReader::CloseHandle
+1374,FM_Editor.MemoryScanner.IrregularMemoryScan::Int64Scaner,cadeia sem raiz,IL_00A4,ldc.i4.s,100,
+1374,FM_Editor.MemoryScanner.IrregularMemoryScan::Int64Scaner,cadeia sem raiz,IL_00A6,newobj,0x06000576,FM_Editor.MemoryScanner.ScanProgressChangedEventArgs::.ctor
+1374,FM_Editor.MemoryScanner.IrregularMemoryScan::Int64Scaner,cadeia sem raiz,IL_00AB,stloc.2,,
+1374,FM_Editor.MemoryScanner.IrregularMemoryScan::Int64Scaner,cadeia sem raiz,IL_00AC,ldarg.0,,
+1374,FM_Editor.MemoryScanner.IrregularMemoryScan::Int64Scaner,cadeia sem raiz,IL_00AD,ldfld,0x040005C1,FM_Editor.MemoryScanner.IrregularMemoryScan::ScanProgressChanged
+1374,FM_Editor.MemoryScanner.IrregularMemoryScan::Int64Scaner,cadeia sem raiz,IL_00B2,ldarg.0,,
+1374,FM_Editor.MemoryScanner.IrregularMemoryScan::Int64Scaner,cadeia sem raiz,IL_00B3,ldloc.2,,
+1374,FM_Editor.MemoryScanner.IrregularMemoryScan::Int64Scaner,cadeia sem raiz,IL_00B4,callvirt,0x06000560,FM_Editor.MemoryScanner.IrregularMemoryScan+ScanProgressedEventHandler::Invoke
+1374,FM_Editor.MemoryScanner.IrregularMemoryScan::Int64Scaner,cadeia sem raiz,IL_00B9,ldloc.1,,
+1374,FM_Editor.MemoryScanner.IrregularMemoryScan::Int64Scaner,cadeia sem raiz,IL_00BA,callvirt,0x0A0002A2,class System.Collections.Generic.List`1<int32>::ToArray
+1374,FM_Editor.MemoryScanner.IrregularMemoryScan::Int64Scaner,cadeia sem raiz,IL_00BF,newobj,0x06000579,FM_Editor.MemoryScanner.ScanCompletedEventArgs::.ctor
+1374,FM_Editor.MemoryScanner.IrregularMemoryScan::Int64Scaner,cadeia sem raiz,IL_00C4,stloc.s,7,
+1374,FM_Editor.MemoryScanner.IrregularMemoryScan::Int64Scaner,cadeia sem raiz,IL_00C6,ldarg.0,,
+1374,FM_Editor.MemoryScanner.IrregularMemoryScan::Int64Scaner,cadeia sem raiz,IL_00C7,ldfld,0x040005C2,FM_Editor.MemoryScanner.IrregularMemoryScan::ScanCompleted
+1374,FM_Editor.MemoryScanner.IrregularMemoryScan::Int64Scaner,cadeia sem raiz,IL_00CC,ldarg.0,,
+1374,FM_Editor.MemoryScanner.IrregularMemoryScan::Int64Scaner,cadeia sem raiz,IL_00CD,ldloc.s,7,
+1374,FM_Editor.MemoryScanner.IrregularMemoryScan::Int64Scaner,cadeia sem raiz,IL_00CF,callvirt,0x06000564,FM_Editor.MemoryScanner.IrregularMemoryScan+ScanCompletedEventHandler::Invoke
+1374,FM_Editor.MemoryScanner.IrregularMemoryScan::Int64Scaner,cadeia sem raiz,IL_00D4,ret,,
+1387,FM_Editor.MemoryScanner.MemoryFreeze::get_FreezedMemoryAddresses,sem entrada,IL_0000,ldarg.0,,
+1387,FM_Editor.MemoryScanner.MemoryFreeze::get_FreezedMemoryAddresses,sem entrada,IL_0001,ldfld,0x040005C4,FM_Editor.MemoryScanner.MemoryFreeze::records
+1387,FM_Editor.MemoryScanner.MemoryFreeze::get_FreezedMemoryAddresses,sem entrada,IL_0006,callvirt,0x0A0002AA,class System.Collections.Generic.List`1<valuetype FM_Editor.MemoryScanner.MemoryFreeze+memoryRecord>::get_Count
+1387,FM_Editor.MemoryScanner.MemoryFreeze::get_FreezedMemoryAddresses,sem entrada,IL_000B,newarr,0x02000055,FM_Editor.MemoryScanner.MemoryFreeze+MemoryRecords
+1387,FM_Editor.MemoryScanner.MemoryFreeze::get_FreezedMemoryAddresses,sem entrada,IL_0010,stloc.0,,
+1387,FM_Editor.MemoryScanner.MemoryFreeze::get_FreezedMemoryAddresses,sem entrada,IL_0011,ldc.i4.0,,
+1387,FM_Editor.MemoryScanner.MemoryFreeze::get_FreezedMemoryAddresses,sem entrada,IL_0012,stloc.1,,
+1387,FM_Editor.MemoryScanner.MemoryFreeze::get_FreezedMemoryAddresses,sem entrada,IL_0013,br.s,IL_0070,
+1387,FM_Editor.MemoryScanner.MemoryFreeze::get_FreezedMemoryAddresses,sem entrada,IL_0015,ldloc.0,,
+1387,FM_Editor.MemoryScanner.MemoryFreeze::get_FreezedMemoryAddresses,sem entrada,IL_0016,ldloc.1,,
+1387,FM_Editor.MemoryScanner.MemoryFreeze::get_FreezedMemoryAddresses,sem entrada,IL_0017,ldelema,0x02000055,FM_Editor.MemoryScanner.MemoryFreeze+MemoryRecords
+1387,FM_Editor.MemoryScanner.MemoryFreeze::get_FreezedMemoryAddresses,sem entrada,IL_001C,ldarg.0,,
+1387,FM_Editor.MemoryScanner.MemoryFreeze::get_FreezedMemoryAddresses,sem entrada,IL_001D,ldfld,0x040005C4,FM_Editor.MemoryScanner.MemoryFreeze::records
+1387,FM_Editor.MemoryScanner.MemoryFreeze::get_FreezedMemoryAddresses,sem entrada,IL_0022,ldloc.1,,
+1387,FM_Editor.MemoryScanner.MemoryFreeze::get_FreezedMemoryAddresses,sem entrada,IL_0023,callvirt,0x0A0002AB,class System.Collections.Generic.List`1<valuetype FM_Editor.MemoryScanner.MemoryFreeze+memoryRecord>::get_Item
+1387,FM_Editor.MemoryScanner.MemoryFreeze::get_FreezedMemoryAddresses,sem entrada,IL_0028,ldfld,0x040005CA,FM_Editor.MemoryScanner.MemoryFreeze+memoryRecord::address
+1387,FM_Editor.MemoryScanner.MemoryFreeze::get_FreezedMemoryAddresses,sem entrada,IL_002D,stfld,0x040005C7,FM_Editor.MemoryScanner.MemoryFreeze+MemoryRecords::address
+1387,FM_Editor.MemoryScanner.MemoryFreeze::get_FreezedMemoryAddresses,sem entrada,IL_0032,ldloc.0,,
+1387,FM_Editor.MemoryScanner.MemoryFreeze::get_FreezedMemoryAddresses,sem entrada,IL_0033,ldloc.1,,
+1387,FM_Editor.MemoryScanner.MemoryFreeze::get_FreezedMemoryAddresses,sem entrada,IL_0034,ldelema,0x02000055,FM_Editor.MemoryScanner.MemoryFreeze+MemoryRecords
+1387,FM_Editor.MemoryScanner.MemoryFreeze::get_FreezedMemoryAddresses,sem entrada,IL_0039,ldarg.0,,
+1387,FM_Editor.MemoryScanner.MemoryFreeze::get_FreezedMemoryAddresses,sem entrada,IL_003A,ldfld,0x040005C4,FM_Editor.MemoryScanner.MemoryFreeze::records
+1387,FM_Editor.MemoryScanner.MemoryFreeze::get_FreezedMemoryAddresses,sem entrada,IL_003F,ldloc.1,,
+1387,FM_Editor.MemoryScanner.MemoryFreeze::get_FreezedMemoryAddresses,sem entrada,IL_0040,callvirt,0x0A0002AB,class System.Collections.Generic.List`1<valuetype FM_Editor.MemoryScanner.MemoryFreeze+memoryRecord>::get_Item
+1387,FM_Editor.MemoryScanner.MemoryFreeze::get_FreezedMemoryAddresses,sem entrada,IL_0045,ldfld,0x040005CB,FM_Editor.MemoryScanner.MemoryFreeze+memoryRecord::type
+1387,FM_Editor.MemoryScanner.MemoryFreeze::get_FreezedMemoryAddresses,sem entrada,IL_004A,stfld,0x040005C9,FM_Editor.MemoryScanner.MemoryFreeze+MemoryRecords::type
+1387,FM_Editor.MemoryScanner.MemoryFreeze::get_FreezedMemoryAddresses,sem entrada,IL_004F,ldloc.0,,
+1387,FM_Editor.MemoryScanner.MemoryFreeze::get_FreezedMemoryAddresses,sem entrada,IL_0050,ldloc.1,,
+1387,FM_Editor.MemoryScanner.MemoryFreeze::get_FreezedMemoryAddresses,sem entrada,IL_0051,ldelema,0x02000055,FM_Editor.MemoryScanner.MemoryFreeze+MemoryRecords
+1387,FM_Editor.MemoryScanner.MemoryFreeze::get_FreezedMemoryAddresses,sem entrada,IL_0056,ldarg.0,,
+1387,FM_Editor.MemoryScanner.MemoryFreeze::get_FreezedMemoryAddresses,sem entrada,IL_0057,ldfld,0x040005C4,FM_Editor.MemoryScanner.MemoryFreeze::records
+1387,FM_Editor.MemoryScanner.MemoryFreeze::get_FreezedMemoryAddresses,sem entrada,IL_005C,ldloc.1,,
+1387,FM_Editor.MemoryScanner.MemoryFreeze::get_FreezedMemoryAddresses,sem entrada,IL_005D,callvirt,0x0A0002AB,class System.Collections.Generic.List`1<valuetype FM_Editor.MemoryScanner.MemoryFreeze+memoryRecord>::get_Item
+1387,FM_Editor.MemoryScanner.MemoryFreeze::get_FreezedMemoryAddresses,sem entrada,IL_0062,ldfld,0x040005CC,FM_Editor.MemoryScanner.MemoryFreeze+memoryRecord::value
+1387,FM_Editor.MemoryScanner.MemoryFreeze::get_FreezedMemoryAddresses,sem entrada,IL_0067,stfld,0x040005C8,FM_Editor.MemoryScanner.MemoryFreeze+MemoryRecords::value
+1387,FM_Editor.MemoryScanner.MemoryFreeze::get_FreezedMemoryAddresses,sem entrada,IL_006C,ldloc.1,,
+1387,FM_Editor.MemoryScanner.MemoryFreeze::get_FreezedMemoryAddresses,sem entrada,IL_006D,ldc.i4.1,,
+1387,FM_Editor.MemoryScanner.MemoryFreeze::get_FreezedMemoryAddresses,sem entrada,IL_006E,add,,
+1387,FM_Editor.MemoryScanner.MemoryFreeze::get_FreezedMemoryAddresses,sem entrada,IL_006F,stloc.1,,
+1387,FM_Editor.MemoryScanner.MemoryFreeze::get_FreezedMemoryAddresses,sem entrada,IL_0070,ldloc.1,,
+1387,FM_Editor.MemoryScanner.MemoryFreeze::get_FreezedMemoryAddresses,sem entrada,IL_0071,ldloc.0,,
+1387,FM_Editor.MemoryScanner.MemoryFreeze::get_FreezedMemoryAddresses,sem entrada,IL_0072,ldlen,,
+1387,FM_Editor.MemoryScanner.MemoryFreeze::get_FreezedMemoryAddresses,sem entrada,IL_0073,conv.i4,,
+1387,FM_Editor.MemoryScanner.MemoryFreeze::get_FreezedMemoryAddresses,sem entrada,IL_0074,blt.s,IL_0015,
+1387,FM_Editor.MemoryScanner.MemoryFreeze::get_FreezedMemoryAddresses,sem entrada,IL_0076,ldloc.0,,
+1387,FM_Editor.MemoryScanner.MemoryFreeze::get_FreezedMemoryAddresses,sem entrada,IL_0077,ret,,
+1388,FM_Editor.MemoryScanner.MemoryFreeze::.ctor,sem entrada,IL_0000,ldarg.0,,
+1388,FM_Editor.MemoryScanner.MemoryFreeze::.ctor,sem entrada,IL_0001,call,0x0A00008F,System.Object::.ctor
+1388,FM_Editor.MemoryScanner.MemoryFreeze::.ctor,sem entrada,IL_0006,ldarg.0,,
+1388,FM_Editor.MemoryScanner.MemoryFreeze::.ctor,sem entrada,IL_0007,newobj,0x0A0002AC,System.Timers.Timer::.ctor
+1388,FM_Editor.MemoryScanner.MemoryFreeze::.ctor,sem entrada,IL_000C,stfld,0x040005C6,FM_Editor.MemoryScanner.MemoryFreeze::timer
+1388,FM_Editor.MemoryScanner.MemoryFreeze::.ctor,sem entrada,IL_0011,ldarg.0,,
+1388,FM_Editor.MemoryScanner.MemoryFreeze::.ctor,sem entrada,IL_0012,newobj,0x0600057D,FM_Editor.MemoryScanner.ProcessMemoryReader::.ctor
+1388,FM_Editor.MemoryScanner.MemoryFreeze::.ctor,sem entrada,IL_0017,stfld,0x040005C5,FM_Editor.MemoryScanner.MemoryFreeze::writer
+1388,FM_Editor.MemoryScanner.MemoryFreeze::.ctor,sem entrada,IL_001C,ldarg.0,,
+1388,FM_Editor.MemoryScanner.MemoryFreeze::.ctor,sem entrada,IL_001D,ldfld,0x040005C5,FM_Editor.MemoryScanner.MemoryFreeze::writer
+1388,FM_Editor.MemoryScanner.MemoryFreeze::.ctor,sem entrada,IL_0022,ldarg.1,,
+1388,FM_Editor.MemoryScanner.MemoryFreeze::.ctor,sem entrada,IL_0023,callvirt,0x0600057F,FM_Editor.MemoryScanner.ProcessMemoryReader::set_ReadProcess
+1388,FM_Editor.MemoryScanner.MemoryFreeze::.ctor,sem entrada,IL_0028,ldarg.0,,
+1388,FM_Editor.MemoryScanner.MemoryFreeze::.ctor,sem entrada,IL_0029,newobj,0x0A0002AD,class System.Collections.Generic.List`1<valuetype FM_Editor.MemoryScanner.MemoryFreeze+memoryRecord>::.ctor
+1388,FM_Editor.MemoryScanner.MemoryFreeze::.ctor,sem entrada,IL_002E,stfld,0x040005C4,FM_Editor.MemoryScanner.MemoryFreeze::records
+1388,FM_Editor.MemoryScanner.MemoryFreeze::.ctor,sem entrada,IL_0033,ldarg.0,,
+1388,FM_Editor.MemoryScanner.MemoryFreeze::.ctor,sem entrada,IL_0034,ldfld,0x040005C6,FM_Editor.MemoryScanner.MemoryFreeze::timer
+1388,FM_Editor.MemoryScanner.MemoryFreeze::.ctor,sem entrada,IL_0039,ldarg.0,,
+1388,FM_Editor.MemoryScanner.MemoryFreeze::.ctor,sem entrada,IL_003A,ldftn,0x06000572,FM_Editor.MemoryScanner.MemoryFreeze::timer_Elapsed
+1388,FM_Editor.MemoryScanner.MemoryFreeze::.ctor,sem entrada,IL_0040,newobj,0x0A0002AE,System.Timers.ElapsedEventHandler::.ctor
+1388,FM_Editor.MemoryScanner.MemoryFreeze::.ctor,sem entrada,IL_0045,callvirt,0x0A0002AF,System.Timers.Timer::add_Elapsed
+1388,FM_Editor.MemoryScanner.MemoryFreeze::.ctor,sem entrada,IL_004A,ret,,
+1389,FM_Editor.MemoryScanner.MemoryFreeze::AddMemoryAddress,sem entrada,IL_0000,ldloca.s,0,
+1389,FM_Editor.MemoryScanner.MemoryFreeze::AddMemoryAddress,sem entrada,IL_0002,ldarg.1,,
+1389,FM_Editor.MemoryScanner.MemoryFreeze::AddMemoryAddress,sem entrada,IL_0003,stfld,0x040005CA,FM_Editor.MemoryScanner.MemoryFreeze+memoryRecord::address
+1389,FM_Editor.MemoryScanner.MemoryFreeze::AddMemoryAddress,sem entrada,IL_0008,ldloca.s,0,
+1389,FM_Editor.MemoryScanner.MemoryFreeze::AddMemoryAddress,sem entrada,IL_000A,ldc.i4.2,,
+1389,FM_Editor.MemoryScanner.MemoryFreeze::AddMemoryAddress,sem entrada,IL_000B,stfld,0x040005CB,FM_Editor.MemoryScanner.MemoryFreeze+memoryRecord::type
+1389,FM_Editor.MemoryScanner.MemoryFreeze::AddMemoryAddress,sem entrada,IL_0010,ldloca.s,0,
+1389,FM_Editor.MemoryScanner.MemoryFreeze::AddMemoryAddress,sem entrada,IL_0012,ldarg.2,,
+1389,FM_Editor.MemoryScanner.MemoryFreeze::AddMemoryAddress,sem entrada,IL_0013,box,0x010000A9,System.Int16
+1389,FM_Editor.MemoryScanner.MemoryFreeze::AddMemoryAddress,sem entrada,IL_0018,stfld,0x040005CC,FM_Editor.MemoryScanner.MemoryFreeze+memoryRecord::value
+1389,FM_Editor.MemoryScanner.MemoryFreeze::AddMemoryAddress,sem entrada,IL_001D,ldarg.0,,
+1389,FM_Editor.MemoryScanner.MemoryFreeze::AddMemoryAddress,sem entrada,IL_001E,ldfld,0x040005C4,FM_Editor.MemoryScanner.MemoryFreeze::records
+1389,FM_Editor.MemoryScanner.MemoryFreeze::AddMemoryAddress,sem entrada,IL_0023,ldloc.0,,
+1389,FM_Editor.MemoryScanner.MemoryFreeze::AddMemoryAddress,sem entrada,IL_0024,callvirt,0x0A0002B0,class System.Collections.Generic.List`1<valuetype FM_Editor.MemoryScanner.MemoryFreeze+memoryRecord>::Add
+1389,FM_Editor.MemoryScanner.MemoryFreeze::AddMemoryAddress,sem entrada,IL_0029,ret,,
+1390,FM_Editor.MemoryScanner.MemoryFreeze::AddMemoryAddress,sem entrada,IL_0000,ldloca.s,0,
+1390,FM_Editor.MemoryScanner.MemoryFreeze::AddMemoryAddress,sem entrada,IL_0002,ldarg.1,,
+1390,FM_Editor.MemoryScanner.MemoryFreeze::AddMemoryAddress,sem entrada,IL_0003,stfld,0x040005CA,FM_Editor.MemoryScanner.MemoryFreeze+memoryRecord::address
+1390,FM_Editor.MemoryScanner.MemoryFreeze::AddMemoryAddress,sem entrada,IL_0008,ldloca.s,0,
+1390,FM_Editor.MemoryScanner.MemoryFreeze::AddMemoryAddress,sem entrada,IL_000A,ldc.i4.4,,
+1390,FM_Editor.MemoryScanner.MemoryFreeze::AddMemoryAddress,sem entrada,IL_000B,stfld,0x040005CB,FM_Editor.MemoryScanner.MemoryFreeze+memoryRecord::type
+1390,FM_Editor.MemoryScanner.MemoryFreeze::AddMemoryAddress,sem entrada,IL_0010,ldloca.s,0,
+1390,FM_Editor.MemoryScanner.MemoryFreeze::AddMemoryAddress,sem entrada,IL_0012,ldarg.2,,
+1390,FM_Editor.MemoryScanner.MemoryFreeze::AddMemoryAddress,sem entrada,IL_0013,box,0x010000A2,System.Int32
+1390,FM_Editor.MemoryScanner.MemoryFreeze::AddMemoryAddress,sem entrada,IL_0018,stfld,0x040005CC,FM_Editor.MemoryScanner.MemoryFreeze+memoryRecord::value
+1390,FM_Editor.MemoryScanner.MemoryFreeze::AddMemoryAddress,sem entrada,IL_001D,ldarg.0,,
+1390,FM_Editor.MemoryScanner.MemoryFreeze::AddMemoryAddress,sem entrada,IL_001E,ldfld,0x040005C4,FM_Editor.MemoryScanner.MemoryFreeze::records
+1390,FM_Editor.MemoryScanner.MemoryFreeze::AddMemoryAddress,sem entrada,IL_0023,ldloc.0,,
+1390,FM_Editor.MemoryScanner.MemoryFreeze::AddMemoryAddress,sem entrada,IL_0024,callvirt,0x0A0002B0,class System.Collections.Generic.List`1<valuetype FM_Editor.MemoryScanner.MemoryFreeze+memoryRecord>::Add
+1390,FM_Editor.MemoryScanner.MemoryFreeze::AddMemoryAddress,sem entrada,IL_0029,ret,,
+1391,FM_Editor.MemoryScanner.MemoryFreeze::AddMemoryAddress,sem entrada,IL_0000,ldloca.s,0,
+1391,FM_Editor.MemoryScanner.MemoryFreeze::AddMemoryAddress,sem entrada,IL_0002,ldarg.1,,
+1391,FM_Editor.MemoryScanner.MemoryFreeze::AddMemoryAddress,sem entrada,IL_0003,stfld,0x040005CA,FM_Editor.MemoryScanner.MemoryFreeze+memoryRecord::address
+1391,FM_Editor.MemoryScanner.MemoryFreeze::AddMemoryAddress,sem entrada,IL_0008,ldloca.s,0,
+1391,FM_Editor.MemoryScanner.MemoryFreeze::AddMemoryAddress,sem entrada,IL_000A,ldc.i4.8,,
+1391,FM_Editor.MemoryScanner.MemoryFreeze::AddMemoryAddress,sem entrada,IL_000B,stfld,0x040005CB,FM_Editor.MemoryScanner.MemoryFreeze+memoryRecord::type
+1391,FM_Editor.MemoryScanner.MemoryFreeze::AddMemoryAddress,sem entrada,IL_0010,ldloca.s,0,
+1391,FM_Editor.MemoryScanner.MemoryFreeze::AddMemoryAddress,sem entrada,IL_0012,ldarg.2,,
+1391,FM_Editor.MemoryScanner.MemoryFreeze::AddMemoryAddress,sem entrada,IL_0013,box,0x010000E2,System.Int64
+1391,FM_Editor.MemoryScanner.MemoryFreeze::AddMemoryAddress,sem entrada,IL_0018,stfld,0x040005CC,FM_Editor.MemoryScanner.MemoryFreeze+memoryRecord::value
+1391,FM_Editor.MemoryScanner.MemoryFreeze::AddMemoryAddress,sem entrada,IL_001D,ldarg.0,,
+1391,FM_Editor.MemoryScanner.MemoryFreeze::AddMemoryAddress,sem entrada,IL_001E,ldfld,0x040005C4,FM_Editor.MemoryScanner.MemoryFreeze::records
+1391,FM_Editor.MemoryScanner.MemoryFreeze::AddMemoryAddress,sem entrada,IL_0023,ldloc.0,,
+1391,FM_Editor.MemoryScanner.MemoryFreeze::AddMemoryAddress,sem entrada,IL_0024,callvirt,0x0A0002B0,class System.Collections.Generic.List`1<valuetype FM_Editor.MemoryScanner.MemoryFreeze+memoryRecord>::Add
+1391,FM_Editor.MemoryScanner.MemoryFreeze::AddMemoryAddress,sem entrada,IL_0029,ret,,
+1392,FM_Editor.MemoryScanner.MemoryFreeze::StartFreezing,sem entrada,IL_0000,ldarg.0,,
+1392,FM_Editor.MemoryScanner.MemoryFreeze::StartFreezing,sem entrada,IL_0001,ldfld,0x040005C6,FM_Editor.MemoryScanner.MemoryFreeze::timer
+1392,FM_Editor.MemoryScanner.MemoryFreeze::StartFreezing,sem entrada,IL_0006,ldarg.1,,
+1392,FM_Editor.MemoryScanner.MemoryFreeze::StartFreezing,sem entrada,IL_0007,callvirt,0x0A0002B1,System.Timers.Timer::set_Interval
+1392,FM_Editor.MemoryScanner.MemoryFreeze::StartFreezing,sem entrada,IL_000C,ldarg.0,,
+1392,FM_Editor.MemoryScanner.MemoryFreeze::StartFreezing,sem entrada,IL_000D,ldfld,0x040005C6,FM_Editor.MemoryScanner.MemoryFreeze::timer
+1392,FM_Editor.MemoryScanner.MemoryFreeze::StartFreezing,sem entrada,IL_0012,callvirt,0x0A0002B2,System.Timers.Timer::Start
+1392,FM_Editor.MemoryScanner.MemoryFreeze::StartFreezing,sem entrada,IL_0017,ret,,
+1393,FM_Editor.MemoryScanner.MemoryFreeze::StopFreezing,sem entrada,IL_0000,ldarg.0,,
+1393,FM_Editor.MemoryScanner.MemoryFreeze::StopFreezing,sem entrada,IL_0001,ldfld,0x040005C6,FM_Editor.MemoryScanner.MemoryFreeze::timer
+1393,FM_Editor.MemoryScanner.MemoryFreeze::StopFreezing,sem entrada,IL_0006,callvirt,0x0A0002B3,System.Timers.Timer::Stop
+1393,FM_Editor.MemoryScanner.MemoryFreeze::StopFreezing,sem entrada,IL_000B,ret,,
+1394,FM_Editor.MemoryScanner.MemoryFreeze::timer_Elapsed,cadeia sem raiz,IL_0000,ldarg.0,,
+1394,FM_Editor.MemoryScanner.MemoryFreeze::timer_Elapsed,cadeia sem raiz,IL_0001,ldfld,0x040005C5,FM_Editor.MemoryScanner.MemoryFreeze::writer
+1394,FM_Editor.MemoryScanner.MemoryFreeze::timer_Elapsed,cadeia sem raiz,IL_0006,callvirt,0x06000581,FM_Editor.MemoryScanner.ProcessMemoryReader::OpenProcess
+1394,FM_Editor.MemoryScanner.MemoryFreeze::timer_Elapsed,cadeia sem raiz,IL_000B,ldc.i4.0,,
+1394,FM_Editor.MemoryScanner.MemoryFreeze::timer_Elapsed,cadeia sem raiz,IL_000C,stloc.1,,
+1394,FM_Editor.MemoryScanner.MemoryFreeze::timer_Elapsed,cadeia sem raiz,IL_000D,br,IL_010C,
+1394,FM_Editor.MemoryScanner.MemoryFreeze::timer_Elapsed,cadeia sem raiz,IL_0012,ldarg.0,,
+1394,FM_Editor.MemoryScanner.MemoryFreeze::timer_Elapsed,cadeia sem raiz,IL_0013,ldfld,0x040005C4,FM_Editor.MemoryScanner.MemoryFreeze::records
+1394,FM_Editor.MemoryScanner.MemoryFreeze::timer_Elapsed,cadeia sem raiz,IL_0018,ldloc.1,,
+1394,FM_Editor.MemoryScanner.MemoryFreeze::timer_Elapsed,cadeia sem raiz,IL_0019,callvirt,0x0A0002AB,class System.Collections.Generic.List`1<valuetype FM_Editor.MemoryScanner.MemoryFreeze+memoryRecord>::get_Item
+1394,FM_Editor.MemoryScanner.MemoryFreeze::timer_Elapsed,cadeia sem raiz,IL_001E,ldfld,0x040005CB,FM_Editor.MemoryScanner.MemoryFreeze+memoryRecord::type
+1394,FM_Editor.MemoryScanner.MemoryFreeze::timer_Elapsed,cadeia sem raiz,IL_0023,ldc.i4.2,,
+1394,FM_Editor.MemoryScanner.MemoryFreeze::timer_Elapsed,cadeia sem raiz,IL_0024,bne.un.s,IL_0064,
+1394,FM_Editor.MemoryScanner.MemoryFreeze::timer_Elapsed,cadeia sem raiz,IL_0026,ldarg.0,,
+1394,FM_Editor.MemoryScanner.MemoryFreeze::timer_Elapsed,cadeia sem raiz,IL_0027,ldfld,0x040005C5,FM_Editor.MemoryScanner.MemoryFreeze::writer
+1394,FM_Editor.MemoryScanner.MemoryFreeze::timer_Elapsed,cadeia sem raiz,IL_002C,ldarg.0,,
+1394,FM_Editor.MemoryScanner.MemoryFreeze::timer_Elapsed,cadeia sem raiz,IL_002D,ldfld,0x040005C4,FM_Editor.MemoryScanner.MemoryFreeze::records
+1394,FM_Editor.MemoryScanner.MemoryFreeze::timer_Elapsed,cadeia sem raiz,IL_0032,ldloc.1,,
+1394,FM_Editor.MemoryScanner.MemoryFreeze::timer_Elapsed,cadeia sem raiz,IL_0033,callvirt,0x0A0002AB,class System.Collections.Generic.List`1<valuetype FM_Editor.MemoryScanner.MemoryFreeze+memoryRecord>::get_Item
+1394,FM_Editor.MemoryScanner.MemoryFreeze::timer_Elapsed,cadeia sem raiz,IL_0038,ldfld,0x040005CA,FM_Editor.MemoryScanner.MemoryFreeze+memoryRecord::address
+1394,FM_Editor.MemoryScanner.MemoryFreeze::timer_Elapsed,cadeia sem raiz,IL_003D,call,0x0A00029B,System.IntPtr::op_Explicit
+1394,FM_Editor.MemoryScanner.MemoryFreeze::timer_Elapsed,cadeia sem raiz,IL_0042,ldarg.0,,
+1394,FM_Editor.MemoryScanner.MemoryFreeze::timer_Elapsed,cadeia sem raiz,IL_0043,ldfld,0x040005C4,FM_Editor.MemoryScanner.MemoryFreeze::records
+1394,FM_Editor.MemoryScanner.MemoryFreeze::timer_Elapsed,cadeia sem raiz,IL_0048,ldloc.1,,
+1394,FM_Editor.MemoryScanner.MemoryFreeze::timer_Elapsed,cadeia sem raiz,IL_0049,callvirt,0x0A0002AB,class System.Collections.Generic.List`1<valuetype FM_Editor.MemoryScanner.MemoryFreeze+memoryRecord>::get_Item
+1394,FM_Editor.MemoryScanner.MemoryFreeze::timer_Elapsed,cadeia sem raiz,IL_004E,ldfld,0x040005CC,FM_Editor.MemoryScanner.MemoryFreeze+memoryRecord::value
+1394,FM_Editor.MemoryScanner.MemoryFreeze::timer_Elapsed,cadeia sem raiz,IL_0053,unbox.any,0x010000A9,System.Int16
+1394,FM_Editor.MemoryScanner.MemoryFreeze::timer_Elapsed,cadeia sem raiz,IL_0058,call,0x0A00025F,System.BitConverter::GetBytes
+1394,FM_Editor.MemoryScanner.MemoryFreeze::timer_Elapsed,cadeia sem raiz,IL_005D,ldloca.s,0,
+1394,FM_Editor.MemoryScanner.MemoryFreeze::timer_Elapsed,cadeia sem raiz,IL_005F,callvirt,0x06000585,FM_Editor.MemoryScanner.ProcessMemoryReader::WriteProcessMemory
+1394,FM_Editor.MemoryScanner.MemoryFreeze::timer_Elapsed,cadeia sem raiz,IL_0064,ldarg.0,,
+1394,FM_Editor.MemoryScanner.MemoryFreeze::timer_Elapsed,cadeia sem raiz,IL_0065,ldfld,0x040005C4,FM_Editor.MemoryScanner.MemoryFreeze::records
+1394,FM_Editor.MemoryScanner.MemoryFreeze::timer_Elapsed,cadeia sem raiz,IL_006A,ldloc.1,,
+1394,FM_Editor.MemoryScanner.MemoryFreeze::timer_Elapsed,cadeia sem raiz,IL_006B,callvirt,0x0A0002AB,class System.Collections.Generic.List`1<valuetype FM_Editor.MemoryScanner.MemoryFreeze+memoryRecord>::get_Item
+1394,FM_Editor.MemoryScanner.MemoryFreeze::timer_Elapsed,cadeia sem raiz,IL_0070,ldfld,0x040005CB,FM_Editor.MemoryScanner.MemoryFreeze+memoryRecord::type
+1394,FM_Editor.MemoryScanner.MemoryFreeze::timer_Elapsed,cadeia sem raiz,IL_0075,ldc.i4.4,,
+1394,FM_Editor.MemoryScanner.MemoryFreeze::timer_Elapsed,cadeia sem raiz,IL_0076,bne.un.s,IL_00B6,
+1394,FM_Editor.MemoryScanner.MemoryFreeze::timer_Elapsed,cadeia sem raiz,IL_0078,ldarg.0,,
+1394,FM_Editor.MemoryScanner.MemoryFreeze::timer_Elapsed,cadeia sem raiz,IL_0079,ldfld,0x040005C5,FM_Editor.MemoryScanner.MemoryFreeze::writer
+1394,FM_Editor.MemoryScanner.MemoryFreeze::timer_Elapsed,cadeia sem raiz,IL_007E,ldarg.0,,
+1394,FM_Editor.MemoryScanner.MemoryFreeze::timer_Elapsed,cadeia sem raiz,IL_007F,ldfld,0x040005C4,FM_Editor.MemoryScanner.MemoryFreeze::records
+1394,FM_Editor.MemoryScanner.MemoryFreeze::timer_Elapsed,cadeia sem raiz,IL_0084,ldloc.1,,
+1394,FM_Editor.MemoryScanner.MemoryFreeze::timer_Elapsed,cadeia sem raiz,IL_0085,callvirt,0x0A0002AB,class System.Collections.Generic.List`1<valuetype FM_Editor.MemoryScanner.MemoryFreeze+memoryRecord>::get_Item
+1394,FM_Editor.MemoryScanner.MemoryFreeze::timer_Elapsed,cadeia sem raiz,IL_008A,ldfld,0x040005CA,FM_Editor.MemoryScanner.MemoryFreeze+memoryRecord::address
+1394,FM_Editor.MemoryScanner.MemoryFreeze::timer_Elapsed,cadeia sem raiz,IL_008F,call,0x0A00029B,System.IntPtr::op_Explicit
+1394,FM_Editor.MemoryScanner.MemoryFreeze::timer_Elapsed,cadeia sem raiz,IL_0094,ldarg.0,,
+1394,FM_Editor.MemoryScanner.MemoryFreeze::timer_Elapsed,cadeia sem raiz,IL_0095,ldfld,0x040005C4,FM_Editor.MemoryScanner.MemoryFreeze::records
+1394,FM_Editor.MemoryScanner.MemoryFreeze::timer_Elapsed,cadeia sem raiz,IL_009A,ldloc.1,,
+1394,FM_Editor.MemoryScanner.MemoryFreeze::timer_Elapsed,cadeia sem raiz,IL_009B,callvirt,0x0A0002AB,class System.Collections.Generic.List`1<valuetype FM_Editor.MemoryScanner.MemoryFreeze+memoryRecord>::get_Item
+1394,FM_Editor.MemoryScanner.MemoryFreeze::timer_Elapsed,cadeia sem raiz,IL_00A0,ldfld,0x040005CC,FM_Editor.MemoryScanner.MemoryFreeze+memoryRecord::value
+1394,FM_Editor.MemoryScanner.MemoryFreeze::timer_Elapsed,cadeia sem raiz,IL_00A5,unbox.any,0x010000A2,System.Int32
+1394,FM_Editor.MemoryScanner.MemoryFreeze::timer_Elapsed,cadeia sem raiz,IL_00AA,call,0x0A00017E,System.BitConverter::GetBytes
+1394,FM_Editor.MemoryScanner.MemoryFreeze::timer_Elapsed,cadeia sem raiz,IL_00AF,ldloca.s,0,
+1394,FM_Editor.MemoryScanner.MemoryFreeze::timer_Elapsed,cadeia sem raiz,IL_00B1,callvirt,0x06000585,FM_Editor.MemoryScanner.ProcessMemoryReader::WriteProcessMemory
+1394,FM_Editor.MemoryScanner.MemoryFreeze::timer_Elapsed,cadeia sem raiz,IL_00B6,ldarg.0,,
+1394,FM_Editor.MemoryScanner.MemoryFreeze::timer_Elapsed,cadeia sem raiz,IL_00B7,ldfld,0x040005C4,FM_Editor.MemoryScanner.MemoryFreeze::records
+1394,FM_Editor.MemoryScanner.MemoryFreeze::timer_Elapsed,cadeia sem raiz,IL_00BC,ldloc.1,,
+1394,FM_Editor.MemoryScanner.MemoryFreeze::timer_Elapsed,cadeia sem raiz,IL_00BD,callvirt,0x0A0002AB,class System.Collections.Generic.List`1<valuetype FM_Editor.MemoryScanner.MemoryFreeze+memoryRecord>::get_Item
+1394,FM_Editor.MemoryScanner.MemoryFreeze::timer_Elapsed,cadeia sem raiz,IL_00C2,ldfld,0x040005CB,FM_Editor.MemoryScanner.MemoryFreeze+memoryRecord::type
+1394,FM_Editor.MemoryScanner.MemoryFreeze::timer_Elapsed,cadeia sem raiz,IL_00C7,ldc.i4.8,,
+1394,FM_Editor.MemoryScanner.MemoryFreeze::timer_Elapsed,cadeia sem raiz,IL_00C8,bne.un.s,IL_0108,
+1394,FM_Editor.MemoryScanner.MemoryFreeze::timer_Elapsed,cadeia sem raiz,IL_00CA,ldarg.0,,
+1394,FM_Editor.MemoryScanner.MemoryFreeze::timer_Elapsed,cadeia sem raiz,IL_00CB,ldfld,0x040005C5,FM_Editor.MemoryScanner.MemoryFreeze::writer
+1394,FM_Editor.MemoryScanner.MemoryFreeze::timer_Elapsed,cadeia sem raiz,IL_00D0,ldarg.0,,
+1394,FM_Editor.MemoryScanner.MemoryFreeze::timer_Elapsed,cadeia sem raiz,IL_00D1,ldfld,0x040005C4,FM_Editor.MemoryScanner.MemoryFreeze::records
+1394,FM_Editor.MemoryScanner.MemoryFreeze::timer_Elapsed,cadeia sem raiz,IL_00D6,ldloc.1,,
+1394,FM_Editor.MemoryScanner.MemoryFreeze::timer_Elapsed,cadeia sem raiz,IL_00D7,callvirt,0x0A0002AB,class System.Collections.Generic.List`1<valuetype FM_Editor.MemoryScanner.MemoryFreeze+memoryRecord>::get_Item
+1394,FM_Editor.MemoryScanner.MemoryFreeze::timer_Elapsed,cadeia sem raiz,IL_00DC,ldfld,0x040005CA,FM_Editor.MemoryScanner.MemoryFreeze+memoryRecord::address
+1394,FM_Editor.MemoryScanner.MemoryFreeze::timer_Elapsed,cadeia sem raiz,IL_00E1,call,0x0A00029B,System.IntPtr::op_Explicit
+1394,FM_Editor.MemoryScanner.MemoryFreeze::timer_Elapsed,cadeia sem raiz,IL_00E6,ldarg.0,,
+1394,FM_Editor.MemoryScanner.MemoryFreeze::timer_Elapsed,cadeia sem raiz,IL_00E7,ldfld,0x040005C4,FM_Editor.MemoryScanner.MemoryFreeze::records
+1394,FM_Editor.MemoryScanner.MemoryFreeze::timer_Elapsed,cadeia sem raiz,IL_00EC,ldloc.1,,
+1394,FM_Editor.MemoryScanner.MemoryFreeze::timer_Elapsed,cadeia sem raiz,IL_00ED,callvirt,0x0A0002AB,class System.Collections.Generic.List`1<valuetype FM_Editor.MemoryScanner.MemoryFreeze+memoryRecord>::get_Item
+1394,FM_Editor.MemoryScanner.MemoryFreeze::timer_Elapsed,cadeia sem raiz,IL_00F2,ldfld,0x040005CC,FM_Editor.MemoryScanner.MemoryFreeze+memoryRecord::value
+1394,FM_Editor.MemoryScanner.MemoryFreeze::timer_Elapsed,cadeia sem raiz,IL_00F7,unbox.any,0x010000E2,System.Int64
+1394,FM_Editor.MemoryScanner.MemoryFreeze::timer_Elapsed,cadeia sem raiz,IL_00FC,call,0x0A000042,System.BitConverter::GetBytes
+1394,FM_Editor.MemoryScanner.MemoryFreeze::timer_Elapsed,cadeia sem raiz,IL_0101,ldloca.s,0,
+1394,FM_Editor.MemoryScanner.MemoryFreeze::timer_Elapsed,cadeia sem raiz,IL_0103,callvirt,0x06000585,FM_Editor.MemoryScanner.ProcessMemoryReader::WriteProcessMemory
+1394,FM_Editor.MemoryScanner.MemoryFreeze::timer_Elapsed,cadeia sem raiz,IL_0108,ldloc.1,,
+1394,FM_Editor.MemoryScanner.MemoryFreeze::timer_Elapsed,cadeia sem raiz,IL_0109,ldc.i4.1,,
+1394,FM_Editor.MemoryScanner.MemoryFreeze::timer_Elapsed,cadeia sem raiz,IL_010A,add,,
+1394,FM_Editor.MemoryScanner.MemoryFreeze::timer_Elapsed,cadeia sem raiz,IL_010B,stloc.1,,
+1394,FM_Editor.MemoryScanner.MemoryFreeze::timer_Elapsed,cadeia sem raiz,IL_010C,ldloc.1,,
+1394,FM_Editor.MemoryScanner.MemoryFreeze::timer_Elapsed,cadeia sem raiz,IL_010D,ldarg.0,,
+1394,FM_Editor.MemoryScanner.MemoryFreeze::timer_Elapsed,cadeia sem raiz,IL_010E,ldfld,0x040005C4,FM_Editor.MemoryScanner.MemoryFreeze::records
+1394,FM_Editor.MemoryScanner.MemoryFreeze::timer_Elapsed,cadeia sem raiz,IL_0113,callvirt,0x0A0002AA,class System.Collections.Generic.List`1<valuetype FM_Editor.MemoryScanner.MemoryFreeze+memoryRecord>::get_Count
+1394,FM_Editor.MemoryScanner.MemoryFreeze::timer_Elapsed,cadeia sem raiz,IL_0118,blt,IL_0012,
+1394,FM_Editor.MemoryScanner.MemoryFreeze::timer_Elapsed,cadeia sem raiz,IL_011D,ldarg.0,,
+1394,FM_Editor.MemoryScanner.MemoryFreeze::timer_Elapsed,cadeia sem raiz,IL_011E,ldfld,0x040005C5,FM_Editor.MemoryScanner.MemoryFreeze::writer
+1394,FM_Editor.MemoryScanner.MemoryFreeze::timer_Elapsed,cadeia sem raiz,IL_0123,callvirt,0x06000582,FM_Editor.MemoryScanner.ProcessMemoryReader::CloseHandle
+1394,FM_Editor.MemoryScanner.MemoryFreeze::timer_Elapsed,cadeia sem raiz,IL_0128,ret,,
+1395,FM_Editor.MemoryScanner.MemoryFreeze+MemoryRecords::get_Address,sem entrada,IL_0000,ldarg.0,,
+1395,FM_Editor.MemoryScanner.MemoryFreeze+MemoryRecords::get_Address,sem entrada,IL_0001,ldfld,0x040005C7,FM_Editor.MemoryScanner.MemoryFreeze+MemoryRecords::address
+1395,FM_Editor.MemoryScanner.MemoryFreeze+MemoryRecords::get_Address,sem entrada,IL_0006,ret,,
+1396,FM_Editor.MemoryScanner.MemoryFreeze+MemoryRecords::get_Value,sem entrada,IL_0000,ldarg.0,,
+1396,FM_Editor.MemoryScanner.MemoryFreeze+MemoryRecords::get_Value,sem entrada,IL_0001,ldfld,0x040005C8,FM_Editor.MemoryScanner.MemoryFreeze+MemoryRecords::value
+1396,FM_Editor.MemoryScanner.MemoryFreeze+MemoryRecords::get_Value,sem entrada,IL_0006,ret,,
+1397,FM_Editor.MemoryScanner.MemoryFreeze+MemoryRecords::get_Type,sem entrada,IL_0000,ldarg.0,,
+1397,FM_Editor.MemoryScanner.MemoryFreeze+MemoryRecords::get_Type,sem entrada,IL_0001,ldfld,0x040005C9,FM_Editor.MemoryScanner.MemoryFreeze+MemoryRecords::type
+1397,FM_Editor.MemoryScanner.MemoryFreeze+MemoryRecords::get_Type,sem entrada,IL_0006,ret,,

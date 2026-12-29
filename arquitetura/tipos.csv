@@ -1,0 +1,101 @@
+token,nome,grupo,papel,base,interfaces,titular,campos,metodos,propriedades,eventos
+0x02000001,<Module>,Aplicação,Módulo CLI,,,,0,0,0,0
+0x02000002,FMRTE.UserControls.commonUserControl,Controles,Base dos controles de edição,System.Windows.Forms.UserControl,,,1,7,0,0
+0x02000003,FM_Editor.UserControls.playersPrefMoves,Controles,Movimentos preferidos,FMRTE.UserControls.commonUserControl,,,18,23,0,0
+0x02000004,FMRTE.UserControls.clickableLabel,Controles,Rótulo interativo,System.Windows.Forms.UserControl,,,5,31,13,0
+0x02000005,FM_Editor.frmOptions,Aplicação,Opções,System.Windows.Forms.Form,,,11,10,0,0
+0x02000006,FMRTE.Properties.Resources,Aplicação,Recursos,System.Object,,,2,4,2,0
+0x02000007,FM_Editor.frmLoading,Aplicação,Janela de carregamento,System.Windows.Forms.Form,,,3,7,0,0
+0x02000008,FMRTE.frmMain,Aplicação,Janela principal,System.Windows.Forms.Form,,,43,92,0,0
+0x02000009,FMRTE.frmMain+frmLoadingDel,Aplicação,Callback de carregamento,System.MulticastDelegate,,0x02000008,0,4,0,0
+0x0200000A,FMRTE.frmMain+Progress,Aplicação,Callback de progresso,System.MulticastDelegate,,0x02000008,0,4,0,0
+0x0200000B,FM_Editor.UserControls.staffAttributes,Controles,Atributos da comissão,FMRTE.UserControls.commonUserControl,,,92,28,0,0
+0x0200000C,FM_Editor.UserControls.clubsAffiliations,Controles,Filiações de clubes,FMRTE.UserControls.commonUserControl,,,18,19,0,0
+0x0200000D,FMRTE.UserControls.leagueStandings,Controles,Classificação da liga,FMRTE.UserControls.commonUserControl,,,24,7,0,0
+0x0200000E,FM_Editor.UserControls.staffInformation,Controles,Dados da comissão,FMRTE.UserControls.commonUserControl,,,65,28,0,0
+0x0200000F,FM_Editor.UserControls.contractsInformation,Controles,Contratos na interface,FMRTE.UserControls.commonUserControl,,,45,22,0,0
+0x02000010,FM_Editor.UserControls.contractsInformation+TransfStatus,Controles,Estado de transferência,System.Enum,,0x0200000F,8,0,0,0
+0x02000011,FMRTE.GameClasses.Leagues,Instituições,Acesso às ligas,System.Object,,,14,15,2,0
+0x02000012,FMRTE.GameClasses.League,Instituições,Liga,System.Object,,,6,5,2,0
+0x02000013,FMRTE.GameClasses.Standing,Instituições,Linha da classificação,System.Object,,,10,21,10,0
+0x02000014,FMRTE.GameClasses.Contract,Pessoas,Contrato,System.Object,,,16,31,13,0
+0x02000015,FMRTE.GameClasses.LoanContract,Pessoas,Empréstimo,FMRTE.GameClasses.Contract,,,1,6,1,0
+0x02000016,FMRTE.GameClasses.Contracts,Pessoas,Acesso aos contratos,System.Object,,,17,5,0,0
+0x02000017,FM_Editor.UserControls.playersPositions,Controles,Posições na interface,FMRTE.UserControls.commonUserControl,,,71,26,0,0
+0x02000018,FM_Editor.UserControls.personInformation,Controles,Informações pessoais,FMRTE.UserControls.commonUserControl,,,72,30,0,0
+0x02000019,FM_Editor.SerializationMethod,Configuração,Modo de serialização,System.Enum,,,3,0,0,0
+0x0200001A,FM_Editor.CustomXmlSerializer,Configuração,Serialização XML,System.Object,,,4,56,5,0
+0x0200001B,FM_Editor.searchForm,Aplicação,Janela de busca,System.Windows.Forms.Form,,,10,17,0,0
+0x0200001C,FM_Editor.searchForm+SearchType,Aplicação,Categoria de busca,System.Enum,,0x0200001B,8,0,0,0
+0x0200001D,FMRTE.Program,Aplicação,Entrada do programa,System.Object,,,0,1,0,0
+0x0200001E,FMRTE.GameClasses.Nations,Instituições,Acesso às nações,System.Object,,,11,18,2,0
+0x0200001F,FMRTE.GameClasses.Nation,Instituições,Nação,System.Object,,,5,3,0,0
+0x02000020,FMRTE.GameClasses.NationInformation,Instituições,Dados nacionais,System.Object,,,9,21,9,0
+0x02000021,FM_Editor.UserControls.relation,Controles,Controle de uma relação,FMRTE.UserControls.commonUserControl,,,10,20,0,0
+0x02000022,FM_Editor.UserControls.relation+RelType,Controles,Categoria de relação,System.Enum,,0x02000021,4,0,0,0
+0x02000023,FM_Editor.UserControls.Type,Controles,Categoria usada na interface,System.Enum,,,4,0,0,0
+0x02000024,FM_Editor.UserControls.clubInformation,Controles,Dados de clube na interface,FMRTE.UserControls.commonUserControl,,,56,17,0,0
+0x02000025,FM_Editor.ScanFunctions,Memória,Coordenação da varredura,System.Object,,,14,36,0,2
+0x02000026,FM_Editor.ScanFunctions+ScanProgressedEventHandler,Memória,Callback de progresso,System.MulticastDelegate,,0x02000025,0,4,0,0
+0x02000027,FM_Editor.ScanFunctions+ScanProgressComplete,Memória,Callback de conclusão,System.MulticastDelegate,,0x02000025,0,4,0,0
+0x02000028,FM_Editor.Multilang,Configuração,Localização,System.Object,,,1,7,0,0
+0x02000029,FM_Editor.Language,Configuração,Idioma,System.Object,System.Xml.Serialization.IXmlSerializable,,2,8,2,0
+0x0200002A,FM_Editor.AppConfig,Configuração,Configuração global,System.Object,,,2,3,0,0
+0x0200002B,FM_Editor.GameCurrencies,Configuração,Moeda,System.Enum,,,4,0,0,0
+0x0200002C,FM_Editor.Config,Configuração,Configuração serializável,System.Object,System.Xml.Serialization.IXmlSerializable,,4,12,4,0
+0x0200002D,FMRTE.GameClasses.Personality,Pessoas,Personalidade,System.Object,,,9,21,9,0
+0x0200002E,FMRTE.GameClasses.PlayerInfo,Pessoas,Informações do jogador,System.Object,,,22,43,20,0
+0x0200002F,FMRTE.GameClasses.Player,Pessoas,Jogador,System.Object,System.IDisposable,,20,33,14,0
+0x02000030,FMRTE.GameClasses.Players,Pessoas,Acesso aos jogadores,System.Object,,,126,40,2,0
+0x02000031,FMRTE.GameClasses.Positions,Pessoas,Posições,System.Object,,,26,56,26,0
+0x02000032,FMRTE.GameClasses.PlayerAttributes,Pessoas,Atributos de jogador,System.Object,,,56,114,55,0
+0x02000033,FMRTE.GameClasses.GameVersions,Suporte,Versão do jogo,System.Enum,,,5,0,0,0
+0x02000034,FMRTE.GameClasses.GameSetup,Suporte,Seleção de versão,System.Object,,,2,3,0,0
+0x02000035,FMRTE.GameClasses.Clubs,Instituições,Acesso aos clubes,System.Object,,,34,24,2,0
+0x02000036,FMRTE.GameClasses.Teams,Instituições,Acesso às equipes,System.Object,,,23,21,2,0
+0x02000037,FMRTE.GameClasses.ClubFinances,Instituições,Finanças do clube,System.Object,,,7,18,7,0
+0x02000038,FMRTE.GameClasses.Club,Instituições,Clube,System.Object,,,22,29,15,0
+0x02000039,FMRTE.GameClasses.Affiliations,Instituições,Conjunto de filiações,System.Object,,,3,3,0,0
+0x0200003A,FMRTE.GameClasses.Affiliation,Instituições,Filiação,System.Object,,,8,3,0,0
+0x0200003B,FMRTE.GameClasses.Stadium,Instituições,Estádio,System.Object,,,8,16,7,0
+0x0200003C,FMRTE.GameClasses.PlayersList,Pessoas,Carregamento da lista de jogadores,System.Object,,,2,2,0,0
+0x0200003D,FM_Editor.UserControls.cloneCenter,Controles,Central de clonagem,FMRTE.UserControls.commonUserControl,,,12,10,0,0
+0x0200003E,FMRTE.GameClasses.Common,Suporte,Utilitários comuns,System.Object,,,2,13,0,0
+0x0200003F,FMRTE.GameClasses.Common+SortByKeyComparer`2,Suporte,Comparação por chave,System.Object,"class System.Collections.Generic.IComparer`1<valuetype System.Collections.Generic.KeyValuePair`2<!0, !1>>",0x0200003E,0,2,0,0
+0x02000040,FMRTE.GameClasses.Common+SortByValueComparer`2,Suporte,Comparação por valor,System.Object,"class System.Collections.Generic.IComparer`1<valuetype System.Collections.Generic.KeyValuePair`2<!0, !1>>",0x0200003E,0,2,0,0
+0x02000041,FMRTE.GameClasses.Common+ValuePair,Suporte,Par de valores,System.Object,,0x0200003E,2,5,2,0
+0x02000042,FM_Editor.UserControls.playersAttributes,Controles,Atributos na interface,FMRTE.UserControls.commonUserControl,,,125,24,0,0
+0x02000043,FMRTE.UserControls.clubsPlayers,Controles,Elenco na interface,FMRTE.UserControls.commonUserControl,,,20,12,0,0
+0x02000044,FM_Editor.UserControls.relations,Controles,Conjunto de relações na interface,FMRTE.UserControls.commonUserControl,,,7,9,0,0
+0x02000045,FM_Editor.UserControls.nationsInformation,Controles,Dados nacionais na interface,FMRTE.UserControls.commonUserControl,,,33,7,0,0
+0x02000046,FMRTE.Properties.Settings,Aplicação,Preferências de aplicação,System.Configuration.ApplicationSettingsBase,,,1,3,1,0
+0x02000047,FMRTE.GameClasses.Persons,Pessoas,Acesso às pessoas,System.Object,,,109,28,2,0
+0x02000048,FMRTE.GameClasses.Coach,Pessoas,Técnico,System.Object,,,28,40,20,0
+0x02000049,FMRTE.GameClasses.CoachAttributes,Pessoas,Atributos do técnico,System.Object,,,41,83,40,0
+0x0200004A,FMRTE.GameClasses.Relations,Pessoas,Conjunto de relações,System.Object,,,3,5,1,0
+0x0200004B,FMRTE.GameClasses.Relation,Pessoas,Relação,System.Object,,,5,11,4,0
+0x0200004C,FM_Editor.MemoryScanner.RegularMemoryScan,Memória,Varredura regular,System.Object,,,12,16,0,3
+0x0200004D,FM_Editor.MemoryScanner.RegularMemoryScan+ScanProgressedEventHandler,Memória,Callback de progresso,System.MulticastDelegate,,0x0200004C,0,4,0,0
+0x0200004E,FM_Editor.MemoryScanner.RegularMemoryScan+ScanCompletedEventHandler,Memória,Callback de conclusão,System.MulticastDelegate,,0x0200004C,0,4,0,0
+0x0200004F,FM_Editor.MemoryScanner.RegularMemoryScan+ScanCanceledEventHandler,Memória,Callback de cancelamento,System.MulticastDelegate,,0x0200004C,0,4,0,0
+0x02000050,FM_Editor.MemoryScanner.IrregularMemoryScan,Memória,Varredura irregular,System.Object,,,9,14,0,3
+0x02000051,FM_Editor.MemoryScanner.IrregularMemoryScan+ScanProgressedEventHandler,Memória,Callback de progresso,System.MulticastDelegate,,0x02000050,0,4,0,0
+0x02000052,FM_Editor.MemoryScanner.IrregularMemoryScan+ScanCompletedEventHandler,Memória,Callback de conclusão,System.MulticastDelegate,,0x02000050,0,4,0,0
+0x02000053,FM_Editor.MemoryScanner.IrregularMemoryScan+ScanCanceledEventHandler,Memória,Callback de cancelamento,System.MulticastDelegate,,0x02000050,0,4,0,0
+0x02000054,FM_Editor.MemoryScanner.MemoryFreeze,Memória,Controle de congelamento,System.Object,,,3,8,1,0
+0x02000055,FM_Editor.MemoryScanner.MemoryFreeze+MemoryRecords,Memória,Estrutura de registros,System.ValueType,,0x02000054,3,3,3,0
+0x02000056,FM_Editor.MemoryScanner.MemoryFreeze+memoryRecord,Memória,Registro em memória,System.ValueType,,0x02000054,3,0,0,0
+0x02000057,FM_Editor.MemoryScanner.MemoryFreeze+DataType,Memória,Categoria de dado,System.Enum,,0x02000054,4,0,0,0
+0x02000058,FM_Editor.MemoryScanner.ScanProgressChangedEventArgs,Memória,Argumentos de progresso,System.EventArgs,,,1,3,1,0
+0x02000059,FM_Editor.MemoryScanner.ScanCompletedEventArgs,Memória,Argumentos de conclusão,System.EventArgs,,,1,3,1,0
+0x0200005A,FM_Editor.MemoryScanner.ScanCanceledEventArgs,Memória,Argumentos de cancelamento,System.EventArgs,,,0,1,0,0
+0x0200005B,FM_Editor.MemoryScanner.ProcessMemoryReader,Memória,Leitor de processo,System.Object,,,5,10,1,0
+0x0200005C,FM_Editor.MemoryScanner.ProcessMemoryReader+ProcessMemoryReaderApi,Memória,Interoperabilidade nativa,System.Object,,0x0200005B,0,7,0,0
+0x0200005D,FM_Editor.MemoryScanner.ProcessMemoryReader+ProcessMemoryReaderApi+ProcessAccessType,Memória,Direitos de acesso,System.Enum,,0x0200005C,12,0,0,0
+0x0200005E,FM_Editor.MemoryScanner.ProcessMemoryReader+ProcessMemoryReaderApi+_PROCESSOR_INFO_UNION,Memória,União de processador,System.ValueType,,0x0200005C,3,0,0,0
+0x0200005F,FM_Editor.MemoryScanner.ProcessMemoryReader+ProcessMemoryReaderApi+MEMORY_BASIC_INFORMATION,Memória,Informações da região,System.ValueType,,0x0200005C,7,0,0,0
+0x02000060,FM_Editor.MemoryScanner.ProcessMemoryReader+ProcessMemoryReaderApi+SYSTEM_INFO,Memória,Informações do sistema,System.ValueType,,0x0200005C,10,0,0,0
+0x02000061,FM_Editor.MemoryScanner.ProcessMemoryReader+ProcessMemoryReaderApi+MEMORY_STATE,Memória,Estado da memória,System.Enum,,0x0200005C,4,0,0,0
+0x02000062,FM_Editor.MemoryScanner.ProcessMemoryReader+ProcessMemoryReaderApi+MEMORY_TYPE,Memória,Tipo de memória,System.Enum,,0x0200005C,4,0,0,0
+0x02000063,FM_Editor.MemoryScanner.ProcessMemoryReader+ProcessMemoryReaderApi+MEMORY_PROTECT,Memória,Proteção da memória,System.Enum,,0x0200005C,13,0,0,0
+0x02000064,<PrivateImplementationDetails>{D2B4A5D9-985D-4492-9603-7AFF23790645},Aplicação,Detalhes do compilador,System.Object,,,6,0,0,0

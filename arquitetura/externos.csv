@@ -1,0 +1,265 @@
+token,tipo,assembly,origens
+0x01000001,System.Windows.Forms.UserControl,System.Windows.Forms,0x02000002 0x02000003 0x02000004 0x02000008 0x0200000B 0x0200000C 0x0200000D 0x0200000E 0x0200000F 0x02000017 0x02000018 0x02000021 0x02000024 0x0200003D 0x02000042 0x02000044 0x02000045
+0x01000002,System.Windows.Forms.Form,System.Windows.Forms,0x02000005 0x02000007 0x02000008 0x0200000C 0x0200000E 0x02000018 0x0200001B 0x02000021 0x0200003D
+0x01000003,System.Object,mscorlib,0x02000006 0x02000008 0x0200000F 0x02000011 0x02000012 0x02000013 0x02000014 0x02000016 0x0200001A 0x0200001B 0x0200001D 0x0200001E 0x0200001F 0x02000020 0x02000025 0x02000028 0x02000029 0x0200002A 0x0200002C 0x0200002D 0x0200002E 0x0200002F 0x02000030 0x02000031 0x02000032 0x02000034 0x02000035 0x02000036 0x02000037 0x02000038 0x02000039 0x0200003A 0x0200003B 0x0200003C 0x0200003D 0x0200003E 0x0200003F 0x02000040 0x02000041 0x02000043 0x02000047 0x02000048 0x02000049 0x0200004A 0x0200004B 0x0200004C 0x02000050 0x02000054 0x0200005B 0x0200005C 0x02000064
+0x01000004,System.MulticastDelegate,mscorlib,0x02000009 0x0200000A 0x02000026 0x02000027 0x0200004D 0x0200004E 0x0200004F 0x02000051 0x02000052 0x02000053
+0x01000005,System.Enum,mscorlib,0x02000005 0x0200000F 0x02000010 0x02000019 0x0200001A 0x0200001C 0x02000022 0x02000023 0x0200002B 0x02000033 0x02000057 0x0200005D 0x02000061 0x02000062 0x02000063
+0x01000006,System.Xml.Serialization.IXmlSerializable,System.Xml,0x02000029 0x0200002C
+0x01000007,System.IDisposable,mscorlib,0x02000002 0x02000003 0x02000004 0x02000005 0x02000007 0x02000008 0x0200000B 0x0200000C 0x0200000D 0x0200000E 0x0200000F 0x02000017 0x02000018 0x0200001A 0x0200001B 0x02000021 0x02000024 0x0200002F 0x0200003D 0x02000042 0x02000043 0x02000044 0x02000045 0x0200004C
+0x01000008,System.Collections.Generic.IComparer`1,mscorlib,
+0x01000009,System.Collections.Generic.KeyValuePair`2,mscorlib,0x02000008 0x0200000C 0x0200000E 0x02000018 0x0200001B 0x0200001E 0x02000025 0x02000030 0x02000035 0x0200003D 0x0200003F 0x02000040 0x02000043 0x02000047 0x0200004C 0x0200005B
+0x0100000A,System.Configuration.ApplicationSettingsBase,System,0x02000046
+0x0100000B,System.ValueType,mscorlib,0x02000055 0x02000056 0x0200005E 0x0200005F 0x02000060
+0x0100000C,System.EventArgs,mscorlib,0x02000003 0x02000005 0x02000007 0x02000008 0x0200000B 0x0200000C 0x0200000E 0x0200000F 0x02000017 0x02000018 0x0200001B 0x02000021 0x02000024 0x0200003D 0x02000042 0x02000043 0x02000044 0x02000058 0x02000059 0x0200005A
+0x0100000D,System.ComponentModel.IContainer,System,0x02000002 0x02000003 0x02000004 0x02000005 0x02000007 0x02000008 0x0200000B 0x0200000C 0x0200000D 0x0200000E 0x0200000F 0x02000017 0x02000018 0x0200001B 0x02000021 0x02000024 0x0200003D 0x02000042 0x02000043 0x02000044 0x02000045
+0x0100000E,System.Windows.Forms.CheckedListBox,System.Windows.Forms,0x02000003 0x0200000C 0x0200000F 0x0200003D
+0x0100000F,System.Windows.Forms.GroupBox,System.Windows.Forms,0x02000003 0x0200000E 0x0200000F 0x02000017 0x02000018 0x02000024 0x0200003D 0x02000042 0x02000045
+0x01000010,System.Windows.Forms.Button,System.Windows.Forms,0x02000003 0x02000005 0x02000008 0x0200000B 0x0200000C 0x0200000E 0x0200000F 0x02000017 0x02000018 0x0200001B 0x02000021 0x0200003D 0x02000042 0x02000043
+0x01000011,System.Collections.BitArray,mscorlib,0x02000003 0x0200000C 0x0200000F
+0x01000012,System.Windows.Forms.LinkLabel,System.Windows.Forms,0x02000004
+0x01000013,System.Drawing.Font,System.Drawing,0x02000003 0x02000004 0x02000007 0x02000008 0x0200000B 0x0200000C 0x0200000D 0x0200000E 0x0200000F 0x02000017 0x02000018 0x02000024 0x0200003D 0x0200003E 0x02000042 0x02000043 0x02000044 0x02000045
+0x01000014,System.Drawing.Color,System.Drawing,0x02000003 0x02000004 0x02000007 0x02000008 0x0200000B 0x0200000C 0x0200000E 0x0200000F 0x02000017 0x02000018 0x02000024 0x0200003D 0x0200003E 0x02000042 0x02000044 0x02000045
+0x01000015,System.Windows.Forms.LinkBehavior,System.Windows.Forms,0x02000004
+0x01000016,System.Drawing.ContentAlignment,System.Drawing,0x02000004
+0x01000017,System.Windows.Forms.LinkArea,System.Windows.Forms,0x02000004 0x02000008 0x0200003E
+0x01000018,System.Windows.Forms.LinkLabelLinkClickedEventArgs,System.Windows.Forms,0x02000004
+0x01000019,System.Windows.Forms.MouseEventArgs,System.Windows.Forms,0x02000004 0x02000008
+0x0100001A,System.Windows.Forms.ComboBox,System.Windows.Forms,0x02000005 0x0200000C 0x0200000E 0x0200000F 0x02000018 0x02000021 0x02000024 0x02000043 0x02000045
+0x0100001B,System.Windows.Forms.Label,System.Windows.Forms,0x02000004 0x02000005 0x02000007 0x02000008 0x0200000B 0x0200000C 0x0200000E 0x0200000F 0x02000017 0x02000018 0x0200001B 0x02000021 0x02000024 0x0200003D 0x02000042 0x02000044 0x02000045
+0x0100001C,System.Windows.Forms.CheckBox,System.Windows.Forms,0x02000005 0x02000018 0x02000024
+0x0100001D,System.Resources.ResourceManager,mscorlib,0x02000006 0x02000007 0x02000008 0x0200000C 0x0200000E 0x02000018 0x0200001B 0x02000021 0x0200003D
+0x0100001E,System.Globalization.CultureInfo,mscorlib,0x02000006 0x0200000C 0x02000024
+0x0100001F,System.Windows.Forms.ProgressBar,System.Windows.Forms,0x02000007 0x02000008
+0x01000020,System.Windows.Forms.TabControl,System.Windows.Forms,0x02000008
+0x01000021,System.Windows.Forms.TabPage,System.Windows.Forms,0x02000008
+0x01000022,System.Windows.Forms.TreeView,System.Windows.Forms,0x02000008
+0x01000023,System.Windows.Forms.TextBox,System.Windows.Forms,0x02000008 0x0200000B 0x0200000C 0x0200000E 0x0200000F 0x02000017 0x02000018 0x0200001B 0x02000021 0x02000024 0x02000042 0x02000045
+0x01000024,System.Windows.Forms.ListBox,System.Windows.Forms,0x02000003 0x02000008 0x0200000C 0x0200000F 0x0200001B 0x0200003D 0x02000043
+0x01000025,System.Windows.Forms.Panel,System.Windows.Forms,0x02000008
+0x01000026,System.Windows.Forms.PictureBox,System.Windows.Forms,0x02000008 0x0200003D
+0x01000027,System.Windows.Forms.ImageList,System.Windows.Forms,0x02000008
+0x01000028,System.Windows.Forms.NotifyIcon,System.Windows.Forms,0x02000008
+0x01000029,System.Windows.Forms.StatusStrip,System.Windows.Forms,0x02000008
+0x0100002A,System.Windows.Forms.ToolStripProgressBar,System.Windows.Forms,0x02000008
+0x0100002B,System.Windows.Forms.ToolStripStatusLabel,System.Windows.Forms,0x02000008
+0x0100002C,System.Windows.Forms.ToolTip,System.Windows.Forms,0x02000008 0x0200003D
+0x0100002D,System.Threading.Mutex,mscorlib,0x02000008 0x02000025 0x0200004C 0x0200005B
+0x0100002E,System.ComponentModel.RunWorkerCompletedEventArgs,System,0x02000008
+0x0100002F,System.ComponentModel.DoWorkEventArgs,System,0x02000008
+0x01000030,System.Windows.Forms.TreeNodeCollection,System.Windows.Forms,0x02000008
+0x01000031,System.Windows.Forms.Control,System.Windows.Forms,0x02000003 0x02000004 0x02000005 0x02000007 0x02000008 0x0200000B 0x0200000C 0x0200000D 0x0200000E 0x0200000F 0x02000017 0x02000018 0x0200001B 0x02000021 0x02000024 0x0200003D 0x0200003E 0x02000042 0x02000043 0x02000044 0x02000045
+0x01000032,System.Windows.Forms.TreeViewEventArgs,System.Windows.Forms,0x02000008
+0x01000033,System.Drawing.Point,System.Drawing,0x02000003 0x02000004 0x02000005 0x02000007 0x02000008 0x0200000B 0x0200000C 0x0200000D 0x0200000E 0x0200000F 0x02000017 0x02000018 0x0200001B 0x02000021 0x02000024 0x0200003D 0x0200003E 0x02000042 0x02000043 0x02000044 0x02000045
+0x01000034,System.IAsyncResult,mscorlib,0x02000009 0x0200000A 0x02000026 0x02000027 0x0200004D 0x0200004E 0x0200004F 0x02000051 0x02000052 0x02000053
+0x01000035,System.AsyncCallback,mscorlib,0x02000009 0x0200000A 0x02000026 0x02000027 0x0200004D 0x0200004E 0x0200004F 0x02000051 0x02000052 0x02000053
+0x01000036,System.Windows.Forms.DateTimePicker,System.Windows.Forms,0x0200000C 0x0200000E 0x0200000F 0x02000018
+0x01000037,System.Windows.Forms.KeyPressEventArgs,System.Windows.Forms,0x0200000C 0x02000024
+0x01000038,System.Windows.Forms.DataGridView,System.Windows.Forms,0x0200000D 0x02000043
+0x01000039,System.Windows.Forms.BindingSource,System.Windows.Forms,0x0200000D 0x02000043
+0x0100003A,System.Windows.Forms.DataGridViewTextBoxColumn,System.Windows.Forms,0x0200000D 0x02000043
+0x0100003B,System.Windows.Forms.DataGridViewCellEventArgs,System.Windows.Forms,0x0200000D 0x02000043
+0x0100003C,System.Reflection.BindingFlags,mscorlib,0x0200001A
+0x0100003D,System.Xml.XmlReader,System.Xml,0x0200001A 0x02000028 0x02000029 0x0200002A 0x0200002C
+0x0100003E,System.Xml.XmlNode,System.Xml,0x0200001A
+0x0100003F,System.Xml.XmlDocument,System.Xml,0x0200001A
+0x01000040,System.Text.StringBuilder,mscorlib,0x0200001A 0x02000028 0x0200002A
+0x01000041,System.Xml.XmlWriter,System.Xml,0x0200001A 0x02000028 0x02000029 0x0200002A 0x0200002C
+0x01000042,System.Array,mscorlib,0x0200000F 0x0200001A 0x0200004C
+0x01000043,System.Type,mscorlib,0x02000005 0x02000006 0x02000007 0x02000008 0x0200000C 0x0200000D 0x0200000E 0x0200000F 0x02000018 0x0200001A 0x0200001B 0x02000021 0x0200003D 0x02000043
+0x01000044,System.Collections.SortedList,mscorlib,0x0200001A 0x02000028 0x02000029
+0x01000045,System.Reflection.MemberInfo,mscorlib,0x0200001A
+0x01000046,System.Reflection.Assembly,mscorlib,0x0200001A
+0x01000047,System.Reflection.FieldInfo,mscorlib,0x0200001A
+0x01000048,System.Reflection.PropertyInfo,mscorlib,0x0200001A
+0x01000049,System.Collections.Generic.List`1,mscorlib,0x0200000E 0x02000018 0x0200001B 0x02000025 0x02000047 0x0200004C 0x02000050 0x02000054 0x0200005B
+0x0100004A,System.Collections.ArrayList,mscorlib,0x02000008 0x0200000F 0x0200001B 0x0200001E 0x02000025 0x02000030 0x02000035 0x02000047
+0x0100004B,System.Diagnostics.Process,System,0x02000008 0x02000025 0x0200004C 0x02000050 0x02000054 0x0200005B
+0x0100004C,System.Diagnostics.Stopwatch,System,0x02000008 0x02000025 0x02000030 0x02000047 0x0200004C
+0x0100004D,System.Xml.Schema.XmlSchema,System.Xml,0x02000029 0x0200002C
+0x0100004E,System.DateTime,mscorlib,0x02000008 0x0200000C 0x0200000E 0x0200000F 0x02000018 0x0200001A 0x0200003E 0x02000043
+0x0100004F,System.Windows.Forms.FlowLayoutPanel,System.Windows.Forms,0x02000044
+0x01000050,System.Threading.Thread,mscorlib,0x02000025 0x0200004C 0x02000050
+0x01000051,System.Timers.Timer,System,0x02000054
+0x01000052,System.Timers.ElapsedEventArgs,System,0x02000054
+0x01000053,System.Runtime.InteropServices.OutAttribute,mscorlib,
+0x01000054,System.Runtime.InteropServices.InAttribute,mscorlib,
+0x01000055,System.Runtime.InteropServices.MarshalAsAttribute,mscorlib,
+0x01000056,System.Runtime.InteropServices.UnmanagedType,mscorlib,
+0x01000057,System.Reflection.AssemblyTitleAttribute,mscorlib,
+0x01000058,System.Reflection.AssemblyDescriptionAttribute,mscorlib,
+0x01000059,System.Reflection.AssemblyConfigurationAttribute,mscorlib,
+0x0100005A,System.Reflection.AssemblyCompanyAttribute,mscorlib,
+0x0100005B,System.Reflection.AssemblyProductAttribute,mscorlib,
+0x0100005C,System.Reflection.AssemblyCopyrightAttribute,mscorlib,
+0x0100005D,System.Reflection.AssemblyTrademarkAttribute,mscorlib,
+0x0100005E,System.Reflection.AssemblyCultureAttribute,mscorlib,
+0x0100005F,System.Runtime.InteropServices.ComVisibleAttribute,mscorlib,
+0x01000060,System.Runtime.InteropServices.GuidAttribute,mscorlib,
+0x01000061,System.Reflection.AssemblyVersionAttribute,mscorlib,
+0x01000062,System.Reflection.AssemblyFileVersionAttribute,mscorlib,
+0x01000063,System.Diagnostics.DebuggableAttribute,mscorlib,
+0x01000064,System.Diagnostics.DebuggableAttribute+DebuggingModes,mscorlib,
+0x01000065,System.Runtime.CompilerServices.CompilationRelaxationsAttribute,mscorlib,
+0x01000066,System.Runtime.CompilerServices.RuntimeCompatibilityAttribute,mscorlib,
+0x01000067,System.Windows.Forms.ContainerControl,System.Windows.Forms,0x02000002 0x02000003 0x02000004 0x02000005 0x02000007 0x02000008 0x0200000B 0x0200000C 0x0200000D 0x0200000E 0x0200000F 0x02000017 0x02000018 0x0200001B 0x02000021 0x02000024 0x0200003D 0x0200003E 0x02000042 0x02000043 0x02000044 0x02000045
+0x01000068,System.ComponentModel.Container,System,0x02000002 0x02000008 0x0200000D 0x02000043
+0x01000069,System.Windows.Forms.AutoScaleMode,System.Windows.Forms,
+0x0100006A,System.Windows.Forms.DockStyle,System.Windows.Forms,
+0x0100006B,System.Windows.Forms.ListControl,System.Windows.Forms,0x02000003 0x02000005 0x02000008 0x0200000C 0x0200000E 0x0200000F 0x02000018 0x0200001B 0x02000021 0x02000024 0x0200003D 0x02000043 0x02000045
+0x0100006C,System.Drawing.Size,System.Drawing,0x02000003 0x02000004 0x02000005 0x02000007 0x02000008 0x0200000B 0x0200000C 0x0200000D 0x0200000E 0x0200000F 0x02000017 0x02000018 0x0200001B 0x02000021 0x02000024 0x0200003D 0x0200003E 0x02000042 0x02000043 0x02000044 0x02000045
+0x0100006D,System.Windows.Forms.Control+ControlCollection,System.Windows.Forms,0x02000003 0x02000004 0x02000005 0x02000007 0x02000008 0x0200000B 0x0200000C 0x0200000D 0x0200000E 0x0200000F 0x02000017 0x02000018 0x0200001B 0x02000021 0x02000024 0x0200003D 0x02000042 0x02000043 0x02000044 0x02000045
+0x0100006E,System.Drawing.FontStyle,System.Drawing,
+0x0100006F,System.Drawing.GraphicsUnit,System.Drawing,
+0x01000070,System.Windows.Forms.ButtonBase,System.Windows.Forms,0x02000003 0x02000005 0x02000008 0x0200000B 0x0200000C 0x0200000E 0x0200000F 0x02000017 0x02000018 0x0200001B 0x02000021 0x02000024 0x0200003D 0x02000042 0x02000043
+0x01000071,System.EventHandler,mscorlib,0x02000003 0x02000005 0x02000007 0x02000008 0x0200000B 0x0200000C 0x0200000E 0x0200000F 0x02000017 0x02000018 0x0200001B 0x02000021 0x02000024 0x0200003D 0x02000042 0x02000043 0x02000044
+0x01000072,System.Windows.Forms.FlatButtonAppearance,System.Windows.Forms,0x02000003 0x02000008 0x0200000B 0x0200000C 0x0200000E 0x02000017 0x02000018 0x0200001B 0x02000021 0x0200003D 0x02000042
+0x01000073,System.Drawing.SystemColors,System.Drawing,0x02000003 0x02000004 0x02000008 0x0200000B 0x0200000C 0x0200000D 0x0200000E 0x0200000F 0x02000017 0x02000018 0x02000021 0x02000024 0x02000042 0x02000043 0x02000045
+0x01000074,System.Windows.Forms.FlatStyle,System.Windows.Forms,
+0x01000075,System.Drawing.SizeF,System.Drawing,0x02000003 0x02000004 0x02000005 0x02000007 0x0200000B 0x0200000C 0x0200000D 0x0200000E 0x0200000F 0x02000017 0x02000018 0x0200001B 0x02000021 0x02000024 0x0200003D 0x02000042 0x02000043 0x02000044 0x02000045
+0x01000076,System.Windows.Forms.AutoSizeMode,System.Windows.Forms,
+0x01000077,System.Windows.Forms.CheckState,System.Windows.Forms,
+0x01000078,System.Windows.Forms.CheckedListBox+ObjectCollection,System.Windows.Forms,0x0200003D
+0x01000079,System.Windows.Forms.ListBox+ObjectCollection,System.Windows.Forms,0x02000003 0x02000008 0x0200000C 0x0200000F 0x0200001B 0x0200003D 0x02000043
+0x0100007A,System.Boolean,mscorlib,0x02000003 0x0200000F 0x0200001A
+0x0100007B,System.BitConverter,mscorlib,0x02000003 0x0200000C 0x0200000F 0x02000025 0x0200004C 0x02000050 0x02000054
+0x0100007C,System.Byte,mscorlib,0x02000003 0x0200000F 0x0200001A 0x02000021 0x02000025 0x02000043 0x0200005B
+0x0100007D,System.Windows.Forms.LinkLabelLinkClickedEventHandler,System.Windows.Forms,0x02000004
+0x0100007E,System.Windows.Forms.MouseEventHandler,System.Windows.Forms,0x02000004 0x02000008
+0x0100007F,System.Windows.Forms.DialogResult,System.Windows.Forms,
+0x01000080,System.Windows.Forms.IButtonControl,System.Windows.Forms,
+0x01000081,System.Windows.Forms.FormStartPosition,System.Windows.Forms,
+0x01000082,System.String,mscorlib,0x02000005 0x02000008 0x0200000B 0x0200000C 0x0200000E 0x0200000F 0x02000017 0x02000018 0x0200001A 0x0200001B 0x0200001E 0x02000021 0x02000024 0x02000025 0x02000028 0x0200002A 0x02000030 0x02000034 0x02000035 0x0200003D 0x0200003E 0x02000042 0x02000043 0x02000047
+0x01000083,System.Windows.Forms.ComboBox+ObjectCollection,System.Windows.Forms,0x02000005 0x0200000C 0x0200000F 0x02000021 0x02000024 0x02000043 0x02000045
+0x01000084,System.Environment,mscorlib,0x02000005 0x02000008 0x02000028 0x0200002A
+0x01000085,System.IO.Directory,mscorlib,0x02000005
+0x01000086,System.IO.FileInfo,mscorlib,0x02000005
+0x01000087,System.IO.FileSystemInfo,mscorlib,0x02000005
+0x01000088,System.Xml.XmlTextReader,System.Xml,0x02000005 0x0200001A 0x02000028 0x0200002A
+0x01000089,System.Exception,mscorlib,0x02000005 0x02000008 0x0200001B 0x02000021 0x02000025 0x02000028 0x0200002A 0x0200003D 0x0200005B
+0x0100008A,System.Windows.Forms.MessageBox,System.Windows.Forms,0x02000005 0x02000008 0x0200001B 0x02000021 0x02000025 0x02000028 0x0200002A 0x02000034 0x0200003D 0x0200005B
+0x0100008B,System.RuntimeTypeHandle,mscorlib,
+0x0100008C,System.CodeDom.Compiler.GeneratedCodeAttribute,System,
+0x0100008D,System.Diagnostics.DebuggerNonUserCodeAttribute,mscorlib,
+0x0100008E,System.Runtime.CompilerServices.CompilerGeneratedAttribute,mscorlib,
+0x0100008F,System.ComponentModel.EditorBrowsableAttribute,System,
+0x01000090,System.ComponentModel.EditorBrowsableState,System,
+0x01000091,System.ComponentModel.ComponentResourceManager,System,0x02000007 0x02000008 0x0200000C 0x0200000E 0x02000018 0x0200001B 0x02000021 0x0200003D
+0x01000092,System.Windows.Forms.ProgressBarStyle,System.Windows.Forms,
+0x01000093,System.Windows.Forms.FormBorderStyle,System.Windows.Forms,
+0x01000094,System.Drawing.Icon,System.Drawing,0x02000007 0x02000008 0x0200001B
+0x01000095,System.ComponentModel.ISupportInitialize,System,0x02000008 0x0200000D 0x0200003D 0x02000043
+0x01000096,System.Windows.Forms.Padding,System.Windows.Forms,0x02000008
+0x01000097,System.Drawing.Image,System.Drawing,0x02000008 0x0200000C 0x0200000E 0x02000018 0x0200001B 0x02000021 0x0200003D
+0x01000098,System.Windows.Forms.ImageLayout,System.Windows.Forms,
+0x01000099,System.Windows.Forms.TreeViewEventHandler,System.Windows.Forms,0x02000008
+0x0100009A,System.Windows.Forms.ImageListStreamer,System.Windows.Forms,0x02000008
+0x0100009B,System.Windows.Forms.ImageList+ImageCollection,System.Windows.Forms,0x02000008
+0x0100009C,System.Windows.Forms.ToolTipIcon,System.Windows.Forms,
+0x0100009D,System.Windows.Forms.ToolStrip,System.Windows.Forms,0x02000008
+0x0100009E,System.Windows.Forms.ToolStripItemCollection,System.Windows.Forms,0x02000008
+0x0100009F,System.Windows.Forms.ToolStripItem,System.Windows.Forms,0x02000008 0x0200000B 0x0200000E 0x02000017 0x02000018 0x02000021 0x02000042
+0x010000A0,System.Windows.Forms.MessageBoxButtons,System.Windows.Forms,
+0x010000A1,System.Windows.Forms.MessageBoxIcon,System.Windows.Forms,
+0x010000A2,System.Int32,mscorlib,0x02000008 0x0200000B 0x0200000C 0x0200000E 0x0200000F 0x02000017 0x02000018 0x0200001A 0x0200001B 0x02000021 0x02000024 0x02000025 0x0200003D 0x02000042 0x02000043 0x0200004C 0x02000050 0x02000054
+0x010000A3,System.ComponentModel.BackgroundWorker,System,0x02000008
+0x010000A4,System.ComponentModel.RunWorkerCompletedEventHandler,System,0x02000008
+0x010000A5,System.ComponentModel.DoWorkEventHandler,System,0x02000008
+0x010000A6,System.Threading.WaitHandle,mscorlib,0x02000008 0x02000025 0x0200004C
+0x010000A7,System.Collections.IEnumerator,mscorlib,0x02000008 0x0200000B 0x0200000E 0x0200000F 0x02000017 0x02000018 0x0200001A 0x0200003D 0x02000042
+0x010000A8,System.Windows.Forms.TreeNode,System.Windows.Forms,0x02000008
+0x010000A9,System.Int16,mscorlib,0x02000008 0x0200000C 0x0200001A 0x02000043 0x0200004C 0x02000050 0x02000054
+0x010000AA,System.Windows.Forms.Layout.ArrangedElementCollection,System.Windows.Forms,0x02000008 0x0200000B 0x0200000E 0x02000017 0x02000018 0x02000042 0x02000044
+0x010000AB,System.Collections.Generic.Dictionary`2,mscorlib,0x02000008 0x0200001A 0x02000064
+0x010000AC,System.ComponentModel.Component,System,0x02000008
+0x010000AD,System.GC,mscorlib,0x02000008 0x0200002F
+0x010000AE,System.Delegate,mscorlib,0x02000025 0x0200004C 0x02000050
+0x010000AF,System.Windows.Forms.MouseButtons,System.Windows.Forms,
+0x010000B0,System.Windows.Forms.FormWindowState,System.Windows.Forms,
+0x010000B1,System.Windows.Forms.TextBoxBase,System.Windows.Forms,0x0200000B 0x0200000C 0x0200000E 0x0200000F 0x02000017 0x02000018 0x02000021 0x02000024 0x02000042 0x02000045
+0x010000B2,System.Windows.Forms.BorderStyle,System.Windows.Forms,
+0x010000B3,System.Windows.Forms.ControlBindingsCollection,System.Windows.Forms,0x0200000B 0x0200000E 0x02000017 0x02000018 0x02000024 0x02000042 0x02000045
+0x010000B4,System.Windows.Forms.BindingsCollection,System.Windows.Forms,0x0200000B 0x02000017 0x02000042
+0x010000B5,System.Windows.Forms.Binding,System.Windows.Forms,0x0200000B 0x02000017 0x02000042
+0x010000B6,System.Windows.Forms.ComboBoxStyle,System.Windows.Forms,
+0x010000B7,System.Windows.Forms.DateTimePickerFormat,System.Windows.Forms,
+0x010000B8,System.Windows.Forms.KeyPressEventHandler,System.Windows.Forms,0x0200000C 0x02000024
+0x010000B9,System.Windows.Forms.CheckedListBox+CheckedItemCollection,System.Windows.Forms,0x0200000C
+0x010000BA,System.Math,mscorlib,0x0200000C 0x0200003E
+0x010000BB,System.Globalization.NumberFormatInfo,mscorlib,0x0200000C 0x02000024
+0x010000BC,System.Char,mscorlib,0x0200000C 0x0200001A 0x0200001E 0x02000024 0x02000030 0x02000035 0x02000047
+0x010000BD,System.Windows.Forms.DataGridViewCellStyle,System.Windows.Forms,0x0200000D 0x02000043
+0x010000BE,System.Windows.Forms.DataGridViewAutoSizeColumnsMode,System.Windows.Forms,
+0x010000BF,System.Windows.Forms.DataGridViewAutoSizeRowsMode,System.Windows.Forms,
+0x010000C0,System.Windows.Forms.DataGridViewContentAlignment,System.Windows.Forms,
+0x010000C1,System.Windows.Forms.DataGridViewTriState,System.Windows.Forms,
+0x010000C2,System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode,System.Windows.Forms,
+0x010000C3,System.Windows.Forms.DataGridViewColumnCollection,System.Windows.Forms,0x0200000D 0x02000043
+0x010000C4,System.Windows.Forms.DataGridViewColumn,System.Windows.Forms,0x0200000D 0x02000043
+0x010000C5,System.Windows.Forms.DataGridViewHeaderBorderStyle,System.Windows.Forms,
+0x010000C6,System.Windows.Forms.DataGridViewCellEventHandler,System.Windows.Forms,0x0200000D 0x02000043
+0x010000C7,System.Windows.Forms.DataGridViewAutoSizeColumnMode,System.Windows.Forms,
+0x010000C8,System.Windows.Forms.DataGridViewBand,System.Windows.Forms,0x0200000D 0x02000043
+0x010000C9,System.Windows.Forms.DataSourceUpdateMode,System.Windows.Forms,
+0x010000CA,System.IntPtr,mscorlib,0x02000014 0x0200001A 0x02000025 0x0200004C 0x02000050 0x02000054 0x0200005B
+0x010000CB,System.Windows.Forms.HorizontalAlignment,System.Windows.Forms,
+0x010000CC,System.Convert,mscorlib,0x0200001A 0x02000037 0x0200003E
+0x010000CD,System.InvalidOperationException,mscorlib,0x0200001A
+0x010000CE,System.Xml.XmlNodeType,System.Xml,
+0x010000CF,System.Collections.IEnumerable,mscorlib,0x0200001A
+0x010000D0,System.Xml.XmlNodeReader,System.Xml,0x0200001A
+0x010000D1,System.IO.File,mscorlib,0x0200001A 0x02000028 0x0200002A
+0x010000D2,System.IO.StreamReader,mscorlib,0x0200001A
+0x010000D3,System.IO.TextReader,mscorlib,0x0200001A
+0x010000D4,System.IO.StringReader,mscorlib,0x0200001A
+0x010000D5,System.IO.StreamWriter,mscorlib,0x0200001A
+0x010000D6,System.IO.TextWriter,mscorlib,0x0200001A
+0x010000D7,System.IO.StringWriter,mscorlib,0x0200001A 0x02000028 0x0200002A
+0x010000D8,System.Xml.XmlTextWriter,System.Xml,0x0200001A 0x02000028 0x0200002A
+0x010000D9,System.NotSupportedException,mscorlib,0x0200001A
+0x010000DA,System.Reflection.Module,mscorlib,0x0200001A
+0x010000DB,System.InvalidCastException,mscorlib,0x0200001A
+0x010000DC,System.Collections.DictionaryEntry,mscorlib,0x0200001A
+0x010000DD,System.Xml.Serialization.XmlIgnoreAttribute,System.Xml,0x0200001A
+0x010000DE,System.Reflection.TargetParameterCountException,mscorlib,
+0x010000DF,System.MissingMethodException,mscorlib,0x0200001A
+0x010000E0,System.Decimal,mscorlib,0x0200001A
+0x010000E1,System.Double,mscorlib,0x0200001A
+0x010000E2,System.Int64,mscorlib,0x0200001A 0x0200004C 0x02000050 0x02000054
+0x010000E3,System.SByte,mscorlib,0x0200001A
+0x010000E4,System.Single,mscorlib,0x0200001A
+0x010000E5,System.UInt16,mscorlib,0x0200001A
+0x010000E6,System.UInt32,mscorlib,0x0200001A
+0x010000E7,System.UInt64,mscorlib,0x0200001A
+0x010000E8,System.UIntPtr,mscorlib,0x0200001A
+0x010000E9,System.Reflection.MethodInfo,mscorlib,
+0x010000EA,System.Reflection.Binder,mscorlib,
+0x010000EB,System.STAThreadAttribute,mscorlib,
+0x010000EC,System.Windows.Forms.Application,System.Windows.Forms,0x0200001D
+0x010000ED,System.StringComparison,mscorlib,
+0x010000EE,System.Diagnostics.ProcessModule,System,0x02000025
+0x010000EF,System.Diagnostics.FileVersionInfo,System,0x02000025
+0x010000F0,System.Globalization.NumberStyles,mscorlib,
+0x010000F1,System.Text.Encoding,mscorlib,0x02000025
+0x010000F2,System.Collections.Generic.IEnumerable`1,mscorlib,
+0x010000F3,System.Text.RegularExpressions.Regex,System,0x02000025
+0x010000F4,System.Text.RegularExpressions.RegexOptions,System,
+0x010000F5,System.SerializableAttribute,mscorlib,
+0x010000F6,System.Windows.Forms.CheckedListBox+CheckedIndexCollection,System.Windows.Forms,0x0200003D
+0x010000F7,System.Windows.Forms.PictureBoxSizeMode,System.Windows.Forms,
+0x010000F8,System.Windows.Forms.TextImageRelation,System.Windows.Forms,
+0x010000F9,System.Collections.Generic.Comparer`1,mscorlib,0x0200003F 0x02000040
+0x010000FA,System.Windows.Forms.DataGridViewRowCollection,System.Windows.Forms,0x02000043
+0x010000FB,System.Windows.Forms.DataGridViewRow,System.Windows.Forms,0x02000043
+0x010000FC,System.Windows.Forms.DataGridViewCellCollection,System.Windows.Forms,0x02000043
+0x010000FD,System.Windows.Forms.DataGridViewCell,System.Windows.Forms,0x02000043
+0x010000FE,System.Windows.Forms.ScrollableControl,System.Windows.Forms,0x02000044
+0x010000FF,System.Configuration.SettingsBase,System,0x02000046
+0x01000100,System.Threading.ParameterizedThreadStart,mscorlib,0x0200004C 0x02000050
+0x01000101,System.Collections.Generic.List`1+Enumerator,mscorlib,0x0200004C
+0x01000102,System.Timers.ElapsedEventHandler,System,0x02000054
+0x01000103,System.Runtime.InteropServices.StructLayoutAttribute,mscorlib,
+0x01000104,System.Runtime.InteropServices.LayoutKind,mscorlib,
+0x01000105,System.Runtime.InteropServices.Marshal,mscorlib,0x0200005B
+0x01000106,System.Runtime.InteropServices.DllImportAttribute,mscorlib,
+0x01000107,System.FlagsAttribute,mscorlib,
+0x01000108,System.Runtime.InteropServices.FieldOffsetAttribute,mscorlib,

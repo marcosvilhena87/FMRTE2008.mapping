@@ -1,0 +1,41 @@
+origem,destino,relacao
+M01,M02,Handle inválido pode causar leitura incompleta
+M01,M03,Handle inválido pode causar escrita não confirmada
+M02,M05,Reenvio pode persistir valor parcialmente lido
+M03,M06,Retorno normal permite aviso apesar de falha
+M05,M06,Não há confirmação por campo reenviado
+M05,P07,Reenvio de posições aciona inversão sem edição
+M05,P08,Cópia antiga pode prevalecer ao salvar
+M05,P02,Salvar híbrido reenvia quatro referências
+S02,S05,Mais callbacks podem alcançar controles fora da thread
+S03,S08,Notificação anterior pode alterar disponibilidade
+S09,S08,Indicadores de carga podem divergir
+S06,M05,Seleção antiga pode fornecer dados ao salvamento
+S05,Q09,A lista é alterada fora da thread principal
+Q01,Q08,Índice omitido pode produzir retorno negativo
+Q09,Q08,Resultado anterior pode permanecer selecionável
+Q11,Q10,Bloqueio pode impedir conclusão posterior
+B03,A02,Entrada rejeitada pode chegar nula ao botão
+A02,M05,Interrupção pode preservar apenas prefixo das alterações
+A03,A04,Seleção repetida expõe estado reaproveitado
+A04,A06,Exclusões dependem de valores anteriores
+A05,M05,Reenvio contratual pode atingir origem
+A06,P07,Preservar grupo não impede troca de posição
+A06,H02,Se híbrido alcançar gravador clínico permanece a ambiguidade
+A01,P04,Somente índices visitados recebem moral coletiva
+H01,H02,Guarda clínica condiciona escrita sobre a base ambígua
+H03,M05,Contagem zerada pode ser reenviada
+K05,K01,Parse pode interromper o caminho de conversão
+K01,K02,Duas conversões terminam no objeto sem transferência
+C01,C02,As cinco leituras não são regravadas por 1233 nesse perfil
+R01,R02,A edição do alvo requer relação exposta
+N01,N02,Construtor de clube alcança leitura de finanças
+N01,N03,Construtor de clube alcança vetor de filiações
+L01,L02,O subtipo determina a interpretação da contagem
+L02,L03,Quantidade de linhas condiciona acesso ao campo
+L02,L04,Quantidade de linhas condiciona acesso ao campo
+L07,L03,Cabeçalho orienta edição de gols marcados
+L07,L04,Cabeçalho orienta edição de gols sofridos
+F02,F01,Retorno ignorado pode ocultar perda do arquivo
+F03,F01,Estado parcial pode diferir do arquivo
+F04,F03,Seleção ausente pode levar a índice inválido

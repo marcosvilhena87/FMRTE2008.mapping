@@ -2,6 +2,10 @@
 
 Este repositório documenta como o editor [FMRTE2008](https://github.com/marcosvilhena87/FMRTE2008) se organiza internamente e como suas rotinas se relacionam. O executável original é a fonte primária. A reconstrução modernizada e os testes em partidas pertencem a projetos separados.
 
+## [Fase 11.7 — Catálogo global de inconsistências](inconsistencias/README.md)
+
+[82 achados](inconsistencias/catalogo.csv), [40 relações](inconsistencias/dependencias.csv) e [evidências CIL](inconsistencias/cil.csv).
+
 ## [Fase 11.6 — Compatibilidade dos layouts de memória](layouts/README.md)
 
 [725 locais nas quatro builds](layouts/compatibilidade.csv), [320 offsets](layouts/offsets.csv) e [bases do híbrido na 52395](layouts/bases52395.csv).

@@ -1,0 +1,551 @@
+chave,indicePT,indiceEN,PT,EN,presente,literal,nome_candidato,setString,igual
+,1,0,,,PT,,,,0
+0001,2,1,Versão detectada ,Detected Version,ambos,87/IL_0061 87/IL_0082 132/IL_0096 132/IL_00B7,,,0
+0002,3,2,não é suportada,It’s not supported,ambos,,,,0
+0003,4,3,Loading...,Loading...,ambos,,,,1
+0004,5,4,Versão do jogo detectada: ,Game Version detected: ,ambos,87/IL_003D,,,0
+0005,6,5,"Não foi possível encontrar o jogo a correr, verifique se o jogo está em execução.","Football Manager 2008 its not running, start the game and try again..",ambos,87/IL_009E 132/IL_00DB,,,0
+0006,7,6,Selection error,Selection error,ambos,87/IL_00A8 132/IL_00E5 132/IL_010B,,,1
+0007,8,7,"Primeiro tem de carregar os dados, clique no botão '&Carregar Dados'",First press the “Load Game” button,ambos,,,,0
+0008,9,8,Não é possível,Its not possible,ambos,,,,0
+0009,10,9,A sua pesquisa não encontrou nada,Nothing found,ambos,,,,0
+0010,11,10,Opções do Editor,Editor Options,ambos,65/IL_0006,,,0
+0011,372,375,--------- Jogadores Encontrados: ,--------- Players Founded: ,ambos,92/IL_003B 106/IL_0045,,,0
+0012,373,376,--------- Pessoas Encontradas: ,--------- Persons Founded: ,ambos,93/IL_003B 104/IL_0045,,,0
+0013,12,11,<Sem Alcunha>,<No Nickname>,ambos,,,,0
+0014,13,12,Informação do Jogador,Player Information,ambos,110/IL_0340 110/IL_03F1 110/IL_0477 110/IL_0836,,,0
+0015,374,377,Atributos de Jogador,Player Attributes,ambos,110/IL_04CD 110/IL_0861,,,0
+0016,14,13,Atributos de GR e Posições,GK attributes and Positions,ambos,110/IL_04F8 110/IL_088C,,,0
+0017,15,14,Movimentos Preferidos,Preferred Moves,ambos,110/IL_0523 110/IL_08B7,,,0
+0018,16,15,Contracto,Contract,ambos,110/IL_0396 110/IL_0447 110/IL_054E 110/IL_08E2,,,0
+0019,17,16,Relacionamentos,Relations,ambos,110/IL_03C1 110/IL_0579 110/IL_090D,,,0
+0020,18,17,Informações do País,Nation Information,ambos,110/IL_09B6 110/IL_0B82,,,0
+0021,19,18,Informações de Clube,Club Information,ambos,110/IL_0AAE,,,0
+0022,20,19,Profissional,Profissional,ambos,576/IL_0020,,,1
+0023,21,20,Semi-Profissional,Semi-Profissional,ambos,576/IL_003B,,,1
+0024,22,21,Amador,Amateur,ambos,576/IL_0056,,,0
+0025,23,22,Desenvolvido,Developed,ambos,1159/IL_0020,,,0
+0026,24,23,Em desenvolvimento,Developing,ambos,1159/IL_003B,,,0
+0027,25,24,Terceiro Mundo,Third World,ambos,1159/IL_0056,,,0
+0028,26,25,Não pertence UE,Non UE,ambos,1159/IL_0081,,,0
+0029,27,26,Pertence UE,EU Memeber,ambos,1159/IL_009C,,,0
+0030,28,27,Muito importante,Very Important,ambos,1159/IL_00C7,,,0
+0031,29,28,Importante,Important,ambos,1159/IL_00E2,,,0
+0032,30,29,Desnecessário,Useless,ambos,1159/IL_00FD,,,0
+0033,32,31,Desnecessário,Completly useless,ambos,1159/IL_0118,,,0
+0034,33,32,Escreve o nome ou o número de identificação único a procurar,Type the name or the id of the club/player/nation that you want to search for,ambos,,,,0
+0035,375,378,--------- Equipas Encontrados: ,--------- Teams Founded: ,ambos,91/IL_003B 107/IL_0045,,,0
+0036,34,464,Clubes Satélite,Affiliated Clubs,ambos,110/IL_0B04,,,0
+0037,31,30,Encontrados:,Found:,ambos,,,,0
+0100,377,380,Jogadores da Equipa,Team Players,ambos,110/IL_09E1 110/IL_0AD9 110/IL_0BAD,,,0
+0101,378,381,Classificações da Liga,League Standings,ambos,110/IL_0C27,,,0
+0102,379,382,anos,years,ambos,110/IL_02A5 110/IL_07B4,,,0
+0103,380,383,Atributos de Treinador,Coach Attributes,ambos,110/IL_036B 110/IL_041C 110/IL_04A2,,,0
+0104,381,384,Pesquisa de treinadores acabou,Coaches search is complete,ambos,96/IL_0023,,,0
+0105,382,385,Pesquisa de equipas acabou,Teams search is complete,ambos,99/IL_0023,,,0
+0106,383,386,Pesquisa de jogadores acabou,Players search is complete,ambos,98/IL_0023,,,0
+0107,384,0,Atributos de Treinador,,PT,,,,0
+1001,35,33,A moeda deste campo está em:,This field currency is in:,ambos,244/IL_003D 403/IL_003D,,222/IL_00EA,0
+1002,36,34,A gama de valores deste campo é: ,This field range is: ,ambos,187/IL_003D 208/IL_003D 241/IL_003D 242/IL_003D 243/IL_003D 246/IL_003D 374/IL_003D 400/IL_003D 401/IL_003D 402/IL_003D 405/IL_003D 558/IL_001D 1115/IL_003D,,222/IL_00FA,0
+1003,534,536,Informações:,Information,ambos,565/IL_000B,,,0
+1004,535,537,Finanças:,Finances,ambos,565/IL_0020,,,0
+2000,37,35,Deseja sair para um clube maior,Wants to move to a bigger club,ambos,269/IL_002B,,268/IL_000A,0
+2001,38,36,Deseja um contracto melhor,Wants improved contract,ambos,269/IL_0046,,268/IL_001A,0
+2002,39,37,Quer jogar na primeira equipa,Expects to play in first team,ambos,269/IL_0061,,268/IL_002A,0
+2003,40,38,Descontente com o seu treinador,Unhappy with his manager,ambos,269/IL_007C,,268/IL_003A,0
+2004,41,39,Wants first team football,Wants first team football,ambos,269/IL_0097,,268/IL_004A,1
+2005,42,40,Problemas de adaptação ao país,Problems settling in country,ambos,269/IL_00B2,,268/IL_005A,0
+2006,43,41,Problemas pessoais,Personal reasons,ambos,269/IL_00CD,,268/IL_006A,0
+2007,44,42,Descontente por ter sido rejeitada uma proposta de transferência,Unhappy transfer bid rejected,ambos,269/IL_00E8,,268/IL_007A,0
+2008,45,43,Procura um novo desafio,Wants a new challenge,ambos,269/IL_0103,,268/IL_008A,0
+2009,46,44,Tratado injustamente,Treated unfairly,ambos,269/IL_011E,,268/IL_009A,0
+2010,47,45,Colega de Equipa tratado injustamente,Treated teammate unfairly,ambos,269/IL_0139,,268/IL_00AA,0
+2011,48,46,Não gosta de um colega de equipa,Dislikes team mate,ambos,269/IL_0154,,268/IL_00BA,0
+2012,49,47,Não gosta do treinador adjunto,Dislikes assistant manager,ambos,269/IL_016F,,268/IL_00CA,0
+2013,50,48,Não gosta do seu treinador,Dislikes manager,ambos,269/IL_018A,,268/IL_00DA,0
+2014,51,49,Descontente com o seu papel na equipa,Unhappy with role,ambos,269/IL_01A5,,268/IL_00EA,0
+2015,52,50,Descontente com o treino,Unhappy with training,ambos,269/IL_01C0,,268/IL_00FA,0
+2016,53,51,Refused transfer listing,Refused transfer listing,ambos,269/IL_01DB,,268/IL_010A,1
+2017,54,52,Homesick,Homesick,ambos,269/IL_01F6,,268/IL_011A,1
+2018,55,53,Pressão dos média,Media pressure,ambos,269/IL_0211,,268/IL_012A,0
+2019,56,54,Acha que não tem o apoio do seu treinador,No manager support,ambos,269/IL_022C,,268/IL_013A,0
+2020,57,55,Jaded,Jaded,ambos,269/IL_0247,,268/IL_014A,1
+2021,58,56,Teammates remarks,Teammates remarks,ambos,269/IL_0262,,268/IL_015A,1
+2022,59,57,Descontente por ter sido substituido,Unhappy at being subbed,ambos,269/IL_027D,,268/IL_016A,0
+2023,60,58,Descontente com a situação financeira do clube,Unhappy about club finances,ambos,269/IL_0298,,268/IL_017A,0
+2024,61,59,Value too high,Value too high,ambos,269/IL_02B3,,268/IL_018A,1
+2025,62,60,Victimised by ref,Victimized by ref,ambos,269/IL_02CE,,268/IL_019A,0
+2026,63,61,Wants to match teammates pay,Wants to match teammates pay,ambos,269/IL_02E9,,268/IL_01AA,1
+2027,64,62,Manager obstructing move,Manager obstructing move,ambos,269/IL_0304,,268/IL_01BA,1
+2028,65,63,Worried by lack of discipline,Worried by lack of discipline,ambos,269/IL_031F,,268/IL_01CA,1
+2029,66,64,Worried by lack of club harmony,Worried by lack of club harmony,ambos,269/IL_033A,,268/IL_01DA,1
+2030,67,65,Thinks club is under achieving,Thinks club is under achieving,ambos,269/IL_0355,,268/IL_01EA,1
+2031,68,66,Considering bosman,Considering bosman,ambos,269/IL_0370,,268/IL_01FA,1
+2032,69,67,Club signed rival player,Club signed rival player,ambos,269/IL_038B,,268/IL_020A,1
+2033,70,68,Rumours of being replaced,Rumors of being replaced,ambos,269/IL_03A6,,268/IL_021A,0
+2034,71,69,Too many rival players,Too many rival players,ambos,269/IL_03C1,,268/IL_022A,1
+2035,72,70,Manager listening to player,Manager listening to player,ambos,269/IL_03DC,,268/IL_023A,1
+2036,73,71,No competition for places,No competition for places,ambos,269/IL_03F7,,268/IL_024A,1
+2037,74,72,Unhappy at sale of star player,Unhappy at sale of star player,ambos,269/IL_0412,,268/IL_025A,1
+2038,75,73,Unhappy at sale of youngster,Unhappy at sale of youngster,ambos,269/IL_042D,,268/IL_026A,1
+2039,76,74,Unsettled by transfer speculation,Unsettled by transfer speculation,ambos,269/IL_0448,,268/IL_027A,1
+2040,77,75,Cant settle in area,Can’t settle in area,ambos,269/IL_0463,,268/IL_028A,0
+2041,78,76,Unhappy refused improved contract,Unhappy refused improved contract,ambos,269/IL_047E,,268/IL_029A,1
+2042,79,77,Unhappy wants to discuss improved contract immediatly,Unhappy wants to discuss improved contract immediatly,ambos,269/IL_0499,,268/IL_02AA,1
+2043,80,78,Unhappy refused move to bigger club,Unhappy refused move to bigger club,ambos,269/IL_04B4,,268/IL_02BA,1
+2044,81,79,Unhappy wants to move to bigger club immediatly,Unhappy wants to move to bigger club immediatly,ambos,269/IL_04CF,,268/IL_02CA,1
+2045,82,80,Unhappy refused move to another club,Unhappy refused move to another club,ambos,269/IL_04EA,,268/IL_02DA,1
+2046,83,81,Unhappy wants to move to another club immediatly,Unhappy wants to move to another club immediatly,ambos,269/IL_0505,,268/IL_02EA,1
+2047,84,82,Unhappy refused chance of first team opportunities,Unhappy refused chance of first team opportunities,ambos,269/IL_0520,,268/IL_02FA,1
+2048,85,83,Unhappy wants first team opportunities now,Unhappy wants first team opportunities now,ambos,269/IL_053B,,268/IL_030A,1
+2049,86,84,No confidence in manager,No confidence in manager,ambos,269/IL_0556,,268/IL_031A,1
+2050,87,85,Worried club may be forced to sell players,Worried club may be forced to sell players,ambos,269/IL_0571,,268/IL_032A,1
+2051,88,86,Unhappy at withdrawal from international squad,Unhappy at withdrawal from international squad,ambos,269/IL_058C,,268/IL_033A,1
+2052,89,87,Being forced out of club,Being forced out of club,ambos,269/IL_05A7,,268/IL_034A,1
+2053,90,88,Unhappy at offer of contract termination,Unhappy at offer of contract termination,ambos,269/IL_05C2,,268/IL_035A,1
+2054,91,89,Feels manager doesnt rate him,Feels manager doesn’t rate him,ambos,269/IL_05DD,,268/IL_036A,0
+2055,92,90,Wants clarifacation on his squad status,Wants clarification on his squad status,ambos,269/IL_05F8,,268/IL_037A,0
+2056,93,91,Believes he is past it,Believes he is past it,ambos,269/IL_0613,,268/IL_038A,1
+2057,94,92,Media pressure expectation,Media pressure expectation,ambos,269/IL_062E,,268/IL_039A,1
+2058,95,93,Media pressure criticism,Media pressure criticism,ambos,269/IL_0649,,268/IL_03AA,1
+2059,96,94,Under valued by manager,Under valued by manager,ambos,269/IL_0664,,268/IL_03BA,1
+2060,97,95,Being forced out of club administrators,Being forced out of club administrators,ambos,269/IL_067F,,268/IL_03CA,1
+2061,98,96,Playing in weak position,Playing in weak position,ambos,269/IL_069A,,268/IL_03DA,1
+2062,99,97,Unhappy told he wont play for club,Unhappy told he wont play for club,ambos,269/IL_06B5,,268/IL_03EA,1
+2063,100,98,Doesnt want to leave club,Doesn’t want to leave club,ambos,269/IL_06D0,,268/IL_03FA,0
+2064,536,538,Detalhes,Details,ambos,270/IL_000B,,,0
+2065,537,539,Empréstimo,Loan,ambos,270/IL_0020,,,0
+3001,101,99,Jogadores podem se transferir a custo zero,Players may move freely,ambos,223/IL_002C,,222/IL_000A,0
+3002,102,100,Joadores podem ser emprestados,Players may go on loan,ambos,223/IL_0052,,222/IL_001A,0
+3003,103,101,Clube Mãe tem direito de opção na compra de jogadores do clube “filho”,Main club has first option to buy,ambos,223/IL_0078,,222/IL_002A,0
+3004,104,102,Efectuar jogos amigaveis entre as duas equipas,Play friendlies,ambos,223/IL_009E,,222/IL_003A,0
+3005,105,103,Pagamento anual,Annual payment fee,ambos,223/IL_00C4,,222/IL_004A,0
+3006,106,104,Ajudar o clube filho a actualizar as suas instalações,Help feeder club with a one-off upgrade to their facilities,ambos,223/IL_00EB,,222/IL_005A,0
+3007,107,105,A presença do Clube Mãe no país do clube filho é um grande beneficio para as vendas de merchandising,"The presence of main club, in the feeder club country is a majos benefit for all merchandising sales",ambos,223/IL_0112,,222/IL_006A,0
+3008,108,106,Uma parceria local onde os jogadores podem ser emprestados,A local partnership in which players are loaned,ambos,224/IL_002D,,222/IL_007A,0
+3009,109,107,Uma parceria nacional onde os jogadores podem ser emprestados,A national partnership in which players are loaned,ambos,224/IL_0054,,222/IL_008A,0
+3010,110,108,Clube Mãe tem direito de opção na compra de jogadores do clube “filho”,The parent team has first option on the feeder club's players,ambos,224/IL_007E,,222/IL_009A,0
+3011,111,109,Para evitar regulamentos de licenças de trabalho.,To avoid work permit regulations.,ambos,224/IL_00A8,,222/IL_00AA,0
+3012,112,110,Benefícios financeiros para ambas as equipas,Financial benefits for both teams,ambos,224/IL_00D2,,222/IL_00BA,0
+3013,113,111,Uma parceria internacional onde os jogadores podem ser emprestados,An international partnership in witch players are loaned,ambos,224/IL_00FC,,222/IL_00CA,0
+3014,114,112,"Desconhecido, valor =","Unknown, value =",ambos,220/IL_0062,,222/IL_00DA,0
+3015,115,113,Introduza o nome do clube a procurar,Enter the club name for search,ambos,228/IL_0011 229/IL_0011 257/IL_0011 258/IL_0011 259/IL_0011,,,0
+3016,116,114,Procurar um novo clube mãe,Search for a new Parent Club,ambos,228/IL_0021 257/IL_0021 258/IL_0021 259/IL_0021,,,0
+3017,117,115,Procurar um novo clube filho,Search for a new Feeder Club,ambos,229/IL_0021,,,0
+3018,538,540,Personalidade,Personality,ambos,261/IL_000B 420/IL_0035,,,0
+4000,480,482,Corre com a bola pela esquerda,Runs with ball down left,ambos,17/IL_002B,,,0
+4001,481,483,Corre com a bola pela direita,Runs with ball down right,ambos,17/IL_0046,,,0
+4002,482,484,Corre com a bola pelo centro,Runs with ball through centre,ambos,17/IL_0061,,,0
+4003,483,485,Entra na grande área adversária,Gets into opposition area,ambos,17/IL_007C,,,0
+4004,484,486,Troca de flancos,Moves into channels,ambos,17/IL_0097,,,0
+4005,485,487,Chega á frente sempre que possível,Gets forward whenever possible,ambos,17/IL_00B2,,,0
+4006,486,488,Joga curto e simples,Plays short simple passes,ambos,17/IL_00CD,,,0
+4007,487,489,Tenta desmarcações muitas vezes,Tries killer balls often,ambos,17/IL_00E8,,,0
+4008,488,490,Remata de longe,Shoots from distance,ambos,17/IL_0103,,,0
+4009,489,491,Remata com força,Shoots with power,ambos,17/IL_011E,,,0
+4010,490,492,Remata em jeito,Places shots,ambos,17/IL_0139,,,0
+4011,491,493,Remata com efeito,Curls ball,ambos,17/IL_0154,,,0
+4012,492,494,Gosta de rodear o Guarda Redes,Likes to round keeper,ambos,17/IL_016F,,,0
+4013,493,495,Gosta de jogar no limite do fora-de-jogo,Likes to try to beat offside trap,ambos,17/IL_018A,,,0
+4014,494,496,Usa a parte de fora do pé,Uses outside of foot,ambos,17/IL_01A5,,,0
+4015,495,497,Marca adversários em cima,Marks opponent tightly,ambos,17/IL_01C0,,,0
+4016,496,498,Provoca adversários,Winds up opponents,ambos,17/IL_01DB,,,0
+4017,497,499,Discute com os áribitros,Argues with officials,ambos,17/IL_01F6,,,0
+4018,498,500,Joga de costas para a baliza,Plays with back to goal,ambos,17/IL_0211,,,0
+4019,499,501,Vem perto buscar o jogo,Comes deep to get ball,ambos,17/IL_022C,,,0
+4020,500,502,Procura fazer tabelas,Plays one-twos,ambos,17/IL_0247,,,0
+4021,501,503,Gosta de fazer balão sobre o guarda redes,Likes to lob keeper,ambos,17/IL_0262,,,0
+4022,502,504,Gere o ritmo de jogo,Dictates tempo,ambos,17/IL_027D,,,0
+4023,503,505,Tenta pontapés de bicicleta,Attempts overhead kicks,ambos,17/IL_0298,,,0
+4024,504,506,Procura o passe em vez de tentar o golo,Looks for pass rather than attempting to score,ambos,17/IL_02B3,,,0
+4025,505,507,Não faz passes a rasgar,Plays no through balls,ambos,17/IL_02CE,,,0
+4026,506,508,Pára o jogo,Stops play,ambos,17/IL_02E9,,,0
+4027,507,509,Desarma adversários,Knocks ball past opponent,ambos,17/IL_0304,,,0
+4028,508,510,Mete a bola no pé direito antes de ir para a finta,Moves ball to right foot before dribble attempt,ambos,17/IL_031F,,,0
+4029,509,511,Mete a bola no pé esquerdo antes de ir para a finta,Moves ball to left foot before dribble attempt,ambos,17/IL_033A,,,0
+4030,510,512,Adora ter a bola,Dwells on ball ,ambos,17/IL_0355,,,0
+4031,511,513,Chega tarde á área adversária,Arrives late in opponents area,ambos,17/IL_0370,,,0
+4032,512,514,Tenta jogar fora da confusão,Tries to play way out of trouble,ambos,17/IL_038B,,,0
+4033,513,515,Fica sempre atrás,Stays back at all times,ambos,17/IL_03A6,,,0
+4034,514,516,Evita usar o pé menos forte,Avoids using weaker foot,ambos,17/IL_03C1,,,0
+4035,515,517,Tenta truques,Tries tricks,ambos,17/IL_03DC,,,0
+4036,516,518,Tenta pontapés de livre,Tries long range free kicks,ambos,17/IL_03F7,,,0
+4037,517,519,Cai ao mínimo toque,Dives into tackles,ambos,17/IL_0412,,,0
+4038,518,520,Não cai ao mínimo toque,Does not dive into tackles,ambos,17/IL_042D,,,0
+4039,519,521,Vem para dentro,Cuts inside,ambos,17/IL_0448,,,0
+4040,520,522,Vai á linha,Hugs line,ambos,17/IL_0463,,,0
+4041,521,523,Puxa pelos adeptos,Gets crowd going,ambos,17/IL_047E,,,0
+4042,522,524,Tenta chutar de primeira,Tries first time shots,ambos,17/IL_0499,,,0
+4043,523,525,Tenta fazer passes longos,Tries long range passes,ambos,17/IL_04B4,,,0
+4044,524,526,Gosta de ter bola no pé,Likes ball played into feet,ambos,17/IL_04CF,,,0
+4045,525,527,Marca livres com força,Hits free kick with power,ambos,17/IL_04EA,,,0
+4046,526,528,Usa e abusa da finta,Likes to beat man repeatedly,ambos,17/IL_0505,,,0
+4047,527,529,Gosta de passar para mudar de flanco,Likes to switch ball to other flank,ambos,17/IL_0520,,,0
+4050,528,530,Movimentos preferidos,Prefered Moves,ambos,,,,0
+4051,529,531,Jogador: ,Player: ,ambos,,,,0
+4052,530,532,Selecionar Tudo,Select All,ambos,18/IL_0011,,,0
+4053,531,533,Limpar,Deselect All,ambos,18/IL_0026,,,0
+4054,532,534,Movimentos Preferidos,Preferred moves,ambos,18/IL_003B,,,0
+4055,533,535,Predefinições,Presets,ambos,18/IL_0050,,,0
+5000,463,465,Centro de Clonagem,Clone Center,ambos,110/IL_0938 1082/IL_000B,,,0
+5001,464,466,Jogador a clonar:,Player to clone:,ambos,,,,0
+5002,465,467,Adicionar um novo jogador á lista,Add new player to list,ambos,1080/IL_0070,,,0
+5003,466,468,Remover o jogadore selecionado da lista,Remove selected player from list,ambos,1080/IL_0086,,,0
+5004,467,469,Iniciar clonagem,Start Cloning,ambos,1080/IL_009C,,,0
+5005,468,470,Primeiro e Ultimo nome,First and Last name,ambos,1081/IL_002B,,,0
+5006,469,471,Alcunha,Common Name,ambos,1081/IL_0047,,,0
+5007,470,472,Nacionalidade,Nationality,ambos,1081/IL_0063,,,0
+5008,471,473,Data de Nascimento,Date of Birth,ambos,1081/IL_007F,,,0
+5009,472,474,Personalidade,Personality,ambos,1081/IL_009B,,,0
+5010,473,475,Atributos,Attributes,ambos,1081/IL_00B7,,,0
+5011,474,476,Introduza o nome do jogador que pretende subtituir,Enter the name of the player to be replaced,ambos,1084/IL_0018,,,0
+5012,475,477,Centro de Clonagem - Adicionar jogador a ser substituido,Clone Center - Add player to be replaced,ambos,1084/IL_0028,,,0
+5013,476,478,Todos os jogadores da lista foram clonados com sucesso,All the players on the list were successfully cloned,ambos,1085/IL_0331,,,0
+5014,477,479,Clonagem concluída,Cloning completed,ambos,1085/IL_033B,,,0
+5015,478,480,Jogadores a Substituir,Players to Replace,ambos,1080/IL_00B1,,,0
+5016,479,481,Atributos a não clonar,Attributes not to clone,ambos,1080/IL_00C6,,,0
+5017,433,435,Posições,Positions,ambos,1081/IL_00D3,,,0
+5018,434,436,Valor,Value,ambos,1081/IL_00EF,,,0
+5019,435,437,Preço exigido,Ask Value,ambos,1081/IL_010B,,,0
+5020,436,438,Internacionalizâções,Int Caps,ambos,1081/IL_0127,,,0
+5021,437,439,Golos na Seleção Principal,Int Goals,ambos,1081/IL_0143,,,0
+5022,438,440,Inter. nos Sub21,U21 Caps,ambos,1081/IL_015F,,,0
+5023,439,441,Golos nos Sub21,U21 Goals,ambos,1081/IL_017B,,,0
+5024,440,442,Altura,Height,ambos,1081/IL_0197,,,0
+5025,441,443,Peso,Weight,ambos,1081/IL_01B3,,,0
+6001,442,444,Pessoa:,Person:,ambos,548/IL_005D,,,0
+6002,443,445,Clube:,Club:,ambos,548/IL_008F 548/IL_00E1 553/IL_02FB,,,0
+6003,444,446,País:,Nation:,ambos,548/IL_0110,,,0
+6004,445,447,Pessoa favorita,Favoured Person,ambos,546/IL_004A,,,0
+6005,446,448,Não gosta da Pessoa,Disliked Person,ambos,546/IL_0065,,,0
+6006,447,449,Clube Favorito,Favoured Club,ambos,546/IL_0080,,,0
+6007,448,450,Não gosta do Clube,Disliked Club,ambos,546/IL_009B,,,0
+6008,449,451,País Favorito,Favoured Country,ambos,546/IL_00B6,,,0
+6009,450,452,Favoured Team,Favoured Team,ambos,546/IL_00D1,,,1
+6010,451,453,Outra Nacionalidade,Other Nationality,ambos,546/IL_00EC,,,0
+6011,452,454,Desconhecido,Unknown,ambos,546/IL_0107,,,0
+6012,453,455,Esse tipo de relacionamento ainda não é suportado,"In this version, that relationship type is not supported",ambos,544/IL_003C,,,0
+6013,454,456,Relacionamentos,Relationships,ambos,550/IL_0028 551/IL_0021 552/IL_0021,,,0
+6014,455,457,Introduza o nome do jogador,Enter the name of the player,ambos,550/IL_0018,,,0
+6015,456,458,Introduza o nome do país,Enter the name of the country,ambos,551/IL_0011,,,0
+6016,457,459,Introduza o nome do clube,Enter the name of the club,ambos,552/IL_0011,,,0
+6017,458,460,Tipo:,Type:,ambos,546/IL_000B,,,0
+6018,459,461,Valor:,Value:,ambos,546/IL_0020,,,0
+6019,460,0,Pessoa desconhecida,,PT,553/IL_0208,,,0
+6050,461,462,Relacionamentos,Relationships,ambos,1153/IL_000B,,,0
+6051,462,463,do Jogador:,Player:,ambos,,,,0
+8001,385,387,Sub21,U21,ambos,1138/IL_00E9,,,0
+8002,386,388,Sub23,U23,ambos,1138/IL_011E,,,0
+8003,387,389,Sub20,U20,ambos,1138/IL_0153,,,0
+8004,388,390,Sub19,U19,ambos,1138/IL_0188,,,0
+8005,389,391,B,B,ambos,1138/IL_01BD,,,1
+8006,390,392,C,C,ambos,1138/IL_01EF,,,1
+8007,391,393,Desconhecida,Unknown,ambos,1138/IL_0221,,,0
+8008,392,394,Nome,Name,ambos,1140/IL_0016,,,0
+8009,393,395,CA,CA,ambos,1140/IL_0036,,,1
+8010,394,396,PA,PA,ambos,1140/IL_0056,,,1
+8011,395,397,Nacionalidade,Nation,ambos,1140/IL_0076,,,0
+8012,396,398,Idade,Age,ambos,1140/IL_0096,,,0
+8013,397,399,Int.,Caps.,ambos,1140/IL_00B6,,,0
+8014,398,400,Int G.,Int G.,ambos,1140/IL_00D6,,,1
+8015,399,401,S21 Int,S21 Caps,ambos,1140/IL_00F6,,,0
+8016,400,402,S21 G.,S21 G.,ambos,1140/IL_0117,,,1
+8500,401,403,Pos,Pos,ambos,233/IL_000B,,,1
+8501,402,404,Equipa,Team,ambos,233/IL_0020,,,0
+8502,403,405,J,G,ambos,233/IL_0035,,,0
+8503,404,406,V,W,ambos,233/IL_004A,,,0
+8504,405,407,E,D,ambos,233/IL_005F,,,0
+8505,406,408,D,L,ambos,233/IL_0074,,,0
+8506,407,409,GM,GS,ambos,233/IL_0089,,,0
+8507,408,410,GS,GA,ambos,233/IL_009E,,,0
+8508,409,411,Pts,Pts,ambos,233/IL_00B3,,,1
+9001,539,541,Atributos Fisicos,Physical Attributes,ambos,1114/IL_0020,,,0
+9002,540,542,Atributos Mentais,Mental Attributes,ambos,1114/IL_0035,,,0
+9003,541,543,Atributos Técnicos,Technical Attributes,ambos,1114/IL_004A,,,0
+9004,542,544,Atributos de Guarda-Redes,GoalKeeper Attributes,ambos,1114/IL_000B,,,0
+9005,543,545,Nova Posição,New Positions,ambos,373/IL_000B,,,0
+9006,544,546,Posição,Positions,ambos,373/IL_0020,,,0
+9500,410,412,Capacidade:,Capacity:,ambos,565/IL_0050 1160/IL_003B,,,0
+9501,411,413,Cap de Exp.:,Exp. Cap:,ambos,565/IL_0065 1160/IL_0050,,,0
+9502,412,414,Nome:,Name:,ambos,565/IL_007A 1160/IL_0065,,,0
+9503,413,415,Lugares Sentados:,Seating:,ambos,565/IL_008F 1160/IL_007A,,,0
+9504,414,416,Lugares Usados:,Used Cap:,ambos,565/IL_00A4 1160/IL_008F,,,0
+9505,415,417,Comp do Relvado:,Pitch length:,ambos,565/IL_00B9 1160/IL_00A4,,,0
+9506,416,418,Largura do Relvado:,Pitch width:,ambos,565/IL_00CE 1160/IL_00B9,,,0
+9600,417,419,Listado,Listed,ambos,283/IL_0085,,,0
+9601,418,420,Nenhum,None,ambos,283/IL_009C 283/IL_00E2,,,0
+9602,419,421,Pedido pelo jogador,By request,ambos,283/IL_00B3,,,0
+9603,420,422,Não é para vender,Not for sell,ambos,283/IL_00CA,,,0
+9604,421,423,Listado,Listed,ambos,283/IL_00F9,,,0
+9605,422,424,Não é para emprestar,Not for loan,ambos,283/IL_0110,,,0
+9606,423,425,Indispensavel,Indispensable,ambos,283/IL_0019,,,0
+9607,424,426,Primeira Equipa,First Team,ambos,283/IL_0026,,,0
+9608,425,427,Rotação,Squad Rotation,ambos,283/IL_0033,,,0
+9609,426,428,Reserva,Backup,ambos,283/IL_0040,,,0
+9610,427,429,Jovem Promessa,Hot Prospect,ambos,283/IL_004D,,,0
+9611,428,430,Jovem,Decent young,ambos,283/IL_005A,,,0
+9612,429,431,Não necessário,Not needed,ambos,283/IL_0067,,,0
+9700,430,432,Está suspenso,Is banned,ambos,420/IL_000B,,,0
+9701,431,433,Está lesionado,Is injured,ambos,420/IL_0020,,,0
+btnClearList,0,116,,&Clear,EN,,84/IL_04AC,,0
+btnClearUnhappy,118,117,&Limpar,&Clear,ambos,,266/IL_05BF,,0
+btnHealAll,328,331,Curar Equipa,Heal Team,ambos,1140/IL_0147,1136/IL_071B,,0
+btnInspireTeam,329,332,Inspirar Equipa,Inspire Team,ambos,1140/IL_015C,1136/IL_080D,,0
+btnListAll,330,333,Listar todos,List All,ambos,1140/IL_0171,1136/IL_06A2,,0
+btnLoad,119,118,&Carregar Dados,&Load Game,ambos,,84/IL_1939,,0
+btnOpCancel,120,119,&Cancelar,&Cancel,ambos,,63/IL_01CE,,0
+btnOtpOk,121,120,&Ok,&Ok,ambos,,63/IL_0148,,1
+btnPlayerAverage,122,121,Médio,Average,ambos,,184/IL_0AC5 1112/IL_4F2C,,0
+btnPlayerDecOne,123,122,-1,-1,ambos,,184/IL_080A 1112/IL_4C71,,1
+btnPlayerIncOne,124,123,+1,+1,ambos,,184/IL_0BAE 1112/IL_5015,,1
+btnPlayerInter,125,124,International,International,ambos,,184/IL_0721 1112/IL_4B88,,1
+btnPlayerLegend,126,125,Lenda,Legend,ambos,,184/IL_0466 1112/IL_48CD,,0
+btnPlayerPoor,127,126,Fraco,Poor,ambos,,184/IL_09DC 1112/IL_4E43,,0
+btnPlayerPro,128,127,Pro,Pro,ambos,,184/IL_0638 1112/IL_4A9F,,1
+btnPlayerTransfer,129,0,button1,,PT,,,,0
+btnPlayerVeryPoor,130,128,Muito Fraco,Very Poor,ambos,,184/IL_08F3 1112/IL_4D5A,,0
+btnPlayerWClass,131,129,Classe Mundial,World Class,ambos,,184/IL_054F 1112/IL_49B6,,0
+btnPositionAC,132,130,AC,FC,ambos,,371/IL_2A53,,0
+btnPositionAlaD,133,131,Ala D,WBR,ambos,,371/IL_2FDB,,0
+btnPositionAlaE,134,132,Ala E,WBL,ambos,,371/IL_316D,,0
+btnPositionDC,135,133,DC,DC,ambos,,371/IL_2E46,,1
+btnPositionDD,136,134,DD,DR,ambos,,371/IL_2D7A,,0
+btnPositionDE,137,135,DE,DL,ambos,,371/IL_2F12,,0
+btnPositionGK,138,136,G. Redes,Goal Keeper,ambos,,371/IL_3560,,0
+btnPositionMAC,139,137,MAC,AMC,ambos,,371/IL_2BE5,,0
+btnPositionMAD,140,138,MAD,AMR,ambos,,371/IL_2B1C,,0
+btnPositionMAE,141,139,MAE,AML,ambos,,371/IL_2CAE,,0
+btnPositionMC,142,140,MC,MC,ambos,,371/IL_33CB,,1
+btnPositionMD,143,141,MD,MR,ambos,,371/IL_3302,,0
+btnPositionMDC,144,142,MDC,DMC,ambos,,371/IL_30A4,,0
+btnPositionME,145,143,ME,ML,ambos,,371/IL_3494,,0
+btnPositionSw,146,144,Libero,SW,ambos,,371/IL_3239,,0
+btnSave,147,145,&Guardar,&Save,ambos,,,,0
+btnSetAllUnhappy,148,146,&Escolher Tudo,&Select All,ambos,,266/IL_0532,,0
+btnUnbanAll,331,334,Rem. Suspensões,Unban Team,ambos,1140/IL_0186,1136/IL_0794,,0
+btnView,149,147,Procurar,Search,ambos,,,,0
+dataLoaded,322,325,Dados lidos com sucesso,Data loaded,ambos,137/IL_001A 137/IL_0039,,,0
+grpNationInfo,327,329,Informações,Information,ambos,1160/IL_0026,,,0
+grpStadium,326,328,Estádio,Stadium,ambos,565/IL_0035 1160/IL_0011,,,0
+l101,150,148,PlayerID:,PlayerID:,ambos,,238/IL_1C0A 397/IL_1D7C,,1
+l102,151,149,Data de Nascimento:,Born:,ambos,,238/IL_1D99 397/IL_1F8C,,0
+l103,152,150,Int(A):,Int Caps:,ambos,,238/IL_1C90 397/IL_1E83,,0
+l104,153,151,Golos pela Sel(A):,Int Goals:,ambos,,238/IL_1D16 397/IL_1F09,,0
+l105,154,152,Home Reputation:,Home Reputation:,ambos,,238/IL_2623 397/IL_2816,,1
+l106,155,153,Reputação Actual:,Current Reputation:,ambos,,238/IL_259D 397/IL_2790,,0
+l107,156,154,Reputação Mundial:,World Reputation:,ambos,,238/IL_1E1F 397/IL_2012,,0
+l108,157,155,Hab. Actual(CA):,Current Ability:,ambos,,238/IL_1EA5 397/IL_2098,,0
+l109,158,156,Hab. Pot.(PA):,Potential Ability:,ambos,,238/IL_1F2B 397/IL_211E,,0
+l110,159,157,Peso:,Weight:,ambos,,397/IL_2256,,0
+l111,160,158,Altura:,Height:,ambos,,397/IL_238E,,0
+l112,161,159,Valor do Jogador:,Player value:,ambos,,397/IL_249A,,0
+l113,162,160,Preço Exigido:,Ask value:,ambos,,397/IL_25A6,,0
+l114,163,161,Moral:,Morale:,ambos,,397/IL_29A5,,0
+l115,164,162,Match Exercise,Match Exercise,ambos,,397/IL_2921,,1
+l116,165,163,Jadeness,Jadeness,ambos,,397/IL_289D,,1
+l117,166,164,Int(s21):,Sub21 Caps:,ambos,,238/IL_232D 397/IL_2520,,0
+l118,167,165,Golos pela Sel(s21):,Sub21 Goals:,ambos,,238/IL_2221 397/IL_2414,,0
+l119,168,166,Fitness:,Fitness:,ambos,,397/IL_1E00,,1
+l120,169,167,Primeiro Nome:,First Name:,ambos,,238/IL_1B83 397/IL_1CF5,,0
+l121,170,168,Segundo Nome:,Last Name:,ambos,,238/IL_1B00 397/IL_1C72,,0
+l122,171,169,Alcunha:,Nickname:,ambos,,238/IL_1A7D 397/IL_1BEF,,0
+l123,172,170,ID do País:,Nation ID:,ambos,,238/IL_19FA 397/IL_1B6C,,0
+l124,173,171,Adaptabilidade:,Adaptability:,ambos,,238/IL_0D05 397/IL_0EA5,,0
+l125,174,172,Ambição:,Ambition:,ambos,,238/IL_0D95 397/IL_0F35,,0
+l126,175,173,Lealdade:,Loyalty:,ambos,,238/IL_0BE5 397/IL_0D85,,0
+l127,176,174,Pressão:,Pressure:,ambos,,238/IL_0C75 397/IL_0E15,,0
+l128,177,175,Profissionalismo:,Professional:,ambos,,238/IL_1167 397/IL_1307,,0
+l129,178,176,Sportmanship:,Sportmanship:,ambos,,238/IL_10D7 397/IL_1277,,1
+l130,179,177,Temperamento:,Temperament:,ambos,,238/IL_0EEE 397/IL_108E,,0
+l131,180,178,Controvérsia:,Controversy:,ambos,,238/IL_1047 397/IL_11E7,,0
+l201,181,179,Salário:,Wages:,ambos,,266/IL_1414,,0
+l202,182,180,Clube:,Club:,ambos,,266/IL_0E5D,,0
+l203,183,181,Inicio do Contracto:,Contract Started:,ambos,,266/IL_1261,,0
+l204,184,182,Fim do Contracto:,Contract Ends:,ambos,,266/IL_10A9,,0
+l205,185,183,Estatuto na Equipa:,Team Status:,ambos,,266/IL_1384,,0
+l206,186,184,Estatuto de Transf.:,Transf. Status:,ambos,,266/IL_14A4,,0
+l207,187,185,Estatuto de Emprest.:,Loan Status.:,ambos,,266/IL_1534,,0
+l208,188,186,Descontente:,Unhappy:,ambos,,266/IL_12F4,,0
+l209,189,187,Contentamento:,Happiness:,ambos,,266/IL_11D1,,0
+l210,190,188,Número no Plantel:,Squad Number:,ambos,,266/IL_113D,,0
+l211,191,189,Bónus por Presença:,Apears Bonus:,ambos,,266/IL_1019,,0
+l212,192,190,Bónus por Golo Marcado:,Goal Bonus:,ambos,,266/IL_0F85,,0
+l213,193,191,Bónus Jogo sem sofrer golos:,Clean Sheet Bonus:,ambos,,266/IL_0EF1,,0
+l214,194,192,Clube:,Club:,ambos,,266/IL_1855,,0
+l215,195,193,Salário:,Wages:,ambos,,266/IL_1975,,0
+l216,196,194,Início do Empréstimo:,Loan Started:,ambos,,266/IL_18E5,,0
+l217,197,195,Fim do Empréstimo:,Loan Ends:,ambos,,266/IL_1736,,0
+l218,198,196,Preço Acordado:,Agreed Price:,ambos,,266/IL_1CAD,,0
+l301,199,197,Nome do País:,Nation:,ambos,,1157/IL_02DD,,0
+l302,200,198,Ranking FIFA:,Ranking FIFA:,ambos,,,,1
+l303,201,199,Pontos no Ranking:,Ranking Points:,ambos,,,,0
+l304,202,200,Estádio:,Stadium:,ambos,,,,0
+l305,203,201,Factor Económico:,Economic Factor:,ambos,,1157/IL_036D,,0
+l306,204,202,Grupo:,Group Member:,ambos,,1157/IL_03FD,,0
+l307,205,203,Importância:,Importance:,ambos,,1157/IL_0514,,0
+l308,206,204,Importância da Liga:,League Standard:,ambos,,1157/IL_0637,,0
+l309,207,205,Desenvolvimento:,Development:,ambos,,1157/IL_085C,,0
+l310,208,206,Reputação:,Reputation:,ambos,,1157/IL_05A7,,0
+l401,209,207,Lingua:,Language:,ambos,,63/IL_0244,,0
+l402,210,208,Moeda:,Currency:,ambos,,63/IL_02A3,,0
+l501,211,209,Ultima divisão:,Last division:,ambos,,563/IL_17E5,,0
+l502,212,210,Ultima posição:,Last Position:,ambos,,563/IL_1BE4,,0
+l503,213,211,Dia de jogo:,Match day:,ambos,,,,0
+l504,214,212,Prof. Status:,Prof. Status:,ambos,,563/IL_1D04,,1
+l505,215,213,Reputação:,Reputation:,ambos,,563/IL_1AC1,,0
+l506,216,214,Facilities:,Facilities:,ambos,,563/IL_1878,,1
+l507,316,215,Camadas Jovens:,Youth Setup:,ambos,,563/IL_190B,,0
+l508,217,216,Academia jovem:,Youth Academy:,ambos,,563/IL_1D97,,0
+l509,218,217,Moral:,Morale:,ambos,,563/IL_1A31,,0
+l510,219,218,Assistencia Méd.:,Average Attend.:,ambos,,563/IL_199E,,0
+l511,220,219,Assistencia Min.:,Minimum Atted.:,ambos,,563/IL_1B54,,0
+l512,221,220,Assistencia Max.:,Maximum Atted.:,ambos,,563/IL_10C9,,0
+l513,222,221,Dinheiro:,Cash:,ambos,,563/IL_090C,,0
+l514,223,222,Dinheiro para Transf:,Transfer Budget:,ambos,,563/IL_0AC8,,0
+l515,224,223,Dinh. Que resta para Transf.:,Budget Remain:,ambos,,563/IL_0B5B,,0
+l516,225,224,Disponibilidade(%):,Avaiable(%):,ambos,,563/IL_0BEE,,0
+label10,226,225,Flair:,Flair:,ambos,,1112/IL_2ED7,,1
+label100,227,226,Aerial Ability:,Aerial Ability:,ambos,,1112/IL_607A,,1
+label101,228,227,Cmd. of Area:,Cmd. of Area:,ambos,,1112/IL_610A,,1
+label102,229,228,Communication:,Communication:,ambos,,1112/IL_619A,,1
+label11,230,229,Heading:,Heading:,ambos,,1112/IL_47FB,,1
+label12,231,230,Finishing:,Finishing:,ambos,,1112/IL_476B,,1
+label13,232,231,Dribbling,Dribbling,ambos,,1112/IL_46DB,,1
+label14,233,232,Crossing:,Crossing:,ambos,,1112/IL_4089,,1
+label15,234,233,Off the ball:,Off the ball:,ambos,,1112/IL_2F67,,1
+label16,235,234,Consistency:,Consistency:,ambos,,1112/IL_2FFB,,1
+label17,236,235,Penalty:,Penalty:,ambos,,1112/IL_464B,,1
+label18,237,236,Corner:,Corner:,ambos,,1112/IL_45B7,,1
+label19,238,237,Long Shots:,Long Shots:,ambos,,1112/IL_4523,,1
+label20,239,238,Tackling:,Tackling:,ambos,,1112/IL_4493,,1
+label21,240,239,First Touch:,First Touch:,ambos,,1112/IL_43FF,,1
+label22,241,240,Technique:,Technique:,ambos,,1112/IL_436B,,1
+label23,242,241,Bravery:,Bravery:,ambos,,1112/IL_308F,,1
+label24,243,242,Anticipation:,Anticipation:,ambos,,1112/IL_311F,,1
+label25,244,243,Long Throws:,Long Throws:,ambos,,1112/IL_42D7,,1
+label26,245,244,Decision:,Decision:,ambos,,1112/IL_31AF,,1
+label27,246,245,Set Pieces:,Set Pieces:,ambos,,1112/IL_4240,,1
+label28,247,246,Positioning:,Positioning:,ambos,,1112/IL_323F,,1
+label29,248,247,Passing:,Passing:,ambos,,1112/IL_41AC,,1
+label3,249,248,Creativity:,Creativity:,ambos,,1112/IL_2879,,1
+label30,250,249,Marking:,Marking:,ambos,,1112/IL_4119,,1
+label31,251,250,Team Work:,Team Work:,ambos,,1112/IL_2910,,1
+label32,252,251,Work Rate:,Work Rate:,ambos,,1112/IL_29A7,,1
+label4,253,252,Composure:,Composure:,ambos,,1112/IL_2A37,,1
+label47,254,253,Determination:,Determination:,ambos,,1112/IL_2B61,,1
+label48,255,254,Versatility:,Versatility:,ambos,,1112/IL_2BF5,,1
+label49,256,255,Acceleration:,Acceleration:,ambos,,1112/IL_10A1,,1
+label5,257,256,Concentration:,Concentration:,ambos,,1112/IL_2ACA,,1
+label50,258,257,Wing Back Left:,Wing Back Left:,ambos,,371/IL_07C4,,1
+label51,259,258,Wing Back Right:,Wing Back Right:,ambos,,371/IL_084B,,1
+label52,260,259,Balance:,Balance:,ambos,,1112/IL_1131,,1
+label53,261,260,Injury Prone:,Injury Prone:,ambos,,1112/IL_11C5,,1
+label54,262,261,Left Defender:,Left Defender:,ambos,,371/IL_11C3,,1
+label55,263,262,Midfielder Cen.:,Midfielder Cen.:,ambos,,371/IL_124A,,1
+label56,264,263,Midfielder Right:,Midfielder Right:,ambos,,371/IL_12D1,,1
+label57,265,264,Attack. Mid Cent:,Attack. Mid Cent:,ambos,,371/IL_1358,,1
+label58,266,265,Left foot:,Left foot:,ambos,,1112/IL_1259,,1
+label59,267,266,Agility:,Agility:,ambos,,1112/IL_12ED,,1
+label6,268,267,Aggression:,Aggression:,ambos,,1112/IL_2C89,,1
+label60,269,268,Natural fitness:,Natural fitness:,ambos,,1112/IL_1381,,1
+label61,270,269,Jumping:,Jumping:,ambos,,1112/IL_1411,,1
+label62,271,270,Attack. Mid Right:,Attack. Mid Right:,ambos,,371/IL_13DF,,1
+label63,272,271,Right foot:,Right foot:,ambos,,1112/IL_14A5,,1
+label64,273,272,Strength:,Strength:,ambos,,1112/IL_1535,,1
+label65,274,273,Stamia:,Stamia:,ambos,,1112/IL_15C5,,1
+label66,275,274,Pace:,Pace:,ambos,,1112/IL_1655,,1
+label67,276,275,Attack. Mid Left:,Attack. Mid Left:,ambos,,371/IL_1466,,1
+label68,277,276,Midfielder Left:,Midfielder Left:,ambos,,371/IL_14EA,,1
+label69,278,277,Attack. Mid Cent.:,Attack. Mid Cent.:,ambos,,371/IL_1571,,1
+label7,279,278,Imp. Match:,Imp. Match:,ambos,,1112/IL_2D1D,,1
+label70,280,279,Center Defender:,Center Defender:,ambos,,371/IL_15F5,,1
+label71,281,280,Right Defender:,Right Defender:,ambos,,371/IL_1679,,1
+label72,282,281,Def. Midfielder:,Def. Midfielder:,ambos,,371/IL_16FD,,1
+label73,283,282,GoalKeeper:,GoalKeeper:,ambos,,371/IL_23EC,,1
+label74,284,283,Attcking Mid.:,Attcking Mid.:,ambos,,371/IL_2473,,1
+label75,285,284,Attacker:,Attacker:,ambos,,371/IL_24FA,,1
+label76,286,285,Wage Used:,Wage Used:,ambos,,563/IL_09A2,,1
+label77,287,286,Wage Budget:,Wage Budget:,ambos,,563/IL_0A35,,1
+label8,288,287,Dirtiness:,Dirtiness:,ambos,,1112/IL_2DB1,,1
+label80,289,288,Right Side:,Right Side:,ambos,,371/IL_2581,,1
+label81,290,289,Free Role:,Free Role:,ambos,,371/IL_2608,,1
+label82,291,290,Wing Back:,Wing Back:,ambos,,371/IL_268F,,1
+label83,292,291,Midfielder:,Midfielder:,ambos,,371/IL_2713,,1
+label84,293,292,Center Side:,Center Side:,ambos,,371/IL_279A,,1
+label85,294,293,Left Side:,Left Side:,ambos,,371/IL_2821,,1
+label86,295,294,Sweeper:,Sweeper:,ambos,,371/IL_28A5,,1
+label87,296,295,Defender:,Defender:,ambos,,371/IL_2929,,1
+label88,297,296,Defender Mid.:,Defender Mid.:,ambos,,371/IL_29AD,,1
+label89,298,297,Handling:,Handling:,ambos,,1112/IL_5BE6,,1
+label9,299,298,Influence:,Influence:,ambos,,1112/IL_2E44,,1
+label90,300,299,Throwing:,Throwing:,ambos,,1112/IL_5C76,,1
+label91,301,300,Eccentricity:,Eccentricity:,ambos,,1112/IL_5D0A,,1
+label94,302,301,Reflexes:,Reflexes:,ambos,,1112/IL_5D9E,,1
+label95,303,302,Tend. to Punch:,Tend. to Punch:,ambos,,1112/IL_5E32,,1
+label96,304,303,Rushing Out:,Rushing Out:,ambos,,1112/IL_5EC6,,1
+label97,305,304,Kicking:,Kicking:,ambos,,1112/IL_5F56,,1
+label99,306,305,One On Ones:,One On Ones:,ambos,,1112/IL_5FEA,,1
+lblAffMainBenefit,307,306,Principal Beneficio:,Main benefit:,ambos,,212/IL_04DA,,0
+lblAffStartDate,308,307,Inicio do Contracto:,Contract started:,ambos,,212/IL_02E0,,0
+lblAffType,309,308,Beneficios da Amizade:,Friendship Benefits:,ambos,,212/IL_0460,,0
+lblClubAffAnualPayment,310,309,Pagamento Anual:,Annual Payment fee:,ambos,,212/IL_0357,,0
+lblMainClub,311,310,Clube Mãe:,Parent club:,ambos,,212/IL_00F6,,0
+lblOtherClub,312,311,Clube Filho:,Feeder club:,ambos,,212/IL_016A,,0
+lblStaffCoachAttackTrend,371,374,AttackTrend,AttackTrend,ambos,,184/IL_0D1E,,1
+lblStaffCoachAttacking,337,340,Attacking,Attacking,ambos,,184/IL_404B,,1
+lblStaffCoachBusiness,370,373,Business,Business,ambos,,184/IL_0E7A,,1
+lblStaffCoachBuyingPlayer,357,360,BuyingPlayer,BuyingPlayer,ambos,,184/IL_1F0B,,1
+lblStaffCoachDefending,336,339,Defending,Defending,ambos,,184/IL_3EEB,,1
+lblStaffCoachDepth,352,355,Depth,Depth,ambos,,184/IL_33E5,,1
+lblStaffCoachDetermination,358,361,Determination,Determination,ambos,,184/IL_206D,,1
+lblStaffCoachDirectness,368,371,Directness,Directness,ambos,,184/IL_1401,,1
+lblStaffCoachDiscipline,367,370,Discipline,Discipline,ambos,,184/IL_12A5,,1
+lblStaffCoachFitness,335,338,Fitness,Fitness,ambos,,184/IL_3D8B,,1
+lblStaffCoachFlamboyancy,351,354,Flamboyancy,Flamboyancy,ambos,,184/IL_3285,,1
+lblStaffCoachFlexibility,350,353,Flexibility,Flexibility,ambos,,184/IL_3125,,1
+lblStaffCoachFreeRoles,366,369,FreeRoles,FreeRoles,ambos,,184/IL_1149,,1
+lblStaffCoachGoalkeepers,344,347,Goalkeepers,Goalkeepers,ambos,,184/IL_28CD,,1
+lblStaffCoachInterference,365,368,Interference,Interference,ambos,,184/IL_1C47,,1
+lblStaffCoachJudgingCA,343,346,JudgingCA,JudgingCA,ambos,,184/IL_2767,,1
+lblStaffCoachJudgingPA,342,345,JudgingPA,JudgingPA,ambos,,184/IL_2601,,1
+lblStaffCoachManHandle,341,344,ManHandle,ManHandle,ambos,,184/IL_249B,,1
+lblStaffCoachMarking,364,367,Marking,Marking,ambos,,184/IL_1AEB,,1
+lblStaffCoachMental,334,337,Mental,Mental,ambos,,184/IL_3C2B,,1
+lblStaffCoachMindGames,356,359,MindGames,MindGames,ambos,,184/IL_1DA9,,1
+lblStaffCoachMotivating,340,343,Motivating,Motivating,ambos,,184/IL_2335,,1
+lblStaffCoachOffside,363,366,Offside,Offside,ambos,,184/IL_1989,,1
+lblStaffCoachOutfield,345,348,Outfield,Outfield,ambos,,184/IL_2A33,,1
+lblStaffCoachPatience,362,365,Patience,Patience,ambos,,184/IL_1827,,1
+lblStaffCoachPhysio,339,342,Physio,Physio,ambos,,184/IL_430B,,1
+lblStaffCoachPlaymaker,354,357,Playmaker,Playmaker,ambos,,184/IL_36A5,,1
+lblStaffCoachPressing,361,364,Pressing,Pressing,ambos,,184/IL_16C5,,1
+lblStaffCoachResources,360,363,Resources,Resources,ambos,,184/IL_1563,,1
+lblStaffCoachRotation,348,351,Rotation,Rotation,ambos,,184/IL_2E65,,1
+lblStaffCoachSittingBack,355,358,SittingBack,SittingBack,ambos,,184/IL_3805,,1
+lblStaffCoachTactical,332,335,Tactical,Tactical,ambos,,184/IL_396B,,1
+lblStaffCoachTactics,338,341,Tactics,Tactics,ambos,,184/IL_41AB,,1
+lblStaffCoachTechnical,333,336,Technical,Technical,ambos,,184/IL_3ACB,,1
+lblStaffCoachTechnique,369,372,Technique,Technique,ambos,,184/IL_0FED,,1
+lblStaffCoachTempo,347,350,Tempo,Tempo,ambos,,184/IL_2CFF,,1
+lblStaffCoachTrainHard,349,352,TrainHard,TrainHard,ambos,,184/IL_2FC5,,1
+lblStaffCoachUseOfSubs,353,356,UseOfSubs,UseOfSubs,ambos,,184/IL_3545,,1
+lblStaffCoachWidth,346,349,Width,Width,ambos,,184/IL_2B99,,1
+lblStaffCoachYoungsters,359,362,Youngsters,Youngsters,ambos,,184/IL_21CF,,1
+lblStatus,376,379,Clicar em Carregar Dados,Press the Load Game button,ambos,86/IL_0087,,,0
+menuCurrentPerson,325,330,Jogador Actual,Current Person,ambos,115/IL_0037,,,0
+menuItemAbout,313,312,Sobre,About,ambos,,,,0
+menuItemOptions,314,313,Opções,Options,ambos,115/IL_0022,,,0
+reportABugToolStripMenuItem,315,314,Reportar Erro,Report a bug,ambos,,,,0
+saved,432,434,Alterações guardadas,Changes saved,ambos,131/IL_004A,,,0
+searchFinished,321,324,Pesquisa terminou,Search complete,ambos,96/IL_005C 98/IL_005C 99/IL_005C,,,0
+searchFirstName,324,327,Introduza o nome a procurar,Enter the name to search,ambos,416/IL_0011 417/IL_0011 418/IL_0011,,,0
+searchNames,323,326,Alterar nome de jogador,Change name of player,ambos,416/IL_0021 417/IL_0021 418/IL_0021,,,0
+searchStarted,320,323,A Procurar...,Searching...,ambos,95/IL_000B,,,0
+tabPagNations,0,317,,Nation,EN,,,,0
+tabPagPlContract,0,319,,Contract Details,EN,,,,0
+tabPagPlayers,0,318,,Player,EN,,,,0
+tabPage1,0,315,,Player Information,EN,,,,0
+tabPage13,0,316,,Nation Information,EN,,,,0
+tipBugReport,317,320,Reportar Bug,Bug Report,ambos,86/IL_00E4,,,0
+tipHelp,319,322,Ajuda Online,Online FAQ,ambos,86/IL_011A,,,0
+tipHomePage,318,321,Website do Editor,FMRTE HomePage,ambos,86/IL_00FF,,,0

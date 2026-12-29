@@ -1,0 +1,5 @@
+propriedade,distribuicao,construtor,IL641,getter,setter,IL68
+LangFile,english.xml,,000C,642,643,IL_0031
+Currency,Pound,Euro,0013,644,645,IL_0015
+Debug,False,False,001A,646,647,IL_0046
+AttributesRangeMultiplier,5,5,0021,648,649,IL_005F IL_006C

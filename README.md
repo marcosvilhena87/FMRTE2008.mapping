@@ -2,6 +2,10 @@
 
 Este repositório documenta como o editor [FMRTE2008](https://github.com/marcosvilhena87/FMRTE2008) se organiza internamente e como suas rotinas se relacionam. O executável original é a fonte primária. A reconstrução modernizada e os testes em partidas pertencem a projetos separados.
 
+## [Fase 09 — Configurações, idiomas e preferências globais](preferencias/README.md)
+
+A auditoria reúne 348 métodos, 550 [chaves de idioma](preferencias/idiomas.csv) e 56 [conversões monetárias](preferencias/moedas.csv). Segue a configuração desde o XML até a confirmação, o cancelamento e a recarga.
+
 ## [Fase 08.1 — Consolidação de League e Standing](league/consolidacao/README.md)
 
 A auditoria distingue as contagens de fases, equipes e alocação, rastreia seis configurações brasileiras e compara onze chaves de classificação. A [matriz de larguras](league/consolidacao/larguras.csv) separa a evidência da 52395 dos demais perfis.

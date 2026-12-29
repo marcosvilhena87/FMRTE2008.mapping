@@ -1,0 +1,742 @@
+token,titular,nome,tipo,acesso
+0x04000001,0x02000002,components,class System.ComponentModel.IContainer,private
+0x04000002,0x02000003,components,class System.ComponentModel.IContainer,private
+0x04000003,0x02000003,chkPlayersPrefMoves,class System.Windows.Forms.CheckedListBox,private
+0x04000004,0x02000003,grpBoxPrefMoves,class System.Windows.Forms.GroupBox,private
+0x04000005,0x02000003,btnSelectAllPrefMoves,class System.Windows.Forms.Button,private
+0x04000006,0x02000003,btnDeselectAllPrefMoves,class System.Windows.Forms.Button,private
+0x04000007,0x02000003,grpPrefMovesPresets,class System.Windows.Forms.GroupBox,private
+0x04000008,0x02000003,btnPresetIker,class System.Windows.Forms.Button,private
+0x04000009,0x02000003,btnPresetRooney,class System.Windows.Forms.Button,private
+0x0400000A,0x02000003,btnPresetMessi,class System.Windows.Forms.Button,private
+0x0400000B,0x02000003,btnPresetRonaldo,class System.Windows.Forms.Button,private
+0x0400000C,0x02000003,btnPresetKaka,class System.Windows.Forms.Button,private
+0x0400000D,0x02000003,btnPresetFabregas,class System.Windows.Forms.Button,private
+0x0400000E,0x02000003,btnPresetTerry,class System.Windows.Forms.Button,private
+0x0400000F,0x02000003,btnPresetCarvalho,class System.Windows.Forms.Button,private
+0x04000010,0x02000003,btnPresetDaniAlves,class System.Windows.Forms.Button,private
+0x04000011,0x02000003,pIndex,int32,public
+0x04000012,0x02000003,currentP,class FMRTE.GameClasses.Player,public
+0x04000013,0x02000003,personType,valuetype FM_Editor.UserControls.Type,public
+0x04000014,0x02000004,components,class System.ComponentModel.IContainer,private
+0x04000015,0x02000004,label,class System.Windows.Forms.LinkLabel,private
+0x04000016,0x02000004,index,int32,private
+0x04000017,0x02000004,clickable,bool,private
+0x04000018,0x02000004,type,char,private
+0x04000019,0x02000005,components,class System.ComponentModel.IContainer,private
+0x0400001A,0x02000005,cmbCurrency,class System.Windows.Forms.ComboBox,private
+0x0400001B,0x02000005,cmbLang,class System.Windows.Forms.ComboBox,private
+0x0400001C,0x02000005,btnOtpOk,class System.Windows.Forms.Button,private
+0x0400001D,0x02000005,btnOpCancel,class System.Windows.Forms.Button,private
+0x0400001E,0x02000005,l401,class System.Windows.Forms.Label,private
+0x0400001F,0x02000005,l402,class System.Windows.Forms.Label,private
+0x04000020,0x02000005,chkDebug,class System.Windows.Forms.CheckBox,private
+0x04000021,0x02000005,label1,class System.Windows.Forms.Label,private
+0x04000022,0x02000005,cmbAttributesVal,class System.Windows.Forms.ComboBox,private
+0x04000023,0x02000005,files,string[],private
+0x04000026,0x02000007,components,class System.ComponentModel.IContainer,private
+0x04000027,0x02000007,progressBar,class System.Windows.Forms.ProgressBar,public
+0x04000028,0x02000007,lblLoading,class System.Windows.Forms.Label,private
+0x04000029,0x02000008,components,class System.ComponentModel.IContainer,private
+0x0400002A,0x02000008,tabControl1,class System.Windows.Forms.TabControl,private
+0x0400002B,0x02000008,tabEditor,class System.Windows.Forms.TabPage,private
+0x0400002C,0x02000008,treeView,class System.Windows.Forms.TreeView,private
+0x0400002D,0x02000008,txtSearch,class System.Windows.Forms.TextBox,private
+0x0400002E,0x02000008,btnSearch,class System.Windows.Forms.Button,private
+0x0400002F,0x02000008,listSearchResult,class System.Windows.Forms.ListBox,private
+0x04000030,0x02000008,panelEditor,class System.Windows.Forms.Panel,private
+0x04000031,0x02000008,btnClearList,class System.Windows.Forms.Button,private
+0x04000032,0x02000008,btnSaveChanges,class System.Windows.Forms.Button,private
+0x04000033,0x02000008,btnLoad,class System.Windows.Forms.Button,private
+0x04000034,0x02000008,panelTopBar,class System.Windows.Forms.Panel,protected internal
+0x04000035,0x02000008,panelEditType,class System.Windows.Forms.Panel,private
+0x04000036,0x02000008,panelToolBar,class System.Windows.Forms.Panel,private
+0x04000037,0x02000008,topBarSubPanel,class System.Windows.Forms.Panel,private
+0x04000038,0x02000008,clickableClub,class FMRTE.UserControls.clickableLabel,protected internal
+0x04000039,0x02000008,clickableNation,class FMRTE.UserControls.clickableLabel,protected internal
+0x0400003A,0x02000008,clickTitle,class FMRTE.UserControls.clickableLabel,protected internal
+0x0400003B,0x02000008,btnOptions,class System.Windows.Forms.Button,private
+0x0400003C,0x02000008,pictureBox1,class System.Windows.Forms.PictureBox,private
+0x0400003D,0x02000008,loadButtonPics,class System.Windows.Forms.ImageList,private
+0x0400003E,0x02000008,picClose,class System.Windows.Forms.PictureBox,private
+0x0400003F,0x02000008,picMinimize,class System.Windows.Forms.PictureBox,private
+0x04000040,0x02000008,trayIcon,class System.Windows.Forms.NotifyIcon,private
+0x04000041,0x02000008,statusBar,class System.Windows.Forms.StatusStrip,private
+0x04000042,0x02000008,statusProgBar,class System.Windows.Forms.ToolStripProgressBar,private
+0x04000043,0x02000008,statusLabel,class System.Windows.Forms.ToolStripStatusLabel,protected internal
+0x04000044,0x02000008,listItems,class System.Windows.Forms.ListBox,protected internal
+0x04000045,0x02000008,btnHelp,class System.Windows.Forms.Button,private
+0x04000046,0x02000008,btnCurrentPerson,class System.Windows.Forms.Button,private
+0x04000047,0x02000008,btnPrevNode,class System.Windows.Forms.Button,private
+0x04000048,0x02000008,btnNextNode,class System.Windows.Forms.Button,private
+0x04000049,0x02000008,btnHomePage,class System.Windows.Forms.Button,private
+0x0400004A,0x02000008,btnBugReport,class System.Windows.Forms.Button,private
+0x0400004B,0x02000008,toolbarTips,class System.Windows.Forms.ToolTip,private
+0x0400004C,0x02000008,label1,class System.Windows.Forms.Label,private
+0x0400004D,0x02000008,lblGameVersion,class System.Windows.Forms.Label,private
+0x0400004E,0x02000008,gameLoaded,bool,private
+0x0400004F,0x02000008,searchMutex,class System.Threading.Mutex,private
+0x04000050,0x02000008,currentPage,string,private
+0x04000051,0x02000008,isFirst,bool,private
+0x04000052,0x02000008,toBlock,bool,private
+0x04000053,0x02000008,prevLeftClick,valuetype System.Drawing.Point,private
+0x04000054,0x0200000B,components,class System.ComponentModel.IContainer,private
+0x04000055,0x0200000B,btnPlayerLegend,class System.Windows.Forms.Button,private
+0x04000056,0x0200000B,btnPlayerWClass,class System.Windows.Forms.Button,private
+0x04000057,0x0200000B,btnPlayerPro,class System.Windows.Forms.Button,private
+0x04000058,0x0200000B,btnPlayerInter,class System.Windows.Forms.Button,private
+0x04000059,0x0200000B,btnPlayerDecOne,class System.Windows.Forms.Button,private
+0x0400005A,0x0200000B,btnPlayerVeryPoor,class System.Windows.Forms.Button,private
+0x0400005B,0x0200000B,btnPlayerPoor,class System.Windows.Forms.Button,private
+0x0400005C,0x0200000B,btnPlayerAverage,class System.Windows.Forms.Button,private
+0x0400005D,0x0200000B,btnPlayerIncOne,class System.Windows.Forms.Button,private
+0x0400005E,0x0200000B,txtStaffCoachAttackTrend,class System.Windows.Forms.TextBox,protected internal
+0x0400005F,0x0200000B,lblStaffCoachAttackTrend,class System.Windows.Forms.Label,protected internal
+0x04000060,0x0200000B,txtStaffCoachBusiness,class System.Windows.Forms.TextBox,protected internal
+0x04000061,0x0200000B,lblStaffCoachBusiness,class System.Windows.Forms.Label,protected internal
+0x04000062,0x0200000B,txtStaffCoachTechnique,class System.Windows.Forms.TextBox,protected internal
+0x04000063,0x0200000B,lblStaffCoachTechnique,class System.Windows.Forms.Label,protected internal
+0x04000064,0x0200000B,txtStaffCoachFreeRoles,class System.Windows.Forms.TextBox,protected internal
+0x04000065,0x0200000B,lblStaffCoachFreeRoles,class System.Windows.Forms.Label,protected internal
+0x04000066,0x0200000B,txtStaffCoachDiscipline,class System.Windows.Forms.TextBox,protected internal
+0x04000067,0x0200000B,lblStaffCoachDiscipline,class System.Windows.Forms.Label,protected internal
+0x04000068,0x0200000B,txtStaffCoachDirectness,class System.Windows.Forms.TextBox,protected internal
+0x04000069,0x0200000B,lblStaffCoachDirectness,class System.Windows.Forms.Label,protected internal
+0x0400006A,0x0200000B,txtStaffCoachResources,class System.Windows.Forms.TextBox,protected internal
+0x0400006B,0x0200000B,lblStaffCoachResources,class System.Windows.Forms.Label,protected internal
+0x0400006C,0x0200000B,txtStaffCoachPressing,class System.Windows.Forms.TextBox,protected internal
+0x0400006D,0x0200000B,lblStaffCoachPressing,class System.Windows.Forms.Label,protected internal
+0x0400006E,0x0200000B,txtStaffCoachPatience,class System.Windows.Forms.TextBox,protected internal
+0x0400006F,0x0200000B,lblStaffCoachPatience,class System.Windows.Forms.Label,protected internal
+0x04000070,0x0200000B,txtStaffCoachOffside,class System.Windows.Forms.TextBox,protected internal
+0x04000071,0x0200000B,lblStaffCoachOffside,class System.Windows.Forms.Label,protected internal
+0x04000072,0x0200000B,txtStaffCoachMarking,class System.Windows.Forms.TextBox,protected internal
+0x04000073,0x0200000B,lblStaffCoachMarking,class System.Windows.Forms.Label,protected internal
+0x04000074,0x0200000B,txtStaffCoachInterference,class System.Windows.Forms.TextBox,protected internal
+0x04000075,0x0200000B,lblStaffCoachInterference,class System.Windows.Forms.Label,protected internal
+0x04000076,0x0200000B,txtStaffCoachMindGames,class System.Windows.Forms.TextBox,protected internal
+0x04000077,0x0200000B,lblStaffCoachMindGames,class System.Windows.Forms.Label,protected internal
+0x04000078,0x0200000B,txtStaffCoachBuyingPlayer,class System.Windows.Forms.TextBox,protected internal
+0x04000079,0x0200000B,lblStaffCoachBuyingPlayer,class System.Windows.Forms.Label,protected internal
+0x0400007A,0x0200000B,txtStaffCoachDetermination,class System.Windows.Forms.TextBox,protected internal
+0x0400007B,0x0200000B,lblStaffCoachDetermination,class System.Windows.Forms.Label,protected internal
+0x0400007C,0x0200000B,txtStaffCoachYoungsters,class System.Windows.Forms.TextBox,protected internal
+0x0400007D,0x0200000B,lblStaffCoachYoungsters,class System.Windows.Forms.Label,protected internal
+0x0400007E,0x0200000B,txtStaffCoachMotivating,class System.Windows.Forms.TextBox,protected internal
+0x0400007F,0x0200000B,lblStaffCoachMotivating,class System.Windows.Forms.Label,protected internal
+0x04000080,0x0200000B,txtStaffCoachManHandle,class System.Windows.Forms.TextBox,protected internal
+0x04000081,0x0200000B,lblStaffCoachManHandle,class System.Windows.Forms.Label,protected internal
+0x04000082,0x0200000B,txtStaffCoachJudgingPA,class System.Windows.Forms.TextBox,protected internal
+0x04000083,0x0200000B,lblStaffCoachJudgingPA,class System.Windows.Forms.Label,protected internal
+0x04000084,0x0200000B,txtStaffCoachJudgingCA,class System.Windows.Forms.TextBox,protected internal
+0x04000085,0x0200000B,lblStaffCoachJudgingCA,class System.Windows.Forms.Label,protected internal
+0x04000086,0x0200000B,txtStaffCoachGoalkeepers,class System.Windows.Forms.TextBox,protected internal
+0x04000087,0x0200000B,lblStaffCoachGoalkeepers,class System.Windows.Forms.Label,protected internal
+0x04000088,0x0200000B,txtStaffCoachOutfield,class System.Windows.Forms.TextBox,protected internal
+0x04000089,0x0200000B,lblStaffCoachOutfield,class System.Windows.Forms.Label,protected internal
+0x0400008A,0x0200000B,txtStaffCoachWidth,class System.Windows.Forms.TextBox,protected internal
+0x0400008B,0x0200000B,lblStaffCoachWidth,class System.Windows.Forms.Label,protected internal
+0x0400008C,0x0200000B,txtStaffCoachTempo,class System.Windows.Forms.TextBox,protected internal
+0x0400008D,0x0200000B,lblStaffCoachTempo,class System.Windows.Forms.Label,protected internal
+0x0400008E,0x0200000B,txtStaffCoachRotation,class System.Windows.Forms.TextBox,protected internal
+0x0400008F,0x0200000B,lblStaffCoachRotation,class System.Windows.Forms.Label,protected internal
+0x04000090,0x0200000B,txtStaffCoachTrainHard,class System.Windows.Forms.TextBox,protected internal
+0x04000091,0x0200000B,lblStaffCoachTrainHard,class System.Windows.Forms.Label,protected internal
+0x04000092,0x0200000B,txtStaffCoachFlexibility,class System.Windows.Forms.TextBox,protected internal
+0x04000093,0x0200000B,lblStaffCoachFlexibility,class System.Windows.Forms.Label,protected internal
+0x04000094,0x0200000B,txtStaffCoachFlamboyancy,class System.Windows.Forms.TextBox,protected internal
+0x04000095,0x0200000B,lblStaffCoachFlamboyancy,class System.Windows.Forms.Label,protected internal
+0x04000096,0x0200000B,txtStaffCoachDepth,class System.Windows.Forms.TextBox,protected internal
+0x04000097,0x0200000B,lblStaffCoachDepth,class System.Windows.Forms.Label,protected internal
+0x04000098,0x0200000B,txtStaffCoachUseOfSubs,class System.Windows.Forms.TextBox,protected internal
+0x04000099,0x0200000B,lblStaffCoachUseOfSubs,class System.Windows.Forms.Label,protected internal
+0x0400009A,0x0200000B,txtStaffCoachPlaymaker,class System.Windows.Forms.TextBox,protected internal
+0x0400009B,0x0200000B,lblStaffCoachPlaymaker,class System.Windows.Forms.Label,protected internal
+0x0400009C,0x0200000B,txtStaffCoachSittingBack,class System.Windows.Forms.TextBox,protected internal
+0x0400009D,0x0200000B,lblStaffCoachSittingBack,class System.Windows.Forms.Label,protected internal
+0x0400009E,0x0200000B,txtStaffCoachTactical,class System.Windows.Forms.TextBox,protected internal
+0x0400009F,0x0200000B,lblStaffCoachTactical,class System.Windows.Forms.Label,protected internal
+0x040000A0,0x0200000B,txtStaffCoachTechnical,class System.Windows.Forms.TextBox,protected internal
+0x040000A1,0x0200000B,lblStaffCoachTechnical,class System.Windows.Forms.Label,protected internal
+0x040000A2,0x0200000B,txtStaffCoachMental,class System.Windows.Forms.TextBox,protected internal
+0x040000A3,0x0200000B,lblStaffCoachMental,class System.Windows.Forms.Label,protected internal
+0x040000A4,0x0200000B,txtStaffCoachFitness,class System.Windows.Forms.TextBox,protected internal
+0x040000A5,0x0200000B,lblStaffCoachFitness,class System.Windows.Forms.Label,protected internal
+0x040000A6,0x0200000B,txtStaffCoachDefending,class System.Windows.Forms.TextBox,protected internal
+0x040000A7,0x0200000B,lblStaffCoachDefending,class System.Windows.Forms.Label,protected internal
+0x040000A8,0x0200000B,txtStaffCoachAttacking,class System.Windows.Forms.TextBox,protected internal
+0x040000A9,0x0200000B,lblStaffCoachAttacking,class System.Windows.Forms.Label,protected internal
+0x040000AA,0x0200000B,txtStaffCoachTactics,class System.Windows.Forms.TextBox,protected internal
+0x040000AB,0x0200000B,lblStaffCoachTactics,class System.Windows.Forms.Label,protected internal
+0x040000AC,0x0200000B,txtStaffCoachPhysio,class System.Windows.Forms.TextBox,protected internal
+0x040000AD,0x0200000B,lblStaffCoachPhysio,class System.Windows.Forms.Label,protected internal
+0x040000AE,0x0200000B,index,int32,private
+0x040000AF,0x0200000B,currentS,class FMRTE.GameClasses.Coach,private
+0x040000B0,0x0200000C,components,class System.ComponentModel.IContainer,private
+0x040000B1,0x0200000C,lblMainClub,class System.Windows.Forms.Label,protected internal
+0x040000B2,0x0200000C,lblOtherClub,class System.Windows.Forms.Label,protected internal
+0x040000B3,0x0200000C,cmbAffs,class System.Windows.Forms.ComboBox,protected internal
+0x040000B4,0x0200000C,dateAffStartDate,class System.Windows.Forms.DateTimePicker,protected internal
+0x040000B5,0x0200000C,lblAffStartDate,class System.Windows.Forms.Label,protected internal
+0x040000B6,0x0200000C,lblClubAffAnualPayment,class System.Windows.Forms.Label,protected internal
+0x040000B7,0x0200000C,txtClubAffAnualPayment,class System.Windows.Forms.TextBox,private
+0x040000B8,0x0200000C,lblAffType,class System.Windows.Forms.Label,protected internal
+0x040000B9,0x0200000C,lblAffMainBenefit,class System.Windows.Forms.Label,protected internal
+0x040000BA,0x0200000C,cksAffsBenefits,class System.Windows.Forms.CheckedListBox,private
+0x040000BB,0x0200000C,cksAffsMainBenefit,class System.Windows.Forms.ComboBox,private
+0x040000BC,0x0200000C,btnSearchMainClub,class System.Windows.Forms.Button,private
+0x040000BD,0x0200000C,btnSearchOtherClub,class System.Windows.Forms.Button,private
+0x040000BE,0x0200000C,txtMainClub,class System.Windows.Forms.TextBox,protected internal
+0x040000BF,0x0200000C,txtOtherClub,class System.Windows.Forms.TextBox,protected internal
+0x040000C0,0x0200000C,currentC,class FMRTE.GameClasses.Club,private
+0x040000C1,0x0200000C,index,int32,private
+0x040000C2,0x0200000D,components,class System.ComponentModel.IContainer,private
+0x040000C3,0x0200000D,dataStandings,class System.Windows.Forms.DataGridView,private
+0x040000C4,0x0200000D,standingBindingSource,class System.Windows.Forms.BindingSource,private
+0x040000C5,0x0200000D,colPosition,class System.Windows.Forms.DataGridViewTextBoxColumn,private
+0x040000C6,0x0200000D,colTeamName,class System.Windows.Forms.DataGridViewTextBoxColumn,private
+0x040000C7,0x0200000D,colGames,class System.Windows.Forms.DataGridViewTextBoxColumn,private
+0x040000C8,0x0200000D,colWons,class System.Windows.Forms.DataGridViewTextBoxColumn,private
+0x040000C9,0x0200000D,colDraws,class System.Windows.Forms.DataGridViewTextBoxColumn,private
+0x040000CA,0x0200000D,colLosts,class System.Windows.Forms.DataGridViewTextBoxColumn,private
+0x040000CB,0x0200000D,colGoalsScored,class System.Windows.Forms.DataGridViewTextBoxColumn,private
+0x040000CC,0x0200000D,colGoalsAllowed,class System.Windows.Forms.DataGridViewTextBoxColumn,private
+0x040000CD,0x0200000D,colPoints,class System.Windows.Forms.DataGridViewTextBoxColumn,private
+0x040000CE,0x0200000D,positionDataGridViewTextBoxColumn,class System.Windows.Forms.DataGridViewTextBoxColumn,private
+0x040000CF,0x0200000D,teamPtrDataGridViewTextBoxColumn,class System.Windows.Forms.DataGridViewTextBoxColumn,private
+0x040000D0,0x0200000D,teamNameDataGridViewTextBoxColumn,class System.Windows.Forms.DataGridViewTextBoxColumn,private
+0x040000D1,0x0200000D,totalPtsDataGridViewTextBoxColumn,class System.Windows.Forms.DataGridViewTextBoxColumn,private
+0x040000D2,0x0200000D,goalsAllowedDataGridViewTextBoxColumn,class System.Windows.Forms.DataGridViewTextBoxColumn,private
+0x040000D3,0x0200000D,goalsScoredDataGridViewTextBoxColumn,class System.Windows.Forms.DataGridViewTextBoxColumn,private
+0x040000D4,0x0200000D,drawsDataGridViewTextBoxColumn,class System.Windows.Forms.DataGridViewTextBoxColumn,private
+0x040000D5,0x0200000D,lostsDataGridViewTextBoxColumn,class System.Windows.Forms.DataGridViewTextBoxColumn,private
+0x040000D6,0x0200000D,winsDataGridViewTextBoxColumn,class System.Windows.Forms.DataGridViewTextBoxColumn,private
+0x040000D7,0x0200000D,gamesPlayedDataGridViewTextBoxColumn,class System.Windows.Forms.DataGridViewTextBoxColumn,private
+0x040000D8,0x0200000D,currentL,class FMRTE.GameClasses.League,private
+0x040000D9,0x0200000D,index,int32,private
+0x040000DA,0x0200000E,components,class System.ComponentModel.IContainer,private
+0x040000DB,0x0200000E,txtDomesticPlayers,class System.Windows.Forms.TextBox,protected internal
+0x040000DC,0x0200000E,txtPID,class System.Windows.Forms.TextBox,protected internal
+0x040000DD,0x0200000E,txtHandsOnAproach,class System.Windows.Forms.TextBox,protected internal
+0x040000DE,0x0200000E,txtClubPlayerLoyalty,class System.Windows.Forms.TextBox,protected internal
+0x040000DF,0x0200000E,txtTacConsitency,class System.Windows.Forms.TextBox,protected internal
+0x040000E0,0x0200000E,grpPlayerPersonality,class System.Windows.Forms.GroupBox,protected internal
+0x040000E1,0x0200000E,txtPerAdaptability,class System.Windows.Forms.TextBox,protected internal
+0x040000E2,0x0200000E,txtPerAmbition,class System.Windows.Forms.TextBox,protected internal
+0x040000E3,0x0200000E,txtPerTemperament,class System.Windows.Forms.TextBox,protected internal
+0x040000E4,0x0200000E,txtPerControversy,class System.Windows.Forms.TextBox,protected internal
+0x040000E5,0x0200000E,l126,class System.Windows.Forms.Label,protected internal
+0x040000E6,0x0200000E,l127,class System.Windows.Forms.Label,protected internal
+0x040000E7,0x0200000E,l124,class System.Windows.Forms.Label,protected internal
+0x040000E8,0x0200000E,l125,class System.Windows.Forms.Label,protected internal
+0x040000E9,0x0200000E,txtPerSportmanship,class System.Windows.Forms.TextBox,protected internal
+0x040000EA,0x0200000E,l130,class System.Windows.Forms.Label,protected internal
+0x040000EB,0x0200000E,txtPerProfessional,class System.Windows.Forms.TextBox,protected internal
+0x040000EC,0x0200000E,l131,class System.Windows.Forms.Label,protected internal
+0x040000ED,0x0200000E,l129,class System.Windows.Forms.Label,protected internal
+0x040000EE,0x0200000E,l128,class System.Windows.Forms.Label,protected internal
+0x040000EF,0x0200000E,txtPerLoyalty,class System.Windows.Forms.TextBox,protected internal
+0x040000F0,0x0200000E,txtPerPressure,class System.Windows.Forms.TextBox,protected internal
+0x040000F1,0x0200000E,txtPlayerDOB,class System.Windows.Forms.DateTimePicker,protected internal
+0x040000F2,0x0200000E,cmbPlayerNation,class System.Windows.Forms.ComboBox,protected internal
+0x040000F3,0x0200000E,txtCurRep,class System.Windows.Forms.TextBox,protected internal
+0x040000F4,0x0200000E,txtHomeRep,class System.Windows.Forms.TextBox,protected internal
+0x040000F5,0x0200000E,txtWorldRep,class System.Windows.Forms.TextBox,protected internal
+0x040000F6,0x0200000E,txtCA,class System.Windows.Forms.TextBox,protected internal
+0x040000F7,0x0200000E,txtPA,class System.Windows.Forms.TextBox,protected internal
+0x040000F8,0x0200000E,txtFinancControl,class System.Windows.Forms.TextBox,protected internal
+0x040000F9,0x0200000E,txtSquadDiscp,class System.Windows.Forms.TextBox,protected internal
+0x040000FA,0x0200000E,l123,class System.Windows.Forms.Label,protected internal
+0x040000FB,0x0200000E,l122,class System.Windows.Forms.Label,protected internal
+0x040000FC,0x0200000E,l121,class System.Windows.Forms.Label,protected internal
+0x040000FD,0x0200000E,l120,class System.Windows.Forms.Label,protected internal
+0x040000FE,0x0200000E,l101,class System.Windows.Forms.Label,protected internal
+0x040000FF,0x0200000E,l103,class System.Windows.Forms.Label,protected internal
+0x04000100,0x0200000E,l104,class System.Windows.Forms.Label,protected internal
+0x04000101,0x0200000E,l102,class System.Windows.Forms.Label,protected internal
+0x04000102,0x0200000E,l107,class System.Windows.Forms.Label,protected internal
+0x04000103,0x0200000E,l108,class System.Windows.Forms.Label,protected internal
+0x04000104,0x0200000E,l109,class System.Windows.Forms.Label,protected internal
+0x04000105,0x0200000E,txtSubGoals,class System.Windows.Forms.TextBox,protected internal
+0x04000106,0x0200000E,lblFinancialControl,class System.Windows.Forms.Label,protected internal
+0x04000107,0x0200000E,txtSubCaps,class System.Windows.Forms.TextBox,protected internal
+0x04000108,0x0200000E,lblSquadDiscipline,class System.Windows.Forms.Label,protected internal
+0x04000109,0x0200000E,l118,class System.Windows.Forms.Label,protected internal
+0x0400010A,0x0200000E,lblLoaylty,class System.Windows.Forms.Label,protected internal
+0x0400010B,0x0200000E,l117,class System.Windows.Forms.Label,protected internal
+0x0400010C,0x0200000E,lblTacticalConsitency,class System.Windows.Forms.Label,protected internal
+0x0400010D,0x0200000E,txtIntCaps,class System.Windows.Forms.TextBox,protected internal
+0x0400010E,0x0200000E,txtIntGoals,class System.Windows.Forms.TextBox,protected internal
+0x0400010F,0x0200000E,l106,class System.Windows.Forms.Label,protected internal
+0x04000110,0x0200000E,l105,class System.Windows.Forms.Label,protected internal
+0x04000111,0x0200000E,lblHandsOnAproach,class System.Windows.Forms.Label,protected internal
+0x04000112,0x0200000E,lblDomesticPlayerBias,class System.Windows.Forms.Label,protected internal
+0x04000113,0x0200000E,btnPlayerFirstName,class System.Windows.Forms.Button,private
+0x04000114,0x0200000E,txtPlayerFirstName,class System.Windows.Forms.TextBox,protected internal
+0x04000115,0x0200000E,btnPlayerLastName,class System.Windows.Forms.Button,private
+0x04000116,0x0200000E,txtPlayerLastName,class System.Windows.Forms.TextBox,protected internal
+0x04000117,0x0200000E,btnPlayerCommonName,class System.Windows.Forms.Button,private
+0x04000118,0x0200000E,txtPlayerCommonName,class System.Windows.Forms.TextBox,protected internal
+0x04000119,0x0200000E,index,int32,public
+0x0400011A,0x0200000E,currentS,class FMRTE.GameClasses.Coach,private
+0x0400011B,0x0200000F,components,class System.ComponentModel.IContainer,private
+0x0400011C,0x0200000F,grpContractDetails,class System.Windows.Forms.GroupBox,protected internal
+0x0400011D,0x0200000F,cmbContrLoanStatus,class System.Windows.Forms.ComboBox,protected internal
+0x0400011E,0x0200000F,cmbContrSquadStatus,class System.Windows.Forms.ComboBox,protected internal
+0x0400011F,0x0200000F,cmbContrTransfStatus,class System.Windows.Forms.ComboBox,protected internal
+0x04000120,0x0200000F,txtContrCleanBonus,class System.Windows.Forms.TextBox,protected internal
+0x04000121,0x0200000F,txtContrClubID,class System.Windows.Forms.TextBox,protected internal
+0x04000122,0x0200000F,txtContrGoalBonus,class System.Windows.Forms.TextBox,protected internal
+0x04000123,0x0200000F,txtContrDataFim,class System.Windows.Forms.DateTimePicker,protected internal
+0x04000124,0x0200000F,txtContrWage,class System.Windows.Forms.TextBox,protected internal
+0x04000125,0x0200000F,txtContrApBonus,class System.Windows.Forms.TextBox,protected internal
+0x04000126,0x0200000F,txtContrSquadNum,class System.Windows.Forms.TextBox,protected internal
+0x04000127,0x0200000F,txtContrDataInic,class System.Windows.Forms.DateTimePicker,protected internal
+0x04000128,0x0200000F,txtContrHappiness,class System.Windows.Forms.TextBox,protected internal
+0x04000129,0x0200000F,l202,class System.Windows.Forms.Label,protected internal
+0x0400012A,0x0200000F,l213,class System.Windows.Forms.Label,protected internal
+0x0400012B,0x0200000F,l212,class System.Windows.Forms.Label,protected internal
+0x0400012C,0x0200000F,l211,class System.Windows.Forms.Label,protected internal
+0x0400012D,0x0200000F,l204,class System.Windows.Forms.Label,protected internal
+0x0400012E,0x0200000F,l210,class System.Windows.Forms.Label,protected internal
+0x0400012F,0x0200000F,l209,class System.Windows.Forms.Label,protected internal
+0x04000130,0x0200000F,l203,class System.Windows.Forms.Label,protected internal
+0x04000131,0x0200000F,l208,class System.Windows.Forms.Label,protected internal
+0x04000132,0x0200000F,l205,class System.Windows.Forms.Label,protected internal
+0x04000133,0x0200000F,l201,class System.Windows.Forms.Label,protected internal
+0x04000134,0x0200000F,l206,class System.Windows.Forms.Label,protected internal
+0x04000135,0x0200000F,l207,class System.Windows.Forms.Label,protected internal
+0x04000136,0x0200000F,grpEmprestimo,class System.Windows.Forms.GroupBox,protected internal
+0x04000137,0x0200000F,l217,class System.Windows.Forms.Label,protected internal
+0x04000138,0x0200000F,txtLoanDataFim,class System.Windows.Forms.DateTimePicker,protected internal
+0x04000139,0x0200000F,l214,class System.Windows.Forms.Label,protected internal
+0x0400013A,0x0200000F,l216,class System.Windows.Forms.Label,protected internal
+0x0400013B,0x0200000F,l215,class System.Windows.Forms.Label,protected internal
+0x0400013C,0x0200000F,txtLoanDataInic,class System.Windows.Forms.DateTimePicker,protected internal
+0x0400013D,0x0200000F,txtLoanClubID,class System.Windows.Forms.TextBox,protected internal
+0x0400013E,0x0200000F,txtLoanAgreedPrice,class System.Windows.Forms.TextBox,protected internal
+0x0400013F,0x0200000F,txtLoanWage,class System.Windows.Forms.TextBox,protected internal
+0x04000140,0x0200000F,l218,class System.Windows.Forms.Label,protected internal
+0x04000141,0x0200000F,btnClearUnhappy,class System.Windows.Forms.Button,private
+0x04000142,0x0200000F,btnSetAllUnhappy,class System.Windows.Forms.Button,private
+0x04000143,0x0200000F,cksUnhappy,class System.Windows.Forms.CheckedListBox,protected internal
+0x04000144,0x0200000F,cIndex,int32,public
+0x04000145,0x0200000F,personType,valuetype FM_Editor.UserControls.Type,public
+0x04000146,0x0200000F,currentC,class FMRTE.GameClasses.Contract,public
+0x04000147,0x0200000F,currentL,class FMRTE.GameClasses.LoanContract,public
+0x04000190,0x02000017,components,class System.ComponentModel.IContainer,private
+0x04000191,0x02000017,grpBoxPlayerNewPositions,class System.Windows.Forms.GroupBox,protected internal
+0x04000192,0x02000017,txtPlayerNewPosWingBR,class System.Windows.Forms.TextBox,protected internal
+0x04000193,0x02000017,txtPlayerNewPosWingBL,class System.Windows.Forms.TextBox,protected internal
+0x04000194,0x02000017,label50,class System.Windows.Forms.Label,protected internal
+0x04000195,0x02000017,label51,class System.Windows.Forms.Label,protected internal
+0x04000196,0x02000017,txtPlayerNewPosLeftDefender,class System.Windows.Forms.TextBox,protected internal
+0x04000197,0x02000017,txtPlayerNewPosCenterDefender,class System.Windows.Forms.TextBox,protected internal
+0x04000198,0x02000017,txtPlayerNewPosRightDefender,class System.Windows.Forms.TextBox,protected internal
+0x04000199,0x02000017,txtPlayerNewPosDefCM,class System.Windows.Forms.TextBox,protected internal
+0x0400019A,0x02000017,txtPlayerNewPosAtcCenter,class System.Windows.Forms.TextBox,protected internal
+0x0400019B,0x02000017,txtPlayerNewPosMidLeft,class System.Windows.Forms.TextBox,protected internal
+0x0400019C,0x02000017,txtPlayerNewPosMidRight,class System.Windows.Forms.TextBox,protected internal
+0x0400019D,0x02000017,txtPlayerNewPosMidCenter,class System.Windows.Forms.TextBox,protected internal
+0x0400019E,0x02000017,txtPlayerNewPosAtcMidLeft,class System.Windows.Forms.TextBox,protected internal
+0x0400019F,0x02000017,txtPlayerNewPosAtcMidRight,class System.Windows.Forms.TextBox,protected internal
+0x040001A0,0x02000017,txtPlayerNewPosAtcMidCenter,class System.Windows.Forms.TextBox,protected internal
+0x040001A1,0x02000017,label54,class System.Windows.Forms.Label,protected internal
+0x040001A2,0x02000017,label55,class System.Windows.Forms.Label,protected internal
+0x040001A3,0x02000017,label56,class System.Windows.Forms.Label,protected internal
+0x040001A4,0x02000017,label57,class System.Windows.Forms.Label,protected internal
+0x040001A5,0x02000017,label62,class System.Windows.Forms.Label,protected internal
+0x040001A6,0x02000017,label67,class System.Windows.Forms.Label,protected internal
+0x040001A7,0x02000017,label68,class System.Windows.Forms.Label,protected internal
+0x040001A8,0x02000017,label69,class System.Windows.Forms.Label,protected internal
+0x040001A9,0x02000017,label70,class System.Windows.Forms.Label,protected internal
+0x040001AA,0x02000017,label71,class System.Windows.Forms.Label,protected internal
+0x040001AB,0x02000017,label72,class System.Windows.Forms.Label,protected internal
+0x040001AC,0x02000017,grpBoxPlayerPositions,class System.Windows.Forms.GroupBox,protected internal
+0x040001AD,0x02000017,txtPlayerPosGK,class System.Windows.Forms.TextBox,protected internal
+0x040001AE,0x02000017,txtPlayerPosSweeper,class System.Windows.Forms.TextBox,protected internal
+0x040001AF,0x02000017,txtPlayerPosDefender,class System.Windows.Forms.TextBox,protected internal
+0x040001B0,0x02000017,txtPlayerPosCenterSide,class System.Windows.Forms.TextBox,protected internal
+0x040001B1,0x02000017,txtPlayerPosDefMid,class System.Windows.Forms.TextBox,protected internal
+0x040001B2,0x02000017,txtPlayerPosLeftSide,class System.Windows.Forms.TextBox,protected internal
+0x040001B3,0x02000017,txtPlayerPosMidfielder,class System.Windows.Forms.TextBox,protected internal
+0x040001B4,0x02000017,txtPlayerPosAtacker,class System.Windows.Forms.TextBox,protected internal
+0x040001B5,0x02000017,txtPlayerPosAtcMid,class System.Windows.Forms.TextBox,protected internal
+0x040001B6,0x02000017,txtPlayerPosWingBack,class System.Windows.Forms.TextBox,protected internal
+0x040001B7,0x02000017,txtPlayerPosFreeRole,class System.Windows.Forms.TextBox,protected internal
+0x040001B8,0x02000017,txtPlayerPosRightSide,class System.Windows.Forms.TextBox,protected internal
+0x040001B9,0x02000017,label73,class System.Windows.Forms.Label,protected internal
+0x040001BA,0x02000017,label74,class System.Windows.Forms.Label,protected internal
+0x040001BB,0x02000017,label75,class System.Windows.Forms.Label,protected internal
+0x040001BC,0x02000017,label80,class System.Windows.Forms.Label,protected internal
+0x040001BD,0x02000017,label81,class System.Windows.Forms.Label,protected internal
+0x040001BE,0x02000017,label82,class System.Windows.Forms.Label,protected internal
+0x040001BF,0x02000017,label83,class System.Windows.Forms.Label,protected internal
+0x040001C0,0x02000017,label84,class System.Windows.Forms.Label,protected internal
+0x040001C1,0x02000017,label85,class System.Windows.Forms.Label,protected internal
+0x040001C2,0x02000017,label86,class System.Windows.Forms.Label,protected internal
+0x040001C3,0x02000017,label87,class System.Windows.Forms.Label,protected internal
+0x040001C4,0x02000017,label88,class System.Windows.Forms.Label,protected internal
+0x040001C5,0x02000017,btnPositionAC,class System.Windows.Forms.Button,private
+0x040001C6,0x02000017,btnPositionMAD,class System.Windows.Forms.Button,private
+0x040001C7,0x02000017,btnPositionMAC,class System.Windows.Forms.Button,private
+0x040001C8,0x02000017,btnPositionMAE,class System.Windows.Forms.Button,private
+0x040001C9,0x02000017,btnPositionDD,class System.Windows.Forms.Button,private
+0x040001CA,0x02000017,btnPositionDC,class System.Windows.Forms.Button,private
+0x040001CB,0x02000017,btnPositionDE,class System.Windows.Forms.Button,private
+0x040001CC,0x02000017,btnPositionAlaD,class System.Windows.Forms.Button,private
+0x040001CD,0x02000017,btnPositionMDC,class System.Windows.Forms.Button,private
+0x040001CE,0x02000017,btnPositionAlaE,class System.Windows.Forms.Button,private
+0x040001CF,0x02000017,btnPositionSw,class System.Windows.Forms.Button,private
+0x040001D0,0x02000017,btnPositionMD,class System.Windows.Forms.Button,private
+0x040001D1,0x02000017,btnPositionMC,class System.Windows.Forms.Button,private
+0x040001D2,0x02000017,btnPositionME,class System.Windows.Forms.Button,private
+0x040001D3,0x02000017,btnPositionGK,class System.Windows.Forms.Button,private
+0x040001D4,0x02000017,index,int32,private
+0x040001D5,0x02000017,Positions,class FMRTE.GameClasses.Positions,private
+0x040001D6,0x02000017,personType,valuetype FM_Editor.UserControls.Type,public
+0x040001D7,0x02000018,components,class System.ComponentModel.IContainer,private
+0x040001D8,0x02000018,txtMorale,class System.Windows.Forms.TextBox,protected internal
+0x040001D9,0x02000018,txtFitness,class System.Windows.Forms.TextBox,protected internal
+0x040001DA,0x02000018,txtPID,class System.Windows.Forms.TextBox,protected internal
+0x040001DB,0x02000018,txtJadeness,class System.Windows.Forms.TextBox,protected internal
+0x040001DC,0x02000018,txtMatchExerc,class System.Windows.Forms.TextBox,protected internal
+0x040001DD,0x02000018,txtValue,class System.Windows.Forms.TextBox,protected internal
+0x040001DE,0x02000018,txtAskValue,class System.Windows.Forms.TextBox,protected internal
+0x040001DF,0x02000018,grpPlayerPersonality,class System.Windows.Forms.GroupBox,protected internal
+0x040001E0,0x02000018,txtPerAdaptability,class System.Windows.Forms.TextBox,protected internal
+0x040001E1,0x02000018,txtPerAmbition,class System.Windows.Forms.TextBox,protected internal
+0x040001E2,0x02000018,txtPerTemperament,class System.Windows.Forms.TextBox,protected internal
+0x040001E3,0x02000018,txtPerControversy,class System.Windows.Forms.TextBox,protected internal
+0x040001E4,0x02000018,l126,class System.Windows.Forms.Label,protected internal
+0x040001E5,0x02000018,l127,class System.Windows.Forms.Label,protected internal
+0x040001E6,0x02000018,l124,class System.Windows.Forms.Label,protected internal
+0x040001E7,0x02000018,l125,class System.Windows.Forms.Label,protected internal
+0x040001E8,0x02000018,txtPerSportmanship,class System.Windows.Forms.TextBox,protected internal
+0x040001E9,0x02000018,l130,class System.Windows.Forms.Label,protected internal
+0x040001EA,0x02000018,txtPerProfessional,class System.Windows.Forms.TextBox,protected internal
+0x040001EB,0x02000018,l131,class System.Windows.Forms.Label,protected internal
+0x040001EC,0x02000018,l129,class System.Windows.Forms.Label,protected internal
+0x040001ED,0x02000018,l128,class System.Windows.Forms.Label,protected internal
+0x040001EE,0x02000018,txtPerLoyalty,class System.Windows.Forms.TextBox,protected internal
+0x040001EF,0x02000018,txtPerPressure,class System.Windows.Forms.TextBox,protected internal
+0x040001F0,0x02000018,txtPlayerDOB,class System.Windows.Forms.DateTimePicker,protected internal
+0x040001F1,0x02000018,cmbPlayerNation,class System.Windows.Forms.ComboBox,protected internal
+0x040001F2,0x02000018,txtCurRep,class System.Windows.Forms.TextBox,protected internal
+0x040001F3,0x02000018,txtHomeRep,class System.Windows.Forms.TextBox,protected internal
+0x040001F4,0x02000018,txtWorldRep,class System.Windows.Forms.TextBox,protected internal
+0x040001F5,0x02000018,txtCA,class System.Windows.Forms.TextBox,protected internal
+0x040001F6,0x02000018,txtPA,class System.Windows.Forms.TextBox,protected internal
+0x040001F7,0x02000018,txtPeso,class System.Windows.Forms.TextBox,protected internal
+0x040001F8,0x02000018,txtAltura,class System.Windows.Forms.TextBox,protected internal
+0x040001F9,0x02000018,l123,class System.Windows.Forms.Label,protected internal
+0x040001FA,0x02000018,l122,class System.Windows.Forms.Label,protected internal
+0x040001FB,0x02000018,l121,class System.Windows.Forms.Label,protected internal
+0x040001FC,0x02000018,l120,class System.Windows.Forms.Label,protected internal
+0x040001FD,0x02000018,l101,class System.Windows.Forms.Label,protected internal
+0x040001FE,0x02000018,l119,class System.Windows.Forms.Label,protected internal
+0x040001FF,0x02000018,l103,class System.Windows.Forms.Label,protected internal
+0x04000200,0x02000018,l104,class System.Windows.Forms.Label,protected internal
+0x04000201,0x02000018,l102,class System.Windows.Forms.Label,protected internal
+0x04000202,0x02000018,l107,class System.Windows.Forms.Label,protected internal
+0x04000203,0x02000018,l108,class System.Windows.Forms.Label,protected internal
+0x04000204,0x02000018,l109,class System.Windows.Forms.Label,protected internal
+0x04000205,0x02000018,txtSubGoals,class System.Windows.Forms.TextBox,protected internal
+0x04000206,0x02000018,l110,class System.Windows.Forms.Label,protected internal
+0x04000207,0x02000018,txtSubCaps,class System.Windows.Forms.TextBox,protected internal
+0x04000208,0x02000018,l111,class System.Windows.Forms.Label,protected internal
+0x04000209,0x02000018,l118,class System.Windows.Forms.Label,protected internal
+0x0400020A,0x02000018,l112,class System.Windows.Forms.Label,protected internal
+0x0400020B,0x02000018,l117,class System.Windows.Forms.Label,protected internal
+0x0400020C,0x02000018,l113,class System.Windows.Forms.Label,protected internal
+0x0400020D,0x02000018,txtIntCaps,class System.Windows.Forms.TextBox,protected internal
+0x0400020E,0x02000018,txtIntGoals,class System.Windows.Forms.TextBox,protected internal
+0x0400020F,0x02000018,l106,class System.Windows.Forms.Label,protected internal
+0x04000210,0x02000018,l105,class System.Windows.Forms.Label,protected internal
+0x04000211,0x02000018,l116,class System.Windows.Forms.Label,protected internal
+0x04000212,0x02000018,l115,class System.Windows.Forms.Label,protected internal
+0x04000213,0x02000018,l114,class System.Windows.Forms.Label,protected internal
+0x04000214,0x02000018,btnPlayerFirstName,class System.Windows.Forms.Button,private
+0x04000215,0x02000018,txtPlayerFirstName,class System.Windows.Forms.TextBox,protected internal
+0x04000216,0x02000018,btnPlayerLastName,class System.Windows.Forms.Button,private
+0x04000217,0x02000018,txtPlayerLastName,class System.Windows.Forms.TextBox,protected internal
+0x04000218,0x02000018,btnPlayerCommonName,class System.Windows.Forms.Button,private
+0x04000219,0x02000018,txtPlayerCommonName,class System.Windows.Forms.TextBox,protected internal
+0x0400021A,0x02000018,chk_Ban,class System.Windows.Forms.CheckBox,private
+0x0400021B,0x02000018,chk_Injury,class System.Windows.Forms.CheckBox,private
+0x0400021C,0x02000018,pIndex,int32,public
+0x0400021D,0x02000018,currentP,class FMRTE.GameClasses.Player,private
+0x0400021E,0x02000018,personType,valuetype FM_Editor.UserControls.Type,public
+0x04000226,0x0200001B,searchType,valuetype FM_Editor.searchForm+SearchType,public
+0x04000227,0x0200001B,returnObj,object,public
+0x04000228,0x0200001B,searchResults,class System.Collections.Generic.List`1<int32>,private
+0x04000229,0x0200001B,components,class System.ComponentModel.IContainer,private
+0x0400022A,0x0200001B,lblSearchDesc,class System.Windows.Forms.Label,protected internal
+0x0400022B,0x0200001B,txtSearch,class System.Windows.Forms.TextBox,protected internal
+0x0400022C,0x0200001B,btnSearch,class System.Windows.Forms.Button,protected internal
+0x0400022D,0x0200001B,btnOK,class System.Windows.Forms.Button,protected internal
+0x0400022E,0x0200001B,btnReject,class System.Windows.Forms.Button,protected internal
+0x0400022F,0x0200001B,listSearchResult,class System.Windows.Forms.ListBox,private
+0x04000251,0x02000021,rel,class FMRTE.GameClasses.Relation,private
+0x04000252,0x02000021,relType,valuetype FM_Editor.UserControls.relation+RelType,public
+0x04000253,0x02000021,components,class System.ComponentModel.IContainer,private
+0x04000254,0x02000021,btnSelect,class System.Windows.Forms.Button,private
+0x04000255,0x02000021,txtPlayerName,class System.Windows.Forms.TextBox,protected internal
+0x04000256,0x02000021,txtVal,class System.Windows.Forms.TextBox,protected internal
+0x04000257,0x02000021,cmbType,class System.Windows.Forms.ComboBox,protected internal
+0x04000258,0x02000021,lblType,class System.Windows.Forms.Label,protected internal
+0x04000259,0x02000021,lblClubOrPlayer,class System.Windows.Forms.Label,protected internal
+0x0400025A,0x02000021,lblVal,class System.Windows.Forms.Label,protected internal
+0x04000263,0x02000024,components,class System.ComponentModel.IContainer,private
+0x04000264,0x02000024,grpBoxClubFinances,class System.Windows.Forms.GroupBox,protected internal
+0x04000265,0x02000024,grpBoxClubInfo,class System.Windows.Forms.GroupBox,protected internal
+0x04000266,0x02000024,txtClub_cash,class System.Windows.Forms.TextBox,protected internal
+0x04000267,0x02000024,txtClub_budgetRemain,class System.Windows.Forms.TextBox,protected internal
+0x04000268,0x02000024,txtClub_transferBudget,class System.Windows.Forms.TextBox,protected internal
+0x04000269,0x02000024,txtClub_avaiablePercentage,class System.Windows.Forms.TextBox,protected internal
+0x0400026A,0x02000024,txtClub_wageBudget,class System.Windows.Forms.TextBox,protected internal
+0x0400026B,0x02000024,txtClub_wageUsed,class System.Windows.Forms.TextBox,protected internal
+0x0400026C,0x02000024,l513,class System.Windows.Forms.Label,protected internal
+0x0400026D,0x02000024,label76,class System.Windows.Forms.Label,protected internal
+0x0400026E,0x02000024,label77,class System.Windows.Forms.Label,protected internal
+0x0400026F,0x02000024,l514,class System.Windows.Forms.Label,protected internal
+0x04000270,0x02000024,l515,class System.Windows.Forms.Label,protected internal
+0x04000271,0x02000024,l516,class System.Windows.Forms.Label,protected internal
+0x04000272,0x02000024,cmbClub_professionalStatus,class System.Windows.Forms.ComboBox,protected internal
+0x04000273,0x02000024,chkBoxClub_youthAcademy,class System.Windows.Forms.CheckBox,protected internal
+0x04000274,0x02000024,txtClub_maximumAttend,class System.Windows.Forms.TextBox,protected internal
+0x04000275,0x02000024,l512,class System.Windows.Forms.Label,protected internal
+0x04000276,0x02000024,txtTeam_League,class System.Windows.Forms.TextBox,protected internal
+0x04000277,0x02000024,txtTeam_LastPosition,class System.Windows.Forms.TextBox,protected internal
+0x04000278,0x02000024,txtClub_NationName,class System.Windows.Forms.TextBox,protected internal
+0x04000279,0x02000024,txtClub_minimumAttend,class System.Windows.Forms.TextBox,protected internal
+0x0400027A,0x02000024,txtTeam_reputation,class System.Windows.Forms.TextBox,protected internal
+0x0400027B,0x02000024,txtClub_youthSetup,class System.Windows.Forms.TextBox,protected internal
+0x0400027C,0x02000024,txtClub_facilities,class System.Windows.Forms.TextBox,protected internal
+0x0400027D,0x02000024,txtClub_morale,class System.Windows.Forms.TextBox,protected internal
+0x0400027E,0x02000024,txtClub_averageAttend,class System.Windows.Forms.TextBox,protected internal
+0x0400027F,0x02000024,l501,class System.Windows.Forms.Label,protected internal
+0x04000280,0x02000024,l506,class System.Windows.Forms.Label,protected internal
+0x04000281,0x02000024,l507,class System.Windows.Forms.Label,protected internal
+0x04000282,0x02000024,l510,class System.Windows.Forms.Label,protected internal
+0x04000283,0x02000024,l509,class System.Windows.Forms.Label,protected internal
+0x04000284,0x02000024,l505,class System.Windows.Forms.Label,protected internal
+0x04000285,0x02000024,l511,class System.Windows.Forms.Label,protected internal
+0x04000286,0x02000024,l502,class System.Windows.Forms.Label,protected internal
+0x04000287,0x02000024,lblClubNation,class System.Windows.Forms.Label,protected internal
+0x04000288,0x02000024,l504,class System.Windows.Forms.Label,protected internal
+0x04000289,0x02000024,l508,class System.Windows.Forms.Label,protected internal
+0x0400028A,0x02000024,grpStadium,class System.Windows.Forms.GroupBox,protected internal
+0x0400028B,0x02000024,txtPicthLen,class System.Windows.Forms.TextBox,protected internal
+0x0400028C,0x02000024,lblPitchLen,class System.Windows.Forms.Label,protected internal
+0x0400028D,0x02000024,txtStadiumName,class System.Windows.Forms.TextBox,protected internal
+0x0400028E,0x02000024,txtStadiumCap,class System.Windows.Forms.TextBox,protected internal
+0x0400028F,0x02000024,txtStadiumSeating,class System.Windows.Forms.TextBox,protected internal
+0x04000290,0x02000024,txtStadiumUsedCap,class System.Windows.Forms.TextBox,protected internal
+0x04000291,0x02000024,txtStadiumExpCap,class System.Windows.Forms.TextBox,protected internal
+0x04000292,0x02000024,txtPitchW,class System.Windows.Forms.TextBox,protected internal
+0x04000293,0x02000024,lblStadiumName,class System.Windows.Forms.Label,protected internal
+0x04000294,0x02000024,lblPitchW,class System.Windows.Forms.Label,protected internal
+0x04000295,0x02000024,lblStadiumExpCap,class System.Windows.Forms.Label,protected internal
+0x04000296,0x02000024,lblStadiumCapacity,class System.Windows.Forms.Label,protected internal
+0x04000297,0x02000024,lblStadiumSeating,class System.Windows.Forms.Label,protected internal
+0x04000298,0x02000024,lblStadiumUsedCap,class System.Windows.Forms.Label,protected internal
+0x04000299,0x02000024,clubIndex,int32,public
+0x0400029A,0x02000024,currentC,class FMRTE.GameClasses.Club,private
+0x0400042B,0x0200003D,index,int32,private
+0x0400042C,0x0200003D,currentP,class FMRTE.GameClasses.Player,private
+0x0400042D,0x0200003D,components,class System.ComponentModel.IContainer,private
+0x0400042E,0x0200003D,pictureBox1,class System.Windows.Forms.PictureBox,private
+0x0400042F,0x0200003D,lblCloneCenterTitle,class System.Windows.Forms.Label,private
+0x04000430,0x0200003D,listPlayers,class System.Windows.Forms.ListBox,protected internal
+0x04000431,0x0200003D,grpBoxPlayersList,class System.Windows.Forms.GroupBox,protected internal
+0x04000432,0x0200003D,btnCloneCentRemPlayer,class System.Windows.Forms.Button,protected internal
+0x04000433,0x0200003D,btnCloneCentAddPlayer,class System.Windows.Forms.Button,protected internal
+0x04000434,0x0200003D,grpBoxCloneSettings,class System.Windows.Forms.GroupBox,protected internal
+0x04000435,0x0200003D,cksListCloneSettings,class System.Windows.Forms.CheckedListBox,protected internal
+0x04000436,0x0200003D,btnClone,class System.Windows.Forms.Button,protected internal
+0x0400043B,0x02000042,components,class System.ComponentModel.IContainer,private
+0x0400043C,0x02000042,txtPlayerImpMatch,class System.Windows.Forms.TextBox,protected internal
+0x0400043D,0x02000042,grpBoxPlayerFisAtt,class System.Windows.Forms.GroupBox,protected internal
+0x0400043E,0x02000042,txtPlayerAcceleration,class System.Windows.Forms.TextBox,protected internal
+0x0400043F,0x02000042,txtPlayerStrength,class System.Windows.Forms.TextBox,protected internal
+0x04000440,0x02000042,txtPlayerStamia,class System.Windows.Forms.TextBox,protected internal
+0x04000441,0x02000042,txtPlayerPace,class System.Windows.Forms.TextBox,protected internal
+0x04000442,0x02000042,txtPlayerRightFoot,class System.Windows.Forms.TextBox,protected internal
+0x04000443,0x02000042,txtPlayerJumping,class System.Windows.Forms.TextBox,protected internal
+0x04000444,0x02000042,txtPlayerInjuryProne,class System.Windows.Forms.TextBox,protected internal
+0x04000445,0x02000042,txtPlayerBalance,class System.Windows.Forms.TextBox,protected internal
+0x04000446,0x02000042,txtPlayerNaturalFitness,class System.Windows.Forms.TextBox,protected internal
+0x04000447,0x02000042,txtPlayerAgility,class System.Windows.Forms.TextBox,protected internal
+0x04000448,0x02000042,txtPlayerLeftFoot,class System.Windows.Forms.TextBox,protected internal
+0x04000449,0x02000042,label49,class System.Windows.Forms.Label,protected internal
+0x0400044A,0x02000042,label52,class System.Windows.Forms.Label,protected internal
+0x0400044B,0x02000042,label53,class System.Windows.Forms.Label,protected internal
+0x0400044C,0x02000042,label58,class System.Windows.Forms.Label,protected internal
+0x0400044D,0x02000042,label59,class System.Windows.Forms.Label,protected internal
+0x0400044E,0x02000042,label60,class System.Windows.Forms.Label,protected internal
+0x0400044F,0x02000042,label61,class System.Windows.Forms.Label,protected internal
+0x04000450,0x02000042,label63,class System.Windows.Forms.Label,protected internal
+0x04000451,0x02000042,label64,class System.Windows.Forms.Label,protected internal
+0x04000452,0x02000042,label65,class System.Windows.Forms.Label,protected internal
+0x04000453,0x02000042,label66,class System.Windows.Forms.Label,protected internal
+0x04000454,0x02000042,grpBoxPlayerMentalAtt,class System.Windows.Forms.GroupBox,protected internal
+0x04000455,0x02000042,txtPlayerDetermination,class System.Windows.Forms.TextBox,protected internal
+0x04000456,0x02000042,txtPlayerVersatility,class System.Windows.Forms.TextBox,protected internal
+0x04000457,0x02000042,txtPlayerCreativity,class System.Windows.Forms.TextBox,protected internal
+0x04000458,0x02000042,txtPlayerTeamWork,class System.Windows.Forms.TextBox,protected internal
+0x04000459,0x02000042,txtPlayerAnticipation,class System.Windows.Forms.TextBox,protected internal
+0x0400045A,0x02000042,txtPlayerWorkRate,class System.Windows.Forms.TextBox,protected internal
+0x0400045B,0x02000042,txtPlayerDecision,class System.Windows.Forms.TextBox,protected internal
+0x0400045C,0x02000042,txtPlayerConsistency,class System.Windows.Forms.TextBox,protected internal
+0x0400045D,0x02000042,txtPlayerPositioning,class System.Windows.Forms.TextBox,protected internal
+0x0400045E,0x02000042,txtPlayerBravery,class System.Windows.Forms.TextBox,protected internal
+0x0400045F,0x02000042,txtPlayerOffTheBall,class System.Windows.Forms.TextBox,protected internal
+0x04000460,0x02000042,txtPlayerAggression,class System.Windows.Forms.TextBox,protected internal
+0x04000461,0x02000042,txtPlayerConcentration,class System.Windows.Forms.TextBox,protected internal
+0x04000462,0x02000042,txtPlayerComposure,class System.Windows.Forms.TextBox,protected internal
+0x04000463,0x02000042,txtPlayerFlair,class System.Windows.Forms.TextBox,protected internal
+0x04000464,0x02000042,txtPlayerInfluence,class System.Windows.Forms.TextBox,protected internal
+0x04000465,0x02000042,txtPlayerDirtiness,class System.Windows.Forms.TextBox,protected internal
+0x04000466,0x02000042,label3,class System.Windows.Forms.Label,protected internal
+0x04000467,0x02000042,label31,class System.Windows.Forms.Label,protected internal
+0x04000468,0x02000042,label32,class System.Windows.Forms.Label,protected internal
+0x04000469,0x02000042,label4,class System.Windows.Forms.Label,protected internal
+0x0400046A,0x02000042,label5,class System.Windows.Forms.Label,protected internal
+0x0400046B,0x02000042,label47,class System.Windows.Forms.Label,protected internal
+0x0400046C,0x02000042,label48,class System.Windows.Forms.Label,protected internal
+0x0400046D,0x02000042,label6,class System.Windows.Forms.Label,protected internal
+0x0400046E,0x02000042,label7,class System.Windows.Forms.Label,protected internal
+0x0400046F,0x02000042,label8,class System.Windows.Forms.Label,protected internal
+0x04000470,0x02000042,label9,class System.Windows.Forms.Label,protected internal
+0x04000471,0x02000042,label10,class System.Windows.Forms.Label,protected internal
+0x04000472,0x02000042,label15,class System.Windows.Forms.Label,protected internal
+0x04000473,0x02000042,label16,class System.Windows.Forms.Label,protected internal
+0x04000474,0x02000042,label23,class System.Windows.Forms.Label,protected internal
+0x04000475,0x02000042,label24,class System.Windows.Forms.Label,protected internal
+0x04000476,0x02000042,label26,class System.Windows.Forms.Label,protected internal
+0x04000477,0x02000042,label28,class System.Windows.Forms.Label,protected internal
+0x04000478,0x02000042,grpBoxPlayerTecAtt,class System.Windows.Forms.GroupBox,protected internal
+0x04000479,0x02000042,txtPlayerCrossing,class System.Windows.Forms.TextBox,protected internal
+0x0400047A,0x02000042,txtPlayerDribling,class System.Windows.Forms.TextBox,protected internal
+0x0400047B,0x02000042,txtPlayerFinishing,class System.Windows.Forms.TextBox,protected internal
+0x0400047C,0x02000042,txtPlayerCorner,class System.Windows.Forms.TextBox,protected internal
+0x0400047D,0x02000042,txtPlayerHeading,class System.Windows.Forms.TextBox,protected internal
+0x0400047E,0x02000042,txtPlayerPenalty,class System.Windows.Forms.TextBox,protected internal
+0x0400047F,0x02000042,txtPlayerLongShots,class System.Windows.Forms.TextBox,protected internal
+0x04000480,0x02000042,txtPlayerSetPieces,class System.Windows.Forms.TextBox,protected internal
+0x04000481,0x02000042,txtPlayerLongThrows,class System.Windows.Forms.TextBox,protected internal
+0x04000482,0x02000042,txtPlayerPassing,class System.Windows.Forms.TextBox,protected internal
+0x04000483,0x02000042,txtPlayerMarking,class System.Windows.Forms.TextBox,protected internal
+0x04000484,0x02000042,txtPlayerTackling,class System.Windows.Forms.TextBox,protected internal
+0x04000485,0x02000042,txtPlayerFirstTouch,class System.Windows.Forms.TextBox,protected internal
+0x04000486,0x02000042,txtPlayerTechnique,class System.Windows.Forms.TextBox,protected internal
+0x04000487,0x02000042,label14,class System.Windows.Forms.Label,protected internal
+0x04000488,0x02000042,label30,class System.Windows.Forms.Label,protected internal
+0x04000489,0x02000042,label29,class System.Windows.Forms.Label,protected internal
+0x0400048A,0x02000042,label27,class System.Windows.Forms.Label,protected internal
+0x0400048B,0x02000042,label25,class System.Windows.Forms.Label,protected internal
+0x0400048C,0x02000042,label22,class System.Windows.Forms.Label,protected internal
+0x0400048D,0x02000042,label21,class System.Windows.Forms.Label,protected internal
+0x0400048E,0x02000042,label20,class System.Windows.Forms.Label,protected internal
+0x0400048F,0x02000042,label19,class System.Windows.Forms.Label,protected internal
+0x04000490,0x02000042,label18,class System.Windows.Forms.Label,protected internal
+0x04000491,0x02000042,label17,class System.Windows.Forms.Label,protected internal
+0x04000492,0x02000042,label13,class System.Windows.Forms.Label,protected internal
+0x04000493,0x02000042,label12,class System.Windows.Forms.Label,protected internal
+0x04000494,0x02000042,label11,class System.Windows.Forms.Label,protected internal
+0x04000495,0x02000042,btnPlayerLegend,class System.Windows.Forms.Button,private
+0x04000496,0x02000042,btnPlayerWClass,class System.Windows.Forms.Button,private
+0x04000497,0x02000042,btnPlayerPro,class System.Windows.Forms.Button,private
+0x04000498,0x02000042,btnPlayerInter,class System.Windows.Forms.Button,private
+0x04000499,0x02000042,btnPlayerDecOne,class System.Windows.Forms.Button,private
+0x0400049A,0x02000042,btnPlayerVeryPoor,class System.Windows.Forms.Button,private
+0x0400049B,0x02000042,btnPlayerPoor,class System.Windows.Forms.Button,private
+0x0400049C,0x02000042,btnPlayerAverage,class System.Windows.Forms.Button,private
+0x0400049D,0x02000042,btnPlayerIncOne,class System.Windows.Forms.Button,private
+0x0400049E,0x02000042,grpBoxGKAtt,class System.Windows.Forms.GroupBox,protected internal
+0x0400049F,0x02000042,txtPlayerGkHandling,class System.Windows.Forms.TextBox,protected internal
+0x040004A0,0x02000042,txtPlayerGkAerialAbility,class System.Windows.Forms.TextBox,protected internal
+0x040004A1,0x02000042,txtPlayerGkCmdOfArea,class System.Windows.Forms.TextBox,protected internal
+0x040004A2,0x02000042,txtPlayerGkCommunication,class System.Windows.Forms.TextBox,protected internal
+0x040004A3,0x02000042,txtPlayerGkOneOnOnes,class System.Windows.Forms.TextBox,protected internal
+0x040004A4,0x02000042,txtPlayerGkKicking,class System.Windows.Forms.TextBox,protected internal
+0x040004A5,0x02000042,txtPlayerGkEccentricity,class System.Windows.Forms.TextBox,protected internal
+0x040004A6,0x02000042,txtPlayerGkThrowing,class System.Windows.Forms.TextBox,protected internal
+0x040004A7,0x02000042,txtPlayerGkRushingOut,class System.Windows.Forms.TextBox,protected internal
+0x040004A8,0x02000042,txtPlayerGkTendencyToPunch,class System.Windows.Forms.TextBox,protected internal
+0x040004A9,0x02000042,txtPlayerGkReflexes,class System.Windows.Forms.TextBox,protected internal
+0x040004AA,0x02000042,label89,class System.Windows.Forms.Label,protected internal
+0x040004AB,0x02000042,label90,class System.Windows.Forms.Label,protected internal
+0x040004AC,0x02000042,label91,class System.Windows.Forms.Label,protected internal
+0x040004AD,0x02000042,label94,class System.Windows.Forms.Label,protected internal
+0x040004AE,0x02000042,label95,class System.Windows.Forms.Label,protected internal
+0x040004AF,0x02000042,label96,class System.Windows.Forms.Label,protected internal
+0x040004B0,0x02000042,label97,class System.Windows.Forms.Label,protected internal
+0x040004B1,0x02000042,label99,class System.Windows.Forms.Label,protected internal
+0x040004B2,0x02000042,label100,class System.Windows.Forms.Label,protected internal
+0x040004B3,0x02000042,label101,class System.Windows.Forms.Label,protected internal
+0x040004B4,0x02000042,label102,class System.Windows.Forms.Label,protected internal
+0x040004B5,0x02000042,index,int32,private
+0x040004B6,0x02000042,personType,valuetype FM_Editor.UserControls.Type,public
+0x040004B7,0x02000042,Attributes,class FMRTE.GameClasses.PlayerAttributes,private
+0x040004B8,0x02000043,components,class System.ComponentModel.IContainer,private
+0x040004B9,0x02000043,dataPlayers,class System.Windows.Forms.DataGridView,private
+0x040004BA,0x02000043,playerBindingSource,class System.Windows.Forms.BindingSource,private
+0x040004BB,0x02000043,cmbTeams,class System.Windows.Forms.ComboBox,private
+0x040004BC,0x02000043,btnListAll,class System.Windows.Forms.Button,private
+0x040004BD,0x02000043,colPtr,class System.Windows.Forms.DataGridViewTextBoxColumn,private
+0x040004BE,0x02000043,FirstName,class System.Windows.Forms.DataGridViewTextBoxColumn,private
+0x040004BF,0x02000043,colNat,class System.Windows.Forms.DataGridViewTextBoxColumn,private
+0x040004C0,0x02000043,LastName,class System.Windows.Forms.DataGridViewTextBoxColumn,private
+0x040004C1,0x02000043,colCommonName,class System.Windows.Forms.DataGridViewTextBoxColumn,private
+0x040004C2,0x02000043,colAnos,class System.Windows.Forms.DataGridViewTextBoxColumn,private
+0x040004C3,0x02000043,colInts,class System.Windows.Forms.DataGridViewTextBoxColumn,private
+0x040004C4,0x02000043,colIntGoals,class System.Windows.Forms.DataGridViewTextBoxColumn,private
+0x040004C5,0x02000043,colSubInts,class System.Windows.Forms.DataGridViewTextBoxColumn,private
+0x040004C6,0x02000043,colSubGoals,class System.Windows.Forms.DataGridViewTextBoxColumn,private
+0x040004C7,0x02000043,btnHealAll,class System.Windows.Forms.Button,private
+0x040004C8,0x02000043,btnUnbanAll,class System.Windows.Forms.Button,private
+0x040004C9,0x02000043,btnInspireTeam,class System.Windows.Forms.Button,private
+0x040004CA,0x02000043,clubIndex,int32,public
+0x040004CB,0x02000043,currentC,class FMRTE.GameClasses.Club,private
+0x040004CC,0x02000044,components,class System.ComponentModel.IContainer,private
+0x040004CD,0x02000044,panel,class System.Windows.Forms.FlowLayoutPanel,private
+0x040004CE,0x02000044,txtPlayerName,class System.Windows.Forms.Label,protected internal
+0x040004CF,0x02000044,lblRelationsTitle,class System.Windows.Forms.Label,private
+0x040004D0,0x02000044,Relations,class FMRTE.GameClasses.Relations,public
+0x040004D1,0x02000044,index,int32,private
+0x040004D2,0x02000044,personType,valuetype FM_Editor.UserControls.Type,public
+0x040004D3,0x02000045,components,class System.ComponentModel.IContainer,private
+0x040004D4,0x02000045,cmbNationEU,class System.Windows.Forms.ComboBox,protected internal
+0x040004D5,0x02000045,cmbNationImportance,class System.Windows.Forms.ComboBox,protected internal
+0x040004D6,0x02000045,cmbNationDevel,class System.Windows.Forms.ComboBox,protected internal
+0x040004D7,0x02000045,l301,class System.Windows.Forms.Label,protected internal
+0x040004D8,0x02000045,l305,class System.Windows.Forms.Label,protected internal
+0x040004D9,0x02000045,l306,class System.Windows.Forms.Label,protected internal
+0x040004DA,0x02000045,txtNationRep,class System.Windows.Forms.TextBox,protected internal
+0x040004DB,0x02000045,l307,class System.Windows.Forms.Label,protected internal
+0x040004DC,0x02000045,l310,class System.Windows.Forms.Label,protected internal
+0x040004DD,0x02000045,l308,class System.Windows.Forms.Label,protected internal
+0x040004DE,0x02000045,txtNationEcFactor,class System.Windows.Forms.TextBox,protected internal
+0x040004DF,0x02000045,txtNationLeagueStd,class System.Windows.Forms.TextBox,protected internal
+0x040004E0,0x02000045,txtNationID,class System.Windows.Forms.TextBox,protected internal
+0x040004E1,0x02000045,l309,class System.Windows.Forms.Label,protected internal
+0x040004E2,0x02000045,grpStadium,class System.Windows.Forms.GroupBox,protected internal
+0x040004E3,0x02000045,txtPicthLen,class System.Windows.Forms.TextBox,protected internal
+0x040004E4,0x02000045,lblPitchLen,class System.Windows.Forms.Label,protected internal
+0x040004E5,0x02000045,txtStadiumName,class System.Windows.Forms.TextBox,protected internal
+0x040004E6,0x02000045,txtStadiumCap,class System.Windows.Forms.TextBox,protected internal
+0x040004E7,0x02000045,txtStadiumSeating,class System.Windows.Forms.TextBox,protected internal
+0x040004E8,0x02000045,txtStadiumUsedCap,class System.Windows.Forms.TextBox,protected internal
+0x040004E9,0x02000045,txtStadiumExpCap,class System.Windows.Forms.TextBox,protected internal
+0x040004EA,0x02000045,txtPitchW,class System.Windows.Forms.TextBox,protected internal
+0x040004EB,0x02000045,lblStadiumName,class System.Windows.Forms.Label,protected internal
+0x040004EC,0x02000045,lblPitchW,class System.Windows.Forms.Label,protected internal
+0x040004ED,0x02000045,lblStadiumExpCap,class System.Windows.Forms.Label,protected internal
+0x040004EE,0x02000045,lblStadiumCapacity,class System.Windows.Forms.Label,protected internal
+0x040004EF,0x02000045,lblStadiumSeating,class System.Windows.Forms.Label,protected internal
+0x040004F0,0x02000045,lblStadiumUsedCap,class System.Windows.Forms.Label,protected internal
+0x040004F1,0x02000045,grpNationInfo,class System.Windows.Forms.GroupBox,private
+0x040004F2,0x02000045,nIndex,int32,public
+0x040004F3,0x02000045,currentN,class FMRTE.GameClasses.Nation,private

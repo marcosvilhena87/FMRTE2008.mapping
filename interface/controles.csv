@@ -1,0 +1,696 @@
+rid,titular,campo,token,IL_criacao,tipo,pai,IL_adicao,colecao,Name,Text,x,y,largura,altura,TabIndex,Visible,Enabled,ReadOnly,Clickable,Dock,HeaderText,DataPropertyName,FormBorderStyle,StartPosition,ControlBox,MaximizeBox,MinimizeBox,AcceptButton,CancelButton,AutoSize,AutoSizeMode,eventos
+2,FMRTE.UserControls.commonUserControl,this,,,FMRTE.UserControls.commonUserControl,,,,,,,,,,,,,,,,,,,,,,,,,,,
+2,FMRTE.UserControls.commonUserControl,components,0x04000001,IL_0006,System.ComponentModel.Container,,,,,,,,,,,,,,,,,,,,,,,,,,,
+9,FM_Editor.UserControls.playersPrefMoves,this,,,FM_Editor.UserControls.playersPrefMoves,,,,playersPrefMoves,,,,461,411,,,,,,,,,,,,,,,,1,0,
+9,FM_Editor.UserControls.playersPrefMoves,chkPlayersPrefMoves,0x04000003,IL_0006,System.Windows.Forms.CheckedListBox,grpBoxPrefMoves,IL_013E,Controls,chkPlayersPrefMoves,,3,19,304,346,0,,,,,1,,,,,,,,,,,,
+9,FM_Editor.UserControls.playersPrefMoves,grpBoxPrefMoves,0x04000004,IL_0011,System.Windows.Forms.GroupBox,this,IL_0C2E,Controls,grpBoxPrefMoves,Preferred moves,4,6,310,402,1,,,,,,,,,,,,,,,,,
+9,FM_Editor.UserControls.playersPrefMoves,btnDeselectAllPrefMoves,0x04000006,IL_001C,System.Windows.Forms.Button,grpBoxPrefMoves,IL_0128,Controls,btnDeselectAllPrefMoves,&Limpar,112,371,100,24,3,,,,,,,,,,,,,,,,,Click
+9,FM_Editor.UserControls.playersPrefMoves,btnSelectAllPrefMoves,0x04000005,IL_0027,System.Windows.Forms.Button,grpBoxPrefMoves,IL_0154,Controls,btnSelectAllPrefMoves,&Selecionar Todas,6,371,100,24,2,,,,,,,,,,,,,,,,,Click
+9,FM_Editor.UserControls.playersPrefMoves,grpPrefMovesPresets,0x04000007,IL_0032,System.Windows.Forms.GroupBox,this,IL_0C1D,Controls,grpPrefMovesPresets,Presets,320,6,138,402,2,,,,,,,,,,,,,,,,,
+9,FM_Editor.UserControls.playersPrefMoves,btnPresetRooney,0x04000009,IL_003D,System.Windows.Forms.Button,grpPrefMovesPresets,IL_030E,Controls,btnPresetRooney,Wayne Rooney,6,350,126,35,178,,,,,,,,,,,,,,,,,Click
+9,FM_Editor.UserControls.playersPrefMoves,btnPresetMessi,0x0400000A,IL_0048,System.Windows.Forms.Button,grpPrefMovesPresets,IL_0324,Controls,btnPresetMessi,Messi,6,309,126,35,177,,,,,,,,,,,,,,,,,Click
+9,FM_Editor.UserControls.playersPrefMoves,btnPresetRonaldo,0x0400000B,IL_0053,System.Windows.Forms.Button,grpPrefMovesPresets,IL_033A,Controls,btnPresetRonaldo,Cristiano Ronaldo,6,268,126,35,176,,,,,,,,,,,,,,,,,Click
+9,FM_Editor.UserControls.playersPrefMoves,btnPresetKaka,0x0400000C,IL_005E,System.Windows.Forms.Button,grpPrefMovesPresets,IL_0350,Controls,btnPresetKaka,Kaká,6,227,126,35,175,,,,,,,,,,,,,,,,,Click
+9,FM_Editor.UserControls.playersPrefMoves,btnPresetFabregas,0x0400000D,IL_0069,System.Windows.Forms.Button,grpPrefMovesPresets,IL_0366,Controls,btnPresetFabregas,Fàbregas,6,186,126,35,174,,,,,,,,,,,,,,,,,Click
+9,FM_Editor.UserControls.playersPrefMoves,btnPresetTerry,0x0400000E,IL_0074,System.Windows.Forms.Button,grpPrefMovesPresets,IL_037C,Controls,btnPresetTerry,John Terry,6,145,126,35,173,,,,,,,,,,,,,,,,,Click
+9,FM_Editor.UserControls.playersPrefMoves,btnPresetCarvalho,0x0400000F,IL_007F,System.Windows.Forms.Button,grpPrefMovesPresets,IL_0392,Controls,btnPresetCarvalho,Ricardo Carvalho,6,104,126,35,172,,,,,,,,,,,,,,,,,Click
+9,FM_Editor.UserControls.playersPrefMoves,btnPresetDaniAlves,0x04000010,IL_008A,System.Windows.Forms.Button,grpPrefMovesPresets,IL_03A8,Controls,btnPresetDaniAlves,Daniel Alves,6,63,126,35,171,,,,,,,,,,,,,,,,,Click
+9,FM_Editor.UserControls.playersPrefMoves,btnPresetIker,0x04000008,IL_0095,System.Windows.Forms.Button,grpPrefMovesPresets,IL_03BE,Controls,btnPresetIker,Iker Casillas,6,22,126,35,170,,,,,,,,,,,,,,,,,Click
+32,FMRTE.UserControls.clickableLabel,this,,,FMRTE.UserControls.clickableLabel,,,,clickableLabel,,,,422,21,,,,,,,,,,,,,,,,,0,
+32,FMRTE.UserControls.clickableLabel,label,0x04000015,IL_0006,System.Windows.Forms.LinkLabel,this,IL_012E,Controls,label,Cliclable Label,0,0,422,21,1,,,,,5,,,,,,,,,,,,LinkClicked MouseMove
+63,FM_Editor.frmOptions,this,,,FM_Editor.frmOptions,,,,frmOptions,frmOptions,,,367,124,,,,,,,,,,4,0,,,btnOtpOk,btnOpCancel,,,Load
+63,FM_Editor.frmOptions,cmbCurrency,0x0400001A,IL_0006,System.Windows.Forms.ComboBox,this,IL_0507,Controls,cmbCurrency,,113,39,156,21,0,,,,,,,,,,,,,,,,,
+63,FM_Editor.frmOptions,cmbLang,0x0400001B,IL_0011,System.Windows.Forms.ComboBox,this,IL_04F6,Controls,cmbLang,,113,12,156,21,1,,,,,,,,,,,,,,,,,SelectedIndexChanged
+63,FM_Editor.frmOptions,btnOtpOk,0x0400001C,IL_001C,System.Windows.Forms.Button,this,IL_04E5,Controls,btnOtpOk,&Ok,275,10,80,23,2,,,,,,,,,,,,,,,,,Click
+63,FM_Editor.frmOptions,btnOpCancel,0x0400001D,IL_0027,System.Windows.Forms.Button,this,IL_04D4,Controls,btnOpCancel,&Cancelar,275,37,80,23,3,,,,,,,,,,,,,,,,,Click
+63,FM_Editor.frmOptions,l401,0x0400001E,IL_0032,System.Windows.Forms.Label,this,IL_04C3,Controls,l401,Lingua:,4,15,103,16,4,,,,,,,,,,,,,,,,,
+63,FM_Editor.frmOptions,l402,0x0400001F,IL_003D,System.Windows.Forms.Label,this,IL_04B2,Controls,l402,Moeda:,7,42,100,13,5,,,,,,,,,,,,,,,,,
+63,FM_Editor.frmOptions,chkDebug,0x04000020,IL_0048,System.Windows.Forms.CheckBox,this,IL_04A1,Controls,chkDebug,Debug,69,66,58,17,6,,,,,,,,,,,,,,,1,,CheckedChanged
+63,FM_Editor.frmOptions,label1,0x04000021,IL_0053,System.Windows.Forms.Label,this,IL_047F,Controls,label1,Valor dos Atributos:,7,92,101,13,8,,,,,,,,,,,,,,,,,
+63,FM_Editor.frmOptions,cmbAttributesVal,0x04000022,IL_005E,System.Windows.Forms.ComboBox,this,IL_0490,Controls,cmbAttributesVal,,113,89,156,21,7,,,,,,,,,,,,,,,,,
+77,FM_Editor.frmLoading,this,,,FM_Editor.frmLoading,,,,frmLoading,,,,346,86,,,,,,,,,5,4,0,,,,,,,Load
+77,FM_Editor.frmLoading,progressBar,0x04000027,IL_0016,System.Windows.Forms.ProgressBar,this,IL_017C,Controls,progressBar,,65,29,214,17,26,,,,,,,,,,,,,,,,,
+77,FM_Editor.frmLoading,lblLoading,0x04000028,IL_0021,System.Windows.Forms.Label,this,IL_016B,Controls,lblLoading,Loading...,62,49,80,16,27,,,,,,,,,,,,,,,1,,
+84,FMRTE.frmMain,this,,,FMRTE.frmMain,,,,frmMain,FMRTE v1.0,,,986,588,,,,,,,,,0,1,0,0,0,btnSearch,,,,Load MouseMove
+84,FMRTE.frmMain,components,0x04000029,IL_0006,System.ComponentModel.Container,,,,,,,,,,,,,,,,,,,,,,,,,,,
+84,FMRTE.frmMain,tabControl1,0x0400002A,IL_0021,System.Windows.Forms.TabControl,panelEditType,IL_07B7,Controls,tabControl1,,0,0,267,428,4,,,,,5,,,,,,,,,,,,
+84,FMRTE.frmMain,tabEditor,0x0400002B,IL_002C,System.Windows.Forms.TabPage,tabControl1,IL_023E,Controls,tabEditor,Editor,4,22,259,402,0,,,,,,,,,,,,,,,,,
+84,FMRTE.frmMain,listItems,0x04000044,IL_0037,System.Windows.Forms.ListBox,tabEditor,IL_02C4,Controls,listItems,,6,195,247,200,119,,,,,,,,,,,,,,,,,SelectedIndexChanged
+84,FMRTE.frmMain,btnClearList,0x04000031,IL_0042,System.Windows.Forms.Button,tabEditor,IL_02DA,Controls,btnClearList,,204,0,22,22,130,,,,,,,,,,,,,,,,,Click
+84,FMRTE.frmMain,treeView,0x0400002C,IL_004D,System.Windows.Forms.TreeView,tabEditor,IL_02F0,Controls,treeView,,6,29,247,160,117,,,,,,,,,,,,,,,,,AfterSelect
+84,FMRTE.frmMain,txtSearch,0x0400002D,IL_0058,System.Windows.Forms.TextBox,tabEditor,IL_0306,Controls,txtSearch,,6,3,194,22,115,,,,,,,,,,,,,,,,,
+84,FMRTE.frmMain,btnSearch,0x0400002E,IL_0063,System.Windows.Forms.Button,tabEditor,IL_031C,Controls,btnSearch,,231,0,22,22,116,,,,,,,,,,,,,,,,,Click
+84,FMRTE.frmMain,listSearchResult,0x0400002F,IL_006E,System.Windows.Forms.ListBox,tabEditor,IL_0332,Controls,listSearchResult,,6,195,247,158,118,,,,,,,,,,,,,,,,,SelectedIndexChanged
+84,FMRTE.frmMain,panelEditor,0x04000030,IL_0079,System.Windows.Forms.Panel,this,IL_1F33,Controls,panelEditor,,273,127,717,428,5,,,,,,,,,,,,,,,,,
+84,FMRTE.frmMain,panelEditType,0x04000035,IL_0084,System.Windows.Forms.Panel,this,IL_1F11,Controls,panelEditType,,0,127,267,428,7,,0,,,,,,,,,,,,,,,
+84,FMRTE.frmMain,btnOptions,0x0400003B,IL_008F,System.Windows.Forms.Button,panelToolBar,IL_0FCA,Controls,btnOptions,&Opções,197,0,87,24,8,,,,,,,,,,,,,,,,,MouseLeave Click MouseDown MouseHover MouseUp MouseEnter
+84,FMRTE.frmMain,loadButtonPics,0x0400003D,IL_00A0,System.Windows.Forms.ImageList,,,,,,,,,,,,,,,,,,,,,,,,,,,
+84,FMRTE.frmMain,trayIcon,0x04000040,IL_00B1,System.Windows.Forms.NotifyIcon,,,,,Football Manager - Real Time Editor,,,,,,1,,,,,,,,,,,,,,,,MouseDoubleClick
+84,FMRTE.frmMain,statusBar,0x04000041,IL_00BC,System.Windows.Forms.StatusStrip,this,IL_1F00,Controls,statusBar,statusStrip1,0,558,986,30,9,,,,,,,,,,,,,,,0,,
+84,FMRTE.frmMain,statusLabel,0x04000043,IL_00C7,System.Windows.Forms.ToolStripStatusLabel,statusBar,IL_0A73,Items,statusLabel,toolStripStatusLabel1aaaaaaaaaaaaaaa,,,245,25,,,,,,,,,,,,,,,,,,
+84,FMRTE.frmMain,statusProgBar,0x04000042,IL_00D2,System.Windows.Forms.ToolStripProgressBar,statusBar,IL_0A73,Items,statusProgBar,,,,150,24,,,,,,,,,,,,,,,,,,
+84,FMRTE.frmMain,panelTopBar,0x04000034,IL_00DD,System.Windows.Forms.Panel,this,IL_1F22,Controls,panelTopBar,,0,0,990,120,6,,,,,,,,,,,,,,,,,MouseMove
+84,FMRTE.frmMain,picMinimize,0x0400003F,IL_00E8,System.Windows.Forms.PictureBox,panelTopBar,IL_0BD3,Controls,picMinimize,,934,12,22,22,17,,,,,,,,,,,,,,,,,MouseLeave Click MouseHover MouseEnter
+84,FMRTE.frmMain,picClose,0x0400003E,IL_00F3,System.Windows.Forms.PictureBox,panelTopBar,IL_0BE9,Controls,picClose,,958,12,22,22,16,,,,,,,,,,,,,,,,,MouseLeave Click MouseHover MouseEnter
+84,FMRTE.frmMain,pictureBox1,0x0400003C,IL_00FE,System.Windows.Forms.PictureBox,panelTopBar,IL_0BFF,Controls,pictureBox1,,52,16,64,64,9,,,,,,,,,,,,,,,,,
+84,FMRTE.frmMain,panelToolBar,0x04000036,IL_0109,System.Windows.Forms.Panel,panelTopBar,IL_0C15,Controls,panelToolBar,,292,70,491,49,12,,,,,,,,,,,,,,,,,MouseMove
+84,FMRTE.frmMain,label1,0x0400004C,IL_0114,System.Windows.Forms.Label,panelToolBar,IL_0F30,Controls,label1,powered by: BraCaSoft,39,27,165,19,135,,0,,,,,,,,,,,,,1,,
+84,FMRTE.frmMain,btnBugReport,0x0400004A,IL_011F,System.Windows.Forms.Button,panelToolBar,IL_0F46,Controls,btnBugReport,,396,26,22,22,134,,,,,,,,,,,,,,,,,Click
+84,FMRTE.frmMain,btnHomePage,0x04000049,IL_012A,System.Windows.Forms.Button,panelToolBar,IL_0F5C,Controls,btnHomePage,,340,26,22,22,131,,,,,,,,,,,,,,,,,Click
+84,FMRTE.frmMain,btnPrevNode,0x04000047,IL_0135,System.Windows.Forms.Button,panelToolBar,IL_0F72,Controls,btnPrevNode,,134,0,22,22,133,,,,,,,,,,,,,,,,,MouseLeave Click MouseDown MouseHover MouseUp MouseEnter
+84,FMRTE.frmMain,btnNextNode,0x04000048,IL_0140,System.Windows.Forms.Button,panelToolBar,IL_0F88,Controls,btnNextNode,,166,0,22,22,132,,,,,,,,,,,,,,,,,MouseLeave Click MouseDown MouseHover MouseUp MouseEnter
+84,FMRTE.frmMain,btnCurrentPerson,0x04000046,IL_014B,System.Windows.Forms.Button,panelToolBar,IL_0F9E,Controls,btnCurrentPerson,&Current Person,290,0,140,24,131,,,,,,,,,,,,,,,,,MouseLeave Click MouseDown MouseHover MouseUp MouseEnter
+84,FMRTE.frmMain,btnHelp,0x04000045,IL_0156,System.Windows.Forms.Button,panelToolBar,IL_0FB4,Controls,btnHelp,,368,26,22,22,130,,,,,,,,,,,,,,,,,Click
+84,FMRTE.frmMain,btnSaveChanges,0x04000032,IL_0161,System.Windows.Forms.Button,panelToolBar,IL_0FE0,Controls,btnSaveChanges,,294,26,22,22,129,,,,,,,,,,,,,,,,,Click
+84,FMRTE.frmMain,btnLoad,0x04000033,IL_016C,System.Windows.Forms.Button,panelToolBar,IL_0FF6,Controls,btnLoad,&Carregar,39,0,89,24,128,,,,,,,,,,,,,,,,,MouseLeave Click MouseHover
+84,FMRTE.frmMain,topBarSubPanel,0x04000037,IL_0177,System.Windows.Forms.Panel,panelTopBar,IL_0C2B,Controls,topBarSubPanel,,0,93,990,28,8,,,,,,,,,,,,,,,,,MouseMove
+84,FMRTE.frmMain,toolbarTips,0x0400004B,IL_0188,System.Windows.Forms.ToolTip,,,,,,,,,,,,,,,,,,,,,,,,,,,
+84,FMRTE.frmMain,lblGameVersion,0x0400004D,IL_0193,System.Windows.Forms.Label,topBarSubPanel,IL_19EF,Controls,lblGameVersion,,3,8,0,15,0,,,,,,,,,,,,,,,1,,
+84,FMRTE.frmMain,clickableClub,0x04000038,IL_019E,FMRTE.UserControls.clickableLabel,panelTopBar,IL_0C41,Controls,clickableClub,,522,35,108,29,15,,,,0,,,,,,,,,,,1,0,
+84,FMRTE.frmMain,clickableNation,0x04000039,IL_01A9,FMRTE.UserControls.clickableLabel,panelTopBar,IL_0C57,Controls,clickableNation,,392,35,108,29,14,,,,0,,,,,,,,,,,1,0,
+84,FMRTE.frmMain,clickTitle,0x0400003A,IL_01B4,FMRTE.UserControls.clickableLabel,panelTopBar,IL_0C6D,Controls,clickTitle,,235,0,565,35,11,,,,0,,,,,,,,,,,,0,MouseMove
+184,FM_Editor.UserControls.staffAttributes,this,,,FM_Editor.UserControls.staffAttributes,,,,staffAttributes,,,,972,599,,,,,,,,,,,,,,,,,0,Load Validated Leave Enter
+184,FM_Editor.UserControls.staffAttributes,btnPlayerLegend,0x04000055,IL_0006,System.Windows.Forms.Button,this,IL_4965,Controls,btnPlayerLegend,Legend,366,157,100,22,169,,,,,,,,,,,,,,,,,Click
+184,FM_Editor.UserControls.staffAttributes,btnPlayerWClass,0x04000056,IL_0011,System.Windows.Forms.Button,this,IL_4954,Controls,btnPlayerWClass,World Class,474,157,100,22,170,,,,,,,,,,,,,,,,,Click
+184,FM_Editor.UserControls.staffAttributes,btnPlayerPro,0x04000057,IL_001C,System.Windows.Forms.Button,this,IL_4932,Controls,btnPlayerPro,Pro,366,189,100,22,172,,,,,,,,,,,,,,,,,Click
+184,FM_Editor.UserControls.staffAttributes,btnPlayerInter,0x04000058,IL_0027,System.Windows.Forms.Button,this,IL_4943,Controls,btnPlayerInter,International,581,157,100,22,171,,,,,,,,,,,,,,,,,Click
+184,FM_Editor.UserControls.staffAttributes,btnPlayerDecOne,0x04000059,IL_0032,System.Windows.Forms.Button,this,IL_48EE,Controls,btnPlayerDecOne,-1,433,217,33,22,176,,,,,,,,,,,,,,,,,Click
+184,FM_Editor.UserControls.staffAttributes,btnPlayerVeryPoor,0x0400005A,IL_003D,System.Windows.Forms.Button,this,IL_48FF,Controls,btnPlayerVeryPoor,Very Poor,581,189,100,22,175,,,,,,,,,,,,,,,,,Click
+184,FM_Editor.UserControls.staffAttributes,btnPlayerPoor,0x0400005B,IL_0048,System.Windows.Forms.Button,this,IL_4910,Controls,btnPlayerPoor,Poor,474,217,100,22,174,,,,,,,,,,,,,,,,,Click
+184,FM_Editor.UserControls.staffAttributes,btnPlayerAverage,0x0400005C,IL_0053,System.Windows.Forms.Button,this,IL_4921,Controls,btnPlayerAverage,Average,474,189,100,22,173,,,,,,,,,,,,,,,,,Click
+184,FM_Editor.UserControls.staffAttributes,btnPlayerIncOne,0x0400005D,IL_005E,System.Windows.Forms.Button,this,IL_48DD,Controls,btnPlayerIncOne,+1,581,217,33,22,177,,,,,,,,,,,,,,,,,Click
+184,FM_Editor.UserControls.staffAttributes,txtStaffCoachAttackTrend,0x0400005E,IL_0069,System.Windows.Forms.TextBox,this,IL_48BB,Controls,txtStaffCoachAttackTrend,,142,13,30,14,178,,,,,,,,,,,,,,,,,Validated Leave Enter
+184,FM_Editor.UserControls.staffAttributes,lblStaffCoachAttackTrend,0x0400005F,IL_0074,System.Windows.Forms.Label,this,IL_48CC,Controls,lblStaffCoachAttackTrend,Handling:,0,13,136,14,179,,,,,,,,,,,,,,,,,
+184,FM_Editor.UserControls.staffAttributes,txtStaffCoachBusiness,0x04000060,IL_007F,System.Windows.Forms.TextBox,this,IL_4899,Controls,txtStaffCoachBusiness,,142,31,30,14,180,,,,,,,,,,,,,,,,,Validated Leave Enter
+184,FM_Editor.UserControls.staffAttributes,lblStaffCoachBusiness,0x04000061,IL_008A,System.Windows.Forms.Label,this,IL_48AA,Controls,lblStaffCoachBusiness,Handling:,0,31,136,14,181,,,,,,,,,,,,,,,,,
+184,FM_Editor.UserControls.staffAttributes,txtStaffCoachTechnique,0x04000062,IL_0095,System.Windows.Forms.TextBox,this,IL_4877,Controls,txtStaffCoachTechnique,,142,49,30,14,182,,,,,,,,,,,,,,,,,TextChanged Validated Leave Enter
+184,FM_Editor.UserControls.staffAttributes,lblStaffCoachTechnique,0x04000063,IL_00A0,System.Windows.Forms.Label,this,IL_4888,Controls,lblStaffCoachTechnique,Handling:,0,49,136,14,183,,,,,,,,,,,,,,,,,
+184,FM_Editor.UserControls.staffAttributes,txtStaffCoachFreeRoles,0x04000064,IL_00AB,System.Windows.Forms.TextBox,this,IL_4811,Controls,txtStaffCoachFreeRoles,,142,103,30,14,188,,,,,,,,,,,,,,,,,Validated Leave Enter
+184,FM_Editor.UserControls.staffAttributes,lblStaffCoachFreeRoles,0x04000065,IL_00B6,System.Windows.Forms.Label,this,IL_4822,Controls,lblStaffCoachFreeRoles,Handling:,0,103,136,14,189,,,,,,,,,,,,,,,,,
+184,FM_Editor.UserControls.staffAttributes,txtStaffCoachDiscipline,0x04000066,IL_00C1,System.Windows.Forms.TextBox,this,IL_4833,Controls,txtStaffCoachDiscipline,,142,85,30,14,186,,,,,,,,,,,,,,,,,Validated Leave Enter
+184,FM_Editor.UserControls.staffAttributes,lblStaffCoachDiscipline,0x04000067,IL_00CC,System.Windows.Forms.Label,this,IL_4844,Controls,lblStaffCoachDiscipline,Handling:,0,85,136,14,187,,,,,,,,,,,,,,,,,
+184,FM_Editor.UserControls.staffAttributes,txtStaffCoachDirectness,0x04000068,IL_00D7,System.Windows.Forms.TextBox,this,IL_4855,Controls,txtStaffCoachDirectness,,142,67,30,14,184,,,,,,,,,,,,,,,,,Validated Leave Enter
+184,FM_Editor.UserControls.staffAttributes,lblStaffCoachDirectness,0x04000069,IL_00E2,System.Windows.Forms.Label,this,IL_4866,Controls,lblStaffCoachDirectness,Handling:,0,67,136,14,185,,,,,,,,,,,,,,,,,
+184,FM_Editor.UserControls.staffAttributes,txtStaffCoachResources,0x0400006A,IL_00ED,System.Windows.Forms.TextBox,this,IL_4745,Controls,txtStaffCoachResources,,142,211,30,14,200,,,,,,,,,,,,,,,,,Validated Leave Enter
+184,FM_Editor.UserControls.staffAttributes,lblStaffCoachResources,0x0400006B,IL_00F8,System.Windows.Forms.Label,this,IL_4756,Controls,lblStaffCoachResources,Handling:,0,211,136,14,201,,,,,,,,,,,,,,,,,
+184,FM_Editor.UserControls.staffAttributes,txtStaffCoachPressing,0x0400006C,IL_0103,System.Windows.Forms.TextBox,this,IL_4767,Controls,txtStaffCoachPressing,,142,193,30,14,198,,,,,,,,,,,,,,,,,Validated Leave Enter
+184,FM_Editor.UserControls.staffAttributes,lblStaffCoachPressing,0x0400006D,IL_010E,System.Windows.Forms.Label,this,IL_4778,Controls,lblStaffCoachPressing,Handling:,0,193,136,14,199,,,,,,,,,,,,,,,,,
+184,FM_Editor.UserControls.staffAttributes,txtStaffCoachPatience,0x0400006E,IL_0119,System.Windows.Forms.TextBox,this,IL_4789,Controls,txtStaffCoachPatience,,142,175,30,14,196,,,,,,,,,,,,,,,,,Validated Leave Enter
+184,FM_Editor.UserControls.staffAttributes,lblStaffCoachPatience,0x0400006F,IL_0124,System.Windows.Forms.Label,this,IL_479A,Controls,lblStaffCoachPatience,Handling:,0,175,136,14,197,,,,,,,,,,,,,,,,,
+184,FM_Editor.UserControls.staffAttributes,txtStaffCoachOffside,0x04000070,IL_012F,System.Windows.Forms.TextBox,this,IL_47AB,Controls,txtStaffCoachOffside,,142,157,30,14,194,,,,,,,,,,,,,,,,,Validated Leave Enter
+184,FM_Editor.UserControls.staffAttributes,lblStaffCoachOffside,0x04000071,IL_013A,System.Windows.Forms.Label,this,IL_47BC,Controls,lblStaffCoachOffside,Handling:,0,157,136,14,195,,,,,,,,,,,,,,,,,
+184,FM_Editor.UserControls.staffAttributes,txtStaffCoachMarking,0x04000072,IL_0145,System.Windows.Forms.TextBox,this,IL_47CD,Controls,txtStaffCoachMarking,,142,139,30,14,192,,,,,,,,,,,,,,,,,Validated Leave Enter
+184,FM_Editor.UserControls.staffAttributes,lblStaffCoachMarking,0x04000073,IL_0150,System.Windows.Forms.Label,this,IL_47DE,Controls,lblStaffCoachMarking,Handling:,0,139,136,14,193,,,,,,,,,,,,,,,,,
+184,FM_Editor.UserControls.staffAttributes,txtStaffCoachInterference,0x04000074,IL_015B,System.Windows.Forms.TextBox,this,IL_47EF,Controls,txtStaffCoachInterference,,142,121,30,14,190,,,,,,,,,,,,,,,,,Validated Leave Enter
+184,FM_Editor.UserControls.staffAttributes,lblStaffCoachInterference,0x04000075,IL_0166,System.Windows.Forms.Label,this,IL_4800,Controls,lblStaffCoachInterference,Handling:,0,121,136,14,191,,,,,,,,,,,,,,,,,
+184,FM_Editor.UserControls.staffAttributes,txtStaffCoachMindGames,0x04000076,IL_0171,System.Windows.Forms.TextBox,this,IL_46BD,Controls,txtStaffCoachMindGames,,142,283,30,14,208,,,,,,,,,,,,,,,,,Validated Leave Enter
+184,FM_Editor.UserControls.staffAttributes,lblStaffCoachMindGames,0x04000077,IL_017C,System.Windows.Forms.Label,this,IL_46CE,Controls,lblStaffCoachMindGames,Handling:,0,283,136,14,209,,,,,,,,,,,,,,,,,
+184,FM_Editor.UserControls.staffAttributes,txtStaffCoachBuyingPlayer,0x04000078,IL_0187,System.Windows.Forms.TextBox,this,IL_46DF,Controls,txtStaffCoachBuyingPlayer,,142,265,30,14,206,,,,,,,,,,,,,,,,,Validated Leave Enter
+184,FM_Editor.UserControls.staffAttributes,lblStaffCoachBuyingPlayer,0x04000079,IL_0192,System.Windows.Forms.Label,this,IL_46F0,Controls,lblStaffCoachBuyingPlayer,Handling:,0,265,136,14,207,,,,,,,,,,,,,,,,,
+184,FM_Editor.UserControls.staffAttributes,txtStaffCoachDetermination,0x0400007A,IL_019D,System.Windows.Forms.TextBox,this,IL_4701,Controls,txtStaffCoachDetermination,,142,247,30,14,204,,,,,,,,,,,,,,,,,Validated Leave Enter
+184,FM_Editor.UserControls.staffAttributes,lblStaffCoachDetermination,0x0400007B,IL_01A8,System.Windows.Forms.Label,this,IL_4712,Controls,lblStaffCoachDetermination,Handling:,0,247,136,14,205,,,,,,,,,,,,,,,,,
+184,FM_Editor.UserControls.staffAttributes,txtStaffCoachYoungsters,0x0400007C,IL_01B3,System.Windows.Forms.TextBox,this,IL_4723,Controls,txtStaffCoachYoungsters,,142,229,30,14,202,,,,,,,,,,,,,,,,,Validated Leave Enter
+184,FM_Editor.UserControls.staffAttributes,lblStaffCoachYoungsters,0x0400007D,IL_01BE,System.Windows.Forms.Label,this,IL_4734,Controls,lblStaffCoachYoungsters,Handling:,0,229,136,14,203,,,,,,,,,,,,,,,,,
+184,FM_Editor.UserControls.staffAttributes,txtStaffCoachMotivating,0x0400007E,IL_01C9,System.Windows.Forms.TextBox,this,IL_449D,Controls,txtStaffCoachMotivating,,320,283,30,14,240,,,,,,,,,,,,,,,,,Validated Leave Enter
+184,FM_Editor.UserControls.staffAttributes,lblStaffCoachMotivating,0x0400007F,IL_01D4,System.Windows.Forms.Label,this,IL_44AE,Controls,lblStaffCoachMotivating,Handling:,178,283,136,14,241,,,,,,,,,,,,,,,,,
+184,FM_Editor.UserControls.staffAttributes,txtStaffCoachManHandle,0x04000080,IL_01DF,System.Windows.Forms.TextBox,this,IL_44BF,Controls,txtStaffCoachManHandle,,320,265,30,14,238,,,,,,,,,,,,,,,,,Validated Leave Enter
+184,FM_Editor.UserControls.staffAttributes,lblStaffCoachManHandle,0x04000081,IL_01EA,System.Windows.Forms.Label,this,IL_44D0,Controls,lblStaffCoachManHandle,Handling:,178,265,136,14,239,,,,,,,,,,,,,,,,,
+184,FM_Editor.UserControls.staffAttributes,txtStaffCoachJudgingPA,0x04000082,IL_01F5,System.Windows.Forms.TextBox,this,IL_44E1,Controls,txtStaffCoachJudgingPA,,320,247,30,14,236,,,,,,,,,,,,,,,,,Validated Leave Enter
+184,FM_Editor.UserControls.staffAttributes,lblStaffCoachJudgingPA,0x04000083,IL_0200,System.Windows.Forms.Label,this,IL_44F2,Controls,lblStaffCoachJudgingPA,Handling:,178,247,136,14,237,,,,,,,,,,,,,,,,,
+184,FM_Editor.UserControls.staffAttributes,txtStaffCoachJudgingCA,0x04000084,IL_020B,System.Windows.Forms.TextBox,this,IL_4503,Controls,txtStaffCoachJudgingCA,,320,229,30,14,234,,,,,,,,,,,,,,,,,Validated Leave Enter
+184,FM_Editor.UserControls.staffAttributes,lblStaffCoachJudgingCA,0x04000085,IL_0216,System.Windows.Forms.Label,this,IL_4514,Controls,lblStaffCoachJudgingCA,Handling:,178,229,136,14,235,,,,,,,,,,,,,,,,,
+184,FM_Editor.UserControls.staffAttributes,txtStaffCoachGoalkeepers,0x04000086,IL_0221,System.Windows.Forms.TextBox,this,IL_4525,Controls,txtStaffCoachGoalkeepers,,320,211,30,14,232,,,,,,,,,,,,,,,,,Validated Leave Enter
+184,FM_Editor.UserControls.staffAttributes,lblStaffCoachGoalkeepers,0x04000087,IL_022C,System.Windows.Forms.Label,this,IL_4536,Controls,lblStaffCoachGoalkeepers,Handling:,178,211,136,14,233,,,,,,,,,,,,,,,,,
+184,FM_Editor.UserControls.staffAttributes,txtStaffCoachOutfield,0x04000088,IL_0237,System.Windows.Forms.TextBox,this,IL_4547,Controls,txtStaffCoachOutfield,,320,193,30,14,230,,,,,,,,,,,,,,,,,Validated Leave Enter
+184,FM_Editor.UserControls.staffAttributes,lblStaffCoachOutfield,0x04000089,IL_0242,System.Windows.Forms.Label,this,IL_4558,Controls,lblStaffCoachOutfield,Handling:,178,193,136,14,231,,,,,,,,,,,,,,,,,
+184,FM_Editor.UserControls.staffAttributes,txtStaffCoachWidth,0x0400008A,IL_024D,System.Windows.Forms.TextBox,this,IL_4569,Controls,txtStaffCoachWidth,,320,175,30,14,228,,,,,,,,,,,,,,,,,Validated Leave Enter
+184,FM_Editor.UserControls.staffAttributes,lblStaffCoachWidth,0x0400008B,IL_0258,System.Windows.Forms.Label,this,IL_457A,Controls,lblStaffCoachWidth,Handling:,178,175,136,14,229,,,,,,,,,,,,,,,,,
+184,FM_Editor.UserControls.staffAttributes,txtStaffCoachTempo,0x0400008C,IL_0263,System.Windows.Forms.TextBox,this,IL_458B,Controls,txtStaffCoachTempo,,320,157,30,14,226,,,,,,,,,,,,,,,,,Validated Leave Enter
+184,FM_Editor.UserControls.staffAttributes,lblStaffCoachTempo,0x0400008D,IL_026E,System.Windows.Forms.Label,this,IL_459C,Controls,lblStaffCoachTempo,Handling:,178,157,136,14,227,,,,,,,,,,,,,,,,,
+184,FM_Editor.UserControls.staffAttributes,txtStaffCoachRotation,0x0400008E,IL_0279,System.Windows.Forms.TextBox,this,IL_45AD,Controls,txtStaffCoachRotation,,320,139,30,14,224,,,,,,,,,,,,,,,,,Validated Leave Enter
+184,FM_Editor.UserControls.staffAttributes,lblStaffCoachRotation,0x0400008F,IL_0284,System.Windows.Forms.Label,this,IL_45BE,Controls,lblStaffCoachRotation,Handling:,178,139,136,14,225,,,,,,,,,,,,,,,,,
+184,FM_Editor.UserControls.staffAttributes,txtStaffCoachTrainHard,0x04000090,IL_028F,System.Windows.Forms.TextBox,this,IL_45CF,Controls,txtStaffCoachTrainHard,,320,121,30,14,222,,,,,,,,,,,,,,,,,Validated Leave Enter
+184,FM_Editor.UserControls.staffAttributes,lblStaffCoachTrainHard,0x04000091,IL_029A,System.Windows.Forms.Label,this,IL_45E0,Controls,lblStaffCoachTrainHard,Handling:,178,121,136,14,223,,,,,,,,,,,,,,,,,
+184,FM_Editor.UserControls.staffAttributes,txtStaffCoachFlexibility,0x04000092,IL_02A5,System.Windows.Forms.TextBox,this,IL_45F1,Controls,txtStaffCoachFlexibility,,320,103,30,14,220,,,,,,,,,,,,,,,,,Validated Leave Enter
+184,FM_Editor.UserControls.staffAttributes,lblStaffCoachFlexibility,0x04000093,IL_02B0,System.Windows.Forms.Label,this,IL_4602,Controls,lblStaffCoachFlexibility,Handling:,178,103,136,14,221,,,,,,,,,,,,,,,,,
+184,FM_Editor.UserControls.staffAttributes,txtStaffCoachFlamboyancy,0x04000094,IL_02BB,System.Windows.Forms.TextBox,this,IL_4613,Controls,txtStaffCoachFlamboyancy,,320,85,30,14,218,,,,,,,,,,,,,,,,,Validated Leave Enter
+184,FM_Editor.UserControls.staffAttributes,lblStaffCoachFlamboyancy,0x04000095,IL_02C6,System.Windows.Forms.Label,this,IL_4624,Controls,lblStaffCoachFlamboyancy,Handling:,178,85,136,14,219,,,,,,,,,,,,,,,,,
+184,FM_Editor.UserControls.staffAttributes,txtStaffCoachDepth,0x04000096,IL_02D1,System.Windows.Forms.TextBox,this,IL_4635,Controls,txtStaffCoachDepth,,320,67,30,14,216,,,,,,,,,,,,,,,,,Validated Leave Enter
+184,FM_Editor.UserControls.staffAttributes,lblStaffCoachDepth,0x04000097,IL_02DC,System.Windows.Forms.Label,this,IL_4646,Controls,lblStaffCoachDepth,Handling:,178,67,136,14,217,,,,,,,,,,,,,,,,,
+184,FM_Editor.UserControls.staffAttributes,txtStaffCoachUseOfSubs,0x04000098,IL_02E7,System.Windows.Forms.TextBox,this,IL_4657,Controls,txtStaffCoachUseOfSubs,,320,49,30,14,214,,,,,,,,,,,,,,,,,Validated Leave Enter
+184,FM_Editor.UserControls.staffAttributes,lblStaffCoachUseOfSubs,0x04000099,IL_02F2,System.Windows.Forms.Label,this,IL_4668,Controls,lblStaffCoachUseOfSubs,Handling:,178,49,136,14,215,,,,,,,,,,,,,,,,,
+184,FM_Editor.UserControls.staffAttributes,txtStaffCoachPlaymaker,0x0400009A,IL_02FD,System.Windows.Forms.TextBox,this,IL_4679,Controls,txtStaffCoachPlaymaker,,320,31,30,14,212,,,,,,,,,,,,,,,,,Validated Leave Enter
+184,FM_Editor.UserControls.staffAttributes,lblStaffCoachPlaymaker,0x0400009B,IL_0308,System.Windows.Forms.Label,this,IL_468A,Controls,lblStaffCoachPlaymaker,Handling:,178,31,136,14,213,,,,,,,,,,,,,,,,,
+184,FM_Editor.UserControls.staffAttributes,txtStaffCoachSittingBack,0x0400009C,IL_0313,System.Windows.Forms.TextBox,this,IL_469B,Controls,txtStaffCoachSittingBack,,320,13,30,14,210,,,,,,,,,,,,,,,,,Validated Leave Enter
+184,FM_Editor.UserControls.staffAttributes,lblStaffCoachSittingBack,0x0400009D,IL_031E,System.Windows.Forms.Label,this,IL_46AC,Controls,lblStaffCoachSittingBack,Handling:,178,13,136,14,211,,,,,,,,,,,,,,,,,
+184,FM_Editor.UserControls.staffAttributes,txtStaffCoachTactical,0x0400009E,IL_0329,System.Windows.Forms.TextBox,this,IL_438D,Controls,txtStaffCoachTactical,,505,139,30,14,256,,,,,,,,,,,,,,,,,Validated Leave Enter
+184,FM_Editor.UserControls.staffAttributes,lblStaffCoachTactical,0x0400009F,IL_0334,System.Windows.Forms.Label,this,IL_439E,Controls,lblStaffCoachTactical,Handling:,363,139,136,14,257,,,,,,,,,,,,,,,,,
+184,FM_Editor.UserControls.staffAttributes,txtStaffCoachTechnical,0x040000A0,IL_033F,System.Windows.Forms.TextBox,this,IL_43AF,Controls,txtStaffCoachTechnical,,505,121,30,14,254,,,,,,,,,,,,,,,,,Validated Leave Enter
+184,FM_Editor.UserControls.staffAttributes,lblStaffCoachTechnical,0x040000A1,IL_034A,System.Windows.Forms.Label,this,IL_43C0,Controls,lblStaffCoachTechnical,Handling:,363,121,136,14,255,,,,,,,,,,,,,,,,,
+184,FM_Editor.UserControls.staffAttributes,txtStaffCoachMental,0x040000A2,IL_0355,System.Windows.Forms.TextBox,this,IL_43D1,Controls,txtStaffCoachMental,,505,103,30,14,252,,,,,,,,,,,,,,,,,Validated Leave Enter
+184,FM_Editor.UserControls.staffAttributes,lblStaffCoachMental,0x040000A3,IL_0360,System.Windows.Forms.Label,this,IL_43E2,Controls,lblStaffCoachMental,Handling:,363,103,136,14,253,,,,,,,,,,,,,,,,,
+184,FM_Editor.UserControls.staffAttributes,txtStaffCoachFitness,0x040000A4,IL_036B,System.Windows.Forms.TextBox,this,IL_43F3,Controls,txtStaffCoachFitness,,505,85,30,14,250,,,,,,,,,,,,,,,,,Validated Leave Enter
+184,FM_Editor.UserControls.staffAttributes,lblStaffCoachFitness,0x040000A5,IL_0376,System.Windows.Forms.Label,this,IL_4404,Controls,lblStaffCoachFitness,Handling:,363,85,136,14,251,,,,,,,,,,,,,,,,,
+184,FM_Editor.UserControls.staffAttributes,txtStaffCoachDefending,0x040000A6,IL_0381,System.Windows.Forms.TextBox,this,IL_4415,Controls,txtStaffCoachDefending,,505,67,30,14,248,,,,,,,,,,,,,,,,,Validated Leave Enter
+184,FM_Editor.UserControls.staffAttributes,lblStaffCoachDefending,0x040000A7,IL_038C,System.Windows.Forms.Label,this,IL_4426,Controls,lblStaffCoachDefending,Handling:,363,67,136,14,249,,,,,,,,,,,,,,,,,
+184,FM_Editor.UserControls.staffAttributes,txtStaffCoachAttacking,0x040000A8,IL_0397,System.Windows.Forms.TextBox,this,IL_4437,Controls,txtStaffCoachAttacking,,505,49,30,14,246,,,,,,,,,,,,,,,,,Validated Leave Enter
+184,FM_Editor.UserControls.staffAttributes,lblStaffCoachAttacking,0x040000A9,IL_03A2,System.Windows.Forms.Label,this,IL_4448,Controls,lblStaffCoachAttacking,Handling:,363,49,136,14,247,,,,,,,,,,,,,,,,,
+184,FM_Editor.UserControls.staffAttributes,txtStaffCoachTactics,0x040000AA,IL_03AD,System.Windows.Forms.TextBox,this,IL_4459,Controls,txtStaffCoachTactics,,505,31,30,14,244,,,,,,,,,,,,,,,,,Validated Leave Enter
+184,FM_Editor.UserControls.staffAttributes,lblStaffCoachTactics,0x040000AB,IL_03B8,System.Windows.Forms.Label,this,IL_446A,Controls,lblStaffCoachTactics,Handling:,363,31,136,14,245,,,,,,,,,,,,,,,,,
+184,FM_Editor.UserControls.staffAttributes,txtStaffCoachPhysio,0x040000AC,IL_03C3,System.Windows.Forms.TextBox,this,IL_447B,Controls,txtStaffCoachPhysio,,505,13,30,14,242,,,,,,,,,,,,,,,,,Validated Leave Enter
+184,FM_Editor.UserControls.staffAttributes,lblStaffCoachPhysio,0x040000AD,IL_03CE,System.Windows.Forms.Label,this,IL_448C,Controls,lblStaffCoachPhysio,Handling:,363,13,136,14,243,,,,,,,,,,,,,,,,,
+212,FM_Editor.UserControls.clubsAffiliations,this,,,FM_Editor.UserControls.clubsAffiliations,,,,clubsAffiliations,,,,749,323,,,,,,,,,,,,,,,,,0,
+212,FM_Editor.UserControls.clubsAffiliations,lblMainClub,0x040000B1,IL_0016,System.Windows.Forms.Label,this,IL_0925,Controls,lblMainClub,Clube Mãe:,4,33,151,18,125,,,,,,,,,,,,,,,,,
+212,FM_Editor.UserControls.clubsAffiliations,lblOtherClub,0x040000B2,IL_0021,System.Windows.Forms.Label,this,IL_0914,Controls,lblOtherClub,Clube Filho:,4,57,151,18,127,,,,,,,,,,,,,,,,,
+212,FM_Editor.UserControls.clubsAffiliations,cmbAffs,0x040000B3,IL_002C,System.Windows.Forms.ComboBox,this,IL_0903,Controls,cmbAffs,,3,3,187,21,1,,,,,,,,,,,,,,,,,SelectedIndexChanged
+212,FM_Editor.UserControls.clubsAffiliations,dateAffStartDate,0x040000B4,IL_0037,System.Windows.Forms.DateTimePicker,this,IL_08E1,Controls,dateAffStartDate,,195,79,133,21,6,,,,,,,,,,,,,,,,,
+212,FM_Editor.UserControls.clubsAffiliations,lblAffStartDate,0x040000B5,IL_0042,System.Windows.Forms.Label,this,IL_08F2,Controls,lblAffStartDate,Inicio do Contracto:,4,79,161,18,131,,,,,,,,,,,,,,,,,
+212,FM_Editor.UserControls.clubsAffiliations,lblClubAffAnualPayment,0x040000B6,IL_004D,System.Windows.Forms.Label,this,IL_08D0,Controls,lblClubAffAnualPayment,Pagamento Anual:,4,103,161,18,132,,,,,,,,,,,,,,,,,
+212,FM_Editor.UserControls.clubsAffiliations,txtClubAffAnualPayment,0x040000B7,IL_0058,System.Windows.Forms.TextBox,this,IL_08BF,Controls,txtClubAffAnualPayment,,195,101,133,20,7,,,,,,,,,,,,,,,,,Leave KeyPress Enter
+212,FM_Editor.UserControls.clubsAffiliations,lblAffType,0x040000B8,IL_0063,System.Windows.Forms.Label,this,IL_08AE,Controls,lblAffType,Beneficios da Amizade:,4,155,161,18,134,,,,,,,,,,,,,,,,,
+212,FM_Editor.UserControls.clubsAffiliations,lblAffMainBenefit,0x040000B9,IL_006E,System.Windows.Forms.Label,this,IL_089D,Controls,lblAffMainBenefit,Principal Beneficio:,4,129,161,18,136,,,,,,,,,,,,,,,,,
+212,FM_Editor.UserControls.clubsAffiliations,cksAffsBenefits,0x040000BA,IL_0079,System.Windows.Forms.CheckedListBox,this,IL_088C,Controls,cksAffsBenefits,,195,155,506,150,9,,,,,,,,,,,,,,,,,
+212,FM_Editor.UserControls.clubsAffiliations,cksAffsMainBenefit,0x040000BB,IL_0084,System.Windows.Forms.ComboBox,this,IL_087B,Controls,cksAffsMainBenefit,,195,129,506,21,8,,,,,,,,,,,,,,,,,
+212,FM_Editor.UserControls.clubsAffiliations,btnSearchMainClub,0x040000BC,IL_008F,System.Windows.Forms.Button,this,IL_086A,Controls,btnSearchMainClub,,455,27,32,24,3,,,,,,,,,,,,,,,,,Click
+212,FM_Editor.UserControls.clubsAffiliations,txtMainClub,0x040000BE,IL_009A,System.Windows.Forms.TextBox,this,IL_0859,Controls,txtMainClub,,195,30,254,20,2,,,1,,,,,,,,,,,,,,
+212,FM_Editor.UserControls.clubsAffiliations,txtOtherClub,0x040000BF,IL_00A5,System.Windows.Forms.TextBox,this,IL_0848,Controls,txtOtherClub,,195,53,254,20,4,,,1,,,,,,,,,,,,,,
+212,FM_Editor.UserControls.clubsAffiliations,btnSearchOtherClub,0x040000BD,IL_00B0,System.Windows.Forms.Button,this,IL_0837,Controls,btnSearchOtherClub,,455,57,32,24,5,,,,,,,,,,,,,,,,,Click
+231,FMRTE.UserControls.leagueStandings,this,,,FMRTE.UserControls.leagueStandings,,,,leagueStandings,,,,490,409,,,,,,,,,,,,,,,,,0,
+231,FMRTE.UserControls.leagueStandings,components,0x040000C2,IL_0006,System.ComponentModel.Container,,,,,,,,,,,,,,,,,,,,,,,,,,,
+231,FMRTE.UserControls.leagueStandings,dataStandings,0x040000C3,IL_0023,System.Windows.Forms.DataGridView,this,IL_09B8,Controls,dataStandings,,0,0,490,409,0,,,,,5,,,,,,,,,,,,CellContentClick
+231,FMRTE.UserControls.leagueStandings,colPosition,0x040000C5,IL_002E,System.Windows.Forms.DataGridViewTextBoxColumn,dataStandings,IL_02CA,Columns,colPosition,,,,,,,,,1,,,Pos,Position,,,,,,,,,2,
+231,FMRTE.UserControls.leagueStandings,colTeamName,0x040000C6,IL_0039,System.Windows.Forms.DataGridViewTextBoxColumn,dataStandings,IL_02CA,Columns,colTeamName,,,,,,,,,1,,,Team,TeamName,,,,,,,,,,
+231,FMRTE.UserControls.leagueStandings,colGames,0x040000C7,IL_0044,System.Windows.Forms.DataGridViewTextBoxColumn,dataStandings,IL_02CA,Columns,colGames,,,,,,,,,,,,J,GamesPlayed,,,,,,,,,,
+231,FMRTE.UserControls.leagueStandings,colWons,0x040000C8,IL_004F,System.Windows.Forms.DataGridViewTextBoxColumn,dataStandings,IL_02CA,Columns,colWons,,,,,,,,,,,,V,Wins,,,,,,,,,,
+231,FMRTE.UserControls.leagueStandings,colDraws,0x040000C9,IL_005A,System.Windows.Forms.DataGridViewTextBoxColumn,dataStandings,IL_02CA,Columns,colDraws,,,,,,,,,,,,E,Draws,,,,,,,,,,
+231,FMRTE.UserControls.leagueStandings,colLosts,0x040000CA,IL_0065,System.Windows.Forms.DataGridViewTextBoxColumn,dataStandings,IL_02CA,Columns,colLosts,,,,,,,,,,,,D,Losts,,,,,,,,,,
+231,FMRTE.UserControls.leagueStandings,colGoalsScored,0x040000CB,IL_0070,System.Windows.Forms.DataGridViewTextBoxColumn,dataStandings,IL_02CA,Columns,colGoalsScored,,,,,,,,,,,,GM,GoalsScored,,,,,,,,,,
+231,FMRTE.UserControls.leagueStandings,colGoalsAllowed,0x040000CC,IL_007B,System.Windows.Forms.DataGridViewTextBoxColumn,dataStandings,IL_02CA,Columns,colGoalsAllowed,,,,,,,,,,,,GS,GoalsAllowed,,,,,,,,,,
+231,FMRTE.UserControls.leagueStandings,colPoints,0x040000CD,IL_0086,System.Windows.Forms.DataGridViewTextBoxColumn,dataStandings,IL_02CA,Columns,colPoints,,,,,,,,,,,,Pts,TotalPts,,,,,,,,,6,
+231,FMRTE.UserControls.leagueStandings,positionDataGridViewTextBoxColumn,0x040000CE,IL_0091,System.Windows.Forms.DataGridViewTextBoxColumn,dataStandings,IL_02CA,Columns,positionDataGridViewTextBoxColumn,,,,,,,0,,1,,,Position,Position,,,,,,,,,,
+231,FMRTE.UserControls.leagueStandings,teamPtrDataGridViewTextBoxColumn,0x040000CF,IL_009C,System.Windows.Forms.DataGridViewTextBoxColumn,dataStandings,IL_02CA,Columns,teamPtrDataGridViewTextBoxColumn,,,,,,,0,,,,,TeamPtr,TeamPtr,,,,,,,,,,
+231,FMRTE.UserControls.leagueStandings,teamNameDataGridViewTextBoxColumn,0x040000D0,IL_00A7,System.Windows.Forms.DataGridViewTextBoxColumn,dataStandings,IL_02CA,Columns,teamNameDataGridViewTextBoxColumn,,,,,,,0,,1,,,TeamName,TeamName,,,,,,,,,,
+231,FMRTE.UserControls.leagueStandings,totalPtsDataGridViewTextBoxColumn,0x040000D1,IL_00B2,System.Windows.Forms.DataGridViewTextBoxColumn,dataStandings,IL_02CA,Columns,totalPtsDataGridViewTextBoxColumn,,,,,,,0,,,,,TotalPts,TotalPts,,,,,,,,,,
+231,FMRTE.UserControls.leagueStandings,goalsAllowedDataGridViewTextBoxColumn,0x040000D2,IL_00BD,System.Windows.Forms.DataGridViewTextBoxColumn,dataStandings,IL_02CA,Columns,goalsAllowedDataGridViewTextBoxColumn,,,,,,,0,,,,,GoalsAllowed,GoalsAllowed,,,,,,,,,,
+231,FMRTE.UserControls.leagueStandings,goalsScoredDataGridViewTextBoxColumn,0x040000D3,IL_00C8,System.Windows.Forms.DataGridViewTextBoxColumn,dataStandings,IL_02CA,Columns,goalsScoredDataGridViewTextBoxColumn,,,,,,,0,,,,,GoalsScored,GoalsScored,,,,,,,,,,
+231,FMRTE.UserControls.leagueStandings,drawsDataGridViewTextBoxColumn,0x040000D4,IL_00D3,System.Windows.Forms.DataGridViewTextBoxColumn,dataStandings,IL_02CA,Columns,drawsDataGridViewTextBoxColumn,,,,,,,0,,,,,Draws,Draws,,,,,,,,,,
+231,FMRTE.UserControls.leagueStandings,lostsDataGridViewTextBoxColumn,0x040000D5,IL_00DE,System.Windows.Forms.DataGridViewTextBoxColumn,dataStandings,IL_02CA,Columns,lostsDataGridViewTextBoxColumn,,,,,,,0,,,,,Losts,Losts,,,,,,,,,,
+231,FMRTE.UserControls.leagueStandings,winsDataGridViewTextBoxColumn,0x040000D6,IL_00E9,System.Windows.Forms.DataGridViewTextBoxColumn,dataStandings,IL_02CA,Columns,winsDataGridViewTextBoxColumn,,,,,,,0,,,,,Wins,Wins,,,,,,,,,,
+231,FMRTE.UserControls.leagueStandings,gamesPlayedDataGridViewTextBoxColumn,0x040000D7,IL_00F4,System.Windows.Forms.DataGridViewTextBoxColumn,dataStandings,IL_02CA,Columns,gamesPlayedDataGridViewTextBoxColumn,,,,,,,0,,,,,GamesPlayed,GamesPlayed,,,,,,,,,,
+231,FMRTE.UserControls.leagueStandings,standingBindingSource,0x040000C4,IL_0105,System.Windows.Forms.BindingSource,,,,,,,,,,,,,,,,,,,,,,,,,,,
+238,FM_Editor.UserControls.staffInformation,this,,,FM_Editor.UserControls.staffInformation,,,,staffInformation,,,,617,390,,,,,,,,,,,,,,,,1,0,Load
+238,FM_Editor.UserControls.staffInformation,txtDomesticPlayers,0x040000DB,IL_0016,System.Windows.Forms.TextBox,this,IL_2CB3,Controls,txtDomesticPlayers,,512,36,30,16,20,,,,,,,,,,,,,,,,,Validated Leave Enter
+238,FM_Editor.UserControls.staffInformation,txtPID,0x040000DC,IL_0021,System.Windows.Forms.TextBox,this,IL_2CD5,Controls,txtPID,,512,16,78,16,19,,,1,,,,,,,,,,,,,,
+238,FM_Editor.UserControls.staffInformation,txtHandsOnAproach,0x040000DD,IL_002C,System.Windows.Forms.TextBox,this,IL_2D08,Controls,txtHandsOnAproach,,512,56,63,16,21,,,,,,,,,,,,,,,,,Validated Leave Enter
+238,FM_Editor.UserControls.staffInformation,txtClubPlayerLoyalty,0x040000DE,IL_0037,System.Windows.Forms.TextBox,this,IL_2BB4,Controls,txtClubPlayerLoyalty,,161,351,57,16,17,,,,,,,,,,,,,,,,,Validated Leave Enter
+238,FM_Editor.UserControls.staffInformation,txtTacConsitency,0x040000DF,IL_0042,System.Windows.Forms.TextBox,this,IL_2BC5,Controls,txtTacConsitency,,161,371,57,16,18,,,,,,,,,,,,,,,,,Validated Leave Enter
+238,FM_Editor.UserControls.staffInformation,grpPlayerPersonality,0x040000E0,IL_004D,System.Windows.Forms.GroupBox,this,IL_2D19,Controls,grpPlayerPersonality,Personalidade,372,77,242,176,160,,,,,,,,,,,,,,,,0,
+238,FM_Editor.UserControls.staffInformation,txtPerAdaptability,0x040000E1,IL_0058,System.Windows.Forms.TextBox,grpPlayerPersonality,IL_0693,Controls,txtPerAdaptability,,136,16,30,16,24,,,,,,,,,,,,,,,,,Validated Leave Enter
+238,FM_Editor.UserControls.staffInformation,txtPerAmbition,0x040000E2,IL_0063,System.Windows.Forms.TextBox,grpPlayerPersonality,IL_06A9,Controls,txtPerAmbition,,136,36,30,16,25,,,,,,,,,,,,,,,,,Validated Leave Enter
+238,FM_Editor.UserControls.staffInformation,txtPerTemperament,0x040000E3,IL_006E,System.Windows.Forms.TextBox,grpPlayerPersonality,IL_06BF,Controls,txtPerTemperament,,136,136,30,16,30,,,,,,,,,,,,,,,,,Validated Leave Enter
+238,FM_Editor.UserControls.staffInformation,txtPerControversy,0x040000E4,IL_0079,System.Windows.Forms.TextBox,grpPlayerPersonality,IL_06D5,Controls,txtPerControversy,,136,156,30,16,31,,,,,,,,,,,,,,,,,Validated Leave Enter
+238,FM_Editor.UserControls.staffInformation,l126,0x040000E5,IL_0084,System.Windows.Forms.Label,grpPlayerPersonality,IL_06EB,Controls,l126,Loyalty:,6,56,124,18,158,,,,,,,,,,,,,,,,,
+238,FM_Editor.UserControls.staffInformation,l127,0x040000E6,IL_008F,System.Windows.Forms.Label,grpPlayerPersonality,IL_0701,Controls,l127,Pressure:,6,76,124,18,159,,,,,,,,,,,,,,,,,
+238,FM_Editor.UserControls.staffInformation,l124,0x040000E7,IL_009A,System.Windows.Forms.Label,grpPlayerPersonality,IL_0717,Controls,l124,Adaptability:,6,16,124,18,160,,,,,,,,,,,,,,,,,
+238,FM_Editor.UserControls.staffInformation,l125,0x040000E8,IL_00A5,System.Windows.Forms.Label,grpPlayerPersonality,IL_072D,Controls,l125,Ambition:,6,36,124,18,161,,,,,,,,,,,,,,,,,
+238,FM_Editor.UserControls.staffInformation,txtPerSportmanship,0x040000E9,IL_00B0,System.Windows.Forms.TextBox,grpPlayerPersonality,IL_0743,Controls,txtPerSportmanship,,136,116,30,16,29,,,,,,,,,,,,,,,,,Validated Leave Enter
+238,FM_Editor.UserControls.staffInformation,l130,0x040000EA,IL_00BB,System.Windows.Forms.Label,grpPlayerPersonality,IL_0759,Controls,l130,Temperament:,6,136,124,18,162,,,,,,,,,,,,,,,,,
+238,FM_Editor.UserControls.staffInformation,txtPerProfessional,0x040000EB,IL_00C6,System.Windows.Forms.TextBox,grpPlayerPersonality,IL_076F,Controls,txtPerProfessional,,136,96,30,16,28,,,,,,,,,,,,,,,,,Validated Leave Enter
+238,FM_Editor.UserControls.staffInformation,l131,0x040000EC,IL_00D1,System.Windows.Forms.Label,grpPlayerPersonality,IL_0785,Controls,l131,Controversy:,6,156,124,18,163,,,,,,,,,,,,,,,,,
+238,FM_Editor.UserControls.staffInformation,l129,0x040000ED,IL_00DC,System.Windows.Forms.Label,grpPlayerPersonality,IL_079B,Controls,l129,Sportmanship:,6,116,124,18,165,,,,,,,,,,,,,,,,,
+238,FM_Editor.UserControls.staffInformation,l128,0x040000EE,IL_00E7,System.Windows.Forms.Label,grpPlayerPersonality,IL_07B1,Controls,l128,Professional:,6,96,124,18,164,,,,,,,,,,,,,,,,,
+238,FM_Editor.UserControls.staffInformation,txtPerLoyalty,0x040000EF,IL_00F2,System.Windows.Forms.TextBox,grpPlayerPersonality,IL_07C7,Controls,txtPerLoyalty,,136,56,30,16,26,,,,,,,,,,,,,,,,,Validated Leave Enter
+238,FM_Editor.UserControls.staffInformation,txtPerPressure,0x040000F0,IL_00FD,System.Windows.Forms.TextBox,grpPlayerPersonality,IL_07DD,Controls,txtPerPressure,,136,76,30,16,27,,,,,,,,,,,,,,,,,Validated Leave Enter
+238,FM_Editor.UserControls.staffInformation,txtPlayerDOB,0x040000F1,IL_0108,System.Windows.Forms.DateTimePicker,this,IL_2BE7,Controls,txtPlayerDOB,,161,109,127,23,5,,,,,,,,,,,,,,,,,
+238,FM_Editor.UserControls.staffInformation,cmbPlayerNation,0x040000F2,IL_0113,System.Windows.Forms.ComboBox,this,IL_2C09,Controls,cmbPlayerNation,,161,89,127,23,4,,,,,,,,,,,,,,,,,
+238,FM_Editor.UserControls.staffInformation,txtCurRep,0x040000F3,IL_011E,System.Windows.Forms.TextBox,this,IL_2C1A,Controls,txtCurRep,,161,151,44,16,7,,,,,,,,,,,,,,,,,Validated Leave Enter
+238,FM_Editor.UserControls.staffInformation,txtHomeRep,0x040000F4,IL_0129,System.Windows.Forms.TextBox,this,IL_2C2B,Controls,txtHomeRep,,161,131,44,16,6,,,,,,,,,,,,,,,,,Validated Leave Enter
+238,FM_Editor.UserControls.staffInformation,txtWorldRep,0x040000F5,IL_0134,System.Windows.Forms.TextBox,this,IL_2C4D,Controls,txtWorldRep,,161,171,44,16,8,,,,,,,,,,,,,,,,,Validated Leave Enter
+238,FM_Editor.UserControls.staffInformation,txtCA,0x040000F6,IL_013F,System.Windows.Forms.TextBox,this,IL_2C5E,Controls,txtCA,,161,191,30,16,9,,,,,,,,,,,,,,,,,Validated Leave Enter
+238,FM_Editor.UserControls.staffInformation,txtPA,0x040000F7,IL_014A,System.Windows.Forms.TextBox,this,IL_2C80,Controls,txtPA,,161,211,30,16,10,,,,,,,,,,,,,,,,,Validated Leave Enter
+238,FM_Editor.UserControls.staffInformation,txtFinancControl,0x040000F8,IL_0155,System.Windows.Forms.TextBox,this,IL_2C91,Controls,txtFinancControl,,161,311,30,16,15,,,,,,,,,,,,,,,,,Validated Leave Enter
+238,FM_Editor.UserControls.staffInformation,txtSquadDiscp,0x040000F9,IL_0160,System.Windows.Forms.TextBox,this,IL_2CA2,Controls,txtSquadDiscp,,161,331,30,16,16,,,,,,,,,,,,,,,,,Validated Leave Enter
+238,FM_Editor.UserControls.staffInformation,l123,0x040000FA,IL_016B,System.Windows.Forms.Label,this,IL_2D2A,Controls,l123,Nation ID:,7,91,148,18,159,,,,,,,,,,,,,,,,,
+238,FM_Editor.UserControls.staffInformation,l122,0x040000FB,IL_0176,System.Windows.Forms.Label,this,IL_2D4C,Controls,l122,Alcunha:,7,68,148,18,156,,,,,,,,,,,,,,,,,
+238,FM_Editor.UserControls.staffInformation,l121,0x040000FC,IL_0181,System.Windows.Forms.Label,this,IL_2D5D,Controls,l121,Segundo Nome:,7,42,148,18,154,,,,,,,,,,,,,,,,,
+238,FM_Editor.UserControls.staffInformation,l120,0x040000FD,IL_018C,System.Windows.Forms.Label,this,IL_2CC4,Controls,l120,Primeiro Nome:,7,16,148,18,152,,,,,,,,,,,,,,,,,
+238,FM_Editor.UserControls.staffInformation,l101,0x040000FE,IL_0197,System.Windows.Forms.Label,this,IL_2D6E,Controls,l101,PlayerID:,334,16,172,18,133,,,,,,,,,,,,,,,,,
+238,FM_Editor.UserControls.staffInformation,l103,0x040000FF,IL_01A2,System.Windows.Forms.Label,this,IL_2E3A,Controls,l103,Int(A):,7,231,148,18,134,,,,,,,,,,,,,,,,,
+238,FM_Editor.UserControls.staffInformation,l104,0x04000100,IL_01AD,System.Windows.Forms.Label,this,IL_2E29,Controls,l104,Golos pela Sel(A):,7,251,148,18,135,,,,,,,,,,,,,,,,,
+238,FM_Editor.UserControls.staffInformation,l102,0x04000101,IL_01B8,System.Windows.Forms.Label,this,IL_2D3B,Controls,l102,Data de Nascimento:,7,111,148,18,150,,,,,,,,,,,,,,,,,
+238,FM_Editor.UserControls.staffInformation,l107,0x04000102,IL_01C3,System.Windows.Forms.Label,this,IL_2E18,Controls,l107,Reputação Mundial:,7,171,148,18,136,,,,,,,,,,,,,,,,,
+238,FM_Editor.UserControls.staffInformation,l108,0x04000103,IL_01CE,System.Windows.Forms.Label,this,IL_2E4B,Controls,l108,Hab. Actual(CA):,7,191,148,18,137,,,,,,,,,,,,,,,,,
+238,FM_Editor.UserControls.staffInformation,l109,0x04000104,IL_01D9,System.Windows.Forms.Label,this,IL_2E07,Controls,l109,Hab. Pot.(PA):,7,211,148,18,138,,,,,,,,,,,,,,,,,
+238,FM_Editor.UserControls.staffInformation,txtSubGoals,0x04000105,IL_01E4,System.Windows.Forms.TextBox,this,IL_2C6F,Controls,txtSubGoals,,161,291,30,16,14,,,,,,,,,,,,,,,,,Leave Enter
+238,FM_Editor.UserControls.staffInformation,lblFinancialControl,0x04000106,IL_01EF,System.Windows.Forms.Label,this,IL_2DF6,Controls,lblFinancialControl,Financial Control:,7,311,148,18,139,,,,,,,,,,,,,,,,,
+238,FM_Editor.UserControls.staffInformation,txtSubCaps,0x04000107,IL_01FA,System.Windows.Forms.TextBox,this,IL_2C3C,Controls,txtSubCaps,,161,271,30,16,13,,,,,,,,,,,,,,,,,Leave Enter
+238,FM_Editor.UserControls.staffInformation,lblSquadDiscipline,0x04000108,IL_0205,System.Windows.Forms.Label,this,IL_2DE5,Controls,lblSquadDiscipline,Squad Discipline:,7,331,148,18,140,,,,,,,,,,,,,,,,,
+238,FM_Editor.UserControls.staffInformation,l118,0x04000109,IL_0210,System.Windows.Forms.Label,this,IL_2DD4,Controls,l118,Golos pela Sel(s21):,7,291,148,18,149,,,,,,,,,,,,,,,,,
+238,FM_Editor.UserControls.staffInformation,lblLoaylty,0x0400010A,IL_021B,System.Windows.Forms.Label,this,IL_2DC3,Controls,lblLoaylty,Loaylty:,7,351,148,18,141,,,,,,,,,,,,,,,,,
+238,FM_Editor.UserControls.staffInformation,l117,0x0400010B,IL_0226,System.Windows.Forms.Label,this,IL_2DB2,Controls,l117,Int(s21):,7,271,148,18,148,,,,,,,,,,,,,,,,,
+238,FM_Editor.UserControls.staffInformation,lblTacticalConsitency,0x0400010C,IL_0231,System.Windows.Forms.Label,this,IL_2DA1,Controls,lblTacticalConsitency,Tactical Consitency:,7,371,148,18,142,,,,,,,,,,,,,,,,,
+238,FM_Editor.UserControls.staffInformation,txtIntCaps,0x0400010D,IL_023C,System.Windows.Forms.TextBox,this,IL_2BF8,Controls,txtIntCaps,,161,231,30,16,11,,,,,,,,,,,,,,,,,Leave Enter
+238,FM_Editor.UserControls.staffInformation,txtIntGoals,0x0400010E,IL_0247,System.Windows.Forms.TextBox,this,IL_2BD6,Controls,txtIntGoals,,161,251,30,16,12,,,,,,,,,,,,,,,,,Leave Enter
+238,FM_Editor.UserControls.staffInformation,l106,0x0400010F,IL_0252,System.Windows.Forms.Label,this,IL_2D90,Controls,l106,Reputação Actual:,7,151,148,18,147,,,,,,,,,,,,,,,,,
+238,FM_Editor.UserControls.staffInformation,l105,0x04000110,IL_025D,System.Windows.Forms.Label,this,IL_2D7F,Controls,l105,Home Reputation:,7,131,148,18,146,,,,,,,,,,,,,,,,,
+238,FM_Editor.UserControls.staffInformation,lblHandsOnAproach,0x04000111,IL_0268,System.Windows.Forms.Label,this,IL_2CF7,Controls,lblHandsOnAproach,Hands On Aproach:,334,56,172,18,144,,,,,,,,,,,,,,,,,
+238,FM_Editor.UserControls.staffInformation,lblDomesticPlayerBias,0x04000112,IL_0273,System.Windows.Forms.Label,this,IL_2CE6,Controls,lblDomesticPlayerBias,Domestic PlayerBias:,334,36,172,18,143,,,,,,,,,,,,,,,,,
+238,FM_Editor.UserControls.staffInformation,btnPlayerFirstName,0x04000113,IL_027E,System.Windows.Forms.Button,this,IL_2B92,Controls,btnPlayerFirstName,,296,10,32,24,162,,,,,,,,,,,,,,,,,Click
+238,FM_Editor.UserControls.staffInformation,txtPlayerFirstName,0x04000114,IL_0289,System.Windows.Forms.TextBox,this,IL_2BA3,Controls,txtPlayerFirstName,,161,16,128,16,161,,,1,,,,,,,,,,,,,,
+238,FM_Editor.UserControls.staffInformation,btnPlayerLastName,0x04000115,IL_0294,System.Windows.Forms.Button,this,IL_2B70,Controls,btnPlayerLastName,,296,36,32,24,164,,,,,,,,,,,,,,,,,Click
+238,FM_Editor.UserControls.staffInformation,txtPlayerLastName,0x04000116,IL_029F,System.Windows.Forms.TextBox,this,IL_2B81,Controls,txtPlayerLastName,,160,42,128,16,163,,,1,,,,,,,,,,,,,,
+238,FM_Editor.UserControls.staffInformation,btnPlayerCommonName,0x04000117,IL_02AA,System.Windows.Forms.Button,this,IL_2B4E,Controls,btnPlayerCommonName,,296,62,32,24,166,,,,,,,,,,,,,,,,,Click
+238,FM_Editor.UserControls.staffInformation,txtPlayerCommonName,0x04000118,IL_02B5,System.Windows.Forms.TextBox,this,IL_2B5F,Controls,txtPlayerCommonName,,161,68,128,16,165,,,1,,,,,,,,,,,,,,
+266,FM_Editor.UserControls.contractsInformation,this,,,FM_Editor.UserControls.contractsInformation,,,,contractsInformation,,,,664,403,,,,,,,,,,,,,,,,1,0,Load
+266,FM_Editor.UserControls.contractsInformation,grpContractDetails,0x0400011C,IL_0006,System.Windows.Forms.GroupBox,this,IL_1D28,Controls,grpContractDetails,Detalhes,3,3,658,266,128,,,,,,,,,,,,,,,1,0,Enter
+266,FM_Editor.UserControls.contractsInformation,btnSetAllUnhappy,0x04000142,IL_0011,System.Windows.Forms.Button,grpContractDetails,IL_01FD,Controls,btnSetAllUnhappy,&Escolher Tudo,526,150,100,24,8,,,,,,,,,,,,,,,,,Click
+266,FM_Editor.UserControls.contractsInformation,btnClearUnhappy,0x04000141,IL_001C,System.Windows.Forms.Button,grpContractDetails,IL_0213,Controls,btnClearUnhappy,&Limpar,526,180,100,24,9,,,,,,,,,,,,,,,,,Click
+266,FM_Editor.UserControls.contractsInformation,cksUnhappy,0x04000143,IL_0027,System.Windows.Forms.CheckedListBox,grpContractDetails,IL_0229,Controls,cksUnhappy,,203,150,317,94,7,,,,,,,,,,,,,,,,,
+266,FM_Editor.UserControls.contractsInformation,cmbContrLoanStatus,0x0400011D,IL_0032,System.Windows.Forms.ComboBox,grpContractDetails,IL_023F,Controls,cmbContrLoanStatus,,203,126,135,23,6,,,,,,,,,,,,,,,,,SelectedIndexChanged
+266,FM_Editor.UserControls.contractsInformation,cmbContrSquadStatus,0x0400011E,IL_003D,System.Windows.Forms.ComboBox,grpContractDetails,IL_0255,Controls,cmbContrSquadStatus,,203,82,135,23,4,,,,,,,,,,,,,,,,,
+266,FM_Editor.UserControls.contractsInformation,cmbContrTransfStatus,0x0400011F,IL_0048,System.Windows.Forms.ComboBox,grpContractDetails,IL_026B,Controls,cmbContrTransfStatus,,203,104,135,23,5,,,,,,,,,,,,,,,,,SelectedIndexChanged
+266,FM_Editor.UserControls.contractsInformation,txtContrCleanBonus,0x04000120,IL_0053,System.Windows.Forms.TextBox,grpContractDetails,IL_0281,Controls,txtContrCleanBonus,,541,126,111,16,15,,,,,,,,,,,,,,,,,Leave Enter
+266,FM_Editor.UserControls.contractsInformation,txtContrClubID,0x04000121,IL_005E,System.Windows.Forms.TextBox,grpContractDetails,IL_0297,Controls,txtContrClubID,,541,16,111,16,10,,,1,,,,,,,,,,,,,,
+266,FM_Editor.UserControls.contractsInformation,txtContrGoalBonus,0x04000122,IL_0069,System.Windows.Forms.TextBox,grpContractDetails,IL_02AD,Controls,txtContrGoalBonus,,541,104,111,16,14,,,,,,,,,,,,,,,,,Leave Enter
+266,FM_Editor.UserControls.contractsInformation,txtContrDataFim,0x04000123,IL_0074,System.Windows.Forms.DateTimePicker,grpContractDetails,IL_02C3,Controls,txtContrDataFim,,203,60,135,23,3,,,,,,,,,,,,,,,,,
+266,FM_Editor.UserControls.contractsInformation,txtContrWage,0x04000124,IL_007F,System.Windows.Forms.TextBox,grpContractDetails,IL_02D9,Controls,txtContrWage,,203,16,111,16,1,,,,,,,,,,,,,,,,,TextChanged Leave Enter
+266,FM_Editor.UserControls.contractsInformation,txtContrApBonus,0x04000125,IL_008A,System.Windows.Forms.TextBox,grpContractDetails,IL_02EF,Controls,txtContrApBonus,,541,82,111,16,13,,,,,,,,,,,,,,,,,Leave Enter
+266,FM_Editor.UserControls.contractsInformation,txtContrSquadNum,0x04000126,IL_0095,System.Windows.Forms.TextBox,grpContractDetails,IL_0305,Controls,txtContrSquadNum,,541,60,111,16,12,,,,,,,,,,,,,,,,,Leave Enter
+266,FM_Editor.UserControls.contractsInformation,txtContrDataInic,0x04000127,IL_00A0,System.Windows.Forms.DateTimePicker,grpContractDetails,IL_031B,Controls,txtContrDataInic,,203,38,135,23,2,,,,,,,,,,,,,,,,,
+266,FM_Editor.UserControls.contractsInformation,txtContrHappiness,0x04000128,IL_00AB,System.Windows.Forms.TextBox,grpContractDetails,IL_0331,Controls,txtContrHappiness,,541,38,111,16,11,,,,,,,,,,,,,,,,,Leave Enter
+266,FM_Editor.UserControls.contractsInformation,l202,0x04000129,IL_00B6,System.Windows.Forms.Label,grpContractDetails,IL_0347,Controls,l202,Clube:,344,16,192,18,95,,,,,,,,,,,,,,,,,
+266,FM_Editor.UserControls.contractsInformation,l213,0x0400012A,IL_00C1,System.Windows.Forms.Label,grpContractDetails,IL_035D,Controls,l213,Bonús Jogo sem sofrer golos:,344,126,192,18,104,,,,,,,,,,,,,,,,,
+266,FM_Editor.UserControls.contractsInformation,l212,0x0400012B,IL_00CC,System.Windows.Forms.Label,grpContractDetails,IL_0373,Controls,l212,Bonús por Golo Marcado:,344,104,192,18,103,,,,,,,,,,,,,,,,,
+266,FM_Editor.UserControls.contractsInformation,l211,0x0400012C,IL_00D7,System.Windows.Forms.Label,grpContractDetails,IL_0389,Controls,l211,Bonús por Presença:,344,82,192,18,102,,,,,,,,,,,,,,,,,
+266,FM_Editor.UserControls.contractsInformation,l204,0x0400012D,IL_00E2,System.Windows.Forms.Label,grpContractDetails,IL_039F,Controls,l204,Fim do Contracto:,6,60,192,18,121,,,,,,,,,,,,,,,,,
+266,FM_Editor.UserControls.contractsInformation,l210,0x0400012E,IL_00ED,System.Windows.Forms.Label,grpContractDetails,IL_03B5,Controls,l210,Número no Plantel:,344,60,192,18,101,,,,,,,,,,,,,,,,,
+266,FM_Editor.UserControls.contractsInformation,l209,0x0400012F,IL_00F8,System.Windows.Forms.Label,grpContractDetails,IL_03CB,Controls,l209,Contentamento:,344,38,192,18,100,,,,,,,,,,,,,,,,,
+266,FM_Editor.UserControls.contractsInformation,l203,0x04000130,IL_0103,System.Windows.Forms.Label,grpContractDetails,IL_03E1,Controls,l203,Inicio do Contracto:,6,38,192,18,96,,,,,,,,,,,,,,,,,
+266,FM_Editor.UserControls.contractsInformation,l208,0x04000131,IL_010E,System.Windows.Forms.Label,grpContractDetails,IL_03F7,Controls,l208,Descontente:,6,150,192,18,99,,,,,,,,,,,,,,,,,
+266,FM_Editor.UserControls.contractsInformation,l205,0x04000132,IL_0119,System.Windows.Forms.Label,grpContractDetails,IL_040D,Controls,l205,Estatuto na Equipa:,6,82,192,18,115,,,,,,,,,,,,,,,,,
+266,FM_Editor.UserControls.contractsInformation,l201,0x04000133,IL_0124,System.Windows.Forms.Label,grpContractDetails,IL_0423,Controls,l201,Salário:,6,16,192,18,120,,,,,,,,,,,,,,,,,
+266,FM_Editor.UserControls.contractsInformation,l206,0x04000134,IL_012F,System.Windows.Forms.Label,grpContractDetails,IL_0439,Controls,l206,Estatudo de Transf.:,6,104,192,18,116,,,,,,,,,,,,,,,,,
+266,FM_Editor.UserControls.contractsInformation,l207,0x04000135,IL_013A,System.Windows.Forms.Label,grpContractDetails,IL_044F,Controls,l207,Estatudo de Emprest.:,6,126,192,18,98,,,,,,,,,,,,,,,,,
+266,FM_Editor.UserControls.contractsInformation,grpEmprestimo,0x04000136,IL_0145,System.Windows.Forms.GroupBox,this,IL_1D39,Controls,grpEmprestimo,Empréstimo,3,272,299,128,127,,,,,,,,,,,,,,,,,
+266,FM_Editor.UserControls.contractsInformation,l217,0x04000137,IL_0150,System.Windows.Forms.Label,grpEmprestimo,IL_158A,Controls,l217,Fim do Empréstimo:,4,82,155,18,131,,,,,,,,,,,,,,,,,
+266,FM_Editor.UserControls.contractsInformation,txtLoanDataFim,0x04000138,IL_015B,System.Windows.Forms.DateTimePicker,grpEmprestimo,IL_15A0,Controls,txtLoanDataFim,,168,82,111,23,19,,,,,,,,,,,,,,,,,
+266,FM_Editor.UserControls.contractsInformation,l214,0x04000139,IL_0166,System.Windows.Forms.Label,grpEmprestimo,IL_15B6,Controls,l214,Clube:,4,16,155,18,123,,,,,,,,,,,,,,,,,
+266,FM_Editor.UserControls.contractsInformation,l216,0x0400013A,IL_0171,System.Windows.Forms.Label,grpEmprestimo,IL_15CC,Controls,l216,Início do Empréstimo:,4,60,155,18,124,,,,,,,,,,,,,,,,,
+266,FM_Editor.UserControls.contractsInformation,l215,0x0400013B,IL_017C,System.Windows.Forms.Label,grpEmprestimo,IL_15E2,Controls,l215,Salário:,4,38,155,18,130,,,,,,,,,,,,,,,,,
+266,FM_Editor.UserControls.contractsInformation,txtLoanDataInic,0x0400013C,IL_0187,System.Windows.Forms.DateTimePicker,grpEmprestimo,IL_15F8,Controls,txtLoanDataInic,,168,60,111,23,18,,,,,,,,,,,,,,,,,
+266,FM_Editor.UserControls.contractsInformation,txtLoanClubID,0x0400013D,IL_0192,System.Windows.Forms.TextBox,grpEmprestimo,IL_160E,Controls,txtLoanClubID,,168,16,111,16,16,,,1,,,,,,,,,,,,,,Leave Enter
+266,FM_Editor.UserControls.contractsInformation,txtLoanAgreedPrice,0x0400013E,IL_019D,System.Windows.Forms.TextBox,grpEmprestimo,IL_1624,Controls,txtLoanAgreedPrice,,168,104,111,16,20,,,,,,,,,,,,,,,,,Leave Enter
+266,FM_Editor.UserControls.contractsInformation,txtLoanWage,0x0400013F,IL_01A8,System.Windows.Forms.TextBox,grpEmprestimo,IL_163A,Controls,txtLoanWage,,168,38,111,16,17,,,,,,,,,,,,,,,,,Leave Enter
+266,FM_Editor.UserControls.contractsInformation,l218,0x04000140,IL_01B3,System.Windows.Forms.Label,grpEmprestimo,IL_1650,Controls,l218,Preço Acordado:,4,104,155,18,127,,,,,,,,,,,,,,,,,
+371,FM_Editor.UserControls.playersPositions,this,,,FM_Editor.UserControls.playersPositions,,,,playersPositions,,,,529,309,,,,,,,,,,,,,,,,1,0,
+371,FM_Editor.UserControls.playersPositions,grpBoxPlayerNewPositions,0x04000191,IL_0006,System.Windows.Forms.GroupBox,this,IL_36F1,Controls,grpBoxPlayerNewPositions,Nova Posição:,187,3,178,303,168,,,,,,,,,,,,,,,,,
+371,FM_Editor.UserControls.playersPositions,txtPlayerNewPosWingBR,0x04000192,IL_0011,System.Windows.Forms.TextBox,grpBoxPlayerNewPositions,IL_030E,Controls,txtPlayerNewPosWingBR,,123,273,46,14,36,,,,,,,,,,,,,,,,,Validated Leave Enter
+371,FM_Editor.UserControls.playersPositions,txtPlayerNewPosWingBL,0x04000193,IL_001C,System.Windows.Forms.TextBox,grpBoxPlayerNewPositions,IL_0324,Controls,txtPlayerNewPosWingBL,,123,252,46,14,35,,,,,,,,,,,,,,,,,Validated Leave Enter
+371,FM_Editor.UserControls.playersPositions,label50,0x04000194,IL_0027,System.Windows.Forms.Label,grpBoxPlayerNewPositions,IL_033A,Controls,label50,Wing Back Left:,6,255,120,18,169,,,,,,,,,,,,,,,,,
+371,FM_Editor.UserControls.playersPositions,label51,0x04000195,IL_0032,System.Windows.Forms.Label,grpBoxPlayerNewPositions,IL_0350,Controls,label51,Wing Back Right:,6,276,120,18,168,,,,,,,,,,,,,,,,,
+371,FM_Editor.UserControls.playersPositions,txtPlayerNewPosLeftDefender,0x04000196,IL_003D,System.Windows.Forms.TextBox,grpBoxPlayerNewPositions,IL_0366,Controls,txtPlayerNewPosLeftDefender,,123,14,46,14,24,,,,,,,,,,,,,,,,,Validated Leave Enter
+371,FM_Editor.UserControls.playersPositions,txtPlayerNewPosCenterDefender,0x04000197,IL_0048,System.Windows.Forms.TextBox,grpBoxPlayerNewPositions,IL_037C,Controls,txtPlayerNewPosCenterDefender,,123,37,46,14,25,,,,,,,,,,,,,,,,,Validated Leave Enter
+371,FM_Editor.UserControls.playersPositions,txtPlayerNewPosRightDefender,0x04000198,IL_0053,System.Windows.Forms.TextBox,grpBoxPlayerNewPositions,IL_0392,Controls,txtPlayerNewPosRightDefender,,123,60,46,14,26,,,,,,,,,,,,,,,,,Validated Leave Enter
+371,FM_Editor.UserControls.playersPositions,txtPlayerNewPosDefCM,0x04000199,IL_005E,System.Windows.Forms.TextBox,grpBoxPlayerNewPositions,IL_03A8,Controls,txtPlayerNewPosDefCM,,123,83,46,14,27,,,,,,,,,,,,,,,,,Validated Leave Enter
+371,FM_Editor.UserControls.playersPositions,txtPlayerNewPosAtcCenter,0x0400019A,IL_0069,System.Windows.Forms.TextBox,grpBoxPlayerNewPositions,IL_03BE,Controls,txtPlayerNewPosAtcCenter,,123,232,46,14,34,,,,,,,,,,,,,,,,,Validated Leave Enter
+371,FM_Editor.UserControls.playersPositions,txtPlayerNewPosMidLeft,0x0400019B,IL_0074,System.Windows.Forms.TextBox,grpBoxPlayerNewPositions,IL_03D4,Controls,txtPlayerNewPosMidLeft,,123,106,46,14,28,,,,,,,,,,,,,,,,,Validated Leave Enter
+371,FM_Editor.UserControls.playersPositions,txtPlayerNewPosMidRight,0x0400019C,IL_007F,System.Windows.Forms.TextBox,grpBoxPlayerNewPositions,IL_03EA,Controls,txtPlayerNewPosMidRight,,123,148,46,14,30,,,,,,,,,,,,,,,,,Validated Leave Enter
+371,FM_Editor.UserControls.playersPositions,txtPlayerNewPosMidCenter,0x0400019D,IL_008A,System.Windows.Forms.TextBox,grpBoxPlayerNewPositions,IL_0400,Controls,txtPlayerNewPosMidCenter,,123,127,46,14,29,,,,,,,,,,,,,,,,,Validated Leave Enter
+371,FM_Editor.UserControls.playersPositions,txtPlayerNewPosAtcMidLeft,0x0400019E,IL_0095,System.Windows.Forms.TextBox,grpBoxPlayerNewPositions,IL_0416,Controls,txtPlayerNewPosAtcMidLeft,,123,169,46,14,31,,,,,,,,,,,,,,,,,Validated Leave Enter
+371,FM_Editor.UserControls.playersPositions,txtPlayerNewPosAtcMidRight,0x0400019F,IL_00A0,System.Windows.Forms.TextBox,grpBoxPlayerNewPositions,IL_042C,Controls,txtPlayerNewPosAtcMidRight,,123,190,46,14,32,,,,,,,,,,,,,,,,,Validated Leave Enter
+371,FM_Editor.UserControls.playersPositions,txtPlayerNewPosAtcMidCenter,0x040001A0,IL_00AB,System.Windows.Forms.TextBox,grpBoxPlayerNewPositions,IL_0442,Controls,txtPlayerNewPosAtcMidCenter,,123,211,46,14,33,,,,,,,,,,,,,,,,,Validated Leave Enter
+371,FM_Editor.UserControls.playersPositions,label54,0x040001A1,IL_00B6,System.Windows.Forms.Label,grpBoxPlayerNewPositions,IL_0458,Controls,label54,Left Defender:,6,16,120,18,152,,,,,,,,,,,,,,,,,
+371,FM_Editor.UserControls.playersPositions,label55,0x040001A2,IL_00C1,System.Windows.Forms.Label,grpBoxPlayerNewPositions,IL_046E,Controls,label55,Midfielder Cen.:,6,129,120,18,146,,,,,,,,,,,,,,,,,
+371,FM_Editor.UserControls.playersPositions,label56,0x040001A3,IL_00CC,System.Windows.Forms.Label,grpBoxPlayerNewPositions,IL_0484,Controls,label56,Midfielder Right:,6,150,120,18,147,,,,,,,,,,,,,,,,,
+371,FM_Editor.UserControls.playersPositions,label57,0x040001A4,IL_00D7,System.Windows.Forms.Label,grpBoxPlayerNewPositions,IL_049A,Controls,label57,Attack. Mid Cent:,6,214,120,18,138,,,,,,,,,,,,,,,,,
+371,FM_Editor.UserControls.playersPositions,label62,0x040001A5,IL_00E2,System.Windows.Forms.Label,grpBoxPlayerNewPositions,IL_04B0,Controls,label62,Attack. Mid Right:,6,192,120,18,137,,,,,,,,,,,,,,,,,
+371,FM_Editor.UserControls.playersPositions,label67,0x040001A6,IL_00ED,System.Windows.Forms.Label,grpBoxPlayerNewPositions,IL_04C6,Controls,label67,Attack. Mid Left:,6,171,120,18,136,,,,,,,,,,,,,,,,,
+371,FM_Editor.UserControls.playersPositions,label68,0x040001A7,IL_00F8,System.Windows.Forms.Label,grpBoxPlayerNewPositions,IL_04DC,Controls,label68,Midfielder Left:,6,106,120,18,150,,,,,,,,,,,,,,,,,
+371,FM_Editor.UserControls.playersPositions,label69,0x040001A8,IL_0103,System.Windows.Forms.Label,grpBoxPlayerNewPositions,IL_04F2,Controls,label69,Attack. Mid Cent.:,6,235,120,18,134,,,,,,,,,,,,,,,,,
+371,FM_Editor.UserControls.playersPositions,label70,0x040001A9,IL_010E,System.Windows.Forms.Label,grpBoxPlayerNewPositions,IL_0508,Controls,label70,Center Defender:,6,39,120,18,154,,,,,,,,,,,,,,,,,
+371,FM_Editor.UserControls.playersPositions,label71,0x040001AA,IL_0119,System.Windows.Forms.Label,grpBoxPlayerNewPositions,IL_051E,Controls,label71,Right Defender:,6,62,120,18,156,,,,,,,,,,,,,,,,,
+371,FM_Editor.UserControls.playersPositions,label72,0x040001AB,IL_0124,System.Windows.Forms.Label,grpBoxPlayerNewPositions,IL_0534,Controls,label72,Def. Midfielder:,6,86,120,18,159,,,,,,,,,,,,,,,,,
+371,FM_Editor.UserControls.playersPositions,grpBoxPlayerPositions,0x040001AC,IL_012F,System.Windows.Forms.GroupBox,this,IL_3702,Controls,grpBoxPlayerPositions,Posição:,3,3,178,279,167,,,,,,,,,,,,,,,,,
+371,FM_Editor.UserControls.playersPositions,txtPlayerPosGK,0x040001AD,IL_013A,System.Windows.Forms.TextBox,grpBoxPlayerPositions,IL_1747,Controls,txtPlayerPosGK,,123,14,46,14,12,,,,,,,,,,,,,,,,,Validated Leave Enter
+371,FM_Editor.UserControls.playersPositions,txtPlayerPosSweeper,0x040001AE,IL_0145,System.Windows.Forms.TextBox,grpBoxPlayerPositions,IL_175D,Controls,txtPlayerPosSweeper,,123,37,46,14,13,,,,,,,,,,,,,,,,,Validated Leave Enter
+371,FM_Editor.UserControls.playersPositions,txtPlayerPosDefender,0x040001AF,IL_0150,System.Windows.Forms.TextBox,grpBoxPlayerPositions,IL_1773,Controls,txtPlayerPosDefender,,123,60,46,14,14,,,,,,,,,,,,,,,,,Validated Leave Enter
+371,FM_Editor.UserControls.playersPositions,txtPlayerPosCenterSide,0x040001B0,IL_015B,System.Windows.Forms.TextBox,grpBoxPlayerPositions,IL_1789,Controls,txtPlayerPosCenterSide,,123,253,46,14,23,,,,,,,,,,,,,,,,,Validated Leave Enter
+371,FM_Editor.UserControls.playersPositions,txtPlayerPosDefMid,0x040001B1,IL_0166,System.Windows.Forms.TextBox,grpBoxPlayerPositions,IL_179F,Controls,txtPlayerPosDefMid,,123,83,46,14,15,,,,,,,,,,,,,,,,,Validated Leave Enter
+371,FM_Editor.UserControls.playersPositions,txtPlayerPosLeftSide,0x040001B2,IL_0171,System.Windows.Forms.TextBox,grpBoxPlayerPositions,IL_17B5,Controls,txtPlayerPosLeftSide,,123,232,46,14,22,,,,,,,,,,,,,,,,,Validated Leave Enter
+371,FM_Editor.UserControls.playersPositions,txtPlayerPosMidfielder,0x040001B3,IL_017C,System.Windows.Forms.TextBox,grpBoxPlayerPositions,IL_17CB,Controls,txtPlayerPosMidfielder,,123,106,46,14,16,,,,,,,,,,,,,,,,,Validated Leave Enter
+371,FM_Editor.UserControls.playersPositions,txtPlayerPosAtacker,0x040001B4,IL_0187,System.Windows.Forms.TextBox,grpBoxPlayerPositions,IL_17E1,Controls,txtPlayerPosAtacker,,123,148,46,14,18,,,,,,,,,,,,,,,,,Validated Leave Enter
+371,FM_Editor.UserControls.playersPositions,txtPlayerPosAtcMid,0x040001B5,IL_0192,System.Windows.Forms.TextBox,grpBoxPlayerPositions,IL_17F7,Controls,txtPlayerPosAtcMid,,123,127,46,14,17,,,,,,,,,,,,,,,,,Validated Leave Enter
+371,FM_Editor.UserControls.playersPositions,txtPlayerPosWingBack,0x040001B6,IL_019D,System.Windows.Forms.TextBox,grpBoxPlayerPositions,IL_180D,Controls,txtPlayerPosWingBack,,123,169,46,14,19,,,,,,,,,,,,,,,,,Validated Leave Enter
+371,FM_Editor.UserControls.playersPositions,txtPlayerPosFreeRole,0x040001B7,IL_01A8,System.Windows.Forms.TextBox,grpBoxPlayerPositions,IL_1823,Controls,txtPlayerPosFreeRole,,123,190,46,14,20,,,,,,,,,,,,,,,,,Validated Leave Enter
+371,FM_Editor.UserControls.playersPositions,txtPlayerPosRightSide,0x040001B8,IL_01B3,System.Windows.Forms.TextBox,grpBoxPlayerPositions,IL_1839,Controls,txtPlayerPosRightSide,,123,211,46,14,21,,,,,,,,,,,,,,,,,Validated Leave Enter
+371,FM_Editor.UserControls.playersPositions,label73,0x040001B9,IL_01BE,System.Windows.Forms.Label,grpBoxPlayerPositions,IL_184F,Controls,label73,GoalKeeper:,6,16,111,18,152,,,,,,,,,,,,,,,,,
+371,FM_Editor.UserControls.playersPositions,label74,0x040001BA,IL_01C9,System.Windows.Forms.Label,grpBoxPlayerPositions,IL_1865,Controls,label74,Attcking Mid.:,6,129,118,18,146,,,,,,,,,,,,,,,,,
+371,FM_Editor.UserControls.playersPositions,label75,0x040001BB,IL_01D4,System.Windows.Forms.Label,grpBoxPlayerPositions,IL_187B,Controls,label75,Attacker:,6,150,111,18,147,,,,,,,,,,,,,,,,,
+371,FM_Editor.UserControls.playersPositions,label80,0x040001BC,IL_01DF,System.Windows.Forms.Label,grpBoxPlayerPositions,IL_1891,Controls,label80,Right Side:,6,214,111,18,138,,,,,,,,,,,,,,,,,
+371,FM_Editor.UserControls.playersPositions,label81,0x040001BD,IL_01EA,System.Windows.Forms.Label,grpBoxPlayerPositions,IL_18A7,Controls,label81,Free Role:,6,192,111,18,137,,,,,,,,,,,,,,,,,
+371,FM_Editor.UserControls.playersPositions,label82,0x040001BE,IL_01F5,System.Windows.Forms.Label,grpBoxPlayerPositions,IL_18BD,Controls,label82,Wing Back:,6,171,111,18,136,,,,,,,,,,,,,,,,,
+371,FM_Editor.UserControls.playersPositions,label83,0x040001BF,IL_0200,System.Windows.Forms.Label,grpBoxPlayerPositions,IL_18D3,Controls,label83,Midfielder:,6,106,111,18,150,,,,,,,,,,,,,,,,,
+371,FM_Editor.UserControls.playersPositions,label84,0x040001C0,IL_020B,System.Windows.Forms.Label,grpBoxPlayerPositions,IL_18E9,Controls,label84,Center Side:,6,256,111,18,135,,,,,,,,,,,,,,,,,
+371,FM_Editor.UserControls.playersPositions,label85,0x040001C1,IL_0216,System.Windows.Forms.Label,grpBoxPlayerPositions,IL_18FF,Controls,label85,Left Side:,6,235,111,18,134,,,,,,,,,,,,,,,,,
+371,FM_Editor.UserControls.playersPositions,label86,0x040001C2,IL_0221,System.Windows.Forms.Label,grpBoxPlayerPositions,IL_1915,Controls,label86,Sweeper:,6,39,111,18,154,,,,,,,,,,,,,,,,,
+371,FM_Editor.UserControls.playersPositions,label87,0x040001C3,IL_022C,System.Windows.Forms.Label,grpBoxPlayerPositions,IL_192B,Controls,label87,Defender:,6,62,111,18,156,,,,,,,,,,,,,,,,,
+371,FM_Editor.UserControls.playersPositions,label88,0x040001C4,IL_0237,System.Windows.Forms.Label,grpBoxPlayerPositions,IL_1941,Controls,label88,Defender Mid.:,6,86,111,18,159,,,,,,,,,,,,,,,,,
+371,FM_Editor.UserControls.playersPositions,btnPositionAC,0x040001C5,IL_0242,System.Windows.Forms.Button,this,IL_35F2,Controls,btnPositionAC,AC,423,10,48,24,169,,,,,,,,,,,,,,,,,Click
+371,FM_Editor.UserControls.playersPositions,btnPositionMAD,0x040001C6,IL_024D,System.Windows.Forms.Button,this,IL_3603,Controls,btnPositionMAD,MAD,478,40,48,24,172,,,,,,,,,,,,,,,,,Click
+371,FM_Editor.UserControls.playersPositions,btnPositionMAC,0x040001C7,IL_0258,System.Windows.Forms.Button,this,IL_3614,Controls,btnPositionMAC,MAC,423,40,48,24,171,,,,,,,,,,,,,,,,,Click
+371,FM_Editor.UserControls.playersPositions,btnPositionMAE,0x040001C8,IL_0263,System.Windows.Forms.Button,this,IL_3625,Controls,btnPositionMAE,MAE,368,40,48,24,170,,,,,,,,,,,,,,,,,Click
+371,FM_Editor.UserControls.playersPositions,btnPositionDD,0x040001C9,IL_026E,System.Windows.Forms.Button,this,IL_3636,Controls,btnPositionDD,DD,478,130,48,24,181,,,,,,,,,,,,,,,,,Click
+371,FM_Editor.UserControls.playersPositions,btnPositionDC,0x040001CA,IL_0279,System.Windows.Forms.Button,this,IL_3647,Controls,btnPositionDC,DC,423,130,48,24,180,,,,,,,,,,,,,,,,,Click
+371,FM_Editor.UserControls.playersPositions,btnPositionDE,0x040001CB,IL_0284,System.Windows.Forms.Button,this,IL_3658,Controls,btnPositionDE,DE,368,130,48,24,179,,,,,,,,,,,,,,,,,Click
+371,FM_Editor.UserControls.playersPositions,btnPositionAlaD,0x040001CC,IL_028F,System.Windows.Forms.Button,this,IL_3669,Controls,btnPositionAlaD,Ala D,478,100,48,24,178,,,,,,,,,,,,,,,,,Click
+371,FM_Editor.UserControls.playersPositions,btnPositionMDC,0x040001CD,IL_029A,System.Windows.Forms.Button,this,IL_367A,Controls,btnPositionMDC,MDC,423,100,48,24,177,,,,,,,,,,,,,,,,,Click
+371,FM_Editor.UserControls.playersPositions,btnPositionAlaE,0x040001CE,IL_02A5,System.Windows.Forms.Button,this,IL_368B,Controls,btnPositionAlaE,Ala E,368,100,48,24,176,,,,,,,,,,,,,,,,,Click
+371,FM_Editor.UserControls.playersPositions,btnPositionSw,0x040001CF,IL_02B0,System.Windows.Forms.Button,this,IL_369C,Controls,btnPositionSw,Libero,423,160,48,24,182,,,,,,,,,,,,,,,,,Click
+371,FM_Editor.UserControls.playersPositions,btnPositionMD,0x040001D0,IL_02BB,System.Windows.Forms.Button,this,IL_36AD,Controls,btnPositionMD,MD,478,70,48,24,175,,,,,,,,,,,,,,,,,Click
+371,FM_Editor.UserControls.playersPositions,btnPositionMC,0x040001D1,IL_02C6,System.Windows.Forms.Button,this,IL_36BE,Controls,btnPositionMC,MC,423,70,48,24,174,,,,,,,,,,,,,,,,,Click
+371,FM_Editor.UserControls.playersPositions,btnPositionME,0x040001D2,IL_02D1,System.Windows.Forms.Button,this,IL_36CF,Controls,btnPositionME,ME,368,70,48,24,173,,,,,,,,,,,,,,,,,Click
+371,FM_Editor.UserControls.playersPositions,btnPositionGK,0x040001D3,IL_02DC,System.Windows.Forms.Button,this,IL_36E0,Controls,btnPositionGK,G. Redes,407,190,82,24,183,,,,,,,,,,,,,,,,,Click
+397,FM_Editor.UserControls.personInformation,this,,,FM_Editor.UserControls.personInformation,,,,personInformation,,,,571,390,,,,,,,,,,,,,,,,1,0,Load
+397,FM_Editor.UserControls.personInformation,txtMorale,0x040001D8,IL_0016,System.Windows.Forms.TextBox,this,IL_30B2,Controls,txtMorale,,476,36,30,16,20,,,,,,,,,,,,,,,,,Validated Leave Enter
+397,FM_Editor.UserControls.personInformation,txtFitness,0x040001D9,IL_0021,System.Windows.Forms.TextBox,this,IL_30C3,Controls,txtFitness,,476,96,63,16,23,,,,,,,,,,,,,,,,,Validated Leave Enter
+397,FM_Editor.UserControls.personInformation,txtPID,0x040001DA,IL_002C,System.Windows.Forms.TextBox,this,IL_30E5,Controls,txtPID,,476,16,78,16,19,,,1,,,,,,,,,,,,,,
+397,FM_Editor.UserControls.personInformation,txtJadeness,0x040001DB,IL_0037,System.Windows.Forms.TextBox,this,IL_3107,Controls,txtJadeness,,476,76,63,16,22,,,,,,,,,,,,,,,,,Validated Leave Enter
+397,FM_Editor.UserControls.personInformation,txtMatchExerc,0x040001DC,IL_0042,System.Windows.Forms.TextBox,this,IL_3129,Controls,txtMatchExerc,,476,56,63,16,21,,,,,,,,,,,,,,,,,Validated Leave Enter
+397,FM_Editor.UserControls.personInformation,txtValue,0x040001DD,IL_004D,System.Windows.Forms.TextBox,this,IL_2FB3,Controls,txtValue,,161,351,57,16,17,,,,,,,,,,,,,,,,,Leave Enter
+397,FM_Editor.UserControls.personInformation,txtAskValue,0x040001DE,IL_0058,System.Windows.Forms.TextBox,this,IL_2FC4,Controls,txtAskValue,,161,371,57,16,18,,,,,,,,,,,,,,,,,Leave Enter
+397,FM_Editor.UserControls.personInformation,grpPlayerPersonality,0x040001DF,IL_0063,System.Windows.Forms.GroupBox,this,IL_314B,Controls,grpPlayerPersonality,Personalidade,340,118,228,176,160,,,,,,,,,,,,,,,,0,
+397,FM_Editor.UserControls.personInformation,txtPerAdaptability,0x040001E0,IL_006E,System.Windows.Forms.TextBox,grpPlayerPersonality,IL_0833,Controls,txtPerAdaptability,,136,16,30,16,24,,,,,,,,,,,,,,,,,Validated Leave Enter
+397,FM_Editor.UserControls.personInformation,txtPerAmbition,0x040001E1,IL_0079,System.Windows.Forms.TextBox,grpPlayerPersonality,IL_0849,Controls,txtPerAmbition,,136,36,30,16,25,,,,,,,,,,,,,,,,,Validated Leave Enter
+397,FM_Editor.UserControls.personInformation,txtPerTemperament,0x040001E2,IL_0084,System.Windows.Forms.TextBox,grpPlayerPersonality,IL_085F,Controls,txtPerTemperament,,136,136,30,16,30,,,,,,,,,,,,,,,,,Validated Leave Enter
+397,FM_Editor.UserControls.personInformation,txtPerControversy,0x040001E3,IL_008F,System.Windows.Forms.TextBox,grpPlayerPersonality,IL_0875,Controls,txtPerControversy,,136,156,30,16,31,,,,,,,,,,,,,,,,,Validated Leave Enter
+397,FM_Editor.UserControls.personInformation,l126,0x040001E4,IL_009A,System.Windows.Forms.Label,grpPlayerPersonality,IL_088B,Controls,l126,Loyalty:,6,56,124,18,158,,,,,,,,,,,,,,,,,
+397,FM_Editor.UserControls.personInformation,l127,0x040001E5,IL_00A5,System.Windows.Forms.Label,grpPlayerPersonality,IL_08A1,Controls,l127,Pressure:,6,76,124,18,159,,,,,,,,,,,,,,,,,
+397,FM_Editor.UserControls.personInformation,l124,0x040001E6,IL_00B0,System.Windows.Forms.Label,grpPlayerPersonality,IL_08B7,Controls,l124,Adaptability:,6,16,124,18,160,,,,,,,,,,,,,,,,,
+397,FM_Editor.UserControls.personInformation,l125,0x040001E7,IL_00BB,System.Windows.Forms.Label,grpPlayerPersonality,IL_08CD,Controls,l125,Ambition:,6,36,124,18,161,,,,,,,,,,,,,,,,,
+397,FM_Editor.UserControls.personInformation,txtPerSportmanship,0x040001E8,IL_00C6,System.Windows.Forms.TextBox,grpPlayerPersonality,IL_08E3,Controls,txtPerSportmanship,,136,116,30,16,29,,,,,,,,,,,,,,,,,Validated Leave Enter
+397,FM_Editor.UserControls.personInformation,l130,0x040001E9,IL_00D1,System.Windows.Forms.Label,grpPlayerPersonality,IL_08F9,Controls,l130,Temperament:,6,136,124,18,162,,,,,,,,,,,,,,,,,
+397,FM_Editor.UserControls.personInformation,txtPerProfessional,0x040001EA,IL_00DC,System.Windows.Forms.TextBox,grpPlayerPersonality,IL_090F,Controls,txtPerProfessional,,136,96,30,16,28,,,,,,,,,,,,,,,,,Validated Leave Enter
+397,FM_Editor.UserControls.personInformation,l131,0x040001EB,IL_00E7,System.Windows.Forms.Label,grpPlayerPersonality,IL_0925,Controls,l131,Controversy:,6,156,124,18,163,,,,,,,,,,,,,,,,,
+397,FM_Editor.UserControls.personInformation,l129,0x040001EC,IL_00F2,System.Windows.Forms.Label,grpPlayerPersonality,IL_093B,Controls,l129,Sportmanship:,6,116,124,18,165,,,,,,,,,,,,,,,,,
+397,FM_Editor.UserControls.personInformation,l128,0x040001ED,IL_00FD,System.Windows.Forms.Label,grpPlayerPersonality,IL_0951,Controls,l128,Professional:,6,96,124,18,164,,,,,,,,,,,,,,,,,
+397,FM_Editor.UserControls.personInformation,txtPerLoyalty,0x040001EE,IL_0108,System.Windows.Forms.TextBox,grpPlayerPersonality,IL_0967,Controls,txtPerLoyalty,,136,56,30,16,26,,,,,,,,,,,,,,,,,Validated Leave Enter
+397,FM_Editor.UserControls.personInformation,txtPerPressure,0x040001EF,IL_0113,System.Windows.Forms.TextBox,grpPlayerPersonality,IL_097D,Controls,txtPerPressure,,136,76,30,16,27,,,,,,,,,,,,,,,,,Validated Leave Enter
+397,FM_Editor.UserControls.personInformation,txtPlayerDOB,0x040001F0,IL_011E,System.Windows.Forms.DateTimePicker,this,IL_2FE6,Controls,txtPlayerDOB,,161,109,127,23,5,,,,,,,,,,,,,,,,,
+397,FM_Editor.UserControls.personInformation,cmbPlayerNation,0x040001F1,IL_0129,System.Windows.Forms.ComboBox,this,IL_3008,Controls,cmbPlayerNation,,161,89,127,23,4,,,,,,,,,,,,,,,,,
+397,FM_Editor.UserControls.personInformation,txtCurRep,0x040001F2,IL_0134,System.Windows.Forms.TextBox,this,IL_3019,Controls,txtCurRep,,161,151,44,16,7,,,,,,,,,,,,,,,,,Validated Leave Enter
+397,FM_Editor.UserControls.personInformation,txtHomeRep,0x040001F3,IL_013F,System.Windows.Forms.TextBox,this,IL_302A,Controls,txtHomeRep,,161,131,44,16,6,,,,,,,,,,,,,,,,,Validated Leave Enter
+397,FM_Editor.UserControls.personInformation,txtWorldRep,0x040001F4,IL_014A,System.Windows.Forms.TextBox,this,IL_304C,Controls,txtWorldRep,,161,171,44,16,8,,,,,,,,,,,,,,,,,Validated Leave Enter
+397,FM_Editor.UserControls.personInformation,txtCA,0x040001F5,IL_0155,System.Windows.Forms.TextBox,this,IL_305D,Controls,txtCA,,161,191,30,16,9,,,,,,,,,,,,,,,,,Validated Leave Enter
+397,FM_Editor.UserControls.personInformation,txtPA,0x040001F6,IL_0160,System.Windows.Forms.TextBox,this,IL_307F,Controls,txtPA,,161,211,30,16,10,,,,,,,,,,,,,,,,,Validated Leave Enter
+397,FM_Editor.UserControls.personInformation,txtPeso,0x040001F7,IL_016B,System.Windows.Forms.TextBox,this,IL_3090,Controls,txtPeso,,161,311,30,16,15,,,,,,,,,,,,,,,,,Leave Enter
+397,FM_Editor.UserControls.personInformation,txtAltura,0x040001F8,IL_0176,System.Windows.Forms.TextBox,this,IL_30A1,Controls,txtAltura,,161,331,30,16,16,,,,,,,,,,,,,,,,,Leave Enter
+397,FM_Editor.UserControls.personInformation,l123,0x040001F9,IL_0181,System.Windows.Forms.Label,this,IL_315C,Controls,l123,Nation ID:,7,91,148,18,159,,,,,,,,,,,,,,,,,
+397,FM_Editor.UserControls.personInformation,l122,0x040001FA,IL_018C,System.Windows.Forms.Label,this,IL_317E,Controls,l122,Alcunha:,7,68,148,18,156,,,,,,,,,,,,,,,,,
+397,FM_Editor.UserControls.personInformation,l121,0x040001FB,IL_0197,System.Windows.Forms.Label,this,IL_318F,Controls,l121,Segundo Nome:,7,42,148,18,154,,,,,,,,,,,,,,,,,
+397,FM_Editor.UserControls.personInformation,l120,0x040001FC,IL_01A2,System.Windows.Forms.Label,this,IL_30D4,Controls,l120,Primeiro Nome:,7,16,148,18,152,,,,,,,,,,,,,,,,,
+397,FM_Editor.UserControls.personInformation,l101,0x040001FD,IL_01AD,System.Windows.Forms.Label,this,IL_31B1,Controls,l101,PlayerID:,346,16,124,18,133,,,,,,,,,,,,,,,,,
+397,FM_Editor.UserControls.personInformation,l119,0x040001FE,IL_01B8,System.Windows.Forms.Label,this,IL_31A0,Controls,l119,Fitness:,346,96,124,18,151,,,,,,,,,,,,,,,,,
+397,FM_Editor.UserControls.personInformation,l103,0x040001FF,IL_01C3,System.Windows.Forms.Label,this,IL_327D,Controls,l103,Int(A):,7,231,148,18,134,,,,,,,,,,,,,,,,,
+397,FM_Editor.UserControls.personInformation,l104,0x04000200,IL_01CE,System.Windows.Forms.Label,this,IL_326C,Controls,l104,Golos pela Sel(A):,7,251,148,18,135,,,,,,,,,,,,,,,,,
+397,FM_Editor.UserControls.personInformation,l102,0x04000201,IL_01D9,System.Windows.Forms.Label,this,IL_316D,Controls,l102,Data de Nascimento:,7,111,148,18,150,,,,,,,,,,,,,,,,,
+397,FM_Editor.UserControls.personInformation,l107,0x04000202,IL_01E4,System.Windows.Forms.Label,this,IL_325B,Controls,l107,Reputação Mundial:,7,171,148,18,136,,,,,,,,,,,,,,,,,
+397,FM_Editor.UserControls.personInformation,l108,0x04000203,IL_01EF,System.Windows.Forms.Label,this,IL_328E,Controls,l108,Hab. Actual(CA):,7,191,148,18,137,,,,,,,,,,,,,,,,,
+397,FM_Editor.UserControls.personInformation,l109,0x04000204,IL_01FA,System.Windows.Forms.Label,this,IL_324A,Controls,l109,Hab. Pot.(PA):,7,211,148,18,138,,,,,,,,,,,,,,,,,
+397,FM_Editor.UserControls.personInformation,txtSubGoals,0x04000205,IL_0205,System.Windows.Forms.TextBox,this,IL_306E,Controls,txtSubGoals,,161,291,30,16,14,,,,,,,,,,,,,,,,,Leave Enter
+397,FM_Editor.UserControls.personInformation,l110,0x04000206,IL_0210,System.Windows.Forms.Label,this,IL_3239,Controls,l110,Peso:,7,311,148,18,139,,,,,,,,,,,,,,,,,
+397,FM_Editor.UserControls.personInformation,txtSubCaps,0x04000207,IL_021B,System.Windows.Forms.TextBox,this,IL_303B,Controls,txtSubCaps,,161,271,30,16,13,,,,,,,,,,,,,,,,,Leave Enter
+397,FM_Editor.UserControls.personInformation,l111,0x04000208,IL_0226,System.Windows.Forms.Label,this,IL_3228,Controls,l111,Altura:,7,331,148,18,140,,,,,,,,,,,,,,,,,
+397,FM_Editor.UserControls.personInformation,l118,0x04000209,IL_0231,System.Windows.Forms.Label,this,IL_3217,Controls,l118,Golos pela Sel(s21):,7,291,148,18,149,,,,,,,,,,,,,,,,,
+397,FM_Editor.UserControls.personInformation,l112,0x0400020A,IL_023C,System.Windows.Forms.Label,this,IL_3206,Controls,l112,Valor do Jogador:,7,351,148,18,141,,,,,,,,,,,,,,,,,
+397,FM_Editor.UserControls.personInformation,l117,0x0400020B,IL_0247,System.Windows.Forms.Label,this,IL_31F5,Controls,l117,Int(s21):,7,271,148,18,148,,,,,,,,,,,,,,,,,
+397,FM_Editor.UserControls.personInformation,l113,0x0400020C,IL_0252,System.Windows.Forms.Label,this,IL_31E4,Controls,l113,Preço Exigido:,7,371,148,18,142,,,,,,,,,,,,,,,,,
+397,FM_Editor.UserControls.personInformation,txtIntCaps,0x0400020D,IL_025D,System.Windows.Forms.TextBox,this,IL_2FF7,Controls,txtIntCaps,,161,231,30,16,11,,,,,,,,,,,,,,,,,Leave Enter
+397,FM_Editor.UserControls.personInformation,txtIntGoals,0x0400020E,IL_0268,System.Windows.Forms.TextBox,this,IL_2FD5,Controls,txtIntGoals,,161,251,30,16,12,,,,,,,,,,,,,,,,,Leave Enter
+397,FM_Editor.UserControls.personInformation,l106,0x0400020F,IL_0273,System.Windows.Forms.Label,this,IL_31D3,Controls,l106,Reputação Actual:,7,151,148,18,147,,,,,,,,,,,,,,,,,
+397,FM_Editor.UserControls.personInformation,l105,0x04000210,IL_027E,System.Windows.Forms.Label,this,IL_31C2,Controls,l105,Home Reputation:,7,131,148,18,146,,,,,,,,,,,,,,,,,
+397,FM_Editor.UserControls.personInformation,l116,0x04000211,IL_0289,System.Windows.Forms.Label,this,IL_313A,Controls,l116,Jadeness,346,76,124,18,145,,,,,,,,,,,,,,,,,
+397,FM_Editor.UserControls.personInformation,l115,0x04000212,IL_0294,System.Windows.Forms.Label,this,IL_3118,Controls,l115,Match Exercise,346,56,124,18,144,,,,,,,,,,,,,,,,,
+397,FM_Editor.UserControls.personInformation,l114,0x04000213,IL_029F,System.Windows.Forms.Label,this,IL_30F6,Controls,l114,Moral:,346,36,124,18,143,,,,,,,,,,,,,,,,,
+397,FM_Editor.UserControls.personInformation,btnPlayerFirstName,0x04000214,IL_02AA,System.Windows.Forms.Button,this,IL_2F91,Controls,btnPlayerFirstName,,296,10,32,24,162,,,,,,,,,,,,,,,,,Click
+397,FM_Editor.UserControls.personInformation,txtPlayerFirstName,0x04000215,IL_02B5,System.Windows.Forms.TextBox,this,IL_2FA2,Controls,txtPlayerFirstName,,161,16,128,16,161,,,1,,,,,,,,,,,,,,
+397,FM_Editor.UserControls.personInformation,btnPlayerLastName,0x04000216,IL_02C0,System.Windows.Forms.Button,this,IL_2F6F,Controls,btnPlayerLastName,,296,36,32,24,164,,,,,,,,,,,,,,,,,Click
+397,FM_Editor.UserControls.personInformation,txtPlayerLastName,0x04000217,IL_02CB,System.Windows.Forms.TextBox,this,IL_2F80,Controls,txtPlayerLastName,,160,42,128,16,163,,,1,,,,,,,,,,,,,,
+397,FM_Editor.UserControls.personInformation,btnPlayerCommonName,0x04000218,IL_02D6,System.Windows.Forms.Button,this,IL_2F4D,Controls,btnPlayerCommonName,,296,62,32,24,166,,,,,,,,,,,,,,,,,Click
+397,FM_Editor.UserControls.personInformation,txtPlayerCommonName,0x04000219,IL_02E1,System.Windows.Forms.TextBox,this,IL_2F5E,Controls,txtPlayerCommonName,,161,68,128,16,165,,,1,,,,,,,,,,,,,,
+397,FM_Editor.UserControls.personInformation,chk_Ban,0x0400021A,IL_02EC,System.Windows.Forms.CheckBox,this,IL_2F3C,Controls,chk_Ban,&Ban,349,300,121,17,167,,,,,,,,,,,,,,,,,CheckedChanged
+397,FM_Editor.UserControls.personInformation,chk_Injury,0x0400021B,IL_02F7,System.Windows.Forms.CheckBox,this,IL_2F2B,Controls,chk_Injury,Injury,349,323,121,17,168,,,,,,,,,,,,,,,,,CheckedChanged
+498,FM_Editor.searchForm,this,,,FM_Editor.searchForm,,,,searchForm,searchForm,,,377,70,,,,,,,,,3,4,,0,0,btnSearch,btnReject,1,0,Load
+498,FM_Editor.searchForm,lblSearchDesc,0x0400022A,IL_0016,System.Windows.Forms.Label,this,IL_044D,Controls,lblSearchDesc,label1,2,9,35,13,0,,,,,,,,,,,,,,,1,,
+498,FM_Editor.searchForm,txtSearch,0x0400022B,IL_0021,System.Windows.Forms.TextBox,this,IL_043C,Controls,txtSearch,,2,25,213,20,1,,,,,,,,,,,,,,,,,
+498,FM_Editor.searchForm,btnSearch,0x0400022C,IL_002C,System.Windows.Forms.Button,this,IL_042B,Controls,btnSearch,,221,21,32,24,141,,,,,,,,,,,,,,,,,Click
+498,FM_Editor.searchForm,btnOK,0x0400022D,IL_0037,System.Windows.Forms.Button,this,IL_041A,Controls,btnOK,,259,22,32,24,142,,,,,,,,,,,,,,,,,Click
+498,FM_Editor.searchForm,btnReject,0x0400022E,IL_0042,System.Windows.Forms.Button,this,IL_0409,Controls,btnReject,,297,22,32,24,143,,,,,,,,,,,,,,,,,Click
+498,FM_Editor.searchForm,listSearchResult,0x0400022F,IL_004D,System.Windows.Forms.ListBox,this,IL_03F8,Controls,listSearchResult,,2,51,327,108,144,0,,,,,,,,,,,,,,,,SelectedIndexChanged
+561,FM_Editor.UserControls.relation,this,,,FM_Editor.UserControls.relation,,,,relation,,,,238,85,,,,,,,,,,,,,,,,,0,Load Leave Enter
+561,FM_Editor.UserControls.relation,cmbType,0x04000257,IL_0016,System.Windows.Forms.ComboBox,this,IL_041F,Controls,cmbType,,69,6,131,21,0,,,,,,,,,,,,,,,,,SelectedIndexChanged
+561,FM_Editor.UserControls.relation,lblType,0x04000258,IL_0021,System.Windows.Forms.Label,this,IL_040E,Controls,lblType,Tipo:,0,9,60,13,1,,,,,,,,,,,,,,,,,
+561,FM_Editor.UserControls.relation,lblClubOrPlayer,0x04000259,IL_002C,System.Windows.Forms.Label,this,IL_03FD,Controls,lblClubOrPlayer,Jogador:,-6,38,69,13,2,,,,,,,,,,,,,,,,,
+561,FM_Editor.UserControls.relation,btnSelect,0x04000254,IL_0037,System.Windows.Forms.Button,this,IL_03DB,Controls,btnSelect,,203,32,32,24,164,,,,,,,,,,,,,,,,,Click
+561,FM_Editor.UserControls.relation,txtPlayerName,0x04000255,IL_0042,System.Windows.Forms.TextBox,this,IL_03EC,Controls,txtPlayerName,,69,33,128,20,163,,,1,,,,,,,,,,,,,,
+561,FM_Editor.UserControls.relation,txtVal,0x04000256,IL_004D,System.Windows.Forms.TextBox,this,IL_03B9,Controls,txtVal,,69,59,128,20,166,,,,,,,,,,,,,,,,,Validated Enter
+561,FM_Editor.UserControls.relation,lblVal,0x0400025A,IL_0058,System.Windows.Forms.Label,this,IL_03CA,Controls,lblVal,Valor:,0,62,60,13,165,,,,,,,,,,,,,,,,,
+563,FM_Editor.UserControls.clubInformation,this,,,FM_Editor.UserControls.clubInformation,,,,clubInformation,,,,660,343,,,,,,,,,,,,,,,,,0,
+563,FM_Editor.UserControls.clubInformation,grpBoxClubFinances,0x04000264,IL_0006,System.Windows.Forms.GroupBox,this,IL_279F,Controls,grpBoxClubFinances,Finanças:,380,3,277,156,173,,,,,,,,,,,,,,,,,
+563,FM_Editor.UserControls.clubInformation,txtClub_cash,0x04000266,IL_0011,System.Windows.Forms.TextBox,grpBoxClubFinances,IL_027F,Controls,txtClub_cash,,181,14,84,14,165,,,,,,,,,,,,,,,,,Leave KeyPress Enter
+563,FM_Editor.UserControls.clubInformation,txtClub_budgetRemain,0x04000267,IL_001C,System.Windows.Forms.TextBox,grpBoxClubFinances,IL_0295,Controls,txtClub_budgetRemain,,181,37,84,14,164,,,,,,,,,,,,,,,,,Leave KeyPress Enter
+563,FM_Editor.UserControls.clubInformation,txtClub_transferBudget,0x04000268,IL_0027,System.Windows.Forms.TextBox,grpBoxClubFinances,IL_02AB,Controls,txtClub_transferBudget,,181,60,84,14,163,,,,,,,,,,,,,,,,,Leave KeyPress Enter
+563,FM_Editor.UserControls.clubInformation,txtClub_avaiablePercentage,0x04000269,IL_0032,System.Windows.Forms.TextBox,grpBoxClubFinances,IL_02C1,Controls,txtClub_avaiablePercentage,,181,83,84,14,162,,,,,,,,,,,,,,,,,Validated Leave Enter
+563,FM_Editor.UserControls.clubInformation,txtClub_wageBudget,0x0400026A,IL_003D,System.Windows.Forms.TextBox,grpBoxClubFinances,IL_02D7,Controls,txtClub_wageBudget,,181,106,84,14,161,,,,,,,,,,,,,,,,,Leave KeyPress Enter
+563,FM_Editor.UserControls.clubInformation,txtClub_wageUsed,0x0400026B,IL_0048,System.Windows.Forms.TextBox,grpBoxClubFinances,IL_02ED,Controls,txtClub_wageUsed,,181,127,84,14,6,,,,,,,,,,,,,,,,,Leave KeyPress Enter
+563,FM_Editor.UserControls.clubInformation,l513,0x0400026C,IL_0053,System.Windows.Forms.Label,grpBoxClubFinances,IL_0303,Controls,l513,Cash:,6,16,169,18,152,,,,,,,,,,,,,,,,,
+563,FM_Editor.UserControls.clubInformation,label76,0x0400026D,IL_005E,System.Windows.Forms.Label,grpBoxClubFinances,IL_0319,Controls,label76,Wage Used:,6,129,169,18,146,,,,,,,,,,,,,,,,,
+563,FM_Editor.UserControls.clubInformation,label77,0x0400026E,IL_0069,System.Windows.Forms.Label,grpBoxClubFinances,IL_032F,Controls,label77,Wage Budget:,6,106,169,18,150,,,,,,,,,,,,,,,,,
+563,FM_Editor.UserControls.clubInformation,l514,0x0400026F,IL_0074,System.Windows.Forms.Label,grpBoxClubFinances,IL_0345,Controls,l514,Transfer Budget:,6,39,169,18,154,,,,,,,,,,,,,,,,,
+563,FM_Editor.UserControls.clubInformation,l515,0x04000270,IL_007F,System.Windows.Forms.Label,grpBoxClubFinances,IL_035B,Controls,l515,Budget Remain:,6,62,169,18,156,,,,,,,,,,,,,,,,,
+563,FM_Editor.UserControls.clubInformation,l516,0x04000271,IL_008A,System.Windows.Forms.Label,grpBoxClubFinances,IL_0371,Controls,l516,Avaiable(%):,6,86,169,18,159,,,,,,,,,,,,,,,,,
+563,FM_Editor.UserControls.clubInformation,grpBoxClubInfo,0x04000265,IL_0095,System.Windows.Forms.GroupBox,this,IL_27B0,Controls,grpBoxClubInfo,Informações:,3,3,371,280,172,,,,,,,,,,,,,,,,,
+563,FM_Editor.UserControls.clubInformation,cmbClub_professionalStatus,0x04000272,IL_00A0,System.Windows.Forms.ComboBox,grpBoxClubInfo,IL_0C47,Controls,cmbClub_professionalStatus,,123,83,173,23,172,,,,,,,,,,,,,,,,,
+563,FM_Editor.UserControls.clubInformation,chkBoxClub_youthAcademy,0x04000273,IL_00AB,System.Windows.Forms.CheckBox,grpBoxClubInfo,IL_0C5D,Controls,chkBoxClub_youthAcademy,,125,172,15,14,172,,,,,,,,,,,,,,,1,,
+563,FM_Editor.UserControls.clubInformation,txtClub_maximumAttend,0x04000274,IL_00B6,System.Windows.Forms.TextBox,grpBoxClubInfo,IL_0C73,Controls,txtClub_maximumAttend,,123,252,44,14,166,,,,,,,,,,,,,,,,,Validated Leave Enter
+563,FM_Editor.UserControls.clubInformation,l512,0x04000275,IL_00C1,System.Windows.Forms.Label,grpBoxClubInfo,IL_0C89,Controls,l512,Maximum Atted.:,1,255,120,18,167,,,,,,,,,,,,,,,,,
+563,FM_Editor.UserControls.clubInformation,txtTeam_League,0x04000276,IL_00CC,System.Windows.Forms.TextBox,grpBoxClubInfo,IL_0C9F,Controls,txtTeam_League,,123,14,242,14,165,,0,,,,,,,,,,,,,,,
+563,FM_Editor.UserControls.clubInformation,txtTeam_LastPosition,0x04000277,IL_00D7,System.Windows.Forms.TextBox,grpBoxClubInfo,IL_0CB5,Controls,txtTeam_LastPosition,,123,37,129,14,164,,0,,,,,,,,,,,,,,,Leave Enter
+563,FM_Editor.UserControls.clubInformation,txtClub_NationName,0x04000278,IL_00E2,System.Windows.Forms.TextBox,grpBoxClubInfo,IL_0CCB,Controls,txtClub_NationName,,123,60,129,14,163,,0,1,,,,,,,,,,,,,,
+563,FM_Editor.UserControls.clubInformation,txtClub_minimumAttend,0x04000279,IL_00ED,System.Windows.Forms.TextBox,grpBoxClubInfo,IL_0CE1,Controls,txtClub_minimumAttend,,123,232,44,14,14,,,,,,,,,,,,,,,,,Validated Leave Enter
+563,FM_Editor.UserControls.clubInformation,txtTeam_reputation,0x0400027A,IL_00F8,System.Windows.Forms.TextBox,grpBoxClubInfo,IL_0CF7,Controls,txtTeam_reputation,,123,106,44,14,161,,,,,,,,,,,,,,,,,Leave Enter
+563,FM_Editor.UserControls.clubInformation,txtClub_youthSetup,0x0400027B,IL_0103,System.Windows.Forms.TextBox,grpBoxClubInfo,IL_0D0D,Controls,txtClub_youthSetup,,123,148,44,14,7,,,,,,,,,,,,,,,,,Validated Leave Enter
+563,FM_Editor.UserControls.clubInformation,txtClub_facilities,0x0400027C,IL_010E,System.Windows.Forms.TextBox,grpBoxClubInfo,IL_0D23,Controls,txtClub_facilities,,123,127,44,14,6,,,,,,,,,,,,,,,,,Validated Leave Enter
+563,FM_Editor.UserControls.clubInformation,txtClub_morale,0x0400027D,IL_0119,System.Windows.Forms.TextBox,grpBoxClubInfo,IL_0D39,Controls,txtClub_morale,,123,190,44,14,9,,,,,,,,,,,,,,,,,Validated Leave Enter
+563,FM_Editor.UserControls.clubInformation,txtClub_averageAttend,0x0400027E,IL_0124,System.Windows.Forms.TextBox,grpBoxClubInfo,IL_0D4F,Controls,txtClub_averageAttend,,123,211,44,14,10,,,,,,,,,,,,,,,,,Validated Leave Enter
+563,FM_Editor.UserControls.clubInformation,l501,0x0400027F,IL_012F,System.Windows.Forms.Label,grpBoxClubInfo,IL_0D65,Controls,l501,Last division:,6,16,111,18,152,,,,,,,,,,,,,,,,,
+563,FM_Editor.UserControls.clubInformation,l506,0x04000280,IL_013A,System.Windows.Forms.Label,grpBoxClubInfo,IL_0D7B,Controls,l506,Facilities:,6,129,111,18,146,,,,,,,,,,,,,,,,,
+563,FM_Editor.UserControls.clubInformation,l507,0x04000281,IL_0145,System.Windows.Forms.Label,grpBoxClubInfo,IL_0D91,Controls,l507,Youth Setup:,6,150,111,18,147,,,,,,,,,,,,,,,,,
+563,FM_Editor.UserControls.clubInformation,l510,0x04000282,IL_0150,System.Windows.Forms.Label,grpBoxClubInfo,IL_0DA7,Controls,l510,Average Attend.:,1,214,120,18,138,,,,,,,,,,,,,,,,,
+563,FM_Editor.UserControls.clubInformation,l509,0x04000283,IL_015B,System.Windows.Forms.Label,grpBoxClubInfo,IL_0DBD,Controls,l509,Morale:,1,192,120,18,137,,,,,,,,,,,,,,,,,
+563,FM_Editor.UserControls.clubInformation,l505,0x04000284,IL_0166,System.Windows.Forms.Label,grpBoxClubInfo,IL_0DD3,Controls,l505,Reputation:,6,106,111,18,150,,,,,,,,,,,,,,,,,
+563,FM_Editor.UserControls.clubInformation,l511,0x04000285,IL_0171,System.Windows.Forms.Label,grpBoxClubInfo,IL_0DE9,Controls,l511,Minimum Atted.:,1,235,120,18,134,,,,,,,,,,,,,,,,,
+563,FM_Editor.UserControls.clubInformation,l502,0x04000286,IL_017C,System.Windows.Forms.Label,grpBoxClubInfo,IL_0DFF,Controls,l502,Last Position:,6,39,111,18,154,,,,,,,,,,,,,,,,,
+563,FM_Editor.UserControls.clubInformation,lblClubNation,0x04000287,IL_0187,System.Windows.Forms.Label,grpBoxClubInfo,IL_0E15,Controls,lblClubNation,Nation:,6,62,111,18,156,,,,,,,,,,,,,,,,,
+563,FM_Editor.UserControls.clubInformation,l504,0x04000288,IL_0192,System.Windows.Forms.Label,grpBoxClubInfo,IL_0E2B,Controls,l504,Prof. Status:,6,86,111,18,159,,,,,,,,,,,,,,,,,
+563,FM_Editor.UserControls.clubInformation,l508,0x04000289,IL_019D,System.Windows.Forms.Label,grpBoxClubInfo,IL_0E41,Controls,l508,Youth Academy:,1,171,120,18,136,,,,,,,,,,,,,,,,,
+563,FM_Editor.UserControls.clubInformation,grpStadium,0x0400028A,IL_01A8,System.Windows.Forms.GroupBox,this,IL_278E,Controls,grpStadium,Estádio:,380,165,277,175,174,,,,,,,,,,,,,,,,,
+563,FM_Editor.UserControls.clubInformation,txtPicthLen,0x0400028B,IL_01B3,System.Windows.Forms.TextBox,grpStadium,IL_1DED,Controls,txtPicthLen,,156,147,109,14,166,,,,,,,,,,,,,,,,,
+563,FM_Editor.UserControls.clubInformation,lblPitchLen,0x0400028C,IL_01BE,System.Windows.Forms.Label,grpStadium,IL_1E03,Controls,lblPitchLen,Pitch Length:,6,149,144,18,167,,,,,,,,,,,,,,,,,
+563,FM_Editor.UserControls.clubInformation,txtStadiumName,0x0400028D,IL_01C9,System.Windows.Forms.TextBox,grpStadium,IL_1E19,Controls,txtStadiumName,,156,14,109,14,165,,,1,,,,,,,,,,,,,,
+563,FM_Editor.UserControls.clubInformation,txtStadiumCap,0x0400028E,IL_01D4,System.Windows.Forms.TextBox,grpStadium,IL_1E2F,Controls,txtStadiumCap,,156,37,109,14,164,,,,,,,,,,,,,,,,,
+563,FM_Editor.UserControls.clubInformation,txtStadiumSeating,0x0400028F,IL_01DF,System.Windows.Forms.TextBox,grpStadium,IL_1E45,Controls,txtStadiumSeating,,156,60,109,14,163,,,,,,,,,,,,,,,,,
+563,FM_Editor.UserControls.clubInformation,txtStadiumUsedCap,0x04000290,IL_01EA,System.Windows.Forms.TextBox,grpStadium,IL_1E5B,Controls,txtStadiumUsedCap,,156,83,109,14,162,,,,,,,,,,,,,,,,,
+563,FM_Editor.UserControls.clubInformation,txtStadiumExpCap,0x04000291,IL_01F5,System.Windows.Forms.TextBox,grpStadium,IL_1E71,Controls,txtStadiumExpCap,,156,106,109,14,161,,,,,,,,,,,,,,,,,
+563,FM_Editor.UserControls.clubInformation,txtPitchW,0x04000292,IL_0200,System.Windows.Forms.TextBox,grpStadium,IL_1E87,Controls,txtPitchW,,156,127,109,14,6,,,,,,,,,,,,,,,,,
+563,FM_Editor.UserControls.clubInformation,lblStadiumName,0x04000293,IL_020B,System.Windows.Forms.Label,grpStadium,IL_1E9D,Controls,lblStadiumName,Nome:,6,16,144,18,152,,,,,,,,,,,,,,,,,
+563,FM_Editor.UserControls.clubInformation,lblPitchW,0x04000294,IL_0216,System.Windows.Forms.Label,grpStadium,IL_1EB3,Controls,lblPitchW,Pitch width:,6,129,144,18,146,,,,,,,,,,,,,,,,,
+563,FM_Editor.UserControls.clubInformation,lblStadiumExpCap,0x04000295,IL_0221,System.Windows.Forms.Label,grpStadium,IL_1EC9,Controls,lblStadiumExpCap,Expansion Cap.,6,106,144,18,150,,,,,,,,,,,,,,,,,
+563,FM_Editor.UserControls.clubInformation,lblStadiumCapacity,0x04000296,IL_022C,System.Windows.Forms.Label,grpStadium,IL_1EDF,Controls,lblStadiumCapacity,Capacity:,6,39,144,18,154,,,,,,,,,,,,,,,,,
+563,FM_Editor.UserControls.clubInformation,lblStadiumSeating,0x04000297,IL_0237,System.Windows.Forms.Label,grpStadium,IL_1EF5,Controls,lblStadiumSeating,Seating:,6,62,144,18,156,,,,,,,,,,,,,,,,,
+563,FM_Editor.UserControls.clubInformation,lblStadiumUsedCap,0x04000298,IL_0242,System.Windows.Forms.Label,grpStadium,IL_1F0B,Controls,lblStadiumUsedCap,Used Capacity:,6,86,144,18,159,,,,,,,,,,,,,,,,,
+1088,FM_Editor.UserControls.cloneCenter,this,,,FM_Editor.UserControls.cloneCenter,,,,cloneCenter,,,,554,419,,,,,,,,,,,,,,,,1,0,Load
+1088,FM_Editor.UserControls.cloneCenter,pictureBox1,0x0400042E,IL_0016,System.Windows.Forms.PictureBox,this,IL_0699,Controls,pictureBox1,,7,9,155,81,0,,,,,,,,,,,,,,,,,
+1088,FM_Editor.UserControls.cloneCenter,lblCloneCenterTitle,0x0400042F,IL_0021,System.Windows.Forms.Label,this,IL_0688,Controls,lblCloneCenterTitle,Clone Center,168,19,380,39,1,,,,,,,,,,,,,,,,,
+1088,FM_Editor.UserControls.cloneCenter,listPlayers,0x04000430,IL_002C,System.Windows.Forms.ListBox,grpBoxPlayersList,IL_0267,Controls,listPlayers,,3,19,231,289,4,,,,,3,,,,,,,,,,,,
+1088,FM_Editor.UserControls.cloneCenter,grpBoxPlayersList,0x04000431,IL_0037,System.Windows.Forms.GroupBox,this,IL_0677,Controls,grpBoxPlayersList,Jogadores a Substituir,7,96,326,320,5,,,,,,,,,,,,,,,1,,
+1088,FM_Editor.UserControls.cloneCenter,btnClone,0x04000436,IL_0042,System.Windows.Forms.Button,grpBoxPlayersList,IL_0225,Controls,btnClone,,246,135,74,48,7,,,,,,,,,,,,,,,,,Click
+1088,FM_Editor.UserControls.cloneCenter,btnCloneCentRemPlayer,0x04000432,IL_004D,System.Windows.Forms.Button,grpBoxPlayersList,IL_023B,Controls,btnCloneCentRemPlayer,,257,70,48,48,6,,,,,,,,,,,,,,,,,Click
+1088,FM_Editor.UserControls.cloneCenter,btnCloneCentAddPlayer,0x04000433,IL_0058,System.Windows.Forms.Button,grpBoxPlayersList,IL_0251,Controls,btnCloneCentAddPlayer,,257,16,48,48,5,,,,,,,,,,,,,,,,,Click
+1088,FM_Editor.UserControls.cloneCenter,grpBoxCloneSettings,0x04000434,IL_0063,System.Windows.Forms.GroupBox,this,IL_0666,Controls,grpBoxCloneSettings,Atributos a não clonar,336,96,215,320,6,,,,,,,,,,,,,,,,,
+1088,FM_Editor.UserControls.cloneCenter,cksListCloneSettings,0x04000435,IL_006E,System.Windows.Forms.CheckedListBox,grpBoxCloneSettings,IL_0528,Controls,cksListCloneSettings,,3,19,209,292,0,,,,,1,,,,,,,,,,,,
+1112,FM_Editor.UserControls.playersAttributes,this,,,FM_Editor.UserControls.playersAttributes,,,,playersAttributes,,,,650,365,,,,,,,,,,,,,,,,1,0,Load
+1112,FM_Editor.UserControls.playersAttributes,grpBoxPlayerFisAtt,0x0400043D,IL_0006,System.Windows.Forms.GroupBox,this,IL_6220,Controls,grpBoxPlayerFisAtt,Atributos Fisicos:,325,143,322,140,168,,,,,,,,,,,,,,,,,
+1112,FM_Editor.UserControls.playersAttributes,txtPlayerAcceleration,0x0400043E,IL_0011,System.Windows.Forms.TextBox,grpBoxPlayerFisAtt,IL_0576,Controls,txtPlayerAcceleration,,123,16,30,14,33,,,,,,,,,,,,,,,,,Validated Leave Enter
+1112,FM_Editor.UserControls.playersAttributes,txtPlayerStrength,0x0400043F,IL_001C,System.Windows.Forms.TextBox,grpBoxPlayerFisAtt,IL_058C,Controls,txtPlayerStrength,,123,36,30,14,34,,,,,,,,,,,,,,,,,Validated Leave Enter
+1112,FM_Editor.UserControls.playersAttributes,txtPlayerStamia,0x04000440,IL_0027,System.Windows.Forms.TextBox,grpBoxPlayerFisAtt,IL_05A2,Controls,txtPlayerStamia,,123,56,30,14,35,,,,,,,,,,,,,,,,,Validated Leave Enter
+1112,FM_Editor.UserControls.playersAttributes,txtPlayerPace,0x04000441,IL_0032,System.Windows.Forms.TextBox,grpBoxPlayerFisAtt,IL_05B8,Controls,txtPlayerPace,,123,76,30,14,36,,,,,,,,,,,,,,,,,Validated Leave Enter
+1112,FM_Editor.UserControls.playersAttributes,txtPlayerRightFoot,0x04000442,IL_003D,System.Windows.Forms.TextBox,grpBoxPlayerFisAtt,IL_05CE,Controls,txtPlayerRightFoot,,276,96,30,14,43,,,,,,,,,,,,,,,,,Validated Leave Enter
+1112,FM_Editor.UserControls.playersAttributes,txtPlayerJumping,0x04000443,IL_0048,System.Windows.Forms.TextBox,grpBoxPlayerFisAtt,IL_05E4,Controls,txtPlayerJumping,,123,96,30,14,37,,,,,,,,,,,,,,,,,Validated Leave Enter
+1112,FM_Editor.UserControls.playersAttributes,txtPlayerInjuryProne,0x04000444,IL_0053,System.Windows.Forms.TextBox,grpBoxPlayerFisAtt,IL_05FA,Controls,txtPlayerInjuryProne,,276,16,30,14,39,,,,,,,,,,,,,,,,,Validated Leave Enter
+1112,FM_Editor.UserControls.playersAttributes,txtPlayerBalance,0x04000445,IL_005E,System.Windows.Forms.TextBox,grpBoxPlayerFisAtt,IL_0610,Controls,txtPlayerBalance,,123,116,30,14,38,,,,,,,,,,,,,,,,,Validated Leave Enter
+1112,FM_Editor.UserControls.playersAttributes,txtPlayerNaturalFitness,0x04000446,IL_0069,System.Windows.Forms.TextBox,grpBoxPlayerFisAtt,IL_0626,Controls,txtPlayerNaturalFitness,,276,36,30,14,40,,,,,,,,,,,,,,,,,Validated Leave Enter
+1112,FM_Editor.UserControls.playersAttributes,txtPlayerAgility,0x04000447,IL_0074,System.Windows.Forms.TextBox,grpBoxPlayerFisAtt,IL_063C,Controls,txtPlayerAgility,,276,56,30,14,41,,,,,,,,,,,,,,,,,Validated Leave Enter
+1112,FM_Editor.UserControls.playersAttributes,txtPlayerLeftFoot,0x04000448,IL_007F,System.Windows.Forms.TextBox,grpBoxPlayerFisAtt,IL_0652,Controls,txtPlayerLeftFoot,,276,76,30,14,42,,,,,,,,,,,,,,,,,Validated Leave Enter
+1112,FM_Editor.UserControls.playersAttributes,label49,0x04000449,IL_008A,System.Windows.Forms.Label,grpBoxPlayerFisAtt,IL_0668,Controls,label49,Acceleration:,6,16,111,14,152,,,,,,,,,,,,,,,,,
+1112,FM_Editor.UserControls.playersAttributes,label52,0x0400044A,IL_0095,System.Windows.Forms.Label,grpBoxPlayerFisAtt,IL_067E,Controls,label52,Balance:,6,116,111,14,146,,,,,,,,,,,,,,,,,
+1112,FM_Editor.UserControls.playersAttributes,label53,0x0400044B,IL_00A0,System.Windows.Forms.Label,grpBoxPlayerFisAtt,IL_0694,Controls,label53,Injury Prone:,159,16,111,14,147,,,,,,,,,,,,,,,,,
+1112,FM_Editor.UserControls.playersAttributes,label58,0x0400044C,IL_00AB,System.Windows.Forms.Label,grpBoxPlayerFisAtt,IL_06AA,Controls,label58,Left foot:,159,76,111,14,138,,,,,,,,,,,,,,,,,
+1112,FM_Editor.UserControls.playersAttributes,label59,0x0400044D,IL_00B6,System.Windows.Forms.Label,grpBoxPlayerFisAtt,IL_06C0,Controls,label59,Agility:,159,56,111,14,137,,,,,,,,,,,,,,,,,
+1112,FM_Editor.UserControls.playersAttributes,label60,0x0400044E,IL_00C1,System.Windows.Forms.Label,grpBoxPlayerFisAtt,IL_06D6,Controls,label60,Natural fitness:,159,36,111,14,136,,,,,,,,,,,,,,,,,
+1112,FM_Editor.UserControls.playersAttributes,label61,0x0400044F,IL_00CC,System.Windows.Forms.Label,grpBoxPlayerFisAtt,IL_06EC,Controls,label61,Jumping:,6,96,111,14,150,,,,,,,,,,,,,,,,,
+1112,FM_Editor.UserControls.playersAttributes,label63,0x04000450,IL_00D7,System.Windows.Forms.Label,grpBoxPlayerFisAtt,IL_0702,Controls,label63,Right foot:,159,96,111,14,134,,,,,,,,,,,,,,,,,
+1112,FM_Editor.UserControls.playersAttributes,label64,0x04000451,IL_00E2,System.Windows.Forms.Label,grpBoxPlayerFisAtt,IL_0718,Controls,label64,Strength:,6,36,111,14,154,,,,,,,,,,,,,,,,,
+1112,FM_Editor.UserControls.playersAttributes,label65,0x04000452,IL_00ED,System.Windows.Forms.Label,grpBoxPlayerFisAtt,IL_072E,Controls,label65,Stamia:,6,56,111,14,156,,,,,,,,,,,,,,,,,
+1112,FM_Editor.UserControls.playersAttributes,label66,0x04000453,IL_00F8,System.Windows.Forms.Label,grpBoxPlayerFisAtt,IL_0744,Controls,label66,Pace:,6,76,111,14,159,,,,,,,,,,,,,,,,,
+1112,FM_Editor.UserControls.playersAttributes,grpBoxPlayerMentalAtt,0x04000454,IL_0103,System.Windows.Forms.GroupBox,this,IL_6231,Controls,grpBoxPlayerMentalAtt,Atributos Mentais:,0,163,319,199,167,,,,,,,,,,,,,,,,,
+1112,FM_Editor.UserControls.playersAttributes,txtPlayerDetermination,0x04000455,IL_010E,System.Windows.Forms.TextBox,grpBoxPlayerMentalAtt,IL_16AB,Controls,txtPlayerDetermination,,276,136,30,14,30,,,,,,,,,,,,,,,,,Validated Leave Enter
+1112,FM_Editor.UserControls.playersAttributes,txtPlayerVersatility,0x04000456,IL_0119,System.Windows.Forms.TextBox,grpBoxPlayerMentalAtt,IL_16C1,Controls,txtPlayerVersatility,,276,116,30,14,29,,,,,,,,,,,,,,,,,Validated Leave Enter
+1112,FM_Editor.UserControls.playersAttributes,txtPlayerCreativity,0x04000457,IL_0124,System.Windows.Forms.TextBox,grpBoxPlayerMentalAtt,IL_16D7,Controls,txtPlayerCreativity,,123,16,30,14,15,,,,,,,,,,,,,,,,,Validated Leave Enter
+1112,FM_Editor.UserControls.playersAttributes,txtPlayerTeamWork,0x04000458,IL_012F,System.Windows.Forms.TextBox,grpBoxPlayerMentalAtt,IL_16ED,Controls,txtPlayerTeamWork,,276,156,30,14,31,,,,,,,,,,,,,,,,,Validated Leave Enter
+1112,FM_Editor.UserControls.playersAttributes,txtPlayerAnticipation,0x04000459,IL_013A,System.Windows.Forms.TextBox,grpBoxPlayerMentalAtt,IL_1703,Controls,txtPlayerAnticipation,,123,36,30,14,16,,,,,,,,,,,,,,,,,Validated Leave Enter
+1112,FM_Editor.UserControls.playersAttributes,txtPlayerWorkRate,0x0400045A,IL_0145,System.Windows.Forms.TextBox,grpBoxPlayerMentalAtt,IL_1719,Controls,txtPlayerWorkRate,,276,176,30,14,32,,,,,,,,,,,,,,,,,Validated Leave Enter
+1112,FM_Editor.UserControls.playersAttributes,txtPlayerDecision,0x0400045B,IL_0150,System.Windows.Forms.TextBox,grpBoxPlayerMentalAtt,IL_172F,Controls,txtPlayerDecision,,123,56,30,14,17,,,,,,,,,,,,,,,,,Validated Leave Enter
+1112,FM_Editor.UserControls.playersAttributes,txtPlayerConsistency,0x0400045C,IL_015B,System.Windows.Forms.TextBox,grpBoxPlayerMentalAtt,IL_1745,Controls,txtPlayerConsistency,,276,56,30,14,26,,,,,,,,,,,,,,,,,Validated Leave Enter
+1112,FM_Editor.UserControls.playersAttributes,txtPlayerPositioning,0x0400045D,IL_0166,System.Windows.Forms.TextBox,grpBoxPlayerMentalAtt,IL_175B,Controls,txtPlayerPositioning,,123,76,30,14,18,,,,,,,,,,,,,,,,,Validated Leave Enter
+1112,FM_Editor.UserControls.playersAttributes,txtPlayerBravery,0x0400045E,IL_0171,System.Windows.Forms.TextBox,grpBoxPlayerMentalAtt,IL_1771,Controls,txtPlayerBravery,,276,36,30,14,25,,,,,,,,,,,,,,,,,Validated Leave Enter
+1112,FM_Editor.UserControls.playersAttributes,txtPlayerOffTheBall,0x0400045F,IL_017C,System.Windows.Forms.TextBox,grpBoxPlayerMentalAtt,IL_1787,Controls,txtPlayerOffTheBall,,123,96,30,14,19,,,,,,,,,,,,,,,,,Validated Leave Enter
+1112,FM_Editor.UserControls.playersAttributes,txtPlayerAggression,0x04000460,IL_0187,System.Windows.Forms.TextBox,grpBoxPlayerMentalAtt,IL_179D,Controls,txtPlayerAggression,,276,76,30,14,27,,,,,,,,,,,,,,,,,Validated Leave Enter
+1112,FM_Editor.UserControls.playersAttributes,txtPlayerImpMatch,0x0400043C,IL_0192,System.Windows.Forms.TextBox,grpBoxPlayerMentalAtt,IL_17B3,Controls,txtPlayerImpMatch,,276,96,30,14,28,,,,,,,,,,,,,,,,,Validated Leave Enter
+1112,FM_Editor.UserControls.playersAttributes,txtPlayerConcentration,0x04000461,IL_019D,System.Windows.Forms.TextBox,grpBoxPlayerMentalAtt,IL_17C9,Controls,txtPlayerConcentration,,123,136,30,14,21,,,,,,,,,,,,,,,,,Validated Leave Enter
+1112,FM_Editor.UserControls.playersAttributes,txtPlayerComposure,0x04000462,IL_01A8,System.Windows.Forms.TextBox,grpBoxPlayerMentalAtt,IL_17DF,Controls,txtPlayerComposure,,123,116,30,14,20,,,,,,,,,,,,,,,,,Validated Leave Enter
+1112,FM_Editor.UserControls.playersAttributes,txtPlayerFlair,0x04000463,IL_01B3,System.Windows.Forms.TextBox,grpBoxPlayerMentalAtt,IL_17F5,Controls,txtPlayerFlair,,123,156,30,14,22,,,,,,,,,,,,,,,,,Validated Leave Enter
+1112,FM_Editor.UserControls.playersAttributes,txtPlayerInfluence,0x04000464,IL_01BE,System.Windows.Forms.TextBox,grpBoxPlayerMentalAtt,IL_180B,Controls,txtPlayerInfluence,,123,176,30,14,23,,,,,,,,,,,,,,,,,Validated Leave Enter
+1112,FM_Editor.UserControls.playersAttributes,txtPlayerDirtiness,0x04000465,IL_01C9,System.Windows.Forms.TextBox,grpBoxPlayerMentalAtt,IL_1821,Controls,txtPlayerDirtiness,,276,16,30,14,24,,,,,,,,,,,,,,,,,Validated Leave Enter
+1112,FM_Editor.UserControls.playersAttributes,label3,0x04000466,IL_01D4,System.Windows.Forms.Label,grpBoxPlayerMentalAtt,IL_1837,Controls,label3,Creativity:,6,16,111,14,152,,,,,,,,,,,,,,,,,
+1112,FM_Editor.UserControls.playersAttributes,label31,0x04000467,IL_01DF,System.Windows.Forms.Label,grpBoxPlayerMentalAtt,IL_184D,Controls,label31,Team Work:,159,156,111,14,174,,,,,,,,,,,,,,,,,
+1112,FM_Editor.UserControls.playersAttributes,label32,0x04000468,IL_01EA,System.Windows.Forms.Label,grpBoxPlayerMentalAtt,IL_1863,Controls,label32,Work Rate:,159,176,111,14,175,,,,,,,,,,,,,,,,,
+1112,FM_Editor.UserControls.playersAttributes,label4,0x04000469,IL_01F5,System.Windows.Forms.Label,grpBoxPlayerMentalAtt,IL_1879,Controls,label4,Composure:,6,116,111,14,146,,,,,,,,,,,,,,,,,
+1112,FM_Editor.UserControls.playersAttributes,label5,0x0400046A,IL_0200,System.Windows.Forms.Label,grpBoxPlayerMentalAtt,IL_188F,Controls,label5,Concentration:,6,136,111,14,147,,,,,,,,,,,,,,,,,
+1112,FM_Editor.UserControls.playersAttributes,label47,0x0400046B,IL_020B,System.Windows.Forms.Label,grpBoxPlayerMentalAtt,IL_18A5,Controls,label47,Determination:,159,136,111,14,173,,,,,,,,,,,,,,,,,
+1112,FM_Editor.UserControls.playersAttributes,label48,0x0400046C,IL_0216,System.Windows.Forms.Label,grpBoxPlayerMentalAtt,IL_18BB,Controls,label48,Versatility:,159,116,111,14,172,,,,,,,,,,,,,,,,,
+1112,FM_Editor.UserControls.playersAttributes,label6,0x0400046D,IL_0221,System.Windows.Forms.Label,grpBoxPlayerMentalAtt,IL_18D1,Controls,label6,Aggression:,159,76,111,14,148,,,,,,,,,,,,,,,,,
+1112,FM_Editor.UserControls.playersAttributes,label7,0x0400046E,IL_022C,System.Windows.Forms.Label,grpBoxPlayerMentalAtt,IL_18E7,Controls,label7,Imp. Match:,159,96,111,14,149,,,,,,,,,,,,,,,,,
+1112,FM_Editor.UserControls.playersAttributes,label8,0x0400046F,IL_0237,System.Windows.Forms.Label,grpBoxPlayerMentalAtt,IL_18FD,Controls,label8,Dirtiness:,159,16,111,14,138,,,,,,,,,,,,,,,,,
+1112,FM_Editor.UserControls.playersAttributes,label9,0x04000470,IL_0242,System.Windows.Forms.Label,grpBoxPlayerMentalAtt,IL_1913,Controls,label9,Influence:,6,176,111,14,137,,,,,,,,,,,,,,,,,
+1112,FM_Editor.UserControls.playersAttributes,label10,0x04000471,IL_024D,System.Windows.Forms.Label,grpBoxPlayerMentalAtt,IL_1929,Controls,label10,Flair:,6,156,111,14,136,,,,,,,,,,,,,,,,,
+1112,FM_Editor.UserControls.playersAttributes,label15,0x04000472,IL_0258,System.Windows.Forms.Label,grpBoxPlayerMentalAtt,IL_193F,Controls,label15,Off the ball:,6,96,111,14,150,,,,,,,,,,,,,,,,,
+1112,FM_Editor.UserControls.playersAttributes,label16,0x04000473,IL_0263,System.Windows.Forms.Label,grpBoxPlayerMentalAtt,IL_1955,Controls,label16,Consistency:,159,56,111,14,135,,,,,,,,,,,,,,,,,
+1112,FM_Editor.UserControls.playersAttributes,label23,0x04000474,IL_026E,System.Windows.Forms.Label,grpBoxPlayerMentalAtt,IL_196B,Controls,label23,Bravery:,159,36,111,14,134,,,,,,,,,,,,,,,,,
+1112,FM_Editor.UserControls.playersAttributes,label24,0x04000475,IL_0279,System.Windows.Forms.Label,grpBoxPlayerMentalAtt,IL_1981,Controls,label24,Anticipation:,6,36,111,14,154,,,,,,,,,,,,,,,,,
+1112,FM_Editor.UserControls.playersAttributes,label26,0x04000476,IL_0284,System.Windows.Forms.Label,grpBoxPlayerMentalAtt,IL_1997,Controls,label26,Decision:,6,56,111,14,156,,,,,,,,,,,,,,,,,
+1112,FM_Editor.UserControls.playersAttributes,label28,0x04000477,IL_028F,System.Windows.Forms.Label,grpBoxPlayerMentalAtt,IL_19AD,Controls,label28,Positioning:,6,76,111,14,159,,,,,,,,,,,,,,,,,
+1112,FM_Editor.UserControls.playersAttributes,grpBoxPlayerTecAtt,0x04000478,IL_029A,System.Windows.Forms.GroupBox,this,IL_6253,Controls,grpBoxPlayerTecAtt,Atributos Técnicos,0,0,319,161,166,,,,,,,,,,,,,,,,,
+1112,FM_Editor.UserControls.playersAttributes,txtPlayerCrossing,0x04000479,IL_02A5,System.Windows.Forms.TextBox,grpBoxPlayerTecAtt,IL_3295,Controls,txtPlayerCrossing,,123,16,30,14,1,,,,,,,,,,,,,,,,,Validated Leave Enter
+1112,FM_Editor.UserControls.playersAttributes,txtPlayerDribling,0x0400047A,IL_02B0,System.Windows.Forms.TextBox,grpBoxPlayerTecAtt,IL_32AB,Controls,txtPlayerDribling,,123,36,30,14,2,,,,,,,,,,,,,,,,,Validated Leave Enter
+1112,FM_Editor.UserControls.playersAttributes,txtPlayerFinishing,0x0400047B,IL_02BB,System.Windows.Forms.TextBox,grpBoxPlayerTecAtt,IL_32C1,Controls,txtPlayerFinishing,,123,56,30,14,3,,,,,,,,,,,,,,,,,Validated Leave Enter
+1112,FM_Editor.UserControls.playersAttributes,txtPlayerCorner,0x0400047C,IL_02C6,System.Windows.Forms.TextBox,grpBoxPlayerTecAtt,IL_32D7,Controls,txtPlayerCorner,,276,96,30,14,12,,,,,,,,,,,,,,,,,Validated Leave Enter
+1112,FM_Editor.UserControls.playersAttributes,txtPlayerHeading,0x0400047D,IL_02D1,System.Windows.Forms.TextBox,grpBoxPlayerTecAtt,IL_32ED,Controls,txtPlayerHeading,,123,76,30,14,4,,,,,,,,,,,,,,,,,Validated Leave Enter
+1112,FM_Editor.UserControls.playersAttributes,txtPlayerPenalty,0x0400047E,IL_02DC,System.Windows.Forms.TextBox,grpBoxPlayerTecAtt,IL_3303,Controls,txtPlayerPenalty,,276,76,30,14,11,,,,,,,,,,,,,,,,,Validated Leave Enter
+1112,FM_Editor.UserControls.playersAttributes,txtPlayerLongShots,0x0400047F,IL_02E7,System.Windows.Forms.TextBox,grpBoxPlayerTecAtt,IL_3319,Controls,txtPlayerLongShots,,123,96,30,14,5,,,,,,,,,,,,,,,,,Validated Leave Enter
+1112,FM_Editor.UserControls.playersAttributes,txtPlayerSetPieces,0x04000480,IL_02F2,System.Windows.Forms.TextBox,grpBoxPlayerTecAtt,IL_332F,Controls,txtPlayerSetPieces,,276,116,30,14,13,,,,,,,,,,,,,,,,,Validated Leave Enter
+1112,FM_Editor.UserControls.playersAttributes,txtPlayerLongThrows,0x04000481,IL_02FD,System.Windows.Forms.TextBox,grpBoxPlayerTecAtt,IL_3345,Controls,txtPlayerLongThrows,,276,136,30,14,14,,,,,,,,,,,,,,,,,Validated Leave Enter
+1112,FM_Editor.UserControls.playersAttributes,txtPlayerPassing,0x04000482,IL_0308,System.Windows.Forms.TextBox,grpBoxPlayerTecAtt,IL_335B,Controls,txtPlayerPassing,,123,136,30,14,7,,,,,,,,,,,,,,,,,Validated Leave Enter
+1112,FM_Editor.UserControls.playersAttributes,txtPlayerMarking,0x04000483,IL_0313,System.Windows.Forms.TextBox,grpBoxPlayerTecAtt,IL_3371,Controls,txtPlayerMarking,,123,116,30,14,6,,,,,,,,,,,,,,,,,Validated Leave Enter
+1112,FM_Editor.UserControls.playersAttributes,txtPlayerTackling,0x04000484,IL_031E,System.Windows.Forms.TextBox,grpBoxPlayerTecAtt,IL_3387,Controls,txtPlayerTackling,,276,16,30,14,8,,,,,,,,,,,,,,,,,Validated Leave Enter
+1112,FM_Editor.UserControls.playersAttributes,txtPlayerFirstTouch,0x04000485,IL_0329,System.Windows.Forms.TextBox,grpBoxPlayerTecAtt,IL_339D,Controls,txtPlayerFirstTouch,,276,36,30,14,9,,,,,,,,,,,,,,,,,Validated Leave Enter
+1112,FM_Editor.UserControls.playersAttributes,txtPlayerTechnique,0x04000486,IL_0334,System.Windows.Forms.TextBox,grpBoxPlayerTecAtt,IL_33B3,Controls,txtPlayerTechnique,,276,56,30,14,10,,,,,,,,,,,,,,,,,Validated Leave Enter
+1112,FM_Editor.UserControls.playersAttributes,label14,0x04000487,IL_033F,System.Windows.Forms.Label,grpBoxPlayerTecAtt,IL_33C9,Controls,label14,Crossing:,6,16,111,14,152,,,,,,,,,,,,,,,,,
+1112,FM_Editor.UserControls.playersAttributes,label30,0x04000488,IL_034A,System.Windows.Forms.Label,grpBoxPlayerTecAtt,IL_33DF,Controls,label30,Marking:,6,116,111,14,146,,,,,,,,,,,,,,,,,
+1112,FM_Editor.UserControls.playersAttributes,label29,0x04000489,IL_0355,System.Windows.Forms.Label,grpBoxPlayerTecAtt,IL_33F5,Controls,label29,Passing:,6,136,111,14,147,,,,,,,,,,,,,,,,,
+1112,FM_Editor.UserControls.playersAttributes,label27,0x0400048A,IL_0360,System.Windows.Forms.Label,grpBoxPlayerTecAtt,IL_340B,Controls,label27,Set Pieces:,159,116,111,14,148,,,,,,,,,,,,,,,,,
+1112,FM_Editor.UserControls.playersAttributes,label25,0x0400048B,IL_036B,System.Windows.Forms.Label,grpBoxPlayerTecAtt,IL_3421,Controls,label25,Long Throws:,159,136,111,14,149,,,,,,,,,,,,,,,,,
+1112,FM_Editor.UserControls.playersAttributes,label22,0x0400048C,IL_0376,System.Windows.Forms.Label,grpBoxPlayerTecAtt,IL_3437,Controls,label22,Technique:,159,56,111,14,138,,,,,,,,,,,,,,,,,
+1112,FM_Editor.UserControls.playersAttributes,label21,0x0400048D,IL_0381,System.Windows.Forms.Label,grpBoxPlayerTecAtt,IL_344D,Controls,label21,First Touch:,159,36,111,14,137,,,,,,,,,,,,,,,,,
+1112,FM_Editor.UserControls.playersAttributes,label20,0x0400048E,IL_038C,System.Windows.Forms.Label,grpBoxPlayerTecAtt,IL_3463,Controls,label20,Tackling:,159,16,111,14,136,,,,,,,,,,,,,,,,,
+1112,FM_Editor.UserControls.playersAttributes,label19,0x0400048F,IL_0397,System.Windows.Forms.Label,grpBoxPlayerTecAtt,IL_3479,Controls,label19,Long Shots:,6,96,111,14,150,,,,,,,,,,,,,,,,,
+1112,FM_Editor.UserControls.playersAttributes,label18,0x04000490,IL_03A2,System.Windows.Forms.Label,grpBoxPlayerTecAtt,IL_348F,Controls,label18,Corner:,159,96,111,14,135,,,,,,,,,,,,,,,,,
+1112,FM_Editor.UserControls.playersAttributes,label17,0x04000491,IL_03AD,System.Windows.Forms.Label,grpBoxPlayerTecAtt,IL_34A5,Controls,label17,Penalty:,159,76,111,14,134,,,,,,,,,,,,,,,,,
+1112,FM_Editor.UserControls.playersAttributes,label13,0x04000492,IL_03B8,System.Windows.Forms.Label,grpBoxPlayerTecAtt,IL_34BB,Controls,label13,Dribbling,6,36,111,14,154,,,,,,,,,,,,,,,,,
+1112,FM_Editor.UserControls.playersAttributes,label12,0x04000493,IL_03C3,System.Windows.Forms.Label,grpBoxPlayerTecAtt,IL_34D1,Controls,label12,Finishing:,6,56,111,14,156,,,,,,,,,,,,,,,,,
+1112,FM_Editor.UserControls.playersAttributes,label11,0x04000494,IL_03CE,System.Windows.Forms.Label,grpBoxPlayerTecAtt,IL_34E7,Controls,label11,Heading:,6,76,111,14,159,,,,,,,,,,,,,,,,,
+1112,FM_Editor.UserControls.playersAttributes,btnPlayerLegend,0x04000495,IL_03D9,System.Windows.Forms.Button,this,IL_62EC,Controls,btnPlayerLegend,Legend,329,289,100,22,169,,,,,,,,,,,,,,,,,Click
+1112,FM_Editor.UserControls.playersAttributes,btnPlayerWClass,0x04000496,IL_03E4,System.Windows.Forms.Button,this,IL_62DB,Controls,btnPlayerWClass,World Class,435,289,100,22,170,,,,,,,,,,,,,,,,,Click
+1112,FM_Editor.UserControls.playersAttributes,btnPlayerPro,0x04000497,IL_03EF,System.Windows.Forms.Button,this,IL_62B9,Controls,btnPlayerPro,Pro,329,314,100,22,172,,,,,,,,,,,,,,,,,Click
+1112,FM_Editor.UserControls.playersAttributes,btnPlayerInter,0x04000498,IL_03FA,System.Windows.Forms.Button,this,IL_62CA,Controls,btnPlayerInter,International,541,289,100,22,171,,,,,,,,,,,,,,,,,Click
+1112,FM_Editor.UserControls.playersAttributes,btnPlayerDecOne,0x04000499,IL_0405,System.Windows.Forms.Button,this,IL_6275,Controls,btnPlayerDecOne,-1,396,339,33,22,176,,,,,,,,,,,,,,,,,Click
+1112,FM_Editor.UserControls.playersAttributes,btnPlayerVeryPoor,0x0400049A,IL_0410,System.Windows.Forms.Button,this,IL_6286,Controls,btnPlayerVeryPoor,Very Poor,541,314,100,22,175,,,,,,,,,,,,,,,,,Click
+1112,FM_Editor.UserControls.playersAttributes,btnPlayerPoor,0x0400049B,IL_041B,System.Windows.Forms.Button,this,IL_6297,Controls,btnPlayerPoor,Poor,435,339,100,22,174,,,,,,,,,,,,,,,,,Click
+1112,FM_Editor.UserControls.playersAttributes,btnPlayerAverage,0x0400049C,IL_0426,System.Windows.Forms.Button,this,IL_62A8,Controls,btnPlayerAverage,Average,435,314,100,22,173,,,,,,,,,,,,,,,,,Click
+1112,FM_Editor.UserControls.playersAttributes,btnPlayerIncOne,0x0400049D,IL_0431,System.Windows.Forms.Button,this,IL_6264,Controls,btnPlayerIncOne,+1,541,339,33,22,177,,,,,,,,,,,,,,,,,Click
+1112,FM_Editor.UserControls.playersAttributes,grpBoxGKAtt,0x0400049E,IL_043C,System.Windows.Forms.GroupBox,this,IL_6242,Controls,grpBoxGKAtt,Atributos de Guarda-Redes,325,0,322,140,167,,,,,,,,,,,,,,,,,Validated Leave Enter
+1112,FM_Editor.UserControls.playersAttributes,txtPlayerGkHandling,0x0400049F,IL_0447,System.Windows.Forms.TextBox,grpBoxGKAtt,IL_5082,Controls,txtPlayerGkHandling,,123,16,30,14,1,,,,,,,,,,,,,,,,,Validated Leave Enter
+1112,FM_Editor.UserControls.playersAttributes,txtPlayerGkAerialAbility,0x040004A0,IL_0452,System.Windows.Forms.TextBox,grpBoxGKAtt,IL_5098,Controls,txtPlayerGkAerialAbility,,123,36,30,14,2,,,,,,,,,,,,,,,,,Validated Leave Enter
+1112,FM_Editor.UserControls.playersAttributes,txtPlayerGkCmdOfArea,0x040004A1,IL_045D,System.Windows.Forms.TextBox,grpBoxGKAtt,IL_50AE,Controls,txtPlayerGkCmdOfArea,,123,56,30,14,3,,,,,,,,,,,,,,,,,Validated Leave Enter
+1112,FM_Editor.UserControls.playersAttributes,txtPlayerGkCommunication,0x040004A2,IL_0468,System.Windows.Forms.TextBox,grpBoxGKAtt,IL_50C4,Controls,txtPlayerGkCommunication,,123,76,30,14,4,,,,,,,,,,,,,,,,,Validated Leave Enter
+1112,FM_Editor.UserControls.playersAttributes,txtPlayerGkOneOnOnes,0x040004A3,IL_0473,System.Windows.Forms.TextBox,grpBoxGKAtt,IL_50DA,Controls,txtPlayerGkOneOnOnes,,276,96,30,14,11,,,,,,,,,,,,,,,,,Validated Leave Enter
+1112,FM_Editor.UserControls.playersAttributes,txtPlayerGkKicking,0x040004A4,IL_047E,System.Windows.Forms.TextBox,grpBoxGKAtt,IL_50F0,Controls,txtPlayerGkKicking,,123,96,30,14,5,,,,,,,,,,,,,,,,,Validated Leave Enter
+1112,FM_Editor.UserControls.playersAttributes,txtPlayerGkEccentricity,0x040004A5,IL_0489,System.Windows.Forms.TextBox,grpBoxGKAtt,IL_5106,Controls,txtPlayerGkEccentricity,,276,16,30,14,7,,,,,,,,,,,,,,,,,Validated Leave Enter
+1112,FM_Editor.UserControls.playersAttributes,txtPlayerGkThrowing,0x040004A6,IL_0494,System.Windows.Forms.TextBox,grpBoxGKAtt,IL_511C,Controls,txtPlayerGkThrowing,,123,116,30,14,6,,,,,,,,,,,,,,,,,Validated Leave Enter
+1112,FM_Editor.UserControls.playersAttributes,txtPlayerGkRushingOut,0x040004A7,IL_049F,System.Windows.Forms.TextBox,grpBoxGKAtt,IL_5132,Controls,txtPlayerGkRushingOut,,276,36,30,14,8,,,,,,,,,,,,,,,,,Validated Leave Enter
+1112,FM_Editor.UserControls.playersAttributes,txtPlayerGkTendencyToPunch,0x040004A8,IL_04AA,System.Windows.Forms.TextBox,grpBoxGKAtt,IL_5148,Controls,txtPlayerGkTendencyToPunch,,276,56,30,14,9,,,,,,,,,,,,,,,,,Validated Leave Enter
+1112,FM_Editor.UserControls.playersAttributes,txtPlayerGkReflexes,0x040004A9,IL_04B5,System.Windows.Forms.TextBox,grpBoxGKAtt,IL_515E,Controls,txtPlayerGkReflexes,,276,76,30,14,10,,,,,,,,,,,,,,,,,Validated Leave Enter
+1112,FM_Editor.UserControls.playersAttributes,label89,0x040004AA,IL_04C0,System.Windows.Forms.Label,grpBoxGKAtt,IL_5174,Controls,label89,Handling:,6,16,111,14,152,,,,,,,,,,,,,,,,,
+1112,FM_Editor.UserControls.playersAttributes,label90,0x040004AB,IL_04CB,System.Windows.Forms.Label,grpBoxGKAtt,IL_518A,Controls,label90,Throwing:,6,116,111,14,146,,,,,,,,,,,,,,,,,
+1112,FM_Editor.UserControls.playersAttributes,label91,0x040004AC,IL_04D6,System.Windows.Forms.Label,grpBoxGKAtt,IL_51A0,Controls,label91,Eccentricity:,159,16,111,18,147,,,,,,,,,,,,,,,,,
+1112,FM_Editor.UserControls.playersAttributes,label94,0x040004AD,IL_04E1,System.Windows.Forms.Label,grpBoxGKAtt,IL_51B6,Controls,label94,Reflexes:,159,76,111,18,138,,,,,,,,,,,,,,,,,
+1112,FM_Editor.UserControls.playersAttributes,label95,0x040004AE,IL_04EC,System.Windows.Forms.Label,grpBoxGKAtt,IL_51CC,Controls,label95,Tend. to Punch:,159,56,120,18,137,,,,,,,,,,,,,,,,,
+1112,FM_Editor.UserControls.playersAttributes,label96,0x040004AF,IL_04F7,System.Windows.Forms.Label,grpBoxGKAtt,IL_51E2,Controls,label96,Rushing Out:,159,36,111,18,136,,,,,,,,,,,,,,,,,
+1112,FM_Editor.UserControls.playersAttributes,label97,0x040004B0,IL_0502,System.Windows.Forms.Label,grpBoxGKAtt,IL_51F8,Controls,label97,Kicking:,6,96,111,14,150,,,,,,,,,,,,,,,,,
+1112,FM_Editor.UserControls.playersAttributes,label99,0x040004B1,IL_050D,System.Windows.Forms.Label,grpBoxGKAtt,IL_520E,Controls,label99,One On Ones:,159,96,111,18,134,,,,,,,,,,,,,,,,,
+1112,FM_Editor.UserControls.playersAttributes,label100,0x040004B2,IL_0518,System.Windows.Forms.Label,grpBoxGKAtt,IL_5224,Controls,label100,Aerial Ability:,6,36,111,14,154,,,,,,,,,,,,,,,,,
+1112,FM_Editor.UserControls.playersAttributes,label101,0x040004B3,IL_0523,System.Windows.Forms.Label,grpBoxGKAtt,IL_523A,Controls,label101,Cmd. of Area:,6,56,111,14,156,,,,,,,,,,,,,,,,,
+1112,FM_Editor.UserControls.playersAttributes,label102,0x040004B4,IL_052E,System.Windows.Forms.Label,grpBoxGKAtt,IL_5250,Controls,label102,Communication:,6,76,111,14,159,,,,,,,,,,,,,,,,,
+1136,FMRTE.UserControls.clubsPlayers,this,,,FMRTE.UserControls.clubsPlayers,,,,clubsPlayers,,,,710,427,,,,,,,,,,,,,,,,,,
+1136,FMRTE.UserControls.clubsPlayers,components,0x040004B8,IL_0006,System.ComponentModel.Container,,,,,,,,,,,,,,,,,,,,,,,,,,,
+1136,FMRTE.UserControls.clubsPlayers,dataPlayers,0x040004B9,IL_0023,System.Windows.Forms.DataGridView,this,IL_08E2,Controls,dataPlayers,,0,33,710,394,1,,,,,2,,,,,,,,,,,,CellDoubleClick
+1136,FMRTE.UserControls.clubsPlayers,colPtr,0x040004BD,IL_002E,System.Windows.Forms.DataGridViewTextBoxColumn,dataPlayers,IL_0238,Columns,colPtr,,,,,,,0,,1,,,,,,,,,,,,,1,
+1136,FMRTE.UserControls.clubsPlayers,FirstName,0x040004BE,IL_0039,System.Windows.Forms.DataGridViewTextBoxColumn,dataPlayers,IL_0238,Columns,FirstName,,,,,,,,,1,,,colFirstName,,,,,,,,,,,
+1136,FMRTE.UserControls.clubsPlayers,colNat,0x040004BF,IL_0044,System.Windows.Forms.DataGridViewTextBoxColumn,dataPlayers,IL_0238,Columns,colNat,,,,,,,,,1,,,Column1,,,,,,,,,,,
+1136,FMRTE.UserControls.clubsPlayers,LastName,0x040004C0,IL_004F,System.Windows.Forms.DataGridViewTextBoxColumn,dataPlayers,IL_0238,Columns,LastName,,,,,,,,,1,,,colLastName,,,,,,,,,,,
+1136,FMRTE.UserControls.clubsPlayers,colCommonName,0x040004C1,IL_005A,System.Windows.Forms.DataGridViewTextBoxColumn,dataPlayers,IL_0238,Columns,colCommonName,,,,,,,,,1,,,CommonName,,,,,,,,,,,
+1136,FMRTE.UserControls.clubsPlayers,colAnos,0x040004C2,IL_0065,System.Windows.Forms.DataGridViewTextBoxColumn,dataPlayers,IL_0238,Columns,colAnos,,,,,,,,,1,,,Column1,,,,,,,,,,,
+1136,FMRTE.UserControls.clubsPlayers,colInts,0x040004C3,IL_0070,System.Windows.Forms.DataGridViewTextBoxColumn,dataPlayers,IL_0238,Columns,colInts,,,,,,,,,1,,,Column1,,,,,,,,,,,
+1136,FMRTE.UserControls.clubsPlayers,colIntGoals,0x040004C4,IL_007B,System.Windows.Forms.DataGridViewTextBoxColumn,dataPlayers,IL_0238,Columns,colIntGoals,,,,,,,,,1,,,Column1,,,,,,,,,,,
+1136,FMRTE.UserControls.clubsPlayers,colSubInts,0x040004C5,IL_0086,System.Windows.Forms.DataGridViewTextBoxColumn,dataPlayers,IL_0238,Columns,colSubInts,,,,,,,,,1,,,Column1,,,,,,,,,,,
+1136,FMRTE.UserControls.clubsPlayers,colSubGoals,0x040004C6,IL_0091,System.Windows.Forms.DataGridViewTextBoxColumn,dataPlayers,IL_0238,Columns,colSubGoals,,,,,,,,,1,,,Column1,,,,,,,,,,,
+1136,FMRTE.UserControls.clubsPlayers,playerBindingSource,0x040004BA,IL_00A2,System.Windows.Forms.BindingSource,,,,,,,,,,,,,,,,,,,,,,,,,,,
+1136,FMRTE.UserControls.clubsPlayers,cmbTeams,0x040004BB,IL_00AD,System.Windows.Forms.ComboBox,this,IL_08D1,Controls,cmbTeams,,0,3,226,21,2,,,,,,,,,,,,,,,,,SelectedIndexChanged
+1136,FMRTE.UserControls.clubsPlayers,btnListAll,0x040004BC,IL_00B8,System.Windows.Forms.Button,this,IL_08C0,Controls,btnListAll,Listar Todos,235,3,83,21,3,,,,,,,,,,,,,,,,,Click
+1136,FMRTE.UserControls.clubsPlayers,btnHealAll,0x040004C7,IL_00C3,System.Windows.Forms.Button,this,IL_08AF,Controls,btnHealAll,Heal All Players,324,3,98,21,4,,,,,,,,,,,,,,,,,Click
+1136,FMRTE.UserControls.clubsPlayers,btnUnbanAll,0x040004C8,IL_00CE,System.Windows.Forms.Button,this,IL_089E,Controls,btnUnbanAll,Unban All Players,428,3,106,21,5,,,,,,,,,,,,,,,,,Click
+1136,FMRTE.UserControls.clubsPlayers,btnInspireTeam,0x040004C9,IL_00D9,System.Windows.Forms.Button,this,IL_088D,Controls,btnInspireTeam,Inspire Team,540,3,94,21,6,,,,,,,,,,,,,,,,,Click
+1148,FM_Editor.UserControls.relations,this,,,FM_Editor.UserControls.relations,,,,relations,,,,654,441,,,,,,,,,,,,,,,,,,Load
+1148,FM_Editor.UserControls.relations,panel,0x040004CD,IL_0006,System.Windows.Forms.FlowLayoutPanel,this,IL_01CC,Controls,panel,,89,52,562,352,2,,,,,,,,,,,,,,,,,
+1148,FM_Editor.UserControls.relations,txtPlayerName,0x040004CE,IL_0011,System.Windows.Forms.Label,this,IL_01AA,Controls,txtPlayerName,,328,63,0,14,11,,,,,,,,,,,,,,,1,,
+1148,FM_Editor.UserControls.relations,lblRelationsTitle,0x040004CF,IL_001C,System.Windows.Forms.Label,this,IL_01BB,Controls,lblRelationsTitle,Relacionamentos,20,11,380,39,9,,,,,,,,,,,,,,,,,
+1157,FM_Editor.UserControls.nationsInformation,this,,,FM_Editor.UserControls.nationsInformation,,,,nationsInformation,,,,626,201,,,,,,,,,,,,,,,,1,0,
+1157,FM_Editor.UserControls.nationsInformation,cmbNationEU,0x040004D4,IL_0006,System.Windows.Forms.ComboBox,grpNationInfo,IL_1246,Controls,cmbNationEU,,158,62,133,23,122,,,,,,,,,,,,,,,,,
+1157,FM_Editor.UserControls.nationsInformation,cmbNationImportance,0x040004D5,IL_0011,System.Windows.Forms.ComboBox,grpNationInfo,IL_1272,Controls,cmbNationImportance,,158,86,133,23,123,,,,,,,,,,,,,,,,,
+1157,FM_Editor.UserControls.nationsInformation,cmbNationDevel,0x040004D6,IL_001C,System.Windows.Forms.ComboBox,grpNationInfo,IL_12B4,Controls,cmbNationDevel,,158,159,133,23,124,,,,,,,,,,,,,,,,,
+1157,FM_Editor.UserControls.nationsInformation,l301,0x040004D7,IL_0027,System.Windows.Forms.Label,grpNationInfo,IL_121A,Controls,l301,NationID:,6,16,148,18,26,,,,,,,,,,,,,,,,,
+1157,FM_Editor.UserControls.nationsInformation,l305,0x040004D8,IL_0032,System.Windows.Forms.Label,grpNationInfo,IL_1338,Controls,l305,Factor Económico:,6,39,148,18,95,,,,,,,,,,,,,,,,,
+1157,FM_Editor.UserControls.nationsInformation,l306,0x040004D9,IL_003D,System.Windows.Forms.Label,grpNationInfo,IL_1322,Controls,l306,Grupo:,5,62,148,18,62,,,,,,,,,,,,,,,,,
+1157,FM_Editor.UserControls.nationsInformation,txtNationRep,0x040004DA,IL_0048,System.Windows.Forms.TextBox,grpNationInfo,IL_12F6,Controls,txtNationRep,,158,139,133,14,10,,,,,,,,,,,,,,,,,
+1157,FM_Editor.UserControls.nationsInformation,l307,0x040004DB,IL_0053,System.Windows.Forms.Label,grpNationInfo,IL_12CA,Controls,l307,Importância:,5,86,148,18,63,,,,,,,,,,,,,,,,,
+1157,FM_Editor.UserControls.nationsInformation,l310,0x040004DC,IL_005E,System.Windows.Forms.Label,grpNationInfo,IL_1288,Controls,l310,Reputação:,5,159,148,18,97,,,,,,,,,,,,,,,,,
+1157,FM_Editor.UserControls.nationsInformation,l308,0x040004DD,IL_0069,System.Windows.Forms.Label,grpNationInfo,IL_1230,Controls,l308,Importância da Liga:,5,116,148,18,64,,,,,,,,,,,,,,,,,
+1157,FM_Editor.UserControls.nationsInformation,txtNationEcFactor,0x040004DE,IL_0074,System.Windows.Forms.TextBox,grpNationInfo,IL_125C,Controls,txtNationEcFactor,,158,39,78,14,5,,,,,,,,,,,,,,,,,
+1157,FM_Editor.UserControls.nationsInformation,txtNationLeagueStd,0x040004DF,IL_007F,System.Windows.Forms.TextBox,grpNationInfo,IL_12E0,Controls,txtNationLeagueStd,,158,116,133,14,8,,,,,,,,,,,,,,,,,
+1157,FM_Editor.UserControls.nationsInformation,txtNationID,0x040004E0,IL_008A,System.Windows.Forms.TextBox,grpNationInfo,IL_130C,Controls,txtNationID,,158,16,133,14,1,,,1,,,,,,,,,,,,,,
+1157,FM_Editor.UserControls.nationsInformation,l309,0x040004E1,IL_0095,System.Windows.Forms.Label,grpNationInfo,IL_129E,Controls,l309,Desenvolvimento:,5,139,148,18,86,,,,,,,,,,,,,,,,,
+1157,FM_Editor.UserControls.nationsInformation,grpStadium,0x040004E2,IL_00A0,System.Windows.Forms.GroupBox,this,IL_1419,Controls,grpStadium,Estádio:,303,6,320,175,175,,,,,,,,,,,,,,,,,
+1157,FM_Editor.UserControls.nationsInformation,txtPicthLen,0x040004E3,IL_00AB,System.Windows.Forms.TextBox,grpStadium,IL_08B2,Controls,txtPicthLen,,123,147,109,14,166,,,,,,,,,,,,,,,,,
+1157,FM_Editor.UserControls.nationsInformation,lblPitchLen,0x040004E4,IL_00B6,System.Windows.Forms.Label,grpStadium,IL_08C8,Controls,lblPitchLen,Pitch Length:,6,149,111,18,167,,,,,,,,,,,,,,,,,
+1157,FM_Editor.UserControls.nationsInformation,txtStadiumName,0x040004E5,IL_00C1,System.Windows.Forms.TextBox,grpStadium,IL_08DE,Controls,txtStadiumName,,123,14,191,14,165,,,1,,,,,,,,,,,,,,
+1157,FM_Editor.UserControls.nationsInformation,txtStadiumCap,0x040004E6,IL_00CC,System.Windows.Forms.TextBox,grpStadium,IL_08F4,Controls,txtStadiumCap,,123,37,109,14,164,,,,,,,,,,,,,,,,,
+1157,FM_Editor.UserControls.nationsInformation,txtStadiumSeating,0x040004E7,IL_00D7,System.Windows.Forms.TextBox,grpStadium,IL_090A,Controls,txtStadiumSeating,,123,60,109,14,163,,,,,,,,,,,,,,,,,
+1157,FM_Editor.UserControls.nationsInformation,txtStadiumUsedCap,0x040004E8,IL_00E2,System.Windows.Forms.TextBox,grpStadium,IL_0920,Controls,txtStadiumUsedCap,,123,83,109,14,162,,,,,,,,,,,,,,,,,
+1157,FM_Editor.UserControls.nationsInformation,txtStadiumExpCap,0x040004E9,IL_00ED,System.Windows.Forms.TextBox,grpStadium,IL_0936,Controls,txtStadiumExpCap,,123,106,109,14,161,,,,,,,,,,,,,,,,,
+1157,FM_Editor.UserControls.nationsInformation,txtPitchW,0x040004EA,IL_00F8,System.Windows.Forms.TextBox,grpStadium,IL_094C,Controls,txtPitchW,,123,127,109,14,6,,,,,,,,,,,,,,,,,
+1157,FM_Editor.UserControls.nationsInformation,lblStadiumName,0x040004EB,IL_0103,System.Windows.Forms.Label,grpStadium,IL_0962,Controls,lblStadiumName,Nome:,6,16,111,18,152,,,,,,,,,,,,,,,,,
+1157,FM_Editor.UserControls.nationsInformation,lblPitchW,0x040004EC,IL_010E,System.Windows.Forms.Label,grpStadium,IL_0978,Controls,lblPitchW,Pitch width:,6,129,111,18,146,,,,,,,,,,,,,,,,,
+1157,FM_Editor.UserControls.nationsInformation,lblStadiumExpCap,0x040004ED,IL_0119,System.Windows.Forms.Label,grpStadium,IL_098E,Controls,lblStadiumExpCap,Expansion Cap.,6,106,111,18,150,,,,,,,,,,,,,,,,,
+1157,FM_Editor.UserControls.nationsInformation,lblStadiumCapacity,0x040004EE,IL_0124,System.Windows.Forms.Label,grpStadium,IL_09A4,Controls,lblStadiumCapacity,Capacity:,6,39,111,18,154,,,,,,,,,,,,,,,,,
+1157,FM_Editor.UserControls.nationsInformation,lblStadiumSeating,0x040004EF,IL_012F,System.Windows.Forms.Label,grpStadium,IL_09BA,Controls,lblStadiumSeating,Seating:,6,62,111,18,156,,,,,,,,,,,,,,,,,
+1157,FM_Editor.UserControls.nationsInformation,lblStadiumUsedCap,0x040004F0,IL_013A,System.Windows.Forms.Label,grpStadium,IL_09D0,Controls,lblStadiumUsedCap,Used Capacity:,6,86,111,18,159,,,,,,,,,,,,,,,,,
+1157,FM_Editor.UserControls.nationsInformation,grpNationInfo,0x040004F1,IL_0145,System.Windows.Forms.GroupBox,this,IL_1408,Controls,grpNationInfo,Informações,0,6,297,192,175,,,,,,,,,,,,,,,,,

@@ -1,0 +1,193 @@
+rid,metodo,inscricoes,apenas_ret,emissores
+11,FM_Editor.UserControls.playersPrefMoves::btnSelectAllPrefMoves_Click,1,0,9/IL_02F8
+12,FM_Editor.UserControls.playersPrefMoves::btnDeselectAllPrefMoves_Click,1,0,9/IL_026F
+22,FM_Editor.UserControls.playersPrefMoves::btnPresetIker_Click,1,0,9/IL_0BE2
+23,FM_Editor.UserControls.playersPrefMoves::btnPresetDaniAlves_Click,1,0,9/IL_0B0D
+24,FM_Editor.UserControls.playersPrefMoves::btnPresetCarvalho_Click,1,0,9/IL_0A38
+25,FM_Editor.UserControls.playersPrefMoves::btnPresetTerry_Click,1,0,9/IL_0963
+26,FM_Editor.UserControls.playersPrefMoves::btnPresetFabregas_Click,1,0,9/IL_088B
+27,FM_Editor.UserControls.playersPrefMoves::btnPresetKaka_Click,1,0,9/IL_07B3
+28,FM_Editor.UserControls.playersPrefMoves::btnPresetRonaldo_Click,1,0,9/IL_06DB
+29,FM_Editor.UserControls.playersPrefMoves::btnPresetMessi_Click,1,0,9/IL_0603
+30,FM_Editor.UserControls.playersPrefMoves::btnPresetRooney_Click,1,0,9/IL_052B
+60,FMRTE.UserControls.clickableLabel::label_LinkClicked,1,0,32/IL_00D8
+61,FMRTE.UserControls.clickableLabel::label_MouseMove,1,0,32/IL_00EF
+65,FM_Editor.frmOptions::frmOptions_Load,1,0,63/IL_0536
+68,FM_Editor.frmOptions::btnOtpOk_Click,1,0,63/IL_019B
+69,FM_Editor.frmOptions::btnOpCancel_Click,1,0,63/IL_0221
+70,FM_Editor.frmOptions::cmbLang_SelectedIndexChanged,1,1,63/IL_0121
+71,FM_Editor.frmOptions::chkDebug_CheckedChanged,1,1,63/IL_036F
+79,FM_Editor.frmLoading::frmLoading_Load,1,1,77/IL_01BD
+86,FMRTE.frmMain::Form1_Load,1,0,84/IL_1F8D
+89,FMRTE.frmMain::btnSearch_Click,1,0,84/IL_069A
+96,FMRTE.frmMain::workerSearchStaff_RunWorkerCompleted,1,0,95/IL_009D
+98,FMRTE.frmMain::workerSearchPlayers_RunWorkerCompleted,1,0,95/IL_00AF
+99,FMRTE.frmMain::workerSearchClubs_RunWorkerCompleted,1,0,95/IL_008B
+101,FMRTE.frmMain::workerSearchPlayers_DoWork,1,0,95/IL_00C1
+102,FMRTE.frmMain::workerSearchClubs_DoWork,1,0,95/IL_00D3
+103,FMRTE.frmMain::workerSearchStaff_DoWork,1,0,95/IL_00E5
+108,FMRTE.frmMain::listSearchResult_SelectedIndexChanged,1,0,84/IL_0754
+116,FMRTE.frmMain::treeView_AfterSelect,1,0,84/IL_0589
+131,FMRTE.frmMain::btnSave_Click,1,0,84/IL_187B
+132,FMRTE.frmMain::btnLoad_Click,1,0,84/IL_19A7
+133,FMRTE.frmMain::ScanFunctions_ScanProgressChanged,1,0,132/IL_004A
+137,FMRTE.frmMain::ScanFunctions_ScanProgressCompleted,2,0,132/IL_0039 132/IL_0067
+138,FMRTE.frmMain::frmMain_MouseMove,5,0,84/IL_0CC9 84/IL_1058 84/IL_1A4C 84/IL_1EC0 84/IL_1F9F
+140,FMRTE.frmMain::btnLoad_MouseHover,1,0,84/IL_19BE
+141,FMRTE.frmMain::btnLoad_MouseLeave,1,0,84/IL_1990
+142,FMRTE.frmMain::picClose_Click,1,0,84/IL_0E49
+143,FMRTE.frmMain::picClose_MouseHover,2,0,84/IL_0E60 84/IL_0E77
+144,FMRTE.frmMain::picClose_MouseLeave,1,0,84/IL_0E32
+145,FMRTE.frmMain::picMinimize_MouseEnter,2,0,84/IL_0D89 84/IL_0DA0
+146,FMRTE.frmMain::picMinimize_MouseLeave,1,0,84/IL_0D5B
+147,FMRTE.frmMain::picMinimize_Click,1,0,84/IL_0D72
+148,FMRTE.frmMain::btnPrevNode_MouseDown,1,0,84/IL_13A9
+149,FMRTE.frmMain::btnPrevNode_MouseEnter,2,0,84/IL_13C0 84/IL_13EE
+150,FMRTE.frmMain::btnPrevNode_MouseLeave,1,0,84/IL_137B
+151,FMRTE.frmMain::btnPrevNode_MouseUp,1,0,84/IL_13D7
+152,FMRTE.frmMain::btnNextNode_MouseDown,1,0,84/IL_14F7
+153,FMRTE.frmMain::btnNextNode_MouseEnter,2,0,84/IL_150E 84/IL_153C
+154,FMRTE.frmMain::btnNextNode_MouseLeave,1,0,84/IL_14C9
+155,FMRTE.frmMain::btnNextNode_MouseUp,1,0,84/IL_1525
+156,FMRTE.frmMain::btnCurrentPerson_MouseDown,1,0,84/IL_167E
+157,FMRTE.frmMain::btnCurrentPerson_MouseEnter,2,0,84/IL_1695 84/IL_16C3
+158,FMRTE.frmMain::btnCurrentPerson_MouseLeave,1,0,84/IL_1650
+159,FMRTE.frmMain::btnCurrentPerson_MouseUp,1,0,84/IL_16AC
+160,FMRTE.frmMain::btnOptions_MouseDown,1,0,84/IL_0947
+161,FMRTE.frmMain::btnOptions_MouseLeave,1,0,84/IL_0919
+162,FMRTE.frmMain::btnOptions_MouseEnter,2,0,84/IL_095E 84/IL_098C
+163,FMRTE.frmMain::btnOptions_MouseUp,1,0,84/IL_0975
+165,FMRTE.frmMain::trayIcon_MouseDoubleClick,1,0,84/IL_0A3D
+166,FMRTE.frmMain::btnClearList_Click,1,0,84/IL_04F3
+167,FMRTE.frmMain::listItems_SelectedIndexChanged,1,0,84/IL_0442
+168,FMRTE.frmMain::btnOptions_Click,1,0,84/IL_0930
+169,FMRTE.frmMain::btnCurrentPerson_Click,1,0,84/IL_1667
+170,FMRTE.frmMain::btnNextNode_Click,1,0,84/IL_14E0
+171,FMRTE.frmMain::btnPrevNode_Click,1,0,84/IL_1392
+172,FMRTE.frmMain::btnHomePage_Click,1,0,84/IL_12A0
+173,FMRTE.frmMain::btnHelp_Click,1,0,84/IL_179F
+174,FMRTE.frmMain::btnBugReport_Click,1,0,84/IL_11C4
+187,FM_Editor.UserControls.staffAttributes::txt_enterEvent,15,0,184/IL_201A 184/IL_22DE 184/IL_2444 184/IL_25AA 184/IL_2710 184/IL_2876 184/IL_29DC 184/IL_3914 184/IL_3A77 184/IL_3BD7 184/IL_3D37 184/IL_3E97 184/IL_3FF7 184/IL_4157 184/IL_42B7
+188,FM_Editor.UserControls.staffAttributes::txt_leaveEvent,41,0,184/IL_0CB7 184/IL_0E13 184/IL_0F86 184/IL_10E2 184/IL_123E 184/IL_139A 184/IL_14F9 184/IL_165B 184/IL_17BD 184/IL_191F 184/IL_1A81 184/IL_1BE0 184/IL_1D3F 184/IL_1EA1 184/IL_2003 184/IL_2165 184/IL_22C7 184/IL_242D 184/IL_2593 184/IL_26F9 184/IL_285F 184/IL_29C5 184/IL_2B2B 184/IL_2C91 184/IL_2DF7 184/IL_2F5A 184/IL_30BA 184/IL_321A 184/IL_337A 184/IL_34DA 184/IL_363A 184/IL_379A 184/IL_38FD 184/IL_3A60 184/IL_3BC0 184/IL_3D20 184/IL_3E80 184/IL_3FE0 184/IL_4140 184/IL_42A0 184/IL_49D3
+189,FM_Editor.UserControls.staffAttributes::txt_validatedEvent,15,0,184/IL_1FEC 184/IL_22B0 184/IL_2416 184/IL_257C 184/IL_26E2 184/IL_2848 184/IL_29AE 184/IL_38E6 184/IL_3A49 184/IL_3BA9 184/IL_3D09 184/IL_3E69 184/IL_3FC9 184/IL_4129 184/IL_4289
+192,FM_Editor.UserControls.staffAttributes::playersAttributes_Load,1,1,184/IL_49AF
+195,FM_Editor.UserControls.staffAttributes::btnPlayerLegend_Click,1,0,184/IL_04BD
+197,FM_Editor.UserControls.staffAttributes::btnPlayerWClass_Click,1,0,184/IL_05A6
+198,FM_Editor.UserControls.staffAttributes::btnPlayerInter_Click,1,0,184/IL_0778
+199,FM_Editor.UserControls.staffAttributes::btnPlayerPro_Click,1,0,184/IL_068F
+200,FM_Editor.UserControls.staffAttributes::btnPlayerAverage_Click,1,0,184/IL_0B1C
+201,FM_Editor.UserControls.staffAttributes::btnPlayerPoor_Click,1,0,184/IL_0A33
+202,FM_Editor.UserControls.staffAttributes::btnPlayerVeryPoor_Click,1,0,184/IL_094A
+203,FM_Editor.UserControls.staffAttributes::btnPlayerIncOne_Click,1,0,184/IL_0C05
+204,FM_Editor.UserControls.staffAttributes::btnPlayerDecOne_Click,1,0,184/IL_0861
+207,FM_Editor.UserControls.staffAttributes::textBox2_TextChanged,1,1,184/IL_0F58
+208,FM_Editor.UserControls.staffAttributes::txtMAX20_enterEvent,26,0,184/IL_0CCE 184/IL_0E2A 184/IL_0F9D 184/IL_10F9 184/IL_1255 184/IL_13B1 184/IL_1510 184/IL_1672 184/IL_17D4 184/IL_1936 184/IL_1A98 184/IL_1BF7 184/IL_1D56 184/IL_1EB8 184/IL_217C 184/IL_2B42 184/IL_2CA8 184/IL_2E0E 184/IL_2F71 184/IL_30D1 184/IL_3231 184/IL_3391 184/IL_34F1 184/IL_3651 184/IL_37B1 184/IL_49E5
+210,FM_Editor.UserControls.staffAttributes::txtMAX20_validatedEvent,26,0,184/IL_0CA0 184/IL_0DFC 184/IL_0F6F 184/IL_10CB 184/IL_1227 184/IL_1383 184/IL_14E2 184/IL_1644 184/IL_17A6 184/IL_1908 184/IL_1A6A 184/IL_1BC9 184/IL_1D28 184/IL_1E8A 184/IL_214E 184/IL_2B14 184/IL_2C7A 184/IL_2DE0 184/IL_2F43 184/IL_30A3 184/IL_3203 184/IL_3363 184/IL_34C3 184/IL_3623 184/IL_3783 184/IL_49C1
+214,FM_Editor.UserControls.clubsAffiliations::cmbAffs_SelectedIndexChanged,1,0,212/IL_0212
+225,FM_Editor.UserControls.clubsAffiliations::txtMoney_enterEvent,1,0,212/IL_041D
+226,FM_Editor.UserControls.clubsAffiliations::txt_leaveEvent,1,0,212/IL_03EF
+227,FM_Editor.UserControls.clubsAffiliations::txtNumericOnly_KeyPressEvent,1,0,212/IL_0406
+228,FM_Editor.UserControls.clubsAffiliations::btnSearchMainClub_Click,1,0,212/IL_06A9
+229,FM_Editor.UserControls.clubsAffiliations::btnSearchOtherClub_Click,1,0,212/IL_0803
+236,FMRTE.UserControls.leagueStandings::dataGridView1_CellContentClick,1,1,231/IL_0428
+241,FM_Editor.UserControls.staffInformation::txtMAX1000_enterEvent,3,0,238/IL_1506 238/IL_15CE 238/IL_1696
+242,FM_Editor.UserControls.staffInformation::txtMAX20_enterEvent,14,0,238/IL_038C 238/IL_04DF 238/IL_05A8 238/IL_0671 238/IL_093D 238/IL_0A03 238/IL_0ACC 238/IL_0B95 238/IL_0E9B 238/IL_0FF4 238/IL_126D 238/IL_1333 238/IL_18F1 238/IL_19BA
+245,FM_Editor.UserControls.staffInformation::txt_enterEvent,4,0,238/IL_2020 238/IL_2158 238/IL_24A8 238/IL_255A
+246,FM_Editor.UserControls.staffInformation::txtMAX200_enterEvent,2,0,238/IL_175F 238/IL_1828
+247,FM_Editor.UserControls.staffInformation::txt_leaveEvent,23,0,238/IL_0375 238/IL_04C8 238/IL_0591 238/IL_065A 238/IL_0926 238/IL_09EC 238/IL_0AB5 238/IL_0B7E 238/IL_0E84 238/IL_0FDD 238/IL_1256 238/IL_131C 238/IL_14EF 238/IL_15B7 238/IL_167F 238/IL_1748 238/IL_1811 238/IL_18DA 238/IL_19A3 238/IL_2009 238/IL_2141 238/IL_2491 238/IL_2543
+248,FM_Editor.UserControls.staffInformation::txtMAX20_validatedEvent,14,0,238/IL_035E 238/IL_04B1 238/IL_057A 238/IL_0643 238/IL_090F 238/IL_09D5 238/IL_0A9E 238/IL_0B67 238/IL_0E6D 238/IL_0FC6 238/IL_123F 238/IL_1305 238/IL_18C3 238/IL_198C
+249,FM_Editor.UserControls.staffInformation::txtMAX200_validatedEvent,2,0,238/IL_1731 238/IL_17FA
+251,FM_Editor.UserControls.staffInformation::txtMAX10000_validatedEvent,3,0,238/IL_14D8 238/IL_15A0 238/IL_1668
+257,FM_Editor.UserControls.staffInformation::btnPlayerFirstName_Click,1,0,238/IL_2826
+258,FM_Editor.UserControls.staffInformation::btnPlayerLastName_Click,1,0,238/IL_295B
+259,FM_Editor.UserControls.staffInformation::btnPlayerCommonName_Click,1,0,238/IL_2A90
+260,FM_Editor.UserControls.staffInformation::personInformation_Load,1,1,238/IL_2E7D
+273,FM_Editor.UserControls.contractsInformation::contractsInformation_Load,1,1,266/IL_1D6B
+275,FM_Editor.UserControls.contractsInformation::btnClearUnhappy_Click,1,0,266/IL_0613
+276,FM_Editor.UserControls.contractsInformation::btnSetAllUnhappy_Click,1,0,266/IL_0585
+277,FM_Editor.UserControls.contractsInformation::txt_enterEvent,9,0,266/IL_08EF 266/IL_0A1B 266/IL_0B6E 266/IL_0C1D 266/IL_0CCC 266/IL_0E09 266/IL_1AFF 266/IL_1BAE 266/IL_1C5D
+278,FM_Editor.UserControls.contractsInformation::txt_leaveEvent,9,0,266/IL_08D8 266/IL_0A04 266/IL_0B57 266/IL_0C06 266/IL_0CB5 266/IL_0DF2 266/IL_1AE8 266/IL_1B97 266/IL_1C46
+284,FM_Editor.UserControls.contractsInformation::cmbContrTransfStatus_SelectedIndexChanged,2,0,266/IL_072B 266/IL_0840
+285,FM_Editor.UserControls.contractsInformation::txtContrWage_TextChanged,1,1,266/IL_0B40
+286,FM_Editor.UserControls.contractsInformation::grpContractDetails_Enter,1,1,266/IL_04F8
+374,FM_Editor.UserControls.playersPositions::txt_enterEvent,25,0,371/IL_069F 371/IL_0771 371/IL_094E 371/IL_0A1D 371/IL_0AEC 371/IL_0BBB 371/IL_0C8D 371/IL_0D5C 371/IL_0E2E 371/IL_0EFD 371/IL_0FCF 371/IL_10A1 371/IL_1173 371/IL_1AA5 371/IL_1B74 371/IL_1C43 371/IL_1D15 371/IL_1DE4 371/IL_1EB6 371/IL_1F85 371/IL_2057 371/IL_2126 371/IL_21F8 371/IL_22CA 371/IL_239C
+375,FM_Editor.UserControls.playersPositions::txt_leaveEvent,25,0,371/IL_0688 371/IL_075A 371/IL_0937 371/IL_0A06 371/IL_0AD5 371/IL_0BA4 371/IL_0C76 371/IL_0D45 371/IL_0E17 371/IL_0EE6 371/IL_0FB8 371/IL_108A 371/IL_115C 371/IL_1A8E 371/IL_1B5D 371/IL_1C2C 371/IL_1CFE 371/IL_1DCD 371/IL_1E9F 371/IL_1F6E 371/IL_2040 371/IL_210F 371/IL_21E1 371/IL_22B3 371/IL_2385
+376,FM_Editor.UserControls.playersPositions::txt_validatedEvent,25,0,371/IL_0671 371/IL_0743 371/IL_0920 371/IL_09EF 371/IL_0ABE 371/IL_0B8D 371/IL_0C5F 371/IL_0D2E 371/IL_0E00 371/IL_0ECF 371/IL_0FA1 371/IL_1073 371/IL_1145 371/IL_1A77 371/IL_1B46 371/IL_1C15 371/IL_1CE7 371/IL_1DB6 371/IL_1E88 371/IL_1F57 371/IL_2029 371/IL_20F8 371/IL_21CA 371/IL_229C 371/IL_236E
+379,FM_Editor.UserControls.playersPositions::btnPositionAC_Click,1,0,371/IL_2AAA
+380,FM_Editor.UserControls.playersPositions::btnPositionMAE_Click,1,0,371/IL_2D05
+381,FM_Editor.UserControls.playersPositions::btnPositionMAC_Click,1,0,371/IL_2C3C
+382,FM_Editor.UserControls.playersPositions::btnPositionMAD_Click,1,0,371/IL_2B73
+383,FM_Editor.UserControls.playersPositions::btnPositionME_Click,1,0,371/IL_34EB
+384,FM_Editor.UserControls.playersPositions::btnPositionMC_Click,1,0,371/IL_3422
+385,FM_Editor.UserControls.playersPositions::btnPositionMD_Click,1,0,371/IL_3359
+386,FM_Editor.UserControls.playersPositions::btnPositionAlaE_Click,1,0,371/IL_31C4
+387,FM_Editor.UserControls.playersPositions::btnPositionAlaD_Click,1,0,371/IL_3032
+388,FM_Editor.UserControls.playersPositions::btnPositionMDC_Click,1,0,371/IL_30FB
+389,FM_Editor.UserControls.playersPositions::btnPositionDE_Click,1,0,371/IL_2F69
+390,FM_Editor.UserControls.playersPositions::btnPositionDD_Click,1,0,371/IL_2DD1
+391,FM_Editor.UserControls.playersPositions::btnPositionDC_Click,1,0,371/IL_2E9D
+392,FM_Editor.UserControls.playersPositions::btnPositionSw_Click,1,0,371/IL_3290
+393,FM_Editor.UserControls.playersPositions::btnPositionGK_Click,1,0,371/IL_35B7
+400,FM_Editor.UserControls.personInformation::txtMAX1000_enterEvent,5,0,397/IL_0494 397/IL_06AD 397/IL_16A6 397/IL_176E 397/IL_1836
+401,FM_Editor.UserControls.personInformation::txtMAX20_enterEvent,9,0,397/IL_03CE 397/IL_0ADD 397/IL_0BA3 397/IL_0C6C 397/IL_0D35 397/IL_103B 397/IL_1194 397/IL_140D 397/IL_14D3
+402,FM_Editor.UserControls.personInformation::txtMaxMin1000_enterEvent,1,0,397/IL_05E7
+403,FM_Editor.UserControls.personInformation::txtMoney_enterEvent,2,0,397/IL_075F 397/IL_0811
+404,FM_Editor.UserControls.personInformation::txt_enterEvent,6,0,397/IL_1A7A 397/IL_1B2C 397/IL_2213 397/IL_234B 397/IL_269B 397/IL_274D
+405,FM_Editor.UserControls.personInformation::txtMAX200_enterEvent,2,0,397/IL_18FF 397/IL_19C8
+406,FM_Editor.UserControls.personInformation::txt_leaveEvent,25,0,397/IL_03B7 397/IL_047D 397/IL_05D0 397/IL_0696 397/IL_0748 397/IL_07FA 397/IL_0AC6 397/IL_0B8C 397/IL_0C55 397/IL_0D1E 397/IL_1024 397/IL_117D 397/IL_13F6 397/IL_14BC 397/IL_168F 397/IL_1757 397/IL_181F 397/IL_18E8 397/IL_19B1 397/IL_1A63 397/IL_1B15 397/IL_21FC 397/IL_2334 397/IL_2684 397/IL_2736
+407,FM_Editor.UserControls.personInformation::txtMAX20_validatedEvent,9,0,397/IL_03A0 397/IL_0AAF 397/IL_0B75 397/IL_0C3E 397/IL_0D07 397/IL_100D 397/IL_1166 397/IL_13DF 397/IL_14A5
+408,FM_Editor.UserControls.personInformation::txtMAX200_validatedEvent,2,0,397/IL_18D1 397/IL_199A
+409,FM_Editor.UserControls.personInformation::txtMaxMin1000_validatedEvent,1,0,397/IL_05B9
+410,FM_Editor.UserControls.personInformation::txtMAX10000_validatedEvent,5,0,397/IL_0466 397/IL_067F 397/IL_1678 397/IL_1740 397/IL_1808
+416,FM_Editor.UserControls.personInformation::btnPlayerFirstName_Click,1,0,397/IL_2A97
+417,FM_Editor.UserControls.personInformation::btnPlayerLastName_Click,1,0,397/IL_2BCC
+418,FM_Editor.UserControls.personInformation::btnPlayerCommonName_Click,1,0,397/IL_2D01
+419,FM_Editor.UserControls.personInformation::personInformation_Load,1,1,397/IL_32C0
+424,FM_Editor.UserControls.personInformation::chk_Ban_CheckedChanged,1,0,397/IL_2E3A
+425,FM_Editor.UserControls.personInformation::chk_Injury_CheckedChanged,1,0,397/IL_2EF0
+483,FM_Editor.searchForm::searchForm_Load,1,1,498/IL_04AE
+484,FM_Editor.searchForm::btnSearch_Click,1,0,498/IL_01AA
+494,FM_Editor.searchForm::listSearchResult_SelectedIndexChanged,1,1,498/IL_0393
+495,FM_Editor.searchForm::btnOK_Click,1,0,498/IL_025C
+496,FM_Editor.searchForm::btnReject_Click,1,0,498/IL_031A
+543,FM_Editor.UserControls.relation::relation_Leave,1,0,561/IL_0460
+544,FM_Editor.UserControls.relation::relation_Enter,1,0,561/IL_0472
+547,FM_Editor.UserControls.relation::relation_Load,1,1,561/IL_044E
+548,FM_Editor.UserControls.relation::cmbType_SelectedIndexChanged,1,0,561/IL_00D3
+549,FM_Editor.UserControls.relation::btnSelect_Click,1,0,561/IL_0246
+558,FM_Editor.UserControls.relation::txtMAX100_enterEvent,1,0,561/IL_0316
+559,FM_Editor.UserControls.relation::txtMAX100_validatedEvent,1,0,561/IL_02FF
+566,FM_Editor.UserControls.clubInformation::txtMoney_enterEvent,5,0,563/IL_04D3 563/IL_059C 563/IL_0665 563/IL_07F7 563/IL_08BC
+567,FM_Editor.UserControls.clubInformation::txtMAX200000_enterEvent,3,0,563/IL_1076 563/IL_13C6 563/IL_1795
+568,FM_Editor.UserControls.clubInformation::txtMAX20_enterEvent,3,0,563/IL_153A 563/IL_15FC 563/IL_16C2
+569,FM_Editor.UserControls.clubInformation::txtMAX100_enterEvent,1,0,563/IL_072E
+570,FM_Editor.UserControls.clubInformation::txt_enterEvent,2,1,563/IL_1257 563/IL_1475
+571,FM_Editor.UserControls.clubInformation::txt_leaveEvent,14,0,563/IL_04A5 563/IL_056E 563/IL_0637 563/IL_0717 563/IL_07C9 563/IL_088E 563/IL_105F 563/IL_1240 563/IL_13AF 563/IL_145E 563/IL_1523 563/IL_15E5 563/IL_16AB 563/IL_177E
+572,FM_Editor.UserControls.clubInformation::txtMAX200000_validatedEvent,3,0,563/IL_1048 563/IL_1398 563/IL_1767
+573,FM_Editor.UserControls.clubInformation::txtMAX20_validatedEvent,3,0,563/IL_150C 563/IL_15CE 563/IL_1694
+574,FM_Editor.UserControls.clubInformation::txtNumericOnly_KeyPressEvent,5,0,563/IL_04BC 563/IL_0585 563/IL_064E 563/IL_07E0 563/IL_08A5
+575,FM_Editor.UserControls.clubInformation::txtMAX100_validatedEvent,1,0,563/IL_0700
+1080,FM_Editor.UserControls.cloneCenter::cloneCenter_Load,1,0,1088/IL_06CB
+1084,FM_Editor.UserControls.cloneCenter::btnCloneCentAddPlayer_Click,1,0,1088/IL_0512
+1085,FM_Editor.UserControls.cloneCenter::btnClone_Click,1,0,1088/IL_03AA
+1086,FM_Editor.UserControls.cloneCenter::btnCloneCentRemPlayer_Click,1,0,1088/IL_0458
+1115,FM_Editor.UserControls.playersAttributes::txt_enterEvent,55,0,1112/IL_08A4 1112/IL_0967 1112/IL_0A2A 1112/IL_0AED 1112/IL_0BB3 1112/IL_0C76 1112/IL_0D3C 1112/IL_0DFF 1112/IL_0EC5 1112/IL_0F8B 1112/IL_1051 1112/IL_1B0F 1112/IL_1BD5 1112/IL_1C98 1112/IL_1D61 1112/IL_1E24 1112/IL_1EED 1112/IL_1FB0 1112/IL_2076 1112/IL_2139 1112/IL_21FF 1112/IL_22C2 1112/IL_2388 1112/IL_244E 1112/IL_2514 1112/IL_25D7 1112/IL_269D 1112/IL_2763 1112/IL_2829 1112/IL_363E 1112/IL_3700 1112/IL_37C2 1112/IL_3888 1112/IL_394A 1112/IL_3A10 1112/IL_3AD2 1112/IL_3B98 1112/IL_3C61 1112/IL_3D26 1112/IL_3DE8 1112/IL_3EAD 1112/IL_3F73 1112/IL_4039 1112/IL_532E 1112/IL_53F0 1112/IL_54B2 1112/IL_5574 1112/IL_5636 1112/IL_56FC 1112/IL_57BE 1112/IL_5883 1112/IL_5945 1112/IL_5A0A 1112/IL_5AD0 1112/IL_5B96
+1116,FM_Editor.UserControls.playersAttributes::txt_leaveEvent,55,0,1112/IL_088D 1112/IL_0950 1112/IL_0A13 1112/IL_0AD6 1112/IL_0B9C 1112/IL_0C5F 1112/IL_0D25 1112/IL_0DE8 1112/IL_0EAE 1112/IL_0F74 1112/IL_103A 1112/IL_1AF8 1112/IL_1BBE 1112/IL_1C81 1112/IL_1D4A 1112/IL_1E0D 1112/IL_1ED6 1112/IL_1F99 1112/IL_205F 1112/IL_2122 1112/IL_21E8 1112/IL_22AB 1112/IL_2371 1112/IL_2437 1112/IL_24FD 1112/IL_25C0 1112/IL_2686 1112/IL_274C 1112/IL_2812 1112/IL_3627 1112/IL_36E9 1112/IL_37AB 1112/IL_3871 1112/IL_3933 1112/IL_39F9 1112/IL_3ABB 1112/IL_3B81 1112/IL_3C4A 1112/IL_3D0F 1112/IL_3DD1 1112/IL_3E96 1112/IL_3F5C 1112/IL_4022 1112/IL_5317 1112/IL_53D9 1112/IL_549B 1112/IL_555D 1112/IL_561F 1112/IL_56E5 1112/IL_57A7 1112/IL_586C 1112/IL_592E 1112/IL_59F3 1112/IL_5AB9 1112/IL_5B7F
+1117,FM_Editor.UserControls.playersAttributes::txt_validatedEvent,55,0,1112/IL_0876 1112/IL_0939 1112/IL_09FC 1112/IL_0ABF 1112/IL_0B85 1112/IL_0C48 1112/IL_0D0E 1112/IL_0DD1 1112/IL_0E97 1112/IL_0F5D 1112/IL_1023 1112/IL_1AE1 1112/IL_1BA7 1112/IL_1C6A 1112/IL_1D33 1112/IL_1DF6 1112/IL_1EBF 1112/IL_1F82 1112/IL_2048 1112/IL_210B 1112/IL_21D1 1112/IL_2294 1112/IL_235A 1112/IL_2420 1112/IL_24E6 1112/IL_25A9 1112/IL_266F 1112/IL_2735 1112/IL_27FB 1112/IL_3610 1112/IL_36D2 1112/IL_3794 1112/IL_385A 1112/IL_391C 1112/IL_39E2 1112/IL_3AA4 1112/IL_3B6A 1112/IL_3C33 1112/IL_3CF8 1112/IL_3DBA 1112/IL_3E7F 1112/IL_3F45 1112/IL_400B 1112/IL_5300 1112/IL_53C2 1112/IL_5484 1112/IL_5546 1112/IL_5608 1112/IL_56CE 1112/IL_5790 1112/IL_5855 1112/IL_5917 1112/IL_59DC 1112/IL_5AA2 1112/IL_5B68
+1120,FM_Editor.UserControls.playersAttributes::playersAttributes_Load,1,1,1112/IL_6336
+1123,FM_Editor.UserControls.playersAttributes::btnPlayerLegend_Click,1,0,1112/IL_4924
+1125,FM_Editor.UserControls.playersAttributes::btnPlayerWClass_Click,1,0,1112/IL_4A0D
+1126,FM_Editor.UserControls.playersAttributes::btnPlayerInter_Click,1,0,1112/IL_4BDF
+1127,FM_Editor.UserControls.playersAttributes::btnPlayerPro_Click,1,0,1112/IL_4AF6
+1128,FM_Editor.UserControls.playersAttributes::btnPlayerAverage_Click,1,0,1112/IL_4F83
+1129,FM_Editor.UserControls.playersAttributes::btnPlayerPoor_Click,1,0,1112/IL_4E9A
+1130,FM_Editor.UserControls.playersAttributes::btnPlayerVeryPoor_Click,1,0,1112/IL_4DB1
+1131,FM_Editor.UserControls.playersAttributes::btnPlayerIncOne_Click,1,0,1112/IL_506C
+1132,FM_Editor.UserControls.playersAttributes::btnPlayerDecOne_Click,1,0,1112/IL_4CC8
+1141,FMRTE.UserControls.clubsPlayers::cmbTeams_SelectedIndexChanged,1,0,1136/IL_067C
+1142,FMRTE.UserControls.clubsPlayers::dataPlayers_CellDoubleClick,1,0,1136/IL_0386
+1143,FMRTE.UserControls.clubsPlayers::btnListAll_Click,1,0,1136/IL_06F5
+1144,FMRTE.UserControls.clubsPlayers::btnHealAll_Click,1,0,1136/IL_076E
+1145,FMRTE.UserControls.clubsPlayers::btnUnbanAll_Click,1,0,1136/IL_07E7
+1146,FMRTE.UserControls.clubsPlayers::btnInspireTeam_Click,1,0,1136/IL_0860
+1150,FM_Editor.UserControls.relations::relations_Load,1,1,1148/IL_01FE

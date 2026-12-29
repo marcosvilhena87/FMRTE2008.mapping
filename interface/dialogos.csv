@@ -1,0 +1,14 @@
+rid,metodo,IL_modal,IL_dispose
+168,FMRTE.frmMain::btnOptions_Click,IL_000D,IL_003B IL_0064
+228,FM_Editor.UserControls.clubsAffiliations::btnSearchMainClub_Click,IL_0033,
+229,FM_Editor.UserControls.clubsAffiliations::btnSearchOtherClub_Click,IL_0033,
+257,FM_Editor.UserControls.staffInformation::btnPlayerFirstName_Click,IL_0033,
+258,FM_Editor.UserControls.staffInformation::btnPlayerLastName_Click,IL_0033,
+259,FM_Editor.UserControls.staffInformation::btnPlayerCommonName_Click,IL_0033,
+416,FM_Editor.UserControls.personInformation::btnPlayerFirstName_Click,IL_0033,
+417,FM_Editor.UserControls.personInformation::btnPlayerLastName_Click,IL_0033,
+418,FM_Editor.UserControls.personInformation::btnPlayerCommonName_Click,IL_0033,
+550,FM_Editor.UserControls.relation::searchPlayer,IL_0033,
+551,FM_Editor.UserControls.relation::searchNation,IL_0033,
+552,FM_Editor.UserControls.relation::searchClub,IL_002C,
+1084,FM_Editor.UserControls.cloneCenter::btnCloneCentAddPlayer_Click,IL_0033,

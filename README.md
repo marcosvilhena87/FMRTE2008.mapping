@@ -2,6 +2,10 @@
 
 Este repositório documenta como o editor [FMRTE2008](https://github.com/marcosvilhena87/FMRTE2008) se organiza internamente e como suas rotinas se relacionam. O executável original é a fonte primária. A reconstrução modernizada e os testes em partidas pertencem a projetos separados.
 
+## [Fase 00.4 — Desassemblagem e rastreabilidade CIL](cil/README.md)
+
+A [matriz de 1.421 métodos](cil/matriz.csv) liga as [76.520 instruções](cil/listagens) aos [chamadores e campos](cil/vinculos.csv), [blocos de controle](cil/blocos.csv) e [tratadores de exceção](cil/excecoes.csv). O relatório documenta a ligação do botão de carregamento e a edição individual e coletiva de lesões e suspensões.
+
 ## [Fase 00.3 — Arquitetura interna](arquitetura/README.md)
 
 Consulte os [100 tipos classificados](arquitetura/tipos.csv), as sete vistas do diagrama de classes, os [vínculos entre tipos](arquitetura/dependencias.csv) e a [análise de ciclos](arquitetura/README.md#dependências-circulares). Os dados incluem evidências extraídas dos 1.375 corpos CIL.

@@ -1,0 +1,139 @@
+rid,token,nome,assinatura,acesso,instrucoes,listagem
+8,0x06000008,FM_Editor.UserControls.playersPrefMoves::Dispose,instance void Dispose(bool disposing),protected,12,listagens/0001.il
+9,0x06000009,FM_Editor.UserControls.playersPrefMoves::InitializeComponent,instance void InitializeComponent(),private,865,listagens/0001.il
+10,0x0600000A,FM_Editor.UserControls.playersPrefMoves::.ctor,instance void .ctor(),public,5,listagens/0001.il
+11,0x0600000B,FM_Editor.UserControls.playersPrefMoves::btnSelectAllPrefMoves_Click,"instance void btnSelectAllPrefMoves_Click(object sender, class System.EventArgs e)",private,3,listagens/0001.il
+12,0x0600000C,FM_Editor.UserControls.playersPrefMoves::btnDeselectAllPrefMoves_Click,"instance void btnDeselectAllPrefMoves_Click(object sender, class System.EventArgs e)",private,3,listagens/0001.il
+13,0x0600000D,FM_Editor.UserControls.playersPrefMoves::selectAll,instance void selectAll(),private,19,listagens/0001.il
+14,0x0600000E,FM_Editor.UserControls.playersPrefMoves::deselectAll,instance void deselectAll(),private,19,listagens/0001.il
+15,0x0600000F,FM_Editor.UserControls.playersPrefMoves::getPrefMovesValue,instance int64 getPrefMovesValue(),public,58,listagens/0001.il
+16,0x06000010,FM_Editor.UserControls.playersPrefMoves::setPrefMovesValue,instance void setPrefMovesValue(int64 val),public,27,listagens/0001.il
+17,0x06000011,FM_Editor.UserControls.playersPrefMoves::fillPrefMoves,instance void fillPrefMoves(),private,347,listagens/0001.il
+18,0x06000012,FM_Editor.UserControls.playersPrefMoves::initPlayersPrefMoves,instance void initPlayersPrefMoves(),public,23,listagens/0001.il
+19,0x06000013,FM_Editor.UserControls.playersPrefMoves::load,instance void load(int32 index),public,33,listagens/0001.il
+20,0x06000014,FM_Editor.UserControls.playersPrefMoves::save,instance void save(),public,10,listagens/0001.il
+21,0x06000015,FM_Editor.UserControls.playersPrefMoves::BitArrayToByteArray,instance uint8[] BitArrayToByteArray(class System.Collections.BitArray bits),private,68,listagens/0001.il
+22,0x06000016,FM_Editor.UserControls.playersPrefMoves::btnPresetIker_Click,"instance void btnPresetIker_Click(object sender, class System.EventArgs e)",private,4,listagens/0001.il
+23,0x06000017,FM_Editor.UserControls.playersPrefMoves::btnPresetDaniAlves_Click,"instance void btnPresetDaniAlves_Click(object sender, class System.EventArgs e)",private,4,listagens/0001.il
+24,0x06000018,FM_Editor.UserControls.playersPrefMoves::btnPresetCarvalho_Click,"instance void btnPresetCarvalho_Click(object sender, class System.EventArgs e)",private,5,listagens/0001.il
+25,0x06000019,FM_Editor.UserControls.playersPrefMoves::btnPresetTerry_Click,"instance void btnPresetTerry_Click(object sender, class System.EventArgs e)",private,4,listagens/0001.il
+26,0x0600001A,FM_Editor.UserControls.playersPrefMoves::btnPresetFabregas_Click,"instance void btnPresetFabregas_Click(object sender, class System.EventArgs e)",private,5,listagens/0001.il
+27,0x0600001B,FM_Editor.UserControls.playersPrefMoves::btnPresetKaka_Click,"instance void btnPresetKaka_Click(object sender, class System.EventArgs e)",private,5,listagens/0001.il
+28,0x0600001C,FM_Editor.UserControls.playersPrefMoves::btnPresetRonaldo_Click,"instance void btnPresetRonaldo_Click(object sender, class System.EventArgs e)",private,4,listagens/0001.il
+29,0x0600001D,FM_Editor.UserControls.playersPrefMoves::btnPresetMessi_Click,"instance void btnPresetMessi_Click(object sender, class System.EventArgs e)",private,4,listagens/0001.il
+30,0x0600001E,FM_Editor.UserControls.playersPrefMoves::btnPresetRooney_Click,"instance void btnPresetRooney_Click(object sender, class System.EventArgs e)",private,5,listagens/0001.il
+110,0x0600006E,FMRTE.frmMain::fillTreeView,"instance void fillTreeView(int32 ind, char type)",public,961,listagens/0101.il
+131,0x06000083,FMRTE.frmMain::btnSave_Click,"instance void btnSave_Click(object sender, class System.EventArgs e)",private,36,listagens/0101.il
+396,0x0600018C,FM_Editor.UserControls.personInformation::Dispose,instance void Dispose(bool disposing),protected,15,listagens/0351.il
+397,0x0600018D,FM_Editor.UserControls.personInformation::InitializeComponent,instance void InitializeComponent(),private,3641,listagens/0351.il
+398,0x0600018E,FM_Editor.UserControls.personInformation::.ctor,instance void .ctor(),public,5,listagens/0351.il
+399,0x0600018F,FM_Editor.UserControls.personInformation::fillNationsCombo,instance void fillNationsCombo(),private,58,listagens/0351.il
+400,0x06000190,FM_Editor.UserControls.personInformation::txtMAX1000_enterEvent,"instance void txtMAX1000_enterEvent(object sender, class System.EventArgs e)",private,21,listagens/0351.il
+401,0x06000191,FM_Editor.UserControls.personInformation::txtMAX20_enterEvent,"instance void txtMAX20_enterEvent(object sender, class System.EventArgs e)",private,21,listagens/0401.il
+402,0x06000192,FM_Editor.UserControls.personInformation::txtMaxMin1000_enterEvent,"instance void txtMaxMin1000_enterEvent(object sender, class System.EventArgs e)",private,21,listagens/0401.il
+403,0x06000193,FM_Editor.UserControls.personInformation::txtMoney_enterEvent,"instance void txtMoney_enterEvent(object sender, class System.EventArgs e)",private,23,listagens/0401.il
+404,0x06000194,FM_Editor.UserControls.personInformation::txt_enterEvent,"instance void txt_enterEvent(object sender, class System.EventArgs e)",private,18,listagens/0401.il
+405,0x06000195,FM_Editor.UserControls.personInformation::txtMAX200_enterEvent,"instance void txtMAX200_enterEvent(object sender, class System.EventArgs e)",private,21,listagens/0401.il
+406,0x06000196,FM_Editor.UserControls.personInformation::txt_leaveEvent,"instance void txt_leaveEvent(object sender, class System.EventArgs e)",private,18,listagens/0401.il
+407,0x06000197,FM_Editor.UserControls.personInformation::txtMAX20_validatedEvent,"instance void txtMAX20_validatedEvent(object sender, class System.EventArgs e)",private,32,listagens/0401.il
+408,0x06000198,FM_Editor.UserControls.personInformation::txtMAX200_validatedEvent,"instance void txtMAX200_validatedEvent(object sender, class System.EventArgs e)",private,32,listagens/0401.il
+409,0x06000199,FM_Editor.UserControls.personInformation::txtMaxMin1000_validatedEvent,"instance void txtMaxMin1000_validatedEvent(object sender, class System.EventArgs e)",private,32,listagens/0401.il
+410,0x0600019A,FM_Editor.UserControls.personInformation::txtMAX10000_validatedEvent,"instance void txtMAX10000_validatedEvent(object sender, class System.EventArgs e)",private,32,listagens/0401.il
+411,0x0600019B,FM_Editor.UserControls.personInformation::colorizeAllTexts,instance void colorizeAllTexts(class System.Windows.Forms.Control obj),public,128,listagens/0401.il
+412,0x0600019C,FM_Editor.UserControls.personInformation::colorizeTextBox,instance void colorizeTextBox(object sender),private,45,listagens/0401.il
+413,0x0600019D,FM_Editor.UserControls.personInformation::colorizeTextBoxMAXMIN1000,instance void colorizeTextBoxMAXMIN1000(object sender),private,45,listagens/0401.il
+414,0x0600019E,FM_Editor.UserControls.personInformation::colorizeTextBoxMAX10000,instance void colorizeTextBoxMAX10000(object sender),private,45,listagens/0401.il
+415,0x0600019F,FM_Editor.UserControls.personInformation::colorizeTextBoxMAX200,instance void colorizeTextBoxMAX200(object sender),private,45,listagens/0401.il
+416,0x060001A0,FM_Editor.UserControls.personInformation::btnPlayerFirstName_Click,"instance void btnPlayerFirstName_Click(object sender, class System.EventArgs e)",private,34,listagens/0401.il
+417,0x060001A1,FM_Editor.UserControls.personInformation::btnPlayerLastName_Click,"instance void btnPlayerLastName_Click(object sender, class System.EventArgs e)",private,34,listagens/0401.il
+418,0x060001A2,FM_Editor.UserControls.personInformation::btnPlayerCommonName_Click,"instance void btnPlayerCommonName_Click(object sender, class System.EventArgs e)",private,34,listagens/0401.il
+419,0x060001A3,FM_Editor.UserControls.personInformation::personInformation_Load,"instance void personInformation_Load(object sender, class System.EventArgs e)",private,1,listagens/0401.il
+420,0x060001A4,FM_Editor.UserControls.personInformation::loadLang,instance void loadLang(),public,18,listagens/0401.il
+421,0x060001A5,FM_Editor.UserControls.personInformation::unLoad,instance void unLoad(),public,26,listagens/0401.il
+422,0x060001A6,FM_Editor.UserControls.personInformation::load,instance void load(int32 ind),public,554,listagens/0401.il
+423,0x060001A7,FM_Editor.UserControls.personInformation::save,instance void save(),public,105,listagens/0401.il
+424,0x060001A8,FM_Editor.UserControls.personInformation::chk_Ban_CheckedChanged,"instance void chk_Ban_CheckedChanged(object sender, class System.EventArgs e)",private,7,listagens/0401.il
+425,0x060001A9,FM_Editor.UserControls.personInformation::chk_Injury_CheckedChanged,"instance void chk_Injury_CheckedChanged(object sender, class System.EventArgs e)",private,7,listagens/0401.il
+597,0x06000255,FM_Editor.ScanFunctions::readByteValue,static uint8 readByteValue(int32 ptr),public,26,listagens/0551.il
+598,0x06000256,FM_Editor.ScanFunctions::read16BitsValue,static int16 read16BitsValue(int32 ptr),public,26,listagens/0551.il
+599,0x06000257,FM_Editor.ScanFunctions::read32BitsValue,static int32 read32BitsValue(int32 ptr),public,26,listagens/0551.il
+601,0x06000259,FM_Editor.ScanFunctions::read64BitsValue,static int64 read64BitsValue(int32 ptr),public,26,listagens/0601.il
+602,0x0600025A,FM_Editor.ScanFunctions::save64BitsValue,"static int32 save64BitsValue(int32 ptr, int64 value)",public,20,listagens/0601.il
+603,0x0600025B,FM_Editor.ScanFunctions::save32BitsValue,"static int32 save32BitsValue(int32 ptr, int32 value)",public,20,listagens/0601.il
+604,0x0600025C,FM_Editor.ScanFunctions::save16BitsValue,"static int32 save16BitsValue(int32 ptr, int16 value)",public,20,listagens/0601.il
+605,0x0600025D,FM_Editor.ScanFunctions::saveByteValue,"static int32 saveByteValue(int32 ptr, uint8 value)",public,20,listagens/0601.il
+641,0x06000281,FM_Editor.Config::.ctor,instance void .ctor(),public,15,listagens/0601.il
+644,0x06000284,FM_Editor.Config::get_Currency,instance valuetype FM_Editor.GameCurrencies get_Currency(),public,3,listagens/0601.il
+645,0x06000285,FM_Editor.Config::set_Currency,instance void set_Currency(valuetype FM_Editor.GameCurrencies value),public,4,listagens/0601.il
+674,0x060002A2,FMRTE.GameClasses.PlayerInfo::get_PrefMoves,instance int64 get_PrefMoves(),public,3,listagens/0651.il
+675,0x060002A3,FMRTE.GameClasses.PlayerInfo::set_PrefMoves,instance void set_PrefMoves(int64 value),public,4,listagens/0651.il
+676,0x060002A4,FMRTE.GameClasses.PlayerInfo::get_Fitness,instance int16 get_Fitness(),public,3,listagens/0651.il
+677,0x060002A5,FMRTE.GameClasses.PlayerInfo::set_Fitness,instance void set_Fitness(int16 value),public,4,listagens/0651.il
+678,0x060002A6,FMRTE.GameClasses.PlayerInfo::get_MatchEx,instance int16 get_MatchEx(),public,3,listagens/0651.il
+679,0x060002A7,FMRTE.GameClasses.PlayerInfo::set_MatchEx,instance void set_MatchEx(int16 value),public,4,listagens/0651.il
+680,0x060002A8,FMRTE.GameClasses.PlayerInfo::get_Jadeness,instance int16 get_Jadeness(),public,3,listagens/0651.il
+681,0x060002A9,FMRTE.GameClasses.PlayerInfo::set_Jadeness,instance void set_Jadeness(int16 value),public,4,listagens/0651.il
+682,0x060002AA,FMRTE.GameClasses.PlayerInfo::get_HomeRep,instance int16 get_HomeRep(),public,3,listagens/0651.il
+683,0x060002AB,FMRTE.GameClasses.PlayerInfo::set_HomeRep,instance void set_HomeRep(int16 value),public,4,listagens/0651.il
+684,0x060002AC,FMRTE.GameClasses.PlayerInfo::get_CurRep,instance int16 get_CurRep(),public,3,listagens/0651.il
+685,0x060002AD,FMRTE.GameClasses.PlayerInfo::set_CurRep,instance void set_CurRep(int16 value),public,4,listagens/0651.il
+686,0x060002AE,FMRTE.GameClasses.PlayerInfo::get_WorldRep,instance int16 get_WorldRep(),public,3,listagens/0651.il
+687,0x060002AF,FMRTE.GameClasses.PlayerInfo::set_WorldRep,instance void set_WorldRep(int16 value),public,4,listagens/0651.il
+688,0x060002B0,FMRTE.GameClasses.PlayerInfo::get_Ca,instance int16 get_Ca(),public,3,listagens/0651.il
+689,0x060002B1,FMRTE.GameClasses.PlayerInfo::set_Ca,instance void set_Ca(int16 value),public,4,listagens/0651.il
+690,0x060002B2,FMRTE.GameClasses.PlayerInfo::get_Pa,instance int16 get_Pa(),public,3,listagens/0651.il
+691,0x060002B3,FMRTE.GameClasses.PlayerInfo::set_Pa,instance void set_Pa(int16 value),public,4,listagens/0651.il
+692,0x060002B4,FMRTE.GameClasses.PlayerInfo::get_Peso,instance int16 get_Peso(),public,3,listagens/0651.il
+693,0x060002B5,FMRTE.GameClasses.PlayerInfo::set_Peso,instance void set_Peso(int16 value),public,4,listagens/0651.il
+694,0x060002B6,FMRTE.GameClasses.PlayerInfo::get_Altura,instance int16 get_Altura(),public,3,listagens/0651.il
+695,0x060002B7,FMRTE.GameClasses.PlayerInfo::set_Altura,instance void set_Altura(int16 value),public,4,listagens/0651.il
+696,0x060002B8,FMRTE.GameClasses.PlayerInfo::get_Morale,instance uint8 get_Morale(),public,3,listagens/0651.il
+697,0x060002B9,FMRTE.GameClasses.PlayerInfo::set_Morale,instance void set_Morale(uint8 value),public,4,listagens/0651.il
+698,0x060002BA,FMRTE.GameClasses.PlayerInfo::get_Value,instance int32 get_Value(),public,3,listagens/0651.il
+699,0x060002BB,FMRTE.GameClasses.PlayerInfo::set_Value,instance void set_Value(int32 value),public,4,listagens/0651.il
+700,0x060002BC,FMRTE.GameClasses.PlayerInfo::get_AskValue,instance int32 get_AskValue(),public,3,listagens/0651.il
+701,0x060002BD,FMRTE.GameClasses.PlayerInfo::set_AskValue,instance void set_AskValue(int32 value),public,4,listagens/0701.il
+702,0x060002BE,FMRTE.GameClasses.PlayerInfo::get_DiaMesNasc,instance int16 get_DiaMesNasc(),public,3,listagens/0701.il
+703,0x060002BF,FMRTE.GameClasses.PlayerInfo::set_DiaMesNasc,instance void set_DiaMesNasc(int16 value),public,4,listagens/0701.il
+704,0x060002C0,FMRTE.GameClasses.PlayerInfo::get_AnoNasc,instance int16 get_AnoNasc(),public,3,listagens/0701.il
+705,0x060002C1,FMRTE.GameClasses.PlayerInfo::set_AnoNasc,instance void set_AnoNasc(int16 value),public,4,listagens/0701.il
+706,0x060002C2,FMRTE.GameClasses.PlayerInfo::get_IntCaps,instance uint8 get_IntCaps(),public,3,listagens/0701.il
+707,0x060002C3,FMRTE.GameClasses.PlayerInfo::set_IntCaps,instance void set_IntCaps(uint8 value),public,4,listagens/0701.il
+708,0x060002C4,FMRTE.GameClasses.PlayerInfo::get_IntGoals,instance uint8 get_IntGoals(),public,3,listagens/0701.il
+709,0x060002C5,FMRTE.GameClasses.PlayerInfo::set_IntGoals,instance void set_IntGoals(uint8 value),public,4,listagens/0701.il
+710,0x060002C6,FMRTE.GameClasses.PlayerInfo::get_SubCaps,instance uint8 get_SubCaps(),public,3,listagens/0701.il
+711,0x060002C7,FMRTE.GameClasses.PlayerInfo::set_SubCaps,instance void set_SubCaps(uint8 value),public,4,listagens/0701.il
+712,0x060002C8,FMRTE.GameClasses.PlayerInfo::get_SubGoals,instance uint8 get_SubGoals(),public,3,listagens/0701.il
+713,0x060002C9,FMRTE.GameClasses.PlayerInfo::set_SubGoals,instance void set_SubGoals(uint8 value),public,4,listagens/0701.il
+714,0x060002CA,FMRTE.GameClasses.PlayerInfo::.ctor,"instance void .ctor(int32 ptr, int8 t)",public,9,listagens/0701.il
+715,0x060002CB,FMRTE.GameClasses.PlayerInfo::loadPlayerInfo,instance void loadPlayerInfo(int32 ptr),public,249,listagens/0701.il
+716,0x060002CC,FMRTE.GameClasses.PlayerInfo::savePlayerInfo,instance void savePlayerInfo(),public,326,listagens/0701.il
+747,0x060002EB,FMRTE.GameClasses.Player::loadPlayer,"instance void loadPlayer(int32 ptr, bool infoOnly)",public,239,listagens/0701.il
+749,0x060002ED,FMRTE.GameClasses.Player::savePlayer,instance void savePlayer(),public,105,listagens/0701.il
+1085,0x0600043D,FM_Editor.UserControls.cloneCenter::btnClone_Click,"instance void btnClone_Click(object sender, class System.EventArgs e)",private,273,listagens/1051.il
+1093,0x06000445,FMRTE.GameClasses.Common::poundToEuro,static int32 poundToEuro(int32 pound),public,9,listagens/1051.il
+1094,0x06000446,FMRTE.GameClasses.Common::poundToDollar,static int32 poundToDollar(int32 pound),public,9,listagens/1051.il
+1095,0x06000447,FMRTE.GameClasses.Common::euroToPound,static int32 euroToPound(int32 euro),internal,9,listagens/1051.il
+1096,0x06000448,FMRTE.GameClasses.Common::dollarToPound,static int32 dollarToPound(int32 dollar),internal,9,listagens/1051.il
+1097,0x06000449,FMRTE.GameClasses.Common::dataCalculation,"static void dataCalculation(int32 ano, int32 diaMes, int32& mes, int32& dia)",public,19,listagens/1051.il
+1099,0x0600044B,FMRTE.GameClasses.Common::getCurrentTimeStamp,static valuetype System.DateTime getCurrentTimeStamp(),public,103,listagens/1051.il
+1101,0x0600044D,FMRTE.GameClasses.Common::.cctor,static void .cctor(),private,5,listagens/1101.il
+1123,0x06000463,FM_Editor.UserControls.playersAttributes::btnPlayerLegend_Click,"instance void btnPlayerLegend_Click(object sender, class System.EventArgs e)",private,28,listagens/1101.il
+1124,0x06000464,FM_Editor.UserControls.playersAttributes::changeCAandPA,"instance void changeCAandPA(int16 ca, int16 pa)",private,42,listagens/1101.il
+1125,0x06000465,FM_Editor.UserControls.playersAttributes::btnPlayerWClass_Click,"instance void btnPlayerWClass_Click(object sender, class System.EventArgs e)",private,28,listagens/1101.il
+1126,0x06000466,FM_Editor.UserControls.playersAttributes::btnPlayerInter_Click,"instance void btnPlayerInter_Click(object sender, class System.EventArgs e)",private,28,listagens/1101.il
+1127,0x06000467,FM_Editor.UserControls.playersAttributes::btnPlayerPro_Click,"instance void btnPlayerPro_Click(object sender, class System.EventArgs e)",private,28,listagens/1101.il
+1128,0x06000468,FM_Editor.UserControls.playersAttributes::btnPlayerAverage_Click,"instance void btnPlayerAverage_Click(object sender, class System.EventArgs e)",private,28,listagens/1101.il
+1129,0x06000469,FM_Editor.UserControls.playersAttributes::btnPlayerPoor_Click,"instance void btnPlayerPoor_Click(object sender, class System.EventArgs e)",private,18,listagens/1101.il
+1130,0x0600046A,FM_Editor.UserControls.playersAttributes::btnPlayerVeryPoor_Click,"instance void btnPlayerVeryPoor_Click(object sender, class System.EventArgs e)",private,18,listagens/1101.il
+1141,0x06000475,FMRTE.UserControls.clubsPlayers::cmbTeams_SelectedIndexChanged,"instance void cmbTeams_SelectedIndexChanged(object sender, class System.EventArgs e)",private,266,listagens/1101.il
+1146,0x0600047A,FMRTE.UserControls.clubsPlayers::btnInspireTeam_Click,"instance void btnInspireTeam_Click(object sender, class System.EventArgs e)",private,117,listagens/1101.il
+1405,0x0600057D,FM_Editor.MemoryScanner.ProcessMemoryReader::.ctor,instance void .ctor(),public,6,listagens/1401.il
+1406,0x0600057E,FM_Editor.MemoryScanner.ProcessMemoryReader::get_ReadProcess,instance class System.Diagnostics.Process get_ReadProcess(),public,3,listagens/1401.il
+1407,0x0600057F,FM_Editor.MemoryScanner.ProcessMemoryReader::set_ReadProcess,instance void set_ReadProcess(class System.Diagnostics.Process value),public,4,listagens/1401.il
+1408,0x06000580,FM_Editor.MemoryScanner.ProcessMemoryReader::getMemRange,"static void getMemRange(int32 first, int32 last, native int m_hProcess)",public,58,listagens/1401.il
+1409,0x06000581,FM_Editor.MemoryScanner.ProcessMemoryReader::OpenProcess,instance void OpenProcess(),public,11,listagens/1401.il
+1410,0x06000582,FM_Editor.MemoryScanner.ProcessMemoryReader::CloseHandle,instance void CloseHandle(),public,20,listagens/1401.il
+1411,0x06000583,FM_Editor.MemoryScanner.ProcessMemoryReader::ReadProcessMemory,"instance uint8[] ReadProcessMemory(native int MemoryAddress, uint32 bytesToRead, int32& bytesRead)",public,20,listagens/1401.il
+1412,0x06000584,FM_Editor.MemoryScanner.ProcessMemoryReader::WriteProcessMemoryByte,"instance void WriteProcessMemoryByte(native int MemoryAddress, uint8[] bytesToWrite, int32& bytesWritten)",public,17,listagens/1401.il
+1413,0x06000585,FM_Editor.MemoryScanner.ProcessMemoryReader::WriteProcessMemory,"instance void WriteProcessMemory(native int MemoryAddress, uint8[] bytesToWrite, int32& bytesWritten)",public,15,listagens/1401.il

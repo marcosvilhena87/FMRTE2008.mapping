@@ -2,6 +2,10 @@
 
 Este repositório documenta como o editor [FMRTE2008](https://github.com/marcosvilhena87/FMRTE2008) se organiza internamente e como suas rotinas se relacionam. O executável original é a fonte primária. A reconstrução modernizada e os testes em partidas pertencem a projetos separados.
 
+## [Fase 04.7 — LoanContract](player/emprestimo/README.md)
+
+A [identificação nativa na build 52395](player/emprestimo/rtti.csv) explica a constante 22335388. A [auditoria](player/emprestimo/auditoria.csv) acompanha os ponteiros, as leituras e as gravações de empréstimo nos quatro perfis do editor.
+
 ## [Fase 04.6 — Contract](player/contrato/README.md)
 
 A [estrutura contratual](player/contrato/estrutura.csv) e a [auditoria por build e caminho](player/contrato/auditoria.csv) distinguem o contrato principal do empréstimo. O relatório acompanha salários, datas, bonificações e o salvamento da comissão técnica.

@@ -1,0 +1,226 @@
+rid,token,metodo,alcance,corpo,vazio,instrucoes,arquivo,caminho,funcoes,dependencias,achados,mapas
+4,0x06000004,FMRTE.UserControls.commonUserControl::load,slot substituído,CIL,1,1,cil/listagens/0001.il,,X0004,,,club/metodos.csv | coach/metodos.csv | interface/metodos.csv | league/metodos.csv | nation/metodos.csv | pesquisa/metodos.csv | player/coletivas/metodos.csv | player/contrato/metodos.csv | player/emprestimo/metodos.csv | player/hibridos/metodos.csv | player/identidade/metodos.csv | player/lesoes/metodos.csv | player/metodos.csv | player/movimentos/metodos.csv | player/relacoes/metodos.csv
+6,0x06000006,FMRTE.UserControls.commonUserControl::unLoad,sem entrada,CIL,1,1,cil/listagens/0001.il,,X0006,,,interface/metodos.csv
+35,0x06000023,FMRTE.UserControls.clickableLabel::get_Type,sem entrada,CIL,0,3,cil/listagens/0001.il,,X0035,,,interface/metodos.csv
+41,0x06000029,FMRTE.UserControls.clickableLabel::get_LabelFont,sem entrada,CIL,0,4,cil/listagens/0001.il,,X0041,,,interface/metodos.csv
+43,0x0600002B,FMRTE.UserControls.clickableLabel::get_LabelForeColor,sem entrada,CIL,0,4,cil/listagens/0001.il,,X0043,,,interface/metodos.csv
+45,0x0600002D,FMRTE.UserControls.clickableLabel::get_LabelLinkColor,sem entrada,CIL,0,4,cil/listagens/0001.il,,X0045,,,interface/metodos.csv
+47,0x0600002F,FMRTE.UserControls.clickableLabel::get_LabelMouseHoverColor,sem entrada,CIL,0,4,cil/listagens/0001.il,,X0047,,,interface/metodos.csv
+49,0x06000031,FMRTE.UserControls.clickableLabel::get_LabelLinkBehavior,sem entrada,CIL,0,4,cil/listagens/0001.il,,X0049,,,interface/metodos.csv
+51,0x06000033,FMRTE.UserControls.clickableLabel::get_LabelBackColor,sem entrada,CIL,0,4,cil/listagens/0051.il,,X0051,,,interface/metodos.csv
+53,0x06000035,FMRTE.UserControls.clickableLabel::get_LabelTextAlign,sem entrada,CIL,0,4,cil/listagens/0051.il,,X0053,,,interface/metodos.csv
+56,0x06000038,FMRTE.UserControls.clickableLabel::get_LabelLinkArea,sem entrada,CIL,0,4,cil/listagens/0051.il,,X0056,,,interface/metodos.csv
+58,0x0600003A,FMRTE.UserControls.clickableLabel::get_LabelAutoSize,sem entrada,CIL,0,4,cil/listagens/0051.il,,X0058,,,interface/metodos.csv
+72,0x06000048,FMRTE.Properties.Resources::.ctor,sem entrada,CIL,0,3,cil/listagens/0051.il,,X0072,,,interface/metodos.csv
+73,0x06000049,FMRTE.Properties.Resources::get_ResourceManager,sem entrada,CIL,0,14,cil/listagens/0051.il,,X0073,,,interface/metodos.csv
+74,0x0600004A,FMRTE.Properties.Resources::get_Culture,sem entrada,CIL,0,2,cil/listagens/0051.il,,X0074,,,interface/metodos.csv
+75,0x0600004B,FMRTE.Properties.Resources::set_Culture,sem entrada,CIL,0,3,cil/listagens/0051.il,,X0075,,,interface/metodos.csv
+76,0x0600004C,FM_Editor.frmLoading::Dispose,sem entrada,CIL,0,12,cil/listagens/0051.il,,X0076,,,inicializacao/metodos.csv | interface/metodos.csv
+77,0x0600004D,FM_Editor.frmLoading::InitializeComponent,cadeia sem raiz,CIL,0,137,cil/listagens/0051.il,,F0078,,,inicializacao/metodos.csv | interface/metodos.csv
+78,0x0600004E,FM_Editor.frmLoading::.ctor,sem entrada,CIL,0,5,cil/listagens/0051.il,,F0078,77,,inicializacao/metodos.csv | interface/metodos.csv
+79,0x0600004F,FM_Editor.frmLoading::frmLoading_Load,cadeia sem raiz,CIL,1,1,cil/listagens/0051.il,,F0079,,,inicializacao/metodos.csv | interface/metodos.csv
+80,0x06000050,FM_Editor.frmLoading::closeMe,sem entrada,CIL,0,7,cil/listagens/0051.il,,X0080,,,inicializacao/metodos.csv | interface/metodos.csv
+81,0x06000051,FM_Editor.frmLoading::startLoading,sem entrada,CIL,0,9,cil/listagens/0051.il,,X0081,,,inicializacao/metodos.csv | interface/metodos.csv
+82,0x06000052,FM_Editor.frmLoading::setLoadText,sem entrada,CIL,0,5,cil/listagens/0051.il,,X0082,,,inicializacao/metodos.csv | interface/metodos.csv
+87,0x06000057,FMRTE.frmMain::button1_Click,sem entrada,CIL,0,68,cil/listagens/0051.il,,F0087,585 627 646,,inicializacao/metodos.csv | interface/metodos.csv | pesquisa/metodos.csv | preferencias/metodos.csv
+88,0x06000058,FMRTE.frmMain::button3_Click,sem entrada,CIL,1,1,cil/listagens/0051.il,,F0088,,,interface/metodos.csv | pesquisa/metodos.csv
+90,0x0600005A,FMRTE.frmMain::searchNationsByID,sem entrada,CIL,0,62,cil/listagens/0051.il,,F0090,514,,interface/metodos.csv | nation/metodos.csv | pesquisa/metodos.csv
+97,0x06000061,FMRTE.frmMain::workerSearchNations_RunWorkerCompleted,sem entrada,CIL,0,5,cil/listagens/0051.il,,X0097,,,interface/metodos.csv | nation/metodos.csv | pesquisa/metodos.csv
+100,0x06000064,FMRTE.frmMain::workerSearchNations_DoWork,sem entrada,CIL,0,3,cil/listagens/0051.il,,F0100,105,,interface/metodos.csv | nation/metodos.csv | pesquisa/metodos.csv
+105,0x06000069,FMRTE.frmMain::searchNations,cadeia sem raiz,CIL,0,64,cil/listagens/0101.il,,F0100 F0105,513,,interface/metodos.csv | nation/metodos.csv | pesquisa/metodos.csv
+139,0x0600008B,FMRTE.frmMain::clickableNation_Click,sem entrada,CIL,1,1,cil/listagens/0101.il,,X0139,,,interface/metodos.csv | pesquisa/metodos.csv
+175,0x060000AF,FMRTE.frmMain+frmLoadingDel::.ctor,sem entrada,runtime,0,0,,,X0175,,,inicializacao/metodos.csv | interface/metodos.csv
+176,0x060000B0,FMRTE.frmMain+frmLoadingDel::Invoke,sem entrada,runtime,0,0,,,X0176,,,inicializacao/metodos.csv | interface/metodos.csv
+177,0x060000B1,FMRTE.frmMain+frmLoadingDel::BeginInvoke,sem entrada,runtime,0,0,,,X0177,,,inicializacao/metodos.csv | interface/metodos.csv
+178,0x060000B2,FMRTE.frmMain+frmLoadingDel::EndInvoke,sem entrada,runtime,0,0,,,X0178,,,inicializacao/metodos.csv | interface/metodos.csv
+181,0x060000B5,FMRTE.frmMain+Progress::BeginInvoke,sem entrada,runtime,0,0,,,X0181,,,inicializacao/metodos.csv | interface/metodos.csv
+182,0x060000B6,FMRTE.frmMain+Progress::EndInvoke,sem entrada,runtime,0,0,,,X0182,,,inicializacao/metodos.csv | interface/metodos.csv
+190,0x060000BE,FM_Editor.UserControls.staffAttributes::colorizeAllTexts,só autorreferência,CIL,0,32,cil/listagens/0151.il,,X0190,190 191,,coach/metodos.csv | interface/metodos.csv
+222,0x060000DE,FM_Editor.UserControls.clubsAffiliations::saveLangStrings,sem entrada,CIL,0,65,cil/listagens/0201.il,,X0222,628,,club/metodos.csv | interface/metodos.csv | preferencias/metodos.csv
+243,0x060000F3,FM_Editor.UserControls.staffInformation::txtMaxMin1000_enterEvent,sem entrada,CIL,0,21,cil/listagens/0201.il,,X0243,627,,coach/metodos.csv | interface/metodos.csv | preferencias/metodos.csv
+244,0x060000F4,FM_Editor.UserControls.staffInformation::txtMoney_enterEvent,sem entrada,CIL,0,23,cil/listagens/0201.il,,X0244,627 644,,coach/metodos.csv | interface/metodos.csv | preferencias/metodos.csv
+250,0x060000FA,FM_Editor.UserControls.staffInformation::txtMaxMin1000_validatedEvent,sem entrada,CIL,0,32,cil/listagens/0201.il,,X0250,,,coach/metodos.csv | interface/metodos.csv
+252,0x060000FC,FM_Editor.UserControls.staffInformation::colorizeAllTexts,só autorreferência,CIL,0,128,cil/listagens/0251.il,,X0252,252 253 254 255 256,,coach/metodos.csv | interface/metodos.csv | player/personalidade/metodos.csv
+253,0x060000FD,FM_Editor.UserControls.staffInformation::colorizeTextBox,cadeia sem raiz,CIL,0,45,cil/listagens/0251.il,,X0253,,,coach/metodos.csv | interface/metodos.csv | player/personalidade/metodos.csv
+254,0x060000FE,FM_Editor.UserControls.staffInformation::colorizeTextBoxMAXMIN1000,cadeia sem raiz,CIL,0,45,cil/listagens/0251.il,,X0254,,,coach/metodos.csv | interface/metodos.csv
+255,0x060000FF,FM_Editor.UserControls.staffInformation::colorizeTextBoxMAX10000,cadeia sem raiz,CIL,0,45,cil/listagens/0251.il,,X0255,,,coach/metodos.csv | interface/metodos.csv
+256,0x06000100,FM_Editor.UserControls.staffInformation::colorizeTextBoxMAX200,cadeia sem raiz,CIL,0,45,cil/listagens/0251.il,,X0256,,,coach/metodos.csv | interface/metodos.csv
+262,0x06000106,FM_Editor.UserControls.staffInformation::unLoad,sem entrada,CIL,0,19,cil/listagens/0251.il,,X0262,,,coach/metodos.csv | interface/metodos.csv | player/contrato/metodos.csv | player/personalidade/metodos.csv
+268,0x0600010C,FM_Editor.UserControls.contractsInformation::saveUnhappyStrings,sem entrada,CIL,0,257,cil/listagens/0251.il,,X0268,628,,coach/metodos.csv | interface/metodos.csv | player/contrato/metodos.csv | preferencias/metodos.csv
+287,0x0600011F,FMRTE.GameClasses.Leagues::get_LeaguesListPtr,sem entrada,CIL,0,2,cil/listagens/0251.il,,X0287,,,league/metodos.csv | pesquisa/metodos.csv
+288,0x06000120,FMRTE.GameClasses.Leagues::set_LeaguesListPtr,sem entrada,CIL,0,3,cil/listagens/0251.il,,X0288,,,league/metodos.csv | pesquisa/metodos.csv
+290,0x06000122,FMRTE.GameClasses.Leagues::set_LeaguesListSize,sem entrada,CIL,0,3,cil/listagens/0251.il,,X0290,,,league/metodos.csv | pesquisa/metodos.csv
+295,0x06000127,FMRTE.GameClasses.Leagues::getLeagueIdAtIndex,sem entrada,CIL,0,16,cil/listagens/0251.il,,X0295,599,,league/metodos.csv | pesquisa/metodos.csv
+296,0x06000128,FMRTE.GameClasses.Leagues::getLeagueNameAtIndex,sem entrada,CIL,0,16,cil/listagens/0251.il,,X0296,299 599,,league/metodos.csv | pesquisa/metodos.csv
+300,0x0600012C,FMRTE.GameClasses.Leagues::.ctor,sem entrada,CIL,0,3,cil/listagens/0251.il,,X0300,,,league/metodos.csv | pesquisa/metodos.csv
+302,0x0600012E,FMRTE.GameClasses.League::get_Id,sem entrada,CIL,0,3,cil/listagens/0301.il,,X0302,,,league/metodos.csv
+309,0x06000135,FMRTE.GameClasses.Standing::set_TeamPtr,sem entrada,CIL,0,4,cil/listagens/0301.il,,X0309,,,league/metodos.csv
+355,0x06000163,FMRTE.GameClasses.Contract::.ctor,sem entrada,CIL,0,7,cil/listagens/0351.il,,X0355,,,coach/metodos.csv | player/contrato/metodos.csv | player/emprestimo/metodos.csv | player/metodos.csv
+358,0x06000166,FMRTE.GameClasses.Contract::getClubPointer,sem entrada,CIL,0,2,cil/listagens/0351.il,,X0358,,,coach/metodos.csv | player/coletivas/metodos.csv | player/contrato/metodos.csv | player/emprestimo/metodos.csv | player/metodos.csv
+361,0x06000169,FMRTE.GameClasses.LoanContract::.ctor,sem entrada,CIL,0,10,cil/listagens/0351.il,,X0361,354,,player/coletivas/metodos.csv | player/contrato/metodos.csv | player/emprestimo/metodos.csv | player/metodos.csv
+369,0x06000171,FMRTE.GameClasses.Contracts::.ctor,sem entrada,CIL,0,3,cil/listagens/0351.il,,X0369,,,player/contrato/metodos.csv
+411,0x0600019B,FM_Editor.UserControls.personInformation::colorizeAllTexts,só autorreferência,CIL,0,128,cil/listagens/0401.il,,X0411,411 412 413 414 415,,interface/metodos.csv | player/info/metodos.csv | player/personalidade/metodos.csv
+412,0x0600019C,FM_Editor.UserControls.personInformation::colorizeTextBox,cadeia sem raiz,CIL,0,45,cil/listagens/0401.il,,X0412,,,interface/metodos.csv | player/info/metodos.csv | player/personalidade/metodos.csv
+413,0x0600019D,FM_Editor.UserControls.personInformation::colorizeTextBoxMAXMIN1000,cadeia sem raiz,CIL,0,45,cil/listagens/0401.il,,X0413,,,interface/metodos.csv | player/info/metodos.csv
+414,0x0600019E,FM_Editor.UserControls.personInformation::colorizeTextBoxMAX10000,cadeia sem raiz,CIL,0,45,cil/listagens/0401.il,,X0414,,,interface/metodos.csv | player/info/metodos.csv
+415,0x0600019F,FM_Editor.UserControls.personInformation::colorizeTextBoxMAX200,cadeia sem raiz,CIL,0,45,cil/listagens/0401.il,,X0415,,,interface/metodos.csv | player/info/metodos.csv
+421,0x060001A5,FM_Editor.UserControls.personInformation::unLoad,sem entrada,CIL,0,26,cil/listagens/0401.il,,X0421,743,,interface/metodos.csv | player/contrato/metodos.csv | player/emprestimo/metodos.csv | player/identidade/metodos.csv | player/info/metodos.csv | player/lesoes/metodos.csv | player/metodos.csv | player/personalidade/metodos.csv
+427,0x060001AB,FM_Editor.CustomXmlSerializer::set_CDataStorage,sem entrada,CIL,0,4,cil/listagens/0401.il,,X0427,,,preferencias/metodos.csv
+429,0x060001AD,FM_Editor.CustomXmlSerializer::set_IgnoreWarnings,sem entrada,CIL,0,4,cil/listagens/0401.il,,X0429,,,preferencias/metodos.csv
+431,0x060001AF,FM_Editor.CustomXmlSerializer::set_IncludeClassNameAttribute,sem entrada,CIL,0,4,cil/listagens/0401.il,,X0431,,,preferencias/metodos.csv
+433,0x060001B1,FM_Editor.CustomXmlSerializer::set_Method,sem entrada,CIL,0,4,cil/listagens/0401.il,,X0433,,,preferencias/metodos.csv
+436,0x060001B4,FM_Editor.CustomXmlSerializer::ReadXml,sem entrada,CIL,0,10,cil/listagens/0401.il,,X0436,435,,preferencias/metodos.csv
+437,0x060001B5,FM_Editor.CustomXmlSerializer::ReadXml,sem entrada,CIL,0,10,cil/listagens/0401.il,,X0437,435,,preferencias/metodos.csv
+438,0x060001B6,FM_Editor.CustomXmlSerializer::ReadXml,sem entrada,CIL,0,24,cil/listagens/0401.il,,X0438,439,,preferencias/metodos.csv
+439,0x060001B7,FM_Editor.CustomXmlSerializer::ReadXml,cadeia sem raiz,CIL,0,14,cil/listagens/0401.il,,X0439,435,,preferencias/metodos.csv
+440,0x060001B8,FM_Editor.CustomXmlSerializer::WriteDocument,sem entrada,CIL,0,9,cil/listagens/0401.il,,X0440,443,,preferencias/metodos.csv
+441,0x060001B9,FM_Editor.CustomXmlSerializer::WriteFile,sem entrada,CIL,0,6,cil/listagens/0401.il,,X0441,442,,preferencias/metodos.csv
+501,0x060001F5,FMRTE.GameClasses.Nations::set_NationsListSize,sem entrada,CIL,0,3,cil/listagens/0501.il,,X0501,,,nation/metodos.csv | pesquisa/metodos.csv
+502,0x060001F6,FMRTE.GameClasses.Nations::get_NationsListPtr,sem entrada,CIL,0,2,cil/listagens/0501.il,,X0502,,,nation/metodos.csv | pesquisa/metodos.csv
+503,0x060001F7,FMRTE.GameClasses.Nations::set_NationsListPtr,sem entrada,CIL,0,3,cil/listagens/0501.il,,X0503,,,nation/metodos.csv | pesquisa/metodos.csv
+505,0x060001F9,FMRTE.GameClasses.Nations::getNationsListsOffset,cadeia sem raiz,CIL,0,27,cil/listagens/0501.il,,F0588,504,,inicializacao/metodos.csv | memoria/metodos.csv | nation/metodos.csv | pesquisa/metodos.csv | player/relacoes/metodos.csv
+506,0x060001FA,FMRTE.GameClasses.Nations::initNationsList,cadeia sem raiz,CIL,0,15,cil/listagens/0501.il,,X0506,599,,inicializacao/metodos.csv | nation/metodos.csv | pesquisa/metodos.csv
+507,0x060001FB,FMRTE.GameClasses.Nations::getNationIdAtIndex,cadeia sem raiz,CIL,0,16,cil/listagens/0501.il,,F0090,599,,nation/metodos.csv | pesquisa/metodos.csv
+510,0x060001FE,FMRTE.GameClasses.Nations::getNationIdAtPtr,sem entrada,CIL,0,7,cil/listagens/0501.il,,X0510,599,,nation/metodos.csv | pesquisa/metodos.csv
+511,0x060001FF,FMRTE.GameClasses.Nations::getNationNameAtIndex,cadeia sem raiz,CIL,0,16,cil/listagens/0501.il,,F0090 F0100 F0105,512 599,,nation/metodos.csv | pesquisa/metodos.csv
+513,0x06000201,FMRTE.GameClasses.Nations::searchNationByName,cadeia sem raiz,CIL,0,42,cil/listagens/0501.il,,F0100 F0105,500 511,,nation/metodos.csv | pesquisa/metodos.csv
+514,0x06000202,FMRTE.GameClasses.Nations::searchNationByID,cadeia sem raiz,CIL,0,32,cil/listagens/0501.il,,F0090,500 507 511,,nation/metodos.csv | pesquisa/metodos.csv
+516,0x06000204,FMRTE.GameClasses.Nations::.ctor,sem entrada,CIL,0,3,cil/listagens/0501.il,,X0516,,,nation/metodos.csv | pesquisa/metodos.csv
+522,0x0600020A,FMRTE.GameClasses.NationInformation::set_NationName,sem entrada,CIL,0,4,cil/listagens/0501.il,,X0522,,,nation/metodos.csv
+535,0x06000217,FMRTE.GameClasses.NationInformation::get_NationID,sem entrada,CIL,0,3,cil/listagens/0501.il,,X0535,,,nation/metodos.csv
+536,0x06000218,FMRTE.GameClasses.NationInformation::set_NationID,sem entrada,CIL,0,4,cil/listagens/0501.il,,X0536,,,nation/metodos.csv
+537,0x06000219,FMRTE.GameClasses.NationInformation::get_Pointer,sem entrada,CIL,0,3,cil/listagens/0501.il,,X0537,,,nation/metodos.csv
+538,0x0600021A,FMRTE.GameClasses.NationInformation::set_Pointer,sem entrada,CIL,0,4,cil/listagens/0501.il,,X0538,,,nation/metodos.csv
+580,0x06000244,FM_Editor.ScanFunctions::remove_ScanProgressChanged,sem entrada,CIL,0,6,cil/listagens/0551.il,,X0580,,,inicializacao/metodos.csv | interface/metodos.csv | memoria/metodos.csv
+582,0x06000246,FM_Editor.ScanFunctions::remove_ScanProgressCompleted,sem entrada,CIL,0,6,cil/listagens/0551.il,,X0582,,,inicializacao/metodos.csv | interface/metodos.csv | memoria/metodos.csv
+588,0x0600024C,FM_Editor.ScanFunctions::startLoadingNations,sem entrada,CIL,0,45,cil/listagens/0551.il,,F0588,505 1333 1335 1337 1339 1341 1349 1353 1357,,inicializacao/metodos.csv | memoria/metodos.csv | nation/metodos.csv | pesquisa/metodos.csv
+589,0x0600024D,FM_Editor.ScanFunctions::startLoadingClubs,sem entrada,CIL,0,45,cil/listagens/0551.il,,F0589,969 1333 1335 1337 1339 1341 1349 1353 1357,,club/metodos.csv | inicializacao/metodos.csv | memoria/metodos.csv | pesquisa/metodos.csv
+596,0x06000254,FM_Editor.ScanFunctions::readStringValue2,sem entrada,CIL,0,80,cil/listagens/0551.il,,F0596,1405 1407 1409 1410 1411,M07,club/metodos.csv | memoria/metodos.csv
+600,0x06000258,FM_Editor.ScanFunctions::readXBytesValue,sem entrada,CIL,0,24,cil/listagens/0551.il,,F0600,1405 1407 1409 1410 1411,,club/metodos.csv | coach/metodos.csv | league/metodos.csv | memoria/metodos.csv | nation/metodos.csv | player/coletivas/metodos.csv | player/contrato/metodos.csv | player/hibridos/metodos.csv | player/metodos.csv
+606,0x0600025E,FM_Editor.ScanFunctions::startLoadingClubs_ScanCompleted,cadeia sem raiz,CIL,0,39,cil/listagens/0601.il,,X0606,599 611 968 1403,,club/metodos.csv | inicializacao/metodos.csv | memoria/metodos.csv | nation/metodos.csv | pesquisa/metodos.csv
+610,0x06000262,FM_Editor.ScanFunctions::startLoadingNations_ScanCompleted,cadeia sem raiz,CIL,0,39,cil/listagens/0601.il,,X0610,506 599 611 1403,,inicializacao/metodos.csv | memoria/metodos.csv | nation/metodos.csv | pesquisa/metodos.csv
+612,0x06000264,FM_Editor.ScanFunctions::ScanFunctions_ScanProgressCompleted,sem entrada,CIL,1,1,cil/listagens/0601.il,,X0612,,,inicializacao/metodos.csv | memoria/metodos.csv
+613,0x06000265,FM_Editor.ScanFunctions::decZonesLoaded,sem entrada,CIL,0,11,cil/listagens/0601.il,,X0613,,,inicializacao/metodos.csv | memoria/metodos.csv
+617,0x06000269,FM_Editor.ScanFunctions+ScanProgressedEventHandler::BeginInvoke,sem entrada,runtime,0,0,,,X0617,,,inicializacao/metodos.csv | memoria/metodos.csv
+618,0x0600026A,FM_Editor.ScanFunctions+ScanProgressedEventHandler::EndInvoke,sem entrada,runtime,0,0,,,X0618,,,inicializacao/metodos.csv | memoria/metodos.csv
+621,0x0600026D,FM_Editor.ScanFunctions+ScanProgressComplete::BeginInvoke,sem entrada,runtime,0,0,,,X0621,,,inicializacao/metodos.csv | memoria/metodos.csv
+622,0x0600026E,FM_Editor.ScanFunctions+ScanProgressComplete::EndInvoke,sem entrada,runtime,0,0,,,X0622,,,inicializacao/metodos.csv | memoria/metodos.csv
+624,0x06000270,FM_Editor.Multilang::saveFile,sem entrada,CIL,0,45,cil/listagens/0601.il,,F0624,442 481 632 637,,inicializacao/metodos.csv | preferencias/metodos.csv
+628,0x06000274,FM_Editor.Multilang::setString,cadeia sem raiz,CIL,0,26,cil/listagens/0601.il,,X0628,626 633,,inicializacao/metodos.csv | preferencias/metodos.csv
+634,0x0600027A,FM_Editor.Language::set_Strings,reflexão condicional,CIL,0,6,cil/listagens/0601.il,,X0634,,,inicializacao/metodos.csv | preferencias/metodos.csv
+635,0x0600027B,FM_Editor.Language::GetSchema,sem entrada,CIL,0,2,cil/listagens/0601.il,,X0635,,,inicializacao/metodos.csv | preferencias/metodos.csv
+637,0x0600027D,FM_Editor.Language::WriteXml,cadeia sem raiz,CIL,0,7,cil/listagens/0601.il,,F0624,445 481,,inicializacao/metodos.csv | preferencias/metodos.csv
+650,0x0600028A,FM_Editor.Config::GetSchema,sem entrada,CIL,0,2,cil/listagens/0601.il,,X0650,,,inicializacao/metodos.csv | preferencias/metodos.csv
+724,0x060002D4,FMRTE.GameClasses.Player::set_PlayerID,sem entrada,CIL,0,4,cil/listagens/0701.il,,X0724,,,player/coletivas/metodos.csv | player/hibridos/metodos.csv | player/identidade/metodos.csv | player/metodos.csv
+741,0x060002E5,FMRTE.GameClasses.Player::get_RelationsPtr,sem entrada,CIL,0,4,cil/listagens/0701.il,,X0741,,,player/coletivas/metodos.csv | player/hibridos/metodos.csv | player/identidade/metodos.csv | player/metodos.csv | player/relacoes/metodos.csv
+742,0x060002E6,FMRTE.GameClasses.Player::get_RelationsTotal,sem entrada,CIL,0,4,cil/listagens/0701.il,,X0742,1317,,player/coletivas/metodos.csv | player/hibridos/metodos.csv | player/identidade/metodos.csv | player/metodos.csv | player/relacoes/metodos.csv
+743,0x060002E7,FMRTE.GameClasses.Player::Dispose,cadeia sem raiz,CIL,0,21,cil/listagens/0701.il,,X0743,,,player/coletivas/metodos.csv | player/contrato/metodos.csv | player/emprestimo/metodos.csv | player/hibridos/metodos.csv | player/identidade/metodos.csv | player/metodos.csv | player/personalidade/metodos.csv | player/relacoes/metodos.csv
+745,0x060002E9,FMRTE.GameClasses.Player::.ctor,sem entrada,CIL,0,10,cil/listagens/0701.il,,X0745,747,P01,pesquisa/metodos.csv | player/coletivas/metodos.csv | player/emprestimo/metodos.csv | player/hibridos/metodos.csv | player/identidade/metodos.csv | player/lesoes/metodos.csv | player/metodos.csv | player/personalidade/metodos.csv | player/relacoes/metodos.csv
+751,0x060002EF,FMRTE.GameClasses.Players::set_PlayersListSize,sem entrada,CIL,0,3,cil/listagens/0751.il,,X0751,,,pesquisa/metodos.csv | player/coletivas/metodos.csv
+752,0x060002F0,FMRTE.GameClasses.Players::get_PlayersListPtr,sem entrada,CIL,0,2,cil/listagens/0751.il,,X0752,,,pesquisa/metodos.csv | player/coletivas/metodos.csv
+753,0x060002F1,FMRTE.GameClasses.Players::set_PlayersListPtr,sem entrada,CIL,0,3,cil/listagens/0751.il,,X0753,,,pesquisa/metodos.csv | player/coletivas/metodos.csv
+776,0x06000308,FMRTE.GameClasses.Players::searchPlayerByNameReturnPtr,sem entrada,CIL,0,73,cil/listagens/0751.il,,X0776,750 760 764 768 769 780,,pesquisa/metodos.csv | player/coletivas/metodos.csv | player/hibridos/metodos.csv | player/identidade/metodos.csv
+782,0x0600030E,FMRTE.GameClasses.Players::getPlayerPersonalityPtrAtIndex,sem entrada,CIL,0,14,cil/listagens/0751.il,,X0782,599,,pesquisa/metodos.csv | player/coletivas/metodos.csv | player/hibridos/metodos.csv | player/personalidade/metodos.csv
+783,0x0600030F,FMRTE.GameClasses.Players::getPlayerAttributesAndPositionsPtrAtIndex,sem entrada,CIL,0,14,cil/listagens/0751.il,,X0783,599,,pesquisa/metodos.csv | player/coletivas/metodos.csv | player/hibridos/metodos.csv
+788,0x06000314,FMRTE.GameClasses.Players::.ctor,sem entrada,CIL,0,3,cil/listagens/0751.il,,X0788,,,pesquisa/metodos.csv
+954,0x060003BA,FMRTE.GameClasses.PlayerAttributes::get_PID,sem entrada,CIL,0,3,cil/listagens/0951.il,,X0954,,,player/atributos/metodos.csv | player/metodos.csv
+955,0x060003BB,FMRTE.GameClasses.PlayerAttributes::set_PID,sem entrada,CIL,0,4,cil/listagens/0951.il,,X0955,,,player/atributos/metodos.csv | player/metodos.csv
+961,0x060003C1,FMRTE.GameClasses.GameSetup::.ctor,sem entrada,CIL,0,3,cil/listagens/0951.il,,X0961,,,memoria/metodos.csv
+963,0x060003C3,FMRTE.GameClasses.Clubs::get_ClubsListSize,cadeia sem raiz,CIL,0,2,cil/listagens/0951.il,,X0963,,,club/metodos.csv | pesquisa/metodos.csv
+964,0x060003C4,FMRTE.GameClasses.Clubs::set_ClubsListSize,sem entrada,CIL,0,3,cil/listagens/0951.il,,X0964,,,club/metodos.csv | pesquisa/metodos.csv
+965,0x060003C5,FMRTE.GameClasses.Clubs::get_ClubsListPtr,sem entrada,CIL,0,2,cil/listagens/0951.il,,X0965,,,club/metodos.csv | pesquisa/metodos.csv
+966,0x060003C6,FMRTE.GameClasses.Clubs::set_ClubsListPtr,sem entrada,CIL,0,3,cil/listagens/0951.il,,X0966,,,club/metodos.csv | pesquisa/metodos.csv
+968,0x060003C8,FMRTE.GameClasses.Clubs::initClubsList,cadeia sem raiz,CIL,0,15,cil/listagens/0951.il,,X0968,599,,club/metodos.csv | inicializacao/metodos.csv | pesquisa/metodos.csv
+969,0x060003C9,FMRTE.GameClasses.Clubs::getClubsListsOffset,cadeia sem raiz,CIL,0,28,cil/listagens/0951.il,,F0589 F0969,967,S10,club/metodos.csv | inicializacao/metodos.csv | memoria/metodos.csv | pesquisa/metodos.csv | player/emprestimo/metodos.csv
+970,0x060003CA,FMRTE.GameClasses.Clubs::getClubIndexByPtr,sem entrada,CIL,0,20,cil/listagens/0951.il,,X0970,963 972,,club/metodos.csv | pesquisa/metodos.csv
+971,0x060003CB,FMRTE.GameClasses.Clubs::getClubIdAtIndex,cadeia sem raiz,CIL,0,16,cil/listagens/0951.il,,X0971,599,,club/metodos.csv | pesquisa/metodos.csv
+972,0x060003CC,FMRTE.GameClasses.Clubs::getClubPtrAtIndex,cadeia sem raiz,CIL,0,9,cil/listagens/0951.il,,X0972,599,,club/metodos.csv | pesquisa/metodos.csv
+975,0x060003CF,FMRTE.GameClasses.Clubs::getClubNationPtrByClubPtr,sem entrada,CIL,0,7,cil/listagens/0951.il,,X0975,599,,club/metodos.csv | nation/metodos.csv | pesquisa/metodos.csv
+976,0x060003D0,FMRTE.GameClasses.Clubs::getClubLongNameAtIndex,cadeia sem raiz,CIL,0,20,cil/listagens/0951.il,,X0976,599 980,,club/metodos.csv | pesquisa/metodos.csv
+979,0x060003D3,FMRTE.GameClasses.Clubs::getClubShortNameAtIndex,cadeia sem raiz,CIL,0,20,cil/listagens/0951.il,,X0979,599 980,,club/metodos.csv | pesquisa/metodos.csv
+981,0x060003D5,FMRTE.GameClasses.Clubs::searchClubByName,sem entrada,CIL,0,57,cil/listagens/0951.il,,X0981,963 972 976 979,,club/metodos.csv | pesquisa/metodos.csv
+983,0x060003D7,FMRTE.GameClasses.Clubs::searchClubByID,sem entrada,CIL,0,42,cil/listagens/0951.il,,X0983,963 971 972 976 979,,club/metodos.csv | pesquisa/metodos.csv
+985,0x060003D9,FMRTE.GameClasses.Clubs::.ctor,sem entrada,CIL,0,3,cil/listagens/0951.il,,X0985,,,club/metodos.csv | pesquisa/metodos.csv
+988,0x060003DC,FMRTE.GameClasses.Teams::set_TeamsListSize,sem entrada,CIL,0,3,cil/listagens/0951.il,,X0988,,,club/metodos.csv | nation/metodos.csv | pesquisa/metodos.csv
+990,0x060003DE,FMRTE.GameClasses.Teams::set_TeamsListPtr,sem entrada,CIL,0,3,cil/listagens/0951.il,,X0990,,,club/metodos.csv | nation/metodos.csv | pesquisa/metodos.csv
+998,0x060003E6,FMRTE.GameClasses.Teams::getClubIndexByID,sem entrada,CIL,0,20,cil/listagens/0951.il,,X0998,997,,club/metodos.csv | nation/metodos.csv | pesquisa/metodos.csv
+1006,0x060003EE,FMRTE.GameClasses.Teams::.ctor,sem entrada,CIL,0,3,cil/listagens/1001.il,,X1006,,,club/metodos.csv | pesquisa/metodos.csv
+1021,0x060003FD,FMRTE.GameClasses.ClubFinances::set_Pointer,sem entrada,CIL,0,4,cil/listagens/1001.il,,X1021,,,club/metodos.csv
+1034,0x0600040A,FMRTE.GameClasses.Club::get_ClubID,sem entrada,CIL,0,3,cil/listagens/1001.il,,X1034,,,club/metodos.csv
+1035,0x0600040B,FMRTE.GameClasses.Club::set_ClubID,sem entrada,CIL,0,4,cil/listagens/1001.il,,X1035,,,club/metodos.csv
+1100,0x0600044C,FMRTE.GameClasses.Common::.ctor,sem entrada,CIL,0,3,cil/listagens/1051.il,,X1100,,,pesquisa/metodos.csv
+1104,0x06000450,FMRTE.GameClasses.Common+SortByValueComparer`2::Compare,sem entrada,CIL,0,7,cil/listagens/1101.il,,F1104,,,common/metodos.csv
+1105,0x06000451,FMRTE.GameClasses.Common+SortByValueComparer`2::.ctor,sem entrada,CIL,0,3,cil/listagens/1101.il,,X1105,,,common/metodos.csv
+1108,0x06000454,FMRTE.GameClasses.Common+ValuePair::set_Val,sem entrada,CIL,0,4,cil/listagens/1101.il,,X1108,,,common/metodos.csv
+1110,0x06000456,FMRTE.GameClasses.Common+ValuePair::set_Key,sem entrada,CIL,0,4,cil/listagens/1101.il,,X1110,,,common/metodos.csv
+1139,0x06000473,FMRTE.UserControls.clubsPlayers::dataPlayers_CellContentClick,sem entrada,CIL,1,1,cil/listagens/1101.il,,X1139,,,club/metodos.csv | interface/metodos.csv | nation/metodos.csv | player/coletivas/metodos.csv | player/lesoes/metodos.csv
+1151,0x0600047F,FM_Editor.UserControls.relations::initRelationsScreen,sem entrada,CIL,1,1,cil/listagens/1151.il,,X1151,,,coach/metodos.csv | interface/metodos.csv | player/relacoes/metodos.csv
+1163,0x0600048B,FMRTE.Properties.Settings::get_Default,sem entrada,CIL,0,2,cil/listagens/1151.il,,F1163,,,preferencias/metodos.csv
+1164,0x0600048C,FMRTE.Properties.Settings::.ctor,cadeia sem raiz,CIL,0,3,cil/listagens/1151.il,,X1164,,,preferencias/metodos.csv
+1165,0x0600048D,FMRTE.Properties.Settings::.cctor,cadeia sem raiz,CIL,0,5,cil/listagens/1151.il,,X1165,1164,,preferencias/metodos.csv
+1166,0x0600048E,FMRTE.GameClasses.Persons::get_ListSize,sem entrada,CIL,0,2,cil/listagens/1151.il,,X1166,,,coach/metodos.csv | pesquisa/metodos.csv
+1167,0x0600048F,FMRTE.GameClasses.Persons::set_ListSize,sem entrada,CIL,0,3,cil/listagens/1151.il,,X1167,,,coach/metodos.csv | pesquisa/metodos.csv
+1168,0x06000490,FMRTE.GameClasses.Persons::get_ListPtr,sem entrada,CIL,0,2,cil/listagens/1151.il,,X1168,,,coach/metodos.csv | pesquisa/metodos.csv
+1169,0x06000491,FMRTE.GameClasses.Persons::set_ListPtr,sem entrada,CIL,0,3,cil/listagens/1151.il,,X1169,,,coach/metodos.csv | pesquisa/metodos.csv
+1192,0x060004A8,FMRTE.GameClasses.Persons::.ctor,sem entrada,CIL,0,3,cil/listagens/1151.il,,X1192,,,coach/metodos.csv | pesquisa/metodos.csv
+1318,0x06000526,FMRTE.GameClasses.Relations::set_TotalRelations,sem entrada,CIL,0,4,cil/listagens/1301.il,,X1318,,,coach/metodos.csv | player/hibridos/metodos.csv | player/metodos.csv | player/relacoes/metodos.csv
+1321,0x06000529,FMRTE.GameClasses.Relations::saveRelations,sem entrada,CIL,0,29,cil/listagens/1301.il,,X1321,1332,,coach/metodos.csv | player/hibridos/metodos.csv | player/metodos.csv | player/relacoes/metodos.csv
+1334,0x06000536,FM_Editor.MemoryScanner.RegularMemoryScan::remove_ScanProgressChanged,sem entrada,CIL,0,8,cil/listagens/1301.il,,X1334,,,memoria/metodos.csv
+1336,0x06000538,FM_Editor.MemoryScanner.RegularMemoryScan::remove_ScanCompleted,sem entrada,CIL,0,8,cil/listagens/1301.il,,X1336,,,memoria/metodos.csv
+1338,0x0600053A,FM_Editor.MemoryScanner.RegularMemoryScan::remove_ScanCanceled,sem entrada,CIL,0,8,cil/listagens/1301.il,,X1338,,,memoria/metodos.csv
+1340,0x0600053C,FM_Editor.MemoryScanner.RegularMemoryScan::StartScanForInt16,sem entrada,CIL,0,29,cil/listagens/1301.il,,X1340,1404,,memoria/metodos.csv
+1342,0x0600053E,FM_Editor.MemoryScanner.RegularMemoryScan::StartScanForInt64,sem entrada,CIL,0,29,cil/listagens/1301.il,,X1342,1404,,memoria/metodos.csv | preferencias/metodos.csv
+1343,0x0600053F,FM_Editor.MemoryScanner.RegularMemoryScan::CancelScan,sem entrada,CIL,0,11,cil/listagens/1301.il,,X1343,1404,,inicializacao/metodos.csv | memoria/metodos.csv
+1344,0x06000540,FM_Editor.MemoryScanner.RegularMemoryScan::Int16Scaner,cadeia sem raiz,CIL,0,223,cil/listagens/1301.il,,X1344,1398 1401 1409 1410 1411,,memoria/metodos.csv
+1346,0x06000542,FM_Editor.MemoryScanner.RegularMemoryScan::Int32ScanerX,sem entrada,CIL,0,264,cil/listagens/1301.il,,X1346,1398 1401 1408 1409 1410 1411,,memoria/metodos.csv
+1347,0x06000543,FM_Editor.MemoryScanner.RegularMemoryScan::Int64Scaner,cadeia sem raiz,CIL,0,227,cil/listagens/1301.il,,X1347,646 1398 1401 1408 1409 1410 1411,,memoria/metodos.csv | preferencias/metodos.csv
+1348,0x06000544,FM_Editor.MemoryScanner.RegularMemoryScan::Int64ScanerX,sem entrada,CIL,0,264,cil/listagens/1301.il,,X1348,1398 1401 1408 1409 1410 1411,,memoria/metodos.csv
+1351,0x06000547,FM_Editor.MemoryScanner.RegularMemoryScan+ScanProgressedEventHandler::BeginInvoke,sem entrada,runtime,0,0,,,X1351,,,inicializacao/metodos.csv | memoria/metodos.csv
+1352,0x06000548,FM_Editor.MemoryScanner.RegularMemoryScan+ScanProgressedEventHandler::EndInvoke,sem entrada,runtime,0,0,,,X1352,,,inicializacao/metodos.csv | memoria/metodos.csv
+1355,0x0600054B,FM_Editor.MemoryScanner.RegularMemoryScan+ScanCompletedEventHandler::BeginInvoke,sem entrada,runtime,0,0,,,X1355,,,inicializacao/metodos.csv | memoria/metodos.csv
+1356,0x0600054C,FM_Editor.MemoryScanner.RegularMemoryScan+ScanCompletedEventHandler::EndInvoke,sem entrada,runtime,0,0,,,X1356,,,inicializacao/metodos.csv | memoria/metodos.csv
+1359,0x0600054F,FM_Editor.MemoryScanner.RegularMemoryScan+ScanCanceledEventHandler::BeginInvoke,sem entrada,runtime,0,0,,,X1359,,,inicializacao/metodos.csv | memoria/metodos.csv
+1360,0x06000550,FM_Editor.MemoryScanner.RegularMemoryScan+ScanCanceledEventHandler::EndInvoke,sem entrada,runtime,0,0,,,X1360,,,inicializacao/metodos.csv | memoria/metodos.csv
+1361,0x06000551,FM_Editor.MemoryScanner.IrregularMemoryScan::add_ScanProgressChanged,sem entrada,CIL,0,8,cil/listagens/1351.il,,X1361,,,memoria/metodos.csv
+1362,0x06000552,FM_Editor.MemoryScanner.IrregularMemoryScan::remove_ScanProgressChanged,sem entrada,CIL,0,8,cil/listagens/1351.il,,X1362,,,memoria/metodos.csv
+1363,0x06000553,FM_Editor.MemoryScanner.IrregularMemoryScan::add_ScanCompleted,sem entrada,CIL,0,8,cil/listagens/1351.il,,X1363,,,memoria/metodos.csv
+1364,0x06000554,FM_Editor.MemoryScanner.IrregularMemoryScan::remove_ScanCompleted,sem entrada,CIL,0,8,cil/listagens/1351.il,,X1364,,,memoria/metodos.csv
+1365,0x06000555,FM_Editor.MemoryScanner.IrregularMemoryScan::add_ScanCanceled,sem entrada,CIL,0,8,cil/listagens/1351.il,,X1365,,,memoria/metodos.csv
+1366,0x06000556,FM_Editor.MemoryScanner.IrregularMemoryScan::remove_ScanCanceled,sem entrada,CIL,0,8,cil/listagens/1351.il,,X1366,,,memoria/metodos.csv
+1367,0x06000557,FM_Editor.MemoryScanner.IrregularMemoryScan::.ctor,sem entrada,CIL,0,13,cil/listagens/1351.il,,X1367,1405 1407,,memoria/metodos.csv
+1368,0x06000558,FM_Editor.MemoryScanner.IrregularMemoryScan::StartScanForInt16,sem entrada,CIL,0,29,cil/listagens/1351.il,,X1368,1404,,memoria/metodos.csv
+1369,0x06000559,FM_Editor.MemoryScanner.IrregularMemoryScan::StartScanForInt32,sem entrada,CIL,0,29,cil/listagens/1351.il,,X1369,1404,,memoria/metodos.csv
+1370,0x0600055A,FM_Editor.MemoryScanner.IrregularMemoryScan::StartScanForInt64,sem entrada,CIL,0,29,cil/listagens/1351.il,,X1370,1404,,memoria/metodos.csv
+1371,0x0600055B,FM_Editor.MemoryScanner.IrregularMemoryScan::CancelScan,sem entrada,CIL,0,11,cil/listagens/1351.il,,X1371,1404,,memoria/metodos.csv
+1372,0x0600055C,FM_Editor.MemoryScanner.IrregularMemoryScan::Int16Scaner,cadeia sem raiz,CIL,0,87,cil/listagens/1351.il,,X1372,1398 1401 1409 1410 1411,,memoria/metodos.csv
+1373,0x0600055D,FM_Editor.MemoryScanner.IrregularMemoryScan::Int32Scaner,cadeia sem raiz,CIL,0,87,cil/listagens/1351.il,,F1373,1398 1401 1409 1410 1411,,memoria/metodos.csv
+1374,0x0600055E,FM_Editor.MemoryScanner.IrregularMemoryScan::Int64Scaner,cadeia sem raiz,CIL,0,87,cil/listagens/1351.il,,X1374,1398 1401 1409 1410 1411,,memoria/metodos.csv
+1375,0x0600055F,FM_Editor.MemoryScanner.IrregularMemoryScan+ScanProgressedEventHandler::.ctor,sem entrada,runtime,0,0,,,X1375,,,memoria/metodos.csv
+1376,0x06000560,FM_Editor.MemoryScanner.IrregularMemoryScan+ScanProgressedEventHandler::Invoke,cadeia sem raiz,runtime,0,0,,,X1376,,,memoria/metodos.csv
+1377,0x06000561,FM_Editor.MemoryScanner.IrregularMemoryScan+ScanProgressedEventHandler::BeginInvoke,sem entrada,runtime,0,0,,,X1377,,,memoria/metodos.csv
+1378,0x06000562,FM_Editor.MemoryScanner.IrregularMemoryScan+ScanProgressedEventHandler::EndInvoke,sem entrada,runtime,0,0,,,X1378,,,memoria/metodos.csv
+1379,0x06000563,FM_Editor.MemoryScanner.IrregularMemoryScan+ScanCompletedEventHandler::.ctor,sem entrada,runtime,0,0,,,X1379,,,memoria/metodos.csv
+1380,0x06000564,FM_Editor.MemoryScanner.IrregularMemoryScan+ScanCompletedEventHandler::Invoke,cadeia sem raiz,runtime,0,0,,,X1380,,,memoria/metodos.csv
+1381,0x06000565,FM_Editor.MemoryScanner.IrregularMemoryScan+ScanCompletedEventHandler::BeginInvoke,sem entrada,runtime,0,0,,,X1381,,,memoria/metodos.csv
+1382,0x06000566,FM_Editor.MemoryScanner.IrregularMemoryScan+ScanCompletedEventHandler::EndInvoke,sem entrada,runtime,0,0,,,X1382,,,memoria/metodos.csv
+1383,0x06000567,FM_Editor.MemoryScanner.IrregularMemoryScan+ScanCanceledEventHandler::.ctor,sem entrada,runtime,0,0,,,X1383,,,memoria/metodos.csv
+1384,0x06000568,FM_Editor.MemoryScanner.IrregularMemoryScan+ScanCanceledEventHandler::Invoke,cadeia sem raiz,runtime,0,0,,,X1384,,,memoria/metodos.csv
+1385,0x06000569,FM_Editor.MemoryScanner.IrregularMemoryScan+ScanCanceledEventHandler::BeginInvoke,sem entrada,runtime,0,0,,,X1385,,,memoria/metodos.csv
+1386,0x0600056A,FM_Editor.MemoryScanner.IrregularMemoryScan+ScanCanceledEventHandler::EndInvoke,sem entrada,runtime,0,0,,,X1386,,,memoria/metodos.csv
+1387,0x0600056B,FM_Editor.MemoryScanner.MemoryFreeze::get_FreezedMemoryAddresses,sem entrada,CIL,0,46,cil/listagens/1351.il,,X1387,,,memoria/metodos.csv
+1388,0x0600056C,FM_Editor.MemoryScanner.MemoryFreeze::.ctor,sem entrada,CIL,0,22,cil/listagens/1351.il,,X1388,1405 1407,,memoria/metodos.csv
+1389,0x0600056D,FM_Editor.MemoryScanner.MemoryFreeze::AddMemoryAddress,sem entrada,CIL,0,15,cil/listagens/1351.il,,X1389,,,memoria/metodos.csv
+1390,0x0600056E,FM_Editor.MemoryScanner.MemoryFreeze::AddMemoryAddress,sem entrada,CIL,0,15,cil/listagens/1351.il,,X1390,,,memoria/metodos.csv
+1391,0x0600056F,FM_Editor.MemoryScanner.MemoryFreeze::AddMemoryAddress,sem entrada,CIL,0,15,cil/listagens/1351.il,,X1391,,,memoria/metodos.csv
+1392,0x06000570,FM_Editor.MemoryScanner.MemoryFreeze::StartFreezing,sem entrada,CIL,0,8,cil/listagens/1351.il,,F1392,,,memoria/metodos.csv
+1393,0x06000571,FM_Editor.MemoryScanner.MemoryFreeze::StopFreezing,sem entrada,CIL,0,4,cil/listagens/1351.il,,F1393,,,memoria/metodos.csv
+1394,0x06000572,FM_Editor.MemoryScanner.MemoryFreeze::timer_Elapsed,cadeia sem raiz,CIL,0,91,cil/listagens/1351.il,,F1394,1409 1410 1413,M08,memoria/metodos.csv
+1395,0x06000573,FM_Editor.MemoryScanner.MemoryFreeze+MemoryRecords::get_Address,sem entrada,CIL,0,3,cil/listagens/1351.il,,X1395,,,memoria/metodos.csv
+1396,0x06000574,FM_Editor.MemoryScanner.MemoryFreeze+MemoryRecords::get_Value,sem entrada,CIL,0,3,cil/listagens/1351.il,,X1396,,,memoria/metodos.csv
+1397,0x06000575,FM_Editor.MemoryScanner.MemoryFreeze+MemoryRecords::get_Type,sem entrada,CIL,0,3,cil/listagens/1351.il,,X1397,,,memoria/metodos.csv
+1399,0x06000577,FM_Editor.MemoryScanner.ScanProgressChangedEventArgs::set_Progress,sem entrada,CIL,0,4,cil/listagens/1351.il,,X1399,,,memoria/metodos.csv
+1400,0x06000578,FM_Editor.MemoryScanner.ScanProgressChangedEventArgs::get_Progress,sem entrada,CIL,0,3,cil/listagens/1351.il,,X1400,,,memoria/metodos.csv
+1402,0x0600057A,FM_Editor.MemoryScanner.ScanCompletedEventArgs::set_MemoryAddresses,sem entrada,CIL,0,4,cil/listagens/1401.il,,X1402,,,memoria/metodos.csv
+1406,0x0600057E,FM_Editor.MemoryScanner.ProcessMemoryReader::get_ReadProcess,sem entrada,CIL,0,3,cil/listagens/1401.il,,X1406,,,memoria/metodos.csv | player/info/metodos.csv
+1420,0x0600058C,FM_Editor.MemoryScanner.ProcessMemoryReader+ProcessMemoryReaderApi::GetSystemInfo,sem entrada,PInvoke,0,0,,,X1420,,,memoria/metodos.csv
+1421,0x0600058D,FM_Editor.MemoryScanner.ProcessMemoryReader+ProcessMemoryReaderApi::.ctor,sem entrada,CIL,0,3,cil/listagens/1401.il,,X1421,,,memoria/metodos.csv

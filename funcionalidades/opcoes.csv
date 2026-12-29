@@ -1,0 +1,89 @@
+id,tipo,indice_ou_mascara,nome,IL,detalhe
+F1085,exclusão,0,Primeiro e Ultimo nome,IL_016D,IL_0174/set_FirstNamePointer IL_0180/set_SecondNamePointer
+F1085,exclusão,1,Alcunha,IL_018A,IL_0191/set_CommonNamePointer
+F1085,exclusão,2,Nacionalidade,IL_019B,IL_01A2/set_NationID IL_01AE/set_NationPointer
+F1085,exclusão,3,Data de Nascimento,IL_01B8,IL_01C9/set_DiaMesNasc IL_01DF/set_AnoNasc
+F1085,exclusão,4,Personalidade,IL_01E9,IL_01F0/Personality
+F1085,exclusão,5,Atributos,IL_01FA,IL_0201/Attributes
+F1085,exclusão,6,Posições,IL_020B,IL_0212/Positions
+F1085,exclusão,7,Valor,IL_021C,IL_022D/set_Value
+F1085,exclusão,8,Preço exigido,IL_0237,IL_0248/set_AskValue
+F1085,exclusão,9,Internacionalizâções,IL_0252,IL_0263/set_IntCaps
+F1085,exclusão,10,Golos na Seleção Principal,IL_026A,IL_027B/set_IntGoals
+F1085,exclusão,11,Inter. nos Sub21,IL_0282,IL_0293/set_SubCaps
+F1085,exclusão,12,Golos nos Sub21,IL_029A,IL_02AB/set_SubGoals
+F1085,exclusão,13,Altura,IL_02B2,IL_02C3/set_Altura
+F1085,exclusão,14,Peso,IL_02CA,IL_02DB/set_Peso
+F0022,predefinição,0x0000020000000000,Iker Casillas,IL_0001,41
+F0023,predefinição,0x0000800000000022,Daniel Alves,IL_0001,1 5 47
+F0024,predefinição,0x0000000000008000,Ricardo Carvalho,IL_0001,15
+F0025,predefinição,0x0000002000004000,John Terry,IL_0001,14 37
+F0026,predefinição,0x0000000000500080,Fàbregas,IL_0001,7 20 22
+F0027,predefinição,0x0000000008000584,Kaká,IL_0001,2 7 8 10 27
+F0028,predefinição,0x0000200800000200,Cristiano Ronaldo,IL_0001,9 35 45
+F0029,predefinição,0x0000400000301088,Messi,IL_0001,3 7 12 20 21 46
+F0030,predefinição,0x00000000002A0200,Wayne Rooney,IL_0001,9 17 19 21
+F0016,movimento,0,Corre com a bola pela esquerda,IL_0026,visível
+F0016,movimento,1,Corre com a bola pela direita,IL_0041,visível
+F0016,movimento,2,Corre com a bola pelo centro,IL_005C,visível
+F0016,movimento,3,Entra na grande área adversária,IL_0077,visível
+F0016,movimento,4,Troca de flancos,IL_0092,visível
+F0016,movimento,5,Chega á frente sempre que possível,IL_00AD,visível
+F0016,movimento,6,Joga curto e simples,IL_00C8,visível
+F0016,movimento,7,Tenta desmarcações muitas vezes,IL_00E3,visível
+F0016,movimento,8,Remata de longe,IL_00FE,visível
+F0016,movimento,9,Remata com força,IL_0119,visível
+F0016,movimento,10,Remata em jeito,IL_0134,visível
+F0016,movimento,11,Remata com efeito,IL_014F,visível
+F0016,movimento,12,Gosta de rodear o Guarda Redes,IL_016A,visível
+F0016,movimento,13,Gosta de jogar no limite do fora-de-jogo,IL_0185,visível
+F0016,movimento,14,Usa a parte de fora do pé,IL_01A0,visível
+F0016,movimento,15,Marca adversários em cima,IL_01BB,visível
+F0016,movimento,16,Provoca adversários,IL_01D6,visível
+F0016,movimento,17,Discute com os áribitros,IL_01F1,visível
+F0016,movimento,18,Joga de costas para a baliza,IL_020C,visível
+F0016,movimento,19,Vem perto buscar o jogo,IL_0227,visível
+F0016,movimento,20,Procura fazer tabelas,IL_0242,visível
+F0016,movimento,21,Gosta de fazer balão sobre o guarda redes,IL_025D,visível
+F0016,movimento,22,Gere o ritmo de jogo,IL_0278,visível
+F0016,movimento,23,Tenta pontapés de bicicleta,IL_0293,visível
+F0016,movimento,24,Procura o passe em vez de tentar o golo,IL_02AE,visível
+F0016,movimento,25,Não faz passes a rasgar,IL_02C9,visível
+F0016,movimento,26,Pára o jogo,IL_02E4,visível
+F0016,movimento,27,Desarma adversários,IL_02FF,visível
+F0016,movimento,28,Mete a bola no pé direito antes de ir para a finta,IL_031A,visível
+F0016,movimento,29,Mete a bola no pé esquerdo antes de ir para a finta,IL_0335,visível
+F0016,movimento,30,Adora ter a bola,IL_0350,visível
+F0016,movimento,31,Chega tarde á área adversária,IL_036B,visível
+F0016,movimento,32,Tenta jogar fora da confusão,IL_0386,visível
+F0016,movimento,33,Fica sempre atrás,IL_03A1,visível
+F0016,movimento,34,Evita usar o pé menos forte,IL_03BC,visível
+F0016,movimento,35,Tenta truques,IL_03D7,visível
+F0016,movimento,36,Tenta pontapés de livre,IL_03F2,visível
+F0016,movimento,37,Cai ao mínimo toque,IL_040D,visível
+F0016,movimento,38,Não cai ao mínimo toque,IL_0428,visível
+F0016,movimento,39,Vem para dentro,IL_0443,visível
+F0016,movimento,40,Vai á linha,IL_045E,visível
+F0016,movimento,41,Puxa pelos adeptos,IL_0479,visível
+F0016,movimento,42,Tenta chutar de primeira,IL_0494,visível
+F0016,movimento,43,Tenta fazer passes longos,IL_04AF,visível
+F0016,movimento,44,Gosta de ter bola no pé,IL_04CA,visível
+F0016,movimento,45,Marca livres com força,IL_04E5,visível
+F0016,movimento,46,Usa e abusa da finta,IL_0500,visível
+F0016,movimento,47,Gosta de passar para mudar de flanco,IL_051B,visível
+F0016,movimento,48,,,sem item
+F0016,movimento,49,,,sem item
+F0016,movimento,50,,,sem item
+F0016,movimento,51,,,sem item
+F0016,movimento,52,,,sem item
+F0016,movimento,53,,,sem item
+F0016,movimento,54,,,sem item
+F0016,movimento,55,,,sem item
+F0016,movimento,56,,,sem item
+F0016,movimento,57,,,sem item
+F0016,movimento,58,,,sem item
+F0016,movimento,59,,,sem item
+F0016,movimento,60,,,sem item
+F0016,movimento,61,,,sem item
+F0016,movimento,62,,,sem item
+F0016,movimento,63,,,sem item

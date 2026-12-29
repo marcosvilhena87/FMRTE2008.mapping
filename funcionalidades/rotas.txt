@@ -1,0 +1,118 @@
+# RID|Função|limite ou condição conhecida|achados adicionais
+499|Iniciar aplicação||
+86|Iniciar janela e preferências||
+113|Carregar configuração||
+114|Traduzir árvore de controles||
+115|Carregar idioma||
+132|Carregar jogo|Inscrições de conclusão repetidas|S02 S03 S08 S09
+584|Localizar processo|Vetor inclui posições sem correspondência|S01
+585|Selecionar versão e lançar carga||S01
+586|Inicializar pessoas||
+587|Inicializar jogadores||
+590|Inicializar equipes||
+591|Inicializar competições||
+611|Contar zonas concluídas|Sem identificação de geração|S03 S09
+133|Atualizar barra de progresso||
+137|Concluir sessão e notificar na bandeja||
+131|Salvar página ativa|Mensagem independente da transferência|M03 M06
+89|Buscar por nome ou ID||
+94|Despachar consulta por ID||
+91|Consultar equipe por ID||
+92|Consultar jogador por ID||
+93|Consultar comissão por ID||
+95|Disparar busca por nome|Workers compartilham texto e lista|Q09 Q10 Q11
+104|Buscar comissão por texto||
+106|Buscar jogadores por texto||
+107|Buscar equipes por texto||
+108|Incluir resultado no histórico||Q08
+167|Reabrir item do histórico||S06
+166|Limpar histórico e resultados|Página ativa pode permanecer|S06
+110|Montar árvore da entidade||
+109|Tentar manter página selecionada||
+116|Despachar seleção de página||
+169|Resolver pessoa ou entidade da tela|Sem busca direta em Persons|Q02
+170|Avançar entre nós irmãos||
+171|Voltar entre nós irmãos||
+60|Navegar por rótulo clicável||
+484|Pesquisar em diálogo||
+485|Despachar diálogo por nome||
+486|Despachar diálogo por ID||
+487|Buscar seleção por ID no diálogo||
+488|Buscar seleção por nome no diálogo||
+489|Buscar pessoa por ID no diálogo||
+490|Buscar pessoa por nome no diálogo||
+491|Buscar componentes do nome|Somente texto nos modos 1 a 3|
+492|Buscar clube por ID no diálogo||
+493|Buscar clube por nome no diálogo||
+495|Confirmar seleção||
+496|Cancelar seleção||
+416|Escolher primeiro nome de jogador||
+417|Escolher sobrenome de jogador||
+418|Escolher nome comum de jogador||
+257|Escolher primeiro nome de técnico||
+258|Escolher sobrenome de técnico||
+259|Escolher nome comum de técnico||
+424|Alternar suspensão|Remarcar não restaura contagem|H03
+425|Alternar lesão|Remarcar não restaura contagem|H03
+11|Marcar todos os movimentos||
+12|Desmarcar todos os movimentos||
+15|Empacotar movimentos|Sem representação dos 16 bits altos|P09
+16|Exibir movimentos|Somente 48 controles|P09 P10
+275|Limpar insatisfação||
+276|Selecionar insatisfações||
+283|Carregar modalidades de vínculo||
+280|Ocultar opções de contrato técnico|Controles ocultos ainda podem ser analisados|K05
+548|Trocar tipo de relação||R02 R03
+549|Escolher alvo de relação||
+550|Resolver relação com pessoa||
+551|Resolver relação com seleção||
+552|Resolver relação com clube||
+557|Gravar relação|Sem redimensionamento da coleção|R01 R03
+228|Selecionar clube principal||
+229|Selecionar outro clube||
+1141|Selecionar equipe do elenco||
+1142|Abrir jogador por duplo clique||Q08
+1143|Listar jogadores no histórico||Q08
+1144|Curar elenco|Exclui último índice|A01 A02 H01
+1145|Remover suspensões do elenco|Exclui último índice|A01 A02 H01
+1146|Inspirar elenco|Exclui último índice e altera cinco valores|A01 A02 P04
+1084|Incluir destino de clonagem||A03
+1086|Excluir destino da lista||
+1085|Clonar jogador|Até 18 escritas contratuais na origem|A04 A05 A06
+168|Abrir opções e recarregar idioma||
+68|Confirmar preferências|Resultado da persistência ignorado|F01 F02
+69|Cancelar preferências||F03
+639|Persistir configuração||
+1093|Converter libras em euros||
+1094|Converter libras em dólares||
+1095|Converter euros em libras||
+1096|Converter dólares em libras||
+1097|Calcular data||
+1098|Ler referência da tela||
+1099|Ler calendário do jogo||P11
+138|Mover janela||
+147|Minimizar janela||
+165|Ativar pela bandeja|Sem restauração explícita de WindowState|S07
+142|Fechar janela||
+83|Descartar componentes da janela||
+172|Abrir página inicial externa||
+173|Abrir ajuda externa||
+174|Abrir comunicação de erro externa||
+87|Carga alternativa sem inscrição||
+88|Botão alternativo vazio||
+78|Construir janela auxiliar frmLoading||
+90|Busca nacional por ID na janela principal||
+100|Worker nacional da janela principal||
+105|Busca nacional por texto na janela principal||
+588|Inicializador nacional independente||
+589|Inicializador de clubes independente||
+969|Selecionar lista independente de clubes|Retorno −1 na 52395|S10
+596|Leitor alternativo de texto||
+600|Leitura genérica de bytes||
+1104|Ordenar pelo valor do par||
+1163|Acessar Settings padrão||
+1345|Varredura regular Int32||
+1373|Varredura irregular Int32||
+1392|Iniciar congelamento||
+1393|Parar congelamento||
+1394|Reenviar valores por temporizador||M08

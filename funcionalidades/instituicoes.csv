@@ -1,0 +1,321 @@
+build,dominio,campo,endereco,leituras,escritas,controle,nota
+44497,club,,X,299/IL_0001 512/IL_0001 980/IL_0001,,,"nomes de clube, estádio, liga e país"
+44497,club,,D(X)+8,299/IL_000C 512/IL_000C 980/IL_000C,,,
+44497,club,,D(D(X)+8),299/IL_0013 512/IL_0013 980/IL_0013,,,
+44497,club,,hit+4,606/IL_0019 607/IL_0019,,,
+44497,club,,D(hit+4),606/IL_0022 607/IL_0022,,,
+44497,club,,P,787/IL_0001,,,787 filtra marcador
+44497,club,,H+4,968/IL_0009 995/IL_0009,,,
+44497,club,,H+8,968/IL_0014 995/IL_0014,,,
+44497,club,,LC+4i,971/IL_000B 972/IL_000B 976/IL_0012 979/IL_0012,,,
+44497,club,OffsetClubID,C+20,971/IL_0018 1053/IL_006A,,,ID institucional
+44497,club,OffsetClubNationPtr,C+220,975/IL_0007 1053/IL_00FA,,,
+44497,club,,LT+4i,977/IL_000B 978/IL_000B 997/IL_000B 999/IL_000B 1002/IL_000F 1003/IL_000F 1004/IL_000B 1005/IL_000B,,,
+44497,club,OffsetClubPtr,T+56,977/IL_0018 978/IL_0018 1000/IL_000A 1001/IL_0007 1002/IL_001C,,,
+44497,club,OffsetClubID,T+20,997/IL_0018,,,ID pesquisado por 984
+44497,club,,T,1004/IL_0012 1005/IL_0012,,,
+44497,club,OffsetClubInformation,C+284,1022/IL_0007,,,
+44497,club,,F,1022/IL_000E,,,
+44497,club,OffsetCash,F+4,1024/IL_000D,1023/IL_0014,,
+44497,club,OffsetTransferBudget,F+68,1024/IL_0024,1023/IL_0027,,
+44497,club,OffsetWageBudget,F+184,1024/IL_003B,1023/IL_003A,,
+44497,club,OffsetBudgetRemain,F+64,1024/IL_0052,1023/IL_004D,,
+44497,club,OffsetAvaiablePercentage,F+72,1024/IL_0080,1023/IL_0060,,byte do editor
+44497,club,OffsetWageUsed,F+192,1024/IL_0069,,,setter 578 sem W
+44497,club,OffsetShortName,C+56,1053/IL_0034,,,
+44497,club,OffsetLongName,C+40,1053/IL_0046,,,
+44497,club,OffsetAverageAttend,C+244,1053/IL_0058,1054/IL_003D,,
+44497,club,OffsetFacilities,C+235,1053/IL_007C,1054/IL_009B,,
+44497,club,OffsetMaximumAttend,C+252,1053/IL_008E,1054/IL_0050,,
+44497,club,OffsetMinimumAttend,C+248,1053/IL_00A0,1054/IL_0063,,
+44497,club,OffsetMorale,C+232,1053/IL_00B2 1054/IL_0071,1054/IL_0088,,releitura antes de W
+44497,club,OffsetProfessionalStatus,C+234,1053/IL_00C4,1054/IL_00AE,,
+44497,club,OffsetYouthAcademy,C+224,1053/IL_00D6,1054/IL_00C1,,
+44497,club,OffsetYouthSetup,C+225,1053/IL_00E8,1054/IL_00D4,,
+44497,club,OffsetTeamStadiumPtr,T+108,1053/IL_0118,,,
+44497,club,OffsetTeamLeaguePtr,T+84,1053/IL_0140,,,
+44497,club,OffsetTeamReputation,T+112,1053/IL_0157,1054/IL_00EC,,
+44497,club,OffsetTeamLastPosition,T+96,1053/IL_016E,1054/IL_0104,,
+44497,club,OffsetTeamsTotalTeams,C+108,1053/IL_0184,,,
+44497,club,OffsetTeamsTeamsListPtr,C+104,1053/IL_01A2,,,
+44497,club,,D(C+104)+4i,1053/IL_01BD,,,
+44497,club,OffsetClubTotalAffs,C+308+4,1056/IL_0011,,,
+44497,club,,C+308,1056/IL_001C,,,
+44497,club,,D(C+308)+4i,1059/IL_0002,,,
+44497,club,OffsetClubAffMainClubPtr,A+0,1059/IL_0019,1060/IL_0012,,
+44497,club,OffsetClubAffOtherClubPtr,A+4,1059/IL_0030,1060/IL_002A,,
+44497,club,OffsetClubAffFrindshipType,A+12,1059/IL_0047,1060/IL_0042,,217 recompõe 0xB0F
+44497,club,OffsetClubAffAnualPayment,A+44,1059/IL_005E,1060/IL_005A,,
+44497,club,OffsetClubAffBenefitType,A+16,1059/IL_0075,1060/IL_0072,,218 chave inteira
+44497,club,OffsetClubAffDataDay,A+24,1059/IL_008C,1060/IL_008A,,
+44497,club,OffsetClubAffDataYear,A+26,1059/IL_00A3,1060/IL_00A2,,
+44497,club,OffsetStadiumCapacity,S+56,1075/IL_000F,1076/IL_0012,,
+44497,club,OffsetStadiumExpCap,S+68,1075/IL_0021,1076/IL_002A,,
+44497,club,OffsetStadiumSeating,S+60,1075/IL_0040,1076/IL_0042,,
+44497,club,OffsetStadiumUsedCap,S+64,1075/IL_0052,1076/IL_005A,,
+44497,club,OffsetStadiumPtichW,S+80,1075/IL_0064,1076/IL_0072,,
+44497,club,OffsetStadiumPitchLen,S+78,1075/IL_0076,1076/IL_008A,,
+44497,club,OffsetTeamsTeamType,T+60,1078/IL_0008,,,1138 usa byte
+44497,club,OffsetTeamsTeamTotalPlayers,T+184,1078/IL_0019,,,
+44497,club,OffsetTeamsPlayerListPtr,T+180,1078/IL_0036,,,
+44497,club,,D(T+180)+4i,1078/IL_004E,,,
+44497,club,,0x23d6564,1099/IL_00E7,,,
+44497,club,,0x23d6566,1099/IL_00F2,,,
+48774,club,,X,299/IL_0001 512/IL_0001 980/IL_0001,,,"nomes de clube, estádio, liga e país"
+48774,club,,D(X)+8,299/IL_000C 512/IL_000C 980/IL_000C,,,
+48774,club,,D(D(X)+8),299/IL_0013 512/IL_0013 980/IL_0013,,,
+48774,club,,hit+4,606/IL_0019 607/IL_0019,,,
+48774,club,,D(hit+4),606/IL_0022 607/IL_0022,,,
+48774,club,,P,787/IL_0001,,,787 filtra marcador
+48774,club,,H+4,968/IL_0009 995/IL_0009,,,
+48774,club,,H+8,968/IL_0014 995/IL_0014,,,
+48774,club,,LC+4i,971/IL_000B 972/IL_000B 976/IL_0012 979/IL_0012,,,
+48774,club,OffsetClubID,C+20,971/IL_0018 1053/IL_006A,,,ID institucional
+48774,club,OffsetClubNationPtr,C+220,975/IL_0007 1053/IL_00FA,,,
+48774,club,,LT+4i,977/IL_000B 978/IL_000B 997/IL_000B 999/IL_000B 1002/IL_000F 1003/IL_000F 1004/IL_000B 1005/IL_000B,,,
+48774,club,OffsetClubPtr,T+56,977/IL_0018 978/IL_0018 1000/IL_000A 1001/IL_0007 1002/IL_001C,,,
+48774,club,OffsetClubID,T+20,997/IL_0018,,,ID pesquisado por 984
+48774,club,,T,1004/IL_0012 1005/IL_0012,,,
+48774,club,OffsetClubInformation,C+284,1022/IL_0007,,,
+48774,club,,F,1022/IL_000E,,,
+48774,club,OffsetCash,F+4,1024/IL_000D,1023/IL_0014,,
+48774,club,OffsetTransferBudget,F+68,1024/IL_0024,1023/IL_0027,,
+48774,club,OffsetWageBudget,F+184,1024/IL_003B,1023/IL_003A,,
+48774,club,OffsetBudgetRemain,F+64,1024/IL_0052,1023/IL_004D,,
+48774,club,OffsetAvaiablePercentage,F+72,1024/IL_0080,1023/IL_0060,,byte do editor
+48774,club,OffsetWageUsed,F+192,1024/IL_0069,,,setter 578 sem W
+48774,club,OffsetShortName,C+56,1053/IL_0034,,,
+48774,club,OffsetLongName,C+40,1053/IL_0046,,,
+48774,club,OffsetAverageAttend,C+244,1053/IL_0058,1054/IL_003D,,
+48774,club,OffsetFacilities,C+235,1053/IL_007C,1054/IL_009B,,
+48774,club,OffsetMaximumAttend,C+252,1053/IL_008E,1054/IL_0050,,
+48774,club,OffsetMinimumAttend,C+248,1053/IL_00A0,1054/IL_0063,,
+48774,club,OffsetMorale,C+232,1053/IL_00B2 1054/IL_0071,1054/IL_0088,,releitura antes de W
+48774,club,OffsetProfessionalStatus,C+234,1053/IL_00C4,1054/IL_00AE,,
+48774,club,OffsetYouthAcademy,C+224,1053/IL_00D6,1054/IL_00C1,,
+48774,club,OffsetYouthSetup,C+225,1053/IL_00E8,1054/IL_00D4,,
+48774,club,OffsetTeamStadiumPtr,T+108,1053/IL_0118,,,
+48774,club,OffsetTeamLeaguePtr,T+84,1053/IL_0140,,,
+48774,club,OffsetTeamReputation,T+112,1053/IL_0157,1054/IL_00EC,,
+48774,club,OffsetTeamLastPosition,T+96,1053/IL_016E,1054/IL_0104,,
+48774,club,OffsetTeamsTotalTeams,C+108,1053/IL_0184,,,
+48774,club,OffsetTeamsTeamsListPtr,C+104,1053/IL_01A2,,,
+48774,club,,D(C+104)+4i,1053/IL_01BD,,,
+48774,club,OffsetClubTotalAffs,C+308+4,1056/IL_0011,,,
+48774,club,,C+308,1056/IL_001C,,,
+48774,club,,D(C+308)+4i,1059/IL_0002,,,
+48774,club,OffsetClubAffMainClubPtr,A+0,1059/IL_0019,1060/IL_0012,,
+48774,club,OffsetClubAffOtherClubPtr,A+4,1059/IL_0030,1060/IL_002A,,
+48774,club,OffsetClubAffFrindshipType,A+12,1059/IL_0047,1060/IL_0042,,217 recompõe 0xB0F
+48774,club,OffsetClubAffAnualPayment,A+44,1059/IL_005E,1060/IL_005A,,
+48774,club,OffsetClubAffBenefitType,A+16,1059/IL_0075,1060/IL_0072,,218 chave inteira
+48774,club,OffsetClubAffDataDay,A+24,1059/IL_008C,1060/IL_008A,,
+48774,club,OffsetClubAffDataYear,A+26,1059/IL_00A3,1060/IL_00A2,,
+48774,club,OffsetStadiumCapacity,S+56,1075/IL_000F,1076/IL_0012,,
+48774,club,OffsetStadiumExpCap,S+68,1075/IL_0021,1076/IL_002A,,
+48774,club,OffsetStadiumSeating,S+60,1075/IL_0040,1076/IL_0042,,
+48774,club,OffsetStadiumUsedCap,S+64,1075/IL_0052,1076/IL_005A,,
+48774,club,OffsetStadiumPtichW,S+80,1075/IL_0064,1076/IL_0072,,
+48774,club,OffsetStadiumPitchLen,S+78,1075/IL_0076,1076/IL_008A,,
+48774,club,OffsetTeamsTeamType,T+60,1078/IL_0008,,,1138 usa byte
+48774,club,OffsetTeamsTeamTotalPlayers,T+184,1078/IL_0019,,,
+48774,club,OffsetTeamsPlayerListPtr,T+180,1078/IL_0036,,,
+48774,club,,D(T+180)+4i,1078/IL_004E,,,
+48774,club,,0x18fd16c,1099/IL_00A8,,,
+48774,club,,0x18fd16e,1099/IL_00B3,,,
+52395,club,,X,299/IL_0001 512/IL_0001 980/IL_0001,,,"nomes de clube, estádio, liga e país"
+52395,club,,D(X)+8,299/IL_000C 512/IL_000C 980/IL_000C,,,
+52395,club,,D(D(X)+8),299/IL_0013 512/IL_0013 980/IL_0013,,,
+52395,club,,hit+4,606/IL_0019 607/IL_0019,,,
+52395,club,,D(hit+4),606/IL_0022 607/IL_0022,,,
+52395,club,,P,787/IL_0001,,,787 filtra marcador
+52395,club,,H+4,968/IL_0009 995/IL_0009,,,
+52395,club,,H+8,968/IL_0014 995/IL_0014,,,
+52395,club,,LC+4i,971/IL_000B 972/IL_000B 976/IL_0012 979/IL_0012,,,
+52395,club,OffsetClubID,C+20,971/IL_0018 1053/IL_006A,,,ID institucional
+52395,club,OffsetClubNationPtr,C+220,975/IL_0007 1053/IL_00FA,,,
+52395,club,,LT+4i,977/IL_000B 978/IL_000B 997/IL_000B 999/IL_000B 1002/IL_000F 1003/IL_000F 1004/IL_000B 1005/IL_000B,,,
+52395,club,OffsetClubPtr,T+56,977/IL_0018 978/IL_0018 1000/IL_000A 1001/IL_0007 1002/IL_001C,,,
+52395,club,OffsetClubID,T+20,997/IL_0018,,,ID pesquisado por 984
+52395,club,,T,1004/IL_0012 1005/IL_0012,,,
+52395,club,OffsetClubInformation,C+284,1022/IL_0007,,,
+52395,club,,F,1022/IL_000E,,,
+52395,club,OffsetCash,F+4,1024/IL_000D,1023/IL_0014,,
+52395,club,OffsetTransferBudget,F+68,1024/IL_0024,1023/IL_0027,,
+52395,club,OffsetWageBudget,F+184,1024/IL_003B,1023/IL_003A,,
+52395,club,OffsetBudgetRemain,F+64,1024/IL_0052,1023/IL_004D,,
+52395,club,OffsetAvaiablePercentage,F+72,1024/IL_0080,1023/IL_0060,,byte do editor
+52395,club,OffsetWageUsed,F+192,1024/IL_0069,,,setter 578 sem W
+52395,club,OffsetShortName,C+56,1053/IL_0034,,,
+52395,club,OffsetLongName,C+40,1053/IL_0046,,,
+52395,club,OffsetAverageAttend,C+244,1053/IL_0058,1054/IL_003D,,
+52395,club,OffsetFacilities,C+235,1053/IL_007C,1054/IL_009B,,
+52395,club,OffsetMaximumAttend,C+252,1053/IL_008E,1054/IL_0050,,
+52395,club,OffsetMinimumAttend,C+248,1053/IL_00A0,1054/IL_0063,,
+52395,club,OffsetMorale,C+232,1053/IL_00B2 1054/IL_0071,1054/IL_0088,,releitura antes de W
+52395,club,OffsetProfessionalStatus,C+234,1053/IL_00C4,1054/IL_00AE,,
+52395,club,OffsetYouthAcademy,C+224,1053/IL_00D6,1054/IL_00C1,,
+52395,club,OffsetYouthSetup,C+225,1053/IL_00E8,1054/IL_00D4,,
+52395,club,OffsetTeamStadiumPtr,T+108,1053/IL_0118,,,
+52395,club,OffsetTeamLeaguePtr,T+84,1053/IL_0140,,,
+52395,club,OffsetTeamReputation,T+112,1053/IL_0157,1054/IL_00EC,,
+52395,club,OffsetTeamLastPosition,T+96,1053/IL_016E,1054/IL_0104,,
+52395,club,OffsetTeamsTotalTeams,C+108,1053/IL_0184,,,
+52395,club,OffsetTeamsTeamsListPtr,C+104,1053/IL_01A2,,,
+52395,club,,D(C+104)+4i,1053/IL_01BD,,,
+52395,club,OffsetClubTotalAffs,C+308+4,1056/IL_0011,,,
+52395,club,,C+308,1056/IL_001C,,,
+52395,club,,D(C+308)+4i,1059/IL_0002,,,
+52395,club,OffsetClubAffMainClubPtr,A+0,1059/IL_0019,1060/IL_0012,,
+52395,club,OffsetClubAffOtherClubPtr,A+4,1059/IL_0030,1060/IL_002A,,
+52395,club,OffsetClubAffFrindshipType,A+12,1059/IL_0047,1060/IL_0042,,217 recompõe 0xB0F
+52395,club,OffsetClubAffAnualPayment,A+44,1059/IL_005E,1060/IL_005A,,
+52395,club,OffsetClubAffBenefitType,A+16,1059/IL_0075,1060/IL_0072,,218 chave inteira
+52395,club,OffsetClubAffDataDay,A+24,1059/IL_008C,1060/IL_008A,,
+52395,club,OffsetClubAffDataYear,A+26,1059/IL_00A3,1060/IL_00A2,,
+52395,club,OffsetStadiumCapacity,S+56,1075/IL_000F,1076/IL_0012,,
+52395,club,OffsetStadiumExpCap,S+68,1075/IL_0021,1076/IL_002A,,
+52395,club,OffsetStadiumSeating,S+60,1075/IL_0040,1076/IL_0042,,
+52395,club,OffsetStadiumUsedCap,S+64,1075/IL_0052,1076/IL_005A,,
+52395,club,OffsetStadiumPtichW,S+80,1075/IL_0064,1076/IL_0072,,
+52395,club,OffsetStadiumPitchLen,S+78,1075/IL_0076,1076/IL_008A,,
+52395,club,OffsetTeamsTeamType,T+60,1078/IL_0008,,,1138 usa byte
+52395,club,OffsetTeamsTeamTotalPlayers,T+184,1078/IL_0019,,,
+52395,club,OffsetTeamsPlayerListPtr,T+180,1078/IL_0036,,,
+52395,club,,D(T+180)+4i,1078/IL_004E,,,
+52395,club,,0x191530c,1099/IL_0069,,,
+52395,club,,0x191530e,1099/IL_0074,,,
+52512,club,,X,299/IL_0001 512/IL_0001 980/IL_0001,,,"nomes de clube, estádio, liga e país"
+52512,club,,D(X)+8,299/IL_000C 512/IL_000C 980/IL_000C,,,
+52512,club,,D(D(X)+8),299/IL_0013 512/IL_0013 980/IL_0013,,,
+52512,club,,hit+4,606/IL_0019 607/IL_0019,,,
+52512,club,,D(hit+4),606/IL_0022 607/IL_0022,,,
+52512,club,,P,787/IL_0001,,,787 filtra marcador
+52512,club,,H+4,968/IL_0009 995/IL_0009,,,
+52512,club,,H+8,968/IL_0014 995/IL_0014,,,
+52512,club,,LC+4i,971/IL_000B 972/IL_000B 976/IL_0012 979/IL_0012,,,
+52512,club,OffsetClubID,C+20,971/IL_0018 1053/IL_006A,,,ID institucional
+52512,club,OffsetClubNationPtr,C+220,975/IL_0007 1053/IL_00FA,,,
+52512,club,,LT+4i,977/IL_000B 978/IL_000B 997/IL_000B 999/IL_000B 1002/IL_000F 1003/IL_000F 1004/IL_000B 1005/IL_000B,,,
+52512,club,OffsetClubPtr,T+56,977/IL_0018 978/IL_0018 1000/IL_000A 1001/IL_0007 1002/IL_001C,,,
+52512,club,OffsetClubID,T+20,997/IL_0018,,,ID pesquisado por 984
+52512,club,,T,1004/IL_0012 1005/IL_0012,,,
+52512,club,OffsetClubInformation,C+284,1022/IL_0007,,,
+52512,club,,F,1022/IL_000E,,,
+52512,club,OffsetCash,F+4,1024/IL_000D,1023/IL_0014,,
+52512,club,OffsetTransferBudget,F+68,1024/IL_0024,1023/IL_0027,,
+52512,club,OffsetWageBudget,F+184,1024/IL_003B,1023/IL_003A,,
+52512,club,OffsetBudgetRemain,F+64,1024/IL_0052,1023/IL_004D,,
+52512,club,OffsetAvaiablePercentage,F+72,1024/IL_0080,1023/IL_0060,,byte do editor
+52512,club,OffsetWageUsed,F+192,1024/IL_0069,,,setter 578 sem W
+52512,club,OffsetShortName,C+56,1053/IL_0034,,,
+52512,club,OffsetLongName,C+40,1053/IL_0046,,,
+52512,club,OffsetAverageAttend,C+244,1053/IL_0058,1054/IL_003D,,
+52512,club,OffsetFacilities,C+235,1053/IL_007C,1054/IL_009B,,
+52512,club,OffsetMaximumAttend,C+252,1053/IL_008E,1054/IL_0050,,
+52512,club,OffsetMinimumAttend,C+248,1053/IL_00A0,1054/IL_0063,,
+52512,club,OffsetMorale,C+232,1053/IL_00B2 1054/IL_0071,1054/IL_0088,,releitura antes de W
+52512,club,OffsetProfessionalStatus,C+234,1053/IL_00C4,1054/IL_00AE,,
+52512,club,OffsetYouthAcademy,C+224,1053/IL_00D6,1054/IL_00C1,,
+52512,club,OffsetYouthSetup,C+225,1053/IL_00E8,1054/IL_00D4,,
+52512,club,OffsetTeamStadiumPtr,T+108,1053/IL_0118,,,
+52512,club,OffsetTeamLeaguePtr,T+84,1053/IL_0140,,,
+52512,club,OffsetTeamReputation,T+112,1053/IL_0157,1054/IL_00EC,,
+52512,club,OffsetTeamLastPosition,T+96,1053/IL_016E,1054/IL_0104,,
+52512,club,OffsetTeamsTotalTeams,C+108,1053/IL_0184,,,
+52512,club,OffsetTeamsTeamsListPtr,C+104,1053/IL_01A2,,,
+52512,club,,D(C+104)+4i,1053/IL_01BD,,,
+52512,club,OffsetClubTotalAffs,C+308+4,1056/IL_0011,,,
+52512,club,,C+308,1056/IL_001C,,,
+52512,club,,D(C+308)+4i,1059/IL_0002,,,
+52512,club,OffsetClubAffMainClubPtr,A+0,1059/IL_0019,1060/IL_0012,,
+52512,club,OffsetClubAffOtherClubPtr,A+4,1059/IL_0030,1060/IL_002A,,
+52512,club,OffsetClubAffFrindshipType,A+12,1059/IL_0047,1060/IL_0042,,217 recompõe 0xB0F
+52512,club,OffsetClubAffAnualPayment,A+44,1059/IL_005E,1060/IL_005A,,
+52512,club,OffsetClubAffBenefitType,A+16,1059/IL_0075,1060/IL_0072,,218 chave inteira
+52512,club,OffsetClubAffDataDay,A+24,1059/IL_008C,1060/IL_008A,,
+52512,club,OffsetClubAffDataYear,A+26,1059/IL_00A3,1060/IL_00A2,,
+52512,club,OffsetStadiumCapacity,S+56,1075/IL_000F,1076/IL_0012,,
+52512,club,OffsetStadiumExpCap,S+68,1075/IL_0021,1076/IL_002A,,
+52512,club,OffsetStadiumSeating,S+60,1075/IL_0040,1076/IL_0042,,
+52512,club,OffsetStadiumUsedCap,S+64,1075/IL_0052,1076/IL_005A,,
+52512,club,OffsetStadiumPtichW,S+80,1075/IL_0064,1076/IL_0072,,
+52512,club,OffsetStadiumPitchLen,S+78,1075/IL_0076,1076/IL_008A,,
+52512,club,OffsetTeamsTeamType,T+60,1078/IL_0008,,,1138 usa byte
+52512,club,OffsetTeamsTeamTotalPlayers,T+184,1078/IL_0019,,,
+52512,club,OffsetTeamsPlayerListPtr,T+180,1078/IL_0036,,,
+52512,club,,D(T+180)+4i,1078/IL_004E,,,
+52512,club,,0x191530c,1099/IL_0031,,,
+52512,club,,0x191530e,1099/IL_003A,,,
+44497,nation,NationID,N+20,540/IL_0045,,sem controle numérico,
+44497,nation,NationName,N+40,540/IL_007B,,txtNationID,
+44497,nation,NationDevelopment,N+244,540/IL_000F,541/IL_0012,cmbNationDevel,
+44497,nation,NationEUMember,N+245,540/IL_0033,541/IL_0042,cmbNationEU,
+44497,nation,NationImportance,N+246,540/IL_0057,541/IL_005A,cmbNationImportance,
+44497,nation,NationLeagueStandard,N+247,540/IL_0069,541/IL_0072,txtNationLeagueStd,
+44497,nation,NationEconomicFactor,N+249,540/IL_0021,541/IL_002A,txtNationEcFactor,
+44497,nation,NationRep,N+268,540/IL_008D,541/IL_008A,txtNationRep,
+48774,nation,NationID,N+20,540/IL_0045,,sem controle numérico,
+48774,nation,NationName,N+40,540/IL_007B,,txtNationID,
+48774,nation,NationDevelopment,N+244,540/IL_000F,541/IL_0012,cmbNationDevel,
+48774,nation,NationEUMember,N+245,540/IL_0033,541/IL_0042,cmbNationEU,
+48774,nation,NationImportance,N+246,540/IL_0057,541/IL_005A,cmbNationImportance,
+48774,nation,NationLeagueStandard,N+247,540/IL_0069,541/IL_0072,txtNationLeagueStd,
+48774,nation,NationEconomicFactor,N+249,540/IL_0021,541/IL_002A,txtNationEcFactor,
+48774,nation,NationRep,N+268,540/IL_008D,541/IL_008A,txtNationRep,
+52395,nation,NationID,N+20,540/IL_0045,,sem controle numérico,
+52395,nation,NationName,N+40,540/IL_007B,,txtNationID,
+52395,nation,NationDevelopment,N+244,540/IL_000F,541/IL_0012,cmbNationDevel,
+52395,nation,NationEUMember,N+245,540/IL_0033,541/IL_0042,cmbNationEU,
+52395,nation,NationImportance,N+246,540/IL_0057,541/IL_005A,cmbNationImportance,
+52395,nation,NationLeagueStandard,N+247,540/IL_0069,541/IL_0072,txtNationLeagueStd,
+52395,nation,NationEconomicFactor,N+249,540/IL_0021,541/IL_002A,txtNationEcFactor,
+52395,nation,NationRep,N+268,540/IL_008D,541/IL_008A,txtNationRep,
+52512,nation,NationID,N+20,540/IL_0045,,sem controle numérico,
+52512,nation,NationName,N+40,540/IL_007B,,txtNationID,
+52512,nation,NationDevelopment,N+244,540/IL_000F,541/IL_0012,cmbNationDevel,
+52512,nation,NationEUMember,N+245,540/IL_0033,541/IL_0042,cmbNationEU,
+52512,nation,NationImportance,N+246,540/IL_0057,541/IL_005A,cmbNationImportance,
+52512,nation,NationLeagueStandard,N+247,540/IL_0069,541/IL_0072,txtNationLeagueStd,
+52512,nation,NationEconomicFactor,N+249,540/IL_0021,541/IL_002A,txtNationEcFactor,
+52512,nation,NationRep,N+268,540/IL_008D,541/IL_008A,txtNationRep,
+44497,league,TeamPtr,R+0,326/IL_000F,,,direto
+44497,league,Position,R+4,326/IL_009F,,colPosition,Byte + 1 mod 256
+44497,league,GamesPlayed,R+21,326/IL_0021,327/IL_0012,colGames,direto
+44497,league,Wins,R+22,326/IL_0033,327/IL_002A,colWons,direto
+44497,league,Draws,R+23,326/IL_0057,327/IL_005A,colDraws,direto
+44497,league,Losts,R+24,326/IL_0045,327/IL_0042,colLosts,direto
+44497,league,GoalsScored,R+26,326/IL_007B,327/IL_008A,colGoalsScored,direto
+44497,league,GoalsAllowed,R+28,326/IL_0069,327/IL_0072,colGoalsAllowed,direto
+44497,league,TotalPts,R+30,326/IL_008D,327/IL_00A2,colPoints,direto
+44497,league,TeamName,R+0,310/IL_0006 → 1001 → 974 → 980,,colTeamName,derivado
+48774,league,TeamPtr,R+0,326/IL_000F,,,direto
+48774,league,Position,R+4,326/IL_009F,,colPosition,Byte + 1 mod 256
+48774,league,GamesPlayed,R+21,326/IL_0021,327/IL_0012,colGames,direto
+48774,league,Wins,R+22,326/IL_0033,327/IL_002A,colWons,direto
+48774,league,Draws,R+23,326/IL_0057,327/IL_005A,colDraws,direto
+48774,league,Losts,R+24,326/IL_0045,327/IL_0042,colLosts,direto
+48774,league,GoalsScored,R+26,326/IL_007B,327/IL_008A,colGoalsScored,direto
+48774,league,GoalsAllowed,R+28,326/IL_0069,327/IL_0072,colGoalsAllowed,direto
+48774,league,TotalPts,R+30,326/IL_008D,327/IL_00A2,colPoints,direto
+48774,league,TeamName,R+0,310/IL_0006 → 1001 → 974 → 980,,colTeamName,derivado
+52395,league,TeamPtr,R+0,326/IL_000F,,,direto
+52395,league,Position,R+4,326/IL_009F,,colPosition,Byte + 1 mod 256
+52395,league,GamesPlayed,R+21,326/IL_0021,327/IL_0012,colGames,direto
+52395,league,Wins,R+22,326/IL_0033,327/IL_002A,colWons,direto
+52395,league,Draws,R+23,326/IL_0057,327/IL_005A,colDraws,direto
+52395,league,Losts,R+24,326/IL_0045,327/IL_0042,colLosts,direto
+52395,league,GoalsScored,R+26,326/IL_007B,327/IL_008A,colGoalsScored,direto
+52395,league,GoalsAllowed,R+28,326/IL_0069,327/IL_0072,colGoalsAllowed,direto
+52395,league,TotalPts,R+30,326/IL_008D,327/IL_00A2,colPoints,direto
+52395,league,TeamName,R+0,310/IL_0006 → 1001 → 974 → 980,,colTeamName,derivado
+52512,league,TeamPtr,R+0,326/IL_000F,,,direto
+52512,league,Position,R+4,326/IL_009F,,colPosition,Byte + 1 mod 256
+52512,league,GamesPlayed,R+21,326/IL_0021,327/IL_0012,colGames,direto
+52512,league,Wins,R+22,326/IL_0033,327/IL_002A,colWons,direto
+52512,league,Draws,R+23,326/IL_0057,327/IL_005A,colDraws,direto
+52512,league,Losts,R+24,326/IL_0045,327/IL_0042,colLosts,direto
+52512,league,GoalsScored,R+26,326/IL_007B,327/IL_008A,colGoalsScored,direto
+52512,league,GoalsAllowed,R+28,326/IL_0069,327/IL_0072,colGoalsAllowed,direto
+52512,league,TotalPts,R+30,326/IL_008D,327/IL_00A2,colPoints,direto
+52512,league,TeamName,R+0,310/IL_0006 → 1001 → 974 → 980,,colTeamName,derivado

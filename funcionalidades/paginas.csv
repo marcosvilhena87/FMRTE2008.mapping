@@ -1,0 +1,30 @@
+id,perfil,pagina,chave,IL110,IL116,auxiliar,controle,carga,gravacao,efeito_salvar,pontos_de_atencao
+P01,s técnico,Dados técnicos,staffDetails,IL_0336,IL_0255,117,FM_Editor.UserControls.staffInformation,263,264,implementado,
+P02,s técnico,Atributos técnicos,staffAttributes,IL_0361,IL_027C,118,FM_Editor.UserControls.staffAttributes,205,206,implementado,
+P03,s técnico,Contrato técnico,staffContract,IL_038C,IL_0409,126,FM_Editor.UserControls.contractsInformation,279,281,implementado,K02 K05
+P04,s técnico,Relações técnicas,staffRelations,IL_03B7,IL_01DE,122,FM_Editor.UserControls.relations,1154,1155,implementado,R01
+P05,s humano,Dados técnicos,staffDetails,IL_03E7,IL_0255,117,FM_Editor.UserControls.staffInformation,263,264,implementado,
+P06,s humano,Atributos técnicos,staffAttributes,IL_0412,IL_027C,118,FM_Editor.UserControls.staffAttributes,205,206,implementado,
+P07,s humano,Contrato técnico,staffContract,IL_043D,IL_0409,126,FM_Editor.UserControls.contractsInformation,279,281,implementado,K02 K05
+P08,s híbrido,Dados híbridos,playerAndStaffDetails,IL_046D,IL_0459,129,FM_Editor.UserControls.personInformation,422,423,implementado,H03
+P09,s híbrido,Atributos técnicos,staffAttributes,IL_0498,IL_027C,118,FM_Editor.UserControls.staffAttributes,205,206,implementado,C02
+P10,s híbrido,Atributos híbridos,playerAndStaffAttributes,IL_04C3,IL_0341,123,FM_Editor.UserControls.playersAttributes,1133,1134,implementado,P05
+P11,s híbrido,Posições híbridas,playerAndStaffPositions,IL_04EE,IL_0369,124,FM_Editor.UserControls.playersPositions,394,395,implementado,P07
+P12,s híbrido,Movimentos híbridos,playerStaffPrefMoves,IL_0519,IL_03B9,125,FM_Editor.UserControls.playersPrefMoves,19,20,implementado,P09
+P13,s híbrido,Contrato técnico,staffContract,IL_0544,IL_0409,126,FM_Editor.UserControls.contractsInformation,279,281,implementado,K02 K05
+P14,s híbrido,Relações híbridas,playerAndStaffRelations,IL_056F,IL_0206,122,FM_Editor.UserControls.relations,1154,1155,implementado,R01
+P15,p,Dados do jogador,playerDetails,IL_082C,IL_0481,129,FM_Editor.UserControls.personInformation,422,423,implementado,H03
+P16,p,Atributos do jogador,playerAttributes,IL_0857,IL_0319,123,FM_Editor.UserControls.playersAttributes,1133,1134,implementado,P05
+P17,p,Posições,playerPositions,IL_0882,IL_0391,124,FM_Editor.UserControls.playersPositions,394,395,implementado,P07
+P18,p,Movimentos,playersPrefMoves,IL_08AD,IL_03E1,125,FM_Editor.UserControls.playersPrefMoves,19,20,implementado,P09
+P19,p,Contrato,playerContract,IL_08D8,IL_0431,126,FM_Editor.UserControls.contractsInformation,279,281,implementado,K02 K05
+P20,p,Relações,playerRelations,IL_0903,IL_022E,122,FM_Editor.UserControls.relations,1154,1155,implementado,R01
+P21,p,Clonagem,cloneCenter,IL_092E,IL_02F1,121,FM_Editor.UserControls.cloneCenter,1083,5,sem efeito próprio,
+P22,n,Dados nacionais,nationDetails,IL_09AC,IL_02CA,127,FM_Editor.UserControls.nationsInformation,1161,1162,implementado,
+P23,n,Elenco,clubPlayers,IL_09D7,IL_04A8,120,FMRTE.UserControls.clubsPlayers,1138,5,sem efeito próprio,B02 B03 N01 N02 N03
+P24,c clube,Dados do clube,clubDetails,IL_0AA4,IL_04CF,130,FM_Editor.UserControls.clubInformation,577,578,implementado,B05
+P25,c clube,Elenco,clubPlayers,IL_0ACF,IL_04A8,120,FMRTE.UserControls.clubsPlayers,1138,5,sem efeito próprio,B02 B03
+P26,c clube,Filiações,clubAffiliations,IL_0AFA,IL_04F6,119,FM_Editor.UserControls.clubsAffiliations,216,217,implementado,
+P27,c seleção,Dados nacionais,nationDetails,IL_0B78,IL_02CA,127,FM_Editor.UserControls.nationsInformation,1161,1162,implementado,
+P28,c seleção,Elenco,clubPlayers,IL_0BA3,IL_04A8,120,FMRTE.UserControls.clubsPlayers,1138,5,sem efeito próprio,B02 B03 N01 N02 N03
+P29,l,Classificação,leagueStandings,IL_0C1D,IL_02A3,128,FMRTE.UserControls.leagueStandings,234,235,implementado,L01 L02 L03 L04

@@ -1,0 +1,85 @@
+rid,IL,campo,token,visivel,mecanismo
+231,IL_0091,positionDataGridViewTextBoxColumn,0x040000CE,0,"inicial, IL de criação"
+231,IL_009C,teamPtrDataGridViewTextBoxColumn,0x040000CF,0,"inicial, IL de criação"
+231,IL_00A7,teamNameDataGridViewTextBoxColumn,0x040000D0,0,"inicial, IL de criação"
+231,IL_00B2,totalPtsDataGridViewTextBoxColumn,0x040000D1,0,"inicial, IL de criação"
+231,IL_00BD,goalsAllowedDataGridViewTextBoxColumn,0x040000D2,0,"inicial, IL de criação"
+231,IL_00C8,goalsScoredDataGridViewTextBoxColumn,0x040000D3,0,"inicial, IL de criação"
+231,IL_00D3,drawsDataGridViewTextBoxColumn,0x040000D4,0,"inicial, IL de criação"
+231,IL_00DE,lostsDataGridViewTextBoxColumn,0x040000D5,0,"inicial, IL de criação"
+231,IL_00E9,winsDataGridViewTextBoxColumn,0x040000D6,0,"inicial, IL de criação"
+231,IL_00F4,gamesPlayedDataGridViewTextBoxColumn,0x040000D7,0,"inicial, IL de criação"
+498,IL_004D,listSearchResult,0x0400022F,0,"inicial, IL de criação"
+1136,IL_002E,colPtr,0x040004BD,0,"inicial, IL de criação"
+84,IL_0A26,trayIcon,0x04000040,1,setter
+95,IL_001C,statusProgBar,0x04000042,1,setter
+96,IL_004C,statusProgBar,0x04000042,0,setter
+98,IL_004C,statusProgBar,0x04000042,0,setter
+99,IL_004C,statusProgBar,0x04000042,0,setter
+134,IL_0017,statusProgBar,0x04000042,1,setter
+135,IL_0007,statusProgBar,0x04000042,0,setter
+231,IL_06C5,positionDataGridViewTextBoxColumn,0x040000CE,0,setter
+231,IL_070E,teamPtrDataGridViewTextBoxColumn,0x040000CF,0,setter
+231,IL_0763,teamNameDataGridViewTextBoxColumn,0x040000D0,0,setter
+231,IL_07AC,totalPtsDataGridViewTextBoxColumn,0x040000D1,0,setter
+231,IL_07F5,goalsAllowedDataGridViewTextBoxColumn,0x040000D2,0,setter
+231,IL_083E,goalsScoredDataGridViewTextBoxColumn,0x040000D3,0,setter
+231,IL_0887,drawsDataGridViewTextBoxColumn,0x040000D4,0,setter
+231,IL_08D0,lostsDataGridViewTextBoxColumn,0x040000D5,0,setter
+231,IL_0919,winsDataGridViewTextBoxColumn,0x040000D6,0,setter
+231,IL_0962,gamesPlayedDataGridViewTextBoxColumn,0x040000D7,0,setter
+262,IL_0002,this,,0,setter
+263,IL_009C,txtTacConsitency,0x040000DF,0,setter
+263,IL_00A8,txtSquadDiscp,0x040000F9,0,setter
+263,IL_00B4,txtFinancControl,0x040000F8,0,setter
+263,IL_00C0,txtDomesticPlayers,0x040000DB,0,setter
+263,IL_00CC,txtHandsOnAproach,0x040000DD,0,setter
+263,IL_00D8,txtClubPlayerLoyalty,0x040000DE,0,setter
+263,IL_00E4,lblTacticalConsitency,0x0400010C,0,setter
+263,IL_00F0,lblSquadDiscipline,0x04000108,0,setter
+263,IL_00FC,lblFinancialControl,0x04000106,0,setter
+263,IL_0108,lblDomesticPlayerBias,0x04000112,0,setter
+263,IL_0114,lblLoaylty,0x0400010A,0,setter
+263,IL_0120,lblHandsOnAproach,0x04000111,0,setter
+279,IL_0595,grpEmprestimo,0x04000136,1,setter
+279,IL_05A2,grpEmprestimo,0x04000136,0,setter
+280,IL_0013,l208,0x04000131,0,setter
+280,IL_001F,cksUnhappy,0x04000143,0,setter
+280,IL_002B,l205,0x04000132,0,setter
+280,IL_0037,l206,0x04000134,0,setter
+280,IL_0043,l207,0x04000135,0,setter
+280,IL_004F,l209,0x0400012F,0,setter
+280,IL_005B,l210,0x0400012E,0,setter
+280,IL_0067,l211,0x0400012C,0,setter
+280,IL_0073,l212,0x0400012B,0,setter
+280,IL_007F,l213,0x0400012A,0,setter
+280,IL_008B,cmbContrLoanStatus,0x0400011D,0,setter
+280,IL_0097,cmbContrSquadStatus,0x0400011E,0,setter
+280,IL_00A3,cmbContrTransfStatus,0x0400011F,0,setter
+280,IL_00AF,txtContrApBonus,0x04000125,0,setter
+280,IL_00BB,txtContrCleanBonus,0x04000120,0,setter
+280,IL_00C7,txtContrGoalBonus,0x04000122,0,setter
+280,IL_00D3,txtContrSquadNum,0x04000126,0,setter
+280,IL_00DF,txtContrHappiness,0x04000128,0,setter
+280,IL_00EB,btnSetAllUnhappy,0x04000142,0,setter
+280,IL_00F7,btnClearUnhappy,0x04000141,0,setter
+421,IL_0002,this,,0,setter
+422,IL_0008,this,,1,setter
+422,IL_00CE,chk_Ban,0x0400021A,1,setter
+422,IL_00DC,chk_Ban,0x0400021A,0,setter
+422,IL_0101,chk_Injury,0x0400021B,1,setter
+422,IL_010F,chk_Injury,0x0400021B,0,setter
+484,IL_005F,listSearchResult,0x0400022F,1,setter
+484,IL_006C,listSearchResult,0x0400022F,0,setter
+498,IL_037C,listSearchResult,0x0400022F,0,setter
+548,IL_006E,txtVal,0x04000256,1,setter
+548,IL_007A,lblVal,0x0400025A,1,setter
+548,IL_00A0,txtVal,0x04000256,1,setter
+548,IL_00AC,lblVal,0x0400025A,1,setter
+548,IL_00F2,txtVal,0x04000256,0,setter
+548,IL_00FE,lblVal,0x0400025A,0,setter
+548,IL_0121,txtVal,0x04000256,0,setter
+548,IL_012D,lblVal,0x0400025A,0,setter
+577,IL_02FE,grpBoxClubFinances,0x04000264,0,setter
+1136,IL_03E6,colPtr,0x040004BD,0,setter
+1161,IL_02D9,grpStadium,0x040004E2,0,setter

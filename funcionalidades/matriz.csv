@@ -1,0 +1,312 @@
+id,funcao,rid,metodo,acesso,efeito,limite,eventos,caminho,metodos,R,W,achados_diretos,referencias_indiretas
+F0005,save,5,FMRTE.UserControls.commonUserControl::save,interno ou entrada,vazio,,,499 85 84 131 5,1,0,0,M06,
+F0011,Marcar todos os movimentos,11,FM_Editor.UserControls.playersPrefMoves::btnSelectAllPrefMoves_Click,evento,corpo,,9/IL_02F8,499 85 84 116 125 10 9 11,2,0,0,,
+F0012,Desmarcar todos os movimentos,12,FM_Editor.UserControls.playersPrefMoves::btnDeselectAllPrefMoves_Click,evento,corpo,,9/IL_026F,499 85 84 116 125 10 9 12,2,0,0,,
+F0015,Empacotar movimentos,15,FM_Editor.UserControls.playersPrefMoves::getPrefMovesValue,interno ou entrada,parcial,Sem representação dos 16 bits altos,,499 85 84 131 20 15,2,0,0,P07 P09,
+F0016,Exibir movimentos,16,FM_Editor.UserControls.playersPrefMoves::setPrefMovesValue,interno ou entrada,parcial,Somente 48 controles,,499 85 84 116 125 19 16,1,0,0,P09 P10,
+F0019,FM_Editor.UserControls.playersPrefMoves::load,19,FM_Editor.UserControls.playersPrefMoves::load,página,corpo,,,499 85 84 116 125 19,65,191,0,,F05 H01 H02 K03 K04 M01 M02 M04 M07 P01 P02 P03 P07 P08 P09 P10 Q03 R01
+F0020,FM_Editor.UserControls.playersPrefMoves::save,20,FM_Editor.UserControls.playersPrefMoves::save,página,parcial,Ver P09,,499 85 84 131 20,33,3,151,P07 P09,A05 A06 H01 H02 M01 M02 M03 M04 M05 P02 P08
+F0022,Movimentos — Iker,22,FM_Editor.UserControls.playersPrefMoves::btnPresetIker_Click,evento,corpo,,9/IL_0BE2,499 85 84 116 125 10 9 22,2,0,0,P10,P09
+F0023,Movimentos — DaniAlves,23,FM_Editor.UserControls.playersPrefMoves::btnPresetDaniAlves_Click,evento,corpo,,9/IL_0B0D,499 85 84 116 125 10 9 23,2,0,0,,P09 P10
+F0024,Movimentos — Carvalho,24,FM_Editor.UserControls.playersPrefMoves::btnPresetCarvalho_Click,evento,corpo,,9/IL_0A38,499 85 84 116 125 10 9 24,2,0,0,,P09 P10
+F0025,Movimentos — Terry,25,FM_Editor.UserControls.playersPrefMoves::btnPresetTerry_Click,evento,corpo,,9/IL_0963,499 85 84 116 125 10 9 25,2,0,0,,P09 P10
+F0026,Movimentos — Fabregas,26,FM_Editor.UserControls.playersPrefMoves::btnPresetFabregas_Click,evento,corpo,,9/IL_088B,499 85 84 116 125 10 9 26,2,0,0,,P09 P10
+F0027,Movimentos — Kaka,27,FM_Editor.UserControls.playersPrefMoves::btnPresetKaka_Click,evento,corpo,,9/IL_07B3,499 85 84 116 125 10 9 27,2,0,0,,P09 P10
+F0028,Movimentos — Ronaldo,28,FM_Editor.UserControls.playersPrefMoves::btnPresetRonaldo_Click,evento,corpo,,9/IL_06DB,499 85 84 116 125 10 9 28,2,0,0,,P09 P10
+F0029,Movimentos — Messi,29,FM_Editor.UserControls.playersPrefMoves::btnPresetMessi_Click,evento,corpo,,9/IL_0603,499 85 84 116 125 10 9 29,2,0,0,,P09 P10
+F0030,Movimentos — Rooney,30,FM_Editor.UserControls.playersPrefMoves::btnPresetRooney_Click,evento,corpo,,9/IL_052B,499 85 84 116 125 10 9 30,2,0,0,,P09 P10
+F0060,Navegar por rótulo clicável,60,FMRTE.UserControls.clickableLabel::label_LinkClicked,evento,corpo,,32/IL_00D8,499 85 84 55 32 60,136,370,0,,A01 B01 B03 B04 B05 B06 C01 H01 H02 K03 K04 L01 L02 L03 L04 L05 L06 M01 M02 M04 M07 N01 N02 N03 P01 P02 P03 P07 P08 P11 Q03 Q06 R01
+F0061,label_MouseMove,61,FMRTE.UserControls.clickableLabel::label_MouseMove,evento,corpo,,32/IL_00EF,499 85 84 55 32 61,2,0,0,,
+F0065,frmOptions_Load,65,FM_Editor.frmOptions::frmOptions_Load,evento,corpo,,63/IL_0536,499 85 84 168 64 63 65,43,0,0,,F04 P06
+F0068,Confirmar preferências,68,FM_Editor.frmOptions::btnOtpOk_Click,evento,parcial,Resultado da persistência ignorado,63/IL_019B,499 85 84 168 64 63 68,35,0,0,F01 F02 F03,F06 P06
+F0069,Cancelar preferências,69,FM_Editor.frmOptions::btnOpCancel_Click,evento,corpo,,63/IL_0221,499 85 84 168 64 63 69,1,0,0,F03,
+F0070,cmbLang_SelectedIndexChanged,70,FM_Editor.frmOptions::cmbLang_SelectedIndexChanged,evento,vazio,,63/IL_0121,499 85 84 168 64 63 70,1,0,0,,
+F0071,chkDebug_CheckedChanged,71,FM_Editor.frmOptions::chkDebug_CheckedChanged,evento,vazio,,63/IL_036F,499 85 84 168 64 63 71,1,0,0,,
+F0078,Construir janela auxiliar frmLoading,78,FM_Editor.frmLoading::.ctor,sem caminho,corpo,,,,2,0,0,,
+F0079,frmLoading_Load,79,FM_Editor.frmLoading::frmLoading_Load,sem caminho,vazio,,77/IL_01BD,,1,0,0,,
+F0083,Descartar componentes da janela,83,FMRTE.frmMain::Dispose,interno ou entrada,corpo,,,499 83,1,0,0,,
+F0086,Iniciar janela e preferências,86,FMRTE.frmMain::Form1_Load,evento,corpo,,84/IL_1F8D,499 85 84 86,62,0,0,S05,F05 P06
+F0087,Carga alternativa sem inscrição,87,FMRTE.frmMain::button1_Click,sem caminho,corpo,,,,74,17,0,,K02 M01 M02 M04 Q01 S01 S03 S04 S09
+F0088,Botão alternativo vazio,88,FMRTE.frmMain::button3_Click,sem caminho,vazio,,,,1,0,0,,
+F0089,Buscar por nome ou ID,89,FMRTE.frmMain::btnSearch_Click,evento,corpo,,84/IL_069A,499 85 84 89,57,39,0,S08,B01 L06 M01 M02 M04 M07 Q01 Q03 Q04 Q05 Q09 Q10 Q11
+F0090,Busca nacional por ID na janela principal,90,FMRTE.frmMain::searchNationsByID,sem caminho,corpo,,,,16,6,0,,M01 M02 M04 M07 Q03
+F0091,Consultar equipe por ID,91,FMRTE.frmMain::searchClubByID,interno ou entrada,corpo,,,499 85 84 89 94 91,22,9,0,,L06 M01 M02 M04 M07 Q03
+F0092,Consultar jogador por ID,92,FMRTE.frmMain::searchPlayersByID,interno ou entrada,corpo,,,499 85 84 89 94 92,22,11,0,,M01 M02 M04 M07 Q01 Q03
+F0093,Consultar comissão por ID,93,FMRTE.frmMain::searchStaffByID,interno ou entrada,corpo,,,499 85 84 89 94 93,21,11,0,,M01 M02 M04 M07 Q03
+F0094,Despachar consulta por ID,94,FMRTE.frmMain::searchByID,interno ou entrada,corpo,,,499 85 84 89 94,37,28,0,,L06 M01 M02 M04 M07 Q01 Q03
+F0095,Disparar busca por nome,95,FMRTE.frmMain::searchByName,interno ou entrada,parcial,Workers compartilham texto e lista,,499 85 84 89 95,46,33,0,Q09 Q10 Q11,B01 L06 M01 M02 M04 M07 Q01 Q03 Q04 Q05
+F0096,workerSearchStaff_RunWorkerCompleted,96,FMRTE.frmMain::workerSearchStaff_RunWorkerCompleted,evento,corpo,,95/IL_009D,499 85 84 89 95 96,5,0,0,Q10 Q11,
+F0098,workerSearchPlayers_RunWorkerCompleted,98,FMRTE.frmMain::workerSearchPlayers_RunWorkerCompleted,evento,corpo,,95/IL_00AF,499 85 84 89 95 98,5,0,0,Q10 Q11,
+F0099,workerSearchClubs_RunWorkerCompleted,99,FMRTE.frmMain::workerSearchClubs_RunWorkerCompleted,evento,corpo,,95/IL_008B,499 85 84 89 95 99,5,0,0,Q10 Q11,
+F0100,Worker nacional da janela principal,100,FMRTE.frmMain::workerSearchNations_DoWork,sem caminho,corpo,,,,16,4,0,,M01 M02 M04 M07 Q03
+F0101,workerSearchPlayers_DoWork,101,FMRTE.frmMain::workerSearchPlayers_DoWork,evento,corpo,,95/IL_00C1,499 85 84 89 95 101,25,16,0,,M01 M02 M04 M07 Q01 Q03 Q04 Q09
+F0102,workerSearchClubs_DoWork,102,FMRTE.frmMain::workerSearchClubs_DoWork,evento,corpo,,95/IL_00D3,499 85 84 89 95 102,25,11,0,,B01 L06 M01 M02 M04 M07 Q03 Q09
+F0103,workerSearchStaff_DoWork,103,FMRTE.frmMain::workerSearchStaff_DoWork,evento,corpo,,95/IL_00E5,499 85 84 89 95 103,21,9,0,,M01 M02 M04 M07 Q03 Q04 Q05 Q09
+F0104,Buscar comissão por texto,104,FMRTE.frmMain::searchStaffBy,interno ou entrada,corpo,,,499 85 84 89 95 103 104,20,9,0,Q09,M01 M02 M04 M07 Q03 Q04 Q05
+F0105,Busca nacional por texto na janela principal,105,FMRTE.frmMain::searchNations,sem caminho,corpo,,,,15,4,0,,M01 M02 M04 M07 Q03
+F0106,Buscar jogadores por texto,106,FMRTE.frmMain::searchPlayers,interno ou entrada,corpo,,,499 85 84 89 95 101 106,24,16,0,Q09,M01 M02 M04 M07 Q01 Q03 Q04
+F0107,Buscar equipes por texto,107,FMRTE.frmMain::searchClubs,interno ou entrada,corpo,,,499 85 84 89 95 102 107,24,11,0,Q09,B01 L06 M01 M02 M04 M07 Q03
+F0108,Incluir resultado no histórico,108,FMRTE.frmMain::listSearchResult_SelectedIndexChanged,evento,corpo,,84/IL_0754,499 85 84 108,2,0,0,Q08,
+F0109,Tentar manter página selecionada,109,FMRTE.frmMain::mantainCurrentScreen,interno ou entrada,corpo,,,499 85 84 167 110 109,1,0,0,,
+F0110,Montar árvore da entidade,110,FMRTE.frmMain::fillTreeView,interno ou entrada,corpo,,,499 85 84 167 110,133,370,0,N01,A01 B01 B03 B04 B05 B06 C01 H01 H02 K03 K04 L01 L02 L03 L04 L05 L06 M01 M02 M04 M07 N02 N03 P01 P02 P03 P07 P08 P11 Q03 Q06 R01
+F0113,Carregar configuração,113,FMRTE.frmMain::loadConfig,interno ou entrada,corpo,,,499 85 84 86 113,43,0,0,,P06
+F0114,Traduzir árvore de controles,114,FMRTE.frmMain::loadControlsStrings,interno ou entrada,corpo,,,499 85 84 168 114,5,0,0,F05,
+F0115,Carregar idioma,115,FMRTE.frmMain::loadLanguage,interno ou entrada,corpo,,,499 85 84 86 115,44,0,0,,F05 P06
+F0116,Despachar seleção de página,116,FMRTE.frmMain::treeView_AfterSelect,evento,corpo,,84/IL_0589,499 85 84 116,634,364,0,,A01 B01 B02 B03 B04 B05 B06 C01 F05 H01 H02 K01 K02 K03 K04 K05 L01 L02 L03 L04 L05 L06 L07 M01 M02 M04 M07 N01 N02 N03 P01 P02 P03 P04 P06 P07 P08 P09 P10 Q01 Q03 Q06 R01
+F0131,Salvar página ativa,131,FMRTE.frmMain::btnSave_Click,evento,parcial,Mensagem independente da transferência,84/IL_187B,499 85 84 131,111,4,262,M03 M06 S08,A05 A06 B04 B05 B06 C02 H01 H02 K01 K02 K05 L03 L04 L05 M01 M02 M04 M05 P02 P05 P07 P08 P09 Q06 R01 R02 R03
+F0132,Carregar jogo,132,FMRTE.frmMain::btnLoad_Click,evento,parcial,Inscrições de conclusão repetidas,84/IL_19A7,499 85 84 132,85,17,0,S02 S03 S06 S08 S09,K02 M01 M02 M04 Q01 S01 S04 S05
+F0133,Atualizar barra de progresso,133,FMRTE.frmMain::ScanFunctions_ScanProgressChanged,evento,corpo,,132/IL_004A,499 85 84 132 133,1,0,0,S05,
+F0134,initLoadingBar,134,FMRTE.frmMain::initLoadingBar,interno ou entrada,corpo,,,499 85 84 132 134,1,0,0,S04,
+F0135,finishLoadingBar,135,FMRTE.frmMain::finishLoadingBar,interno ou entrada,corpo,,,499 85 84 86 135,1,0,0,,
+F0136,scanProgressBarDisable,136,FMRTE.frmMain::scanProgressBarDisable,interno ou entrada,corpo,,,499 85 84 132 136,4,0,0,S05,
+F0137,Concluir sessão e notificar na bandeja,137,FMRTE.frmMain::ScanFunctions_ScanProgressCompleted,evento,corpo,,132/IL_0039 132/IL_0067,499 85 84 132 137,6,0,0,S05,
+F0138,Mover janela,138,FMRTE.frmMain::frmMain_MouseMove,evento,corpo,,84/IL_0CC9 84/IL_1058 84/IL_1A4C 84/IL_1EC0 84/IL_1F9F,499 85 84 138,1,0,0,,
+F0140,btnLoad_MouseHover,140,FMRTE.frmMain::btnLoad_MouseHover,evento,corpo,,84/IL_19BE,499 85 84 140,1,0,0,,
+F0141,btnLoad_MouseLeave,141,FMRTE.frmMain::btnLoad_MouseLeave,evento,corpo,,84/IL_1990,499 85 84 141,1,0,0,,
+F0142,Fechar janela,142,FMRTE.frmMain::picClose_Click,evento,corpo,,84/IL_0E49,499 85 84 142,1,0,0,,
+F0143,picClose_MouseHover,143,FMRTE.frmMain::picClose_MouseHover,evento,corpo,,84/IL_0E60 84/IL_0E77,499 85 84 143,1,0,0,,
+F0144,picClose_MouseLeave,144,FMRTE.frmMain::picClose_MouseLeave,evento,corpo,,84/IL_0E32,499 85 84 144,1,0,0,,
+F0145,picMinimize_MouseEnter,145,FMRTE.frmMain::picMinimize_MouseEnter,evento,corpo,,84/IL_0D89 84/IL_0DA0,499 85 84 145,1,0,0,,
+F0146,picMinimize_MouseLeave,146,FMRTE.frmMain::picMinimize_MouseLeave,evento,corpo,,84/IL_0D5B,499 85 84 146,1,0,0,,
+F0147,Minimizar janela,147,FMRTE.frmMain::picMinimize_Click,evento,corpo,,84/IL_0D72,499 85 84 147,1,0,0,S07,
+F0148,btnPrevNode_MouseDown,148,FMRTE.frmMain::btnPrevNode_MouseDown,evento,corpo,,84/IL_13A9,499 85 84 148,1,0,0,,
+F0149,btnPrevNode_MouseEnter,149,FMRTE.frmMain::btnPrevNode_MouseEnter,evento,corpo,,84/IL_13C0 84/IL_13EE,499 85 84 149,1,0,0,,
+F0150,btnPrevNode_MouseLeave,150,FMRTE.frmMain::btnPrevNode_MouseLeave,evento,corpo,,84/IL_137B,499 85 84 150,1,0,0,,
+F0151,btnPrevNode_MouseUp,151,FMRTE.frmMain::btnPrevNode_MouseUp,evento,corpo,,84/IL_13D7,499 85 84 151,1,0,0,,
+F0152,btnNextNode_MouseDown,152,FMRTE.frmMain::btnNextNode_MouseDown,evento,corpo,,84/IL_14F7,499 85 84 152,1,0,0,,
+F0153,btnNextNode_MouseEnter,153,FMRTE.frmMain::btnNextNode_MouseEnter,evento,corpo,,84/IL_150E 84/IL_153C,499 85 84 153,1,0,0,,
+F0154,btnNextNode_MouseLeave,154,FMRTE.frmMain::btnNextNode_MouseLeave,evento,corpo,,84/IL_14C9,499 85 84 154,1,0,0,,
+F0155,btnNextNode_MouseUp,155,FMRTE.frmMain::btnNextNode_MouseUp,evento,corpo,,84/IL_1525,499 85 84 155,1,0,0,,
+F0156,btnCurrentPerson_MouseDown,156,FMRTE.frmMain::btnCurrentPerson_MouseDown,evento,corpo,,84/IL_167E,499 85 84 156,1,0,0,,
+F0157,btnCurrentPerson_MouseEnter,157,FMRTE.frmMain::btnCurrentPerson_MouseEnter,evento,corpo,,84/IL_1695 84/IL_16C3,499 85 84 157,1,0,0,,
+F0158,btnCurrentPerson_MouseLeave,158,FMRTE.frmMain::btnCurrentPerson_MouseLeave,evento,corpo,,84/IL_1650,499 85 84 158,1,0,0,,
+F0159,btnCurrentPerson_MouseUp,159,FMRTE.frmMain::btnCurrentPerson_MouseUp,evento,corpo,,84/IL_16AC,499 85 84 159,1,0,0,,
+F0160,btnOptions_MouseDown,160,FMRTE.frmMain::btnOptions_MouseDown,evento,corpo,,84/IL_0947,499 85 84 160,1,0,0,,
+F0161,btnOptions_MouseLeave,161,FMRTE.frmMain::btnOptions_MouseLeave,evento,corpo,,84/IL_0919,499 85 84 161,1,0,0,,
+F0162,btnOptions_MouseEnter,162,FMRTE.frmMain::btnOptions_MouseEnter,evento,corpo,,84/IL_095E 84/IL_098C,499 85 84 162,1,0,0,,
+F0163,btnOptions_MouseUp,163,FMRTE.frmMain::btnOptions_MouseUp,evento,corpo,,84/IL_0975,499 85 84 163,1,0,0,,
+F0165,Ativar pela bandeja,165,FMRTE.frmMain::trayIcon_MouseDoubleClick,evento,parcial,Sem restauração explícita de WindowState,84/IL_0A3D,499 85 84 165,1,0,0,S07,
+F0166,Limpar histórico e resultados,166,FMRTE.frmMain::btnClearList_Click,evento,parcial,Página ativa pode permanecer,84/IL_04F3,499 85 84 166,1,0,0,S06,
+F0167,Reabrir item do histórico,167,FMRTE.frmMain::listItems_SelectedIndexChanged,evento,corpo,,84/IL_0442,499 85 84 167,136,370,0,Q08 S06,A01 B01 B03 B04 B05 B06 C01 H01 H02 K03 K04 L01 L02 L03 L04 L05 L06 M01 M02 M04 M07 N01 N02 N03 P01 P02 P03 P07 P08 P11 Q03 Q06 R01
+F0168,Abrir opções e recarregar idioma,168,FMRTE.frmMain::btnOptions_Click,evento,corpo,,84/IL_0930,499 85 84 168,47,0,0,F01,F05 F07 P06
+F0169,Resolver pessoa ou entidade da tela,169,FMRTE.frmMain::btnCurrentPerson_Click,evento,parcial,Sem busca direta em Persons,84/IL_1667,499 85 84 169,142,376,0,Q02 S08,A01 B01 B03 B04 B05 B06 C01 H01 H02 K03 K04 L01 L02 L03 L04 L05 L06 M01 M02 M04 M07 N01 N02 N03 P01 P02 P03 P07 P08 P11 Q01 Q03 Q06 R01
+F0170,Avançar entre nós irmãos,170,FMRTE.frmMain::btnNextNode_Click,evento,corpo,,84/IL_14E0,499 85 84 170,1,0,0,,
+F0171,Voltar entre nós irmãos,171,FMRTE.frmMain::btnPrevNode_Click,evento,corpo,,84/IL_1392,499 85 84 171,1,0,0,,
+F0172,Abrir página inicial externa,172,FMRTE.frmMain::btnHomePage_Click,evento,corpo,,84/IL_12A0,499 85 84 172,1,0,0,,
+F0173,Abrir ajuda externa,173,FMRTE.frmMain::btnHelp_Click,evento,corpo,,84/IL_179F,499 85 84 173,1,0,0,,
+F0174,Abrir comunicação de erro externa,174,FMRTE.frmMain::btnBugReport_Click,evento,corpo,,84/IL_11C4,499 85 84 174,1,0,0,,
+F0187,txt_enterEvent,187,FM_Editor.UserControls.staffAttributes::txt_enterEvent,evento,corpo,,184/IL_201A 184/IL_22DE 184/IL_2444 184/IL_25AA 184/IL_2710 184/IL_2876 184/IL_29DC 184/IL_3914 184/IL_3A77 184/IL_3BD7 184/IL_3D37 184/IL_3E97 184/IL_3FF7 184/IL_4157 184/IL_42B7,499 85 84 116 118 185 184 187,6,0,0,,P06
+F0188,txt_leaveEvent,188,FM_Editor.UserControls.staffAttributes::txt_leaveEvent,evento,corpo,,184/IL_0CB7 184/IL_0E13 184/IL_0F86 184/IL_10E2 184/IL_123E 184/IL_139A 184/IL_14F9 184/IL_165B 184/IL_17BD 184/IL_191F 184/IL_1A81 184/IL_1BE0 184/IL_1D3F 184/IL_1EA1 184/IL_2003 184/IL_2165 184/IL_22C7 184/IL_242D 184/IL_2593 184/IL_26F9 184/IL_285F 184/IL_29C5 184/IL_2B2B 184/IL_2C91 184/IL_2DF7 184/IL_2F5A 184/IL_30BA 184/IL_321A 184/IL_337A 184/IL_34DA 184/IL_363A 184/IL_379A 184/IL_38FD 184/IL_3A60 184/IL_3BC0 184/IL_3D20 184/IL_3E80 184/IL_3FE0 184/IL_4140 184/IL_42A0 184/IL_49D3,499 85 84 116 118 185 184 188,1,0,0,,
+F0189,txt_validatedEvent,189,FM_Editor.UserControls.staffAttributes::txt_validatedEvent,evento,corpo,,184/IL_1FEC 184/IL_22B0 184/IL_2416 184/IL_257C 184/IL_26E2 184/IL_2848 184/IL_29AE 184/IL_38E6 184/IL_3A49 184/IL_3BA9 184/IL_3D09 184/IL_3E69 184/IL_3FC9 184/IL_4129 184/IL_4289,499 85 84 116 118 185 184 189,3,0,0,P06,
+F0192,playersAttributes_Load,192,FM_Editor.UserControls.staffAttributes::playersAttributes_Load,evento,vazio,,184/IL_49AF,499 85 84 116 118 185 184 192,1,0,0,,
+F0195,Atributos técnicos — Legend,195,FM_Editor.UserControls.staffAttributes::btnPlayerLegend_Click,evento,corpo,,184/IL_04BD,499 85 84 116 118 185 184 195,5,0,0,C02,P06
+F0197,Atributos técnicos — WClass,197,FM_Editor.UserControls.staffAttributes::btnPlayerWClass_Click,evento,corpo,,184/IL_05A6,499 85 84 116 118 185 184 197,5,0,0,,C02 P06
+F0198,Atributos técnicos — Inter,198,FM_Editor.UserControls.staffAttributes::btnPlayerInter_Click,evento,corpo,,184/IL_0778,499 85 84 116 118 185 184 198,5,0,0,,C02 P06
+F0199,Atributos técnicos — Pro,199,FM_Editor.UserControls.staffAttributes::btnPlayerPro_Click,evento,corpo,,184/IL_068F,499 85 84 116 118 185 184 199,5,0,0,,C02 P06
+F0200,Atributos técnicos — Average,200,FM_Editor.UserControls.staffAttributes::btnPlayerAverage_Click,evento,corpo,,184/IL_0B1C,499 85 84 116 118 185 184 200,5,0,0,,C02 P06
+F0201,Atributos técnicos — Poor,201,FM_Editor.UserControls.staffAttributes::btnPlayerPoor_Click,evento,corpo,,184/IL_0A33,499 85 84 116 118 185 184 201,5,0,0,,C02 P06
+F0202,Atributos técnicos — VeryPoor,202,FM_Editor.UserControls.staffAttributes::btnPlayerVeryPoor_Click,evento,corpo,,184/IL_094A,499 85 84 116 118 185 184 202,5,0,0,,C02 P06
+F0203,Atributos técnicos — IncOne,203,FM_Editor.UserControls.staffAttributes::btnPlayerIncOne_Click,evento,corpo,,184/IL_0C05,499 85 84 116 118 185 184 203,2,0,0,,P06
+F0204,Atributos técnicos — DecOne,204,FM_Editor.UserControls.staffAttributes::btnPlayerDecOne_Click,evento,corpo,,184/IL_0861,499 85 84 116 118 185 184 204,2,0,0,,P06
+F0205,FM_Editor.UserControls.staffAttributes::load,205,FM_Editor.UserControls.staffAttributes::load,página,corpo,,,499 85 84 116 118 205,119,110,0,,C01 F05 M01 M02 M04 P06 P08 Q06 R01
+F0206,FM_Editor.UserControls.staffAttributes::save,206,FM_Editor.UserControls.staffAttributes::save,página,parcial,Ver C02,,499 85 84 131 206,19,0,86,C02,M01 M03 M04 M05 P02 P08 Q06
+F0207,textBox2_TextChanged,207,FM_Editor.UserControls.staffAttributes::textBox2_TextChanged,evento,vazio,,184/IL_0F58,499 85 84 116 118 185 184 207,1,0,0,,
+F0208,txtMAX20_enterEvent,208,FM_Editor.UserControls.staffAttributes::txtMAX20_enterEvent,evento,corpo,,184/IL_0CCE 184/IL_0E2A 184/IL_0F9D 184/IL_10F9 184/IL_1255 184/IL_13B1 184/IL_1510 184/IL_1672 184/IL_17D4 184/IL_1936 184/IL_1A98 184/IL_1BF7 184/IL_1D56 184/IL_1EB8 184/IL_217C 184/IL_2B42 184/IL_2CA8 184/IL_2E0E 184/IL_2F71 184/IL_30D1 184/IL_3231 184/IL_3391 184/IL_34F1 184/IL_3651 184/IL_37B1 184/IL_49E5,499 85 84 116 118 185 184 208,5,0,0,,
+F0210,txtMAX20_validatedEvent,210,FM_Editor.UserControls.staffAttributes::txtMAX20_validatedEvent,evento,corpo,,184/IL_0CA0 184/IL_0DFC 184/IL_0F6F 184/IL_10CB 184/IL_1227 184/IL_1383 184/IL_14E2 184/IL_1644 184/IL_17A6 184/IL_1908 184/IL_1A6A 184/IL_1BC9 184/IL_1D28 184/IL_1E8A 184/IL_214E 184/IL_2B14 184/IL_2C7A 184/IL_2DE0 184/IL_2F43 184/IL_30A3 184/IL_3203 184/IL_3363 184/IL_34C3 184/IL_3623 184/IL_3783 184/IL_49C1,499 85 84 116 118 185 184 210,2,0,0,,
+F0214,cmbAffs_SelectedIndexChanged,214,FM_Editor.UserControls.clubsAffiliations::cmbAffs_SelectedIndexChanged,evento,corpo,,212/IL_0212,499 85 84 116 119 213 212 214,26,3,0,,K01 L06 M01 M02 M04 M07 Q03
+F0216,FM_Editor.UserControls.clubsAffiliations::load,216,FM_Editor.UserControls.clubsAffiliations::load,página,corpo,,,499 85 84 116 119 216,82,242,0,,A01 B03 B04 B05 B06 H01 H02 K01 K03 K04 L06 M01 M02 M04 M07 N01 N02 N03 P01 P02 P03 P07 P08 Q03 R01
+F0217,FM_Editor.UserControls.clubsAffiliations::save,217,FM_Editor.UserControls.clubsAffiliations::save,página,corpo,,,499 85 84 131 217,18,0,7,,B06 M01 M03 M04
+F0225,txtMoney_enterEvent,225,FM_Editor.UserControls.clubsAffiliations::txtMoney_enterEvent,evento,corpo,,212/IL_041D,499 85 84 116 119 213 212 225,1,0,0,,
+F0226,txt_leaveEvent,226,FM_Editor.UserControls.clubsAffiliations::txt_leaveEvent,evento,corpo,,212/IL_03EF,499 85 84 116 119 213 212 226,1,0,0,,
+F0227,txtNumericOnly_KeyPressEvent,227,FM_Editor.UserControls.clubsAffiliations::txtNumericOnly_KeyPressEvent,evento,corpo,,212/IL_0406,499 85 84 116 119 213 212 227,1,0,0,,
+F0228,Selecionar clube principal,228,FM_Editor.UserControls.clubsAffiliations::btnSearchMainClub_Click,evento,corpo,,212/IL_06A9,499 85 84 116 119 213 212 228,22,6,0,,L06 M01 M02 M04 M07 Q03
+F0229,Selecionar outro clube,229,FM_Editor.UserControls.clubsAffiliations::btnSearchOtherClub_Click,evento,corpo,,212/IL_0803,499 85 84 116 119 213 212 229,22,6,0,,L06 M01 M02 M04 M07 Q03
+F0234,FMRTE.UserControls.leagueStandings::load,234,FMRTE.UserControls.leagueStandings::load,página,parcial,Ver L01 L02,,499 85 84 116 128 234,22,16,0,L01 L02,L03 L04 L05 L07 M01 M02 M04
+F0235,FMRTE.UserControls.leagueStandings::save,235,FMRTE.UserControls.leagueStandings::save,página,parcial,Ver L03 L04,,499 85 84 131 235,14,0,7,L03 L04,L05 M01 M03 M04
+F0236,dataGridView1_CellContentClick,236,FMRTE.UserControls.leagueStandings::dataGridView1_CellContentClick,evento,vazio,,231/IL_0428,499 85 84 116 128 232 231 236,1,0,0,,
+F0241,txtMAX1000_enterEvent,241,FM_Editor.UserControls.staffInformation::txtMAX1000_enterEvent,evento,corpo,,238/IL_1506 238/IL_15CE 238/IL_1696,499 85 84 116 117 239 238 241,5,0,0,,
+F0242,txtMAX20_enterEvent,242,FM_Editor.UserControls.staffInformation::txtMAX20_enterEvent,evento,corpo,,238/IL_038C 238/IL_04DF 238/IL_05A8 238/IL_0671 238/IL_093D 238/IL_0A03 238/IL_0ACC 238/IL_0B95 238/IL_0E9B 238/IL_0FF4 238/IL_126D 238/IL_1333 238/IL_18F1 238/IL_19BA,499 85 84 116 117 239 238 242,5,0,0,,
+F0245,txt_enterEvent,245,FM_Editor.UserControls.staffInformation::txt_enterEvent,evento,corpo,,238/IL_2020 238/IL_2158 238/IL_24A8 238/IL_255A,499 85 84 116 117 239 238 245,1,0,0,,
+F0246,txtMAX200_enterEvent,246,FM_Editor.UserControls.staffInformation::txtMAX200_enterEvent,evento,corpo,,238/IL_175F 238/IL_1828,499 85 84 116 117 239 238 246,5,0,0,,
+F0247,txt_leaveEvent,247,FM_Editor.UserControls.staffInformation::txt_leaveEvent,evento,corpo,,238/IL_0375 238/IL_04C8 238/IL_0591 238/IL_065A 238/IL_0926 238/IL_09EC 238/IL_0AB5 238/IL_0B7E 238/IL_0E84 238/IL_0FDD 238/IL_1256 238/IL_131C 238/IL_14EF 238/IL_15B7 238/IL_167F 238/IL_1748 238/IL_1811 238/IL_18DA 238/IL_19A3 238/IL_2009 238/IL_2141 238/IL_2491 238/IL_2543,499 85 84 116 117 239 238 247,1,0,0,,
+F0248,txtMAX20_validatedEvent,248,FM_Editor.UserControls.staffInformation::txtMAX20_validatedEvent,evento,corpo,,238/IL_035E 238/IL_04B1 238/IL_057A 238/IL_0643 238/IL_090F 238/IL_09D5 238/IL_0A9E 238/IL_0B67 238/IL_0E6D 238/IL_0FC6 238/IL_123F 238/IL_1305 238/IL_18C3 238/IL_198C,499 85 84 116 117 239 238 248,1,0,0,,
+F0249,txtMAX200_validatedEvent,249,FM_Editor.UserControls.staffInformation::txtMAX200_validatedEvent,evento,corpo,,238/IL_1731 238/IL_17FA,499 85 84 116 117 239 238 249,1,0,0,,
+F0251,txtMAX10000_validatedEvent,251,FM_Editor.UserControls.staffInformation::txtMAX10000_validatedEvent,evento,corpo,,238/IL_14D8 238/IL_15A0 238/IL_1668,499 85 84 116 117 239 238 251,1,0,0,,
+F0257,Escolher primeiro nome de técnico,257,FM_Editor.UserControls.staffInformation::btnPlayerFirstName_Click,evento,corpo,,238/IL_2826,499 85 84 116 117 239 238 257,19,3,0,Q07,M01 M02 M04 M07 Q03
+F0258,Escolher sobrenome de técnico,258,FM_Editor.UserControls.staffInformation::btnPlayerLastName_Click,evento,corpo,,238/IL_295B,499 85 84 116 117 239 238 258,19,3,0,Q07,M01 M02 M04 M07 Q03
+F0259,Escolher nome comum de técnico,259,FM_Editor.UserControls.staffInformation::btnPlayerCommonName_Click,evento,corpo,,238/IL_2A90,499 85 84 116 117 239 238 259,19,3,0,Q07,M01 M02 M04 M07 Q03
+F0260,personInformation_Load,260,FM_Editor.UserControls.staffInformation::personInformation_Load,evento,vazio,,238/IL_2E7D,499 85 84 116 117 239 238 260,1,0,0,,
+F0263,FM_Editor.UserControls.staffInformation::load,263,FM_Editor.UserControls.staffInformation::load,página,corpo,,,499 85 84 116 117 263,101,121,0,,C01 F05 L06 M01 M02 M04 M07 P08 Q03 Q06 R01
+F0264,FM_Editor.UserControls.staffInformation::save,264,FM_Editor.UserControls.staffInformation::save,página,corpo,,,499 85 84 131 264,21,0,86,,C02 M01 M03 M04 M05 P02 P08 Q06
+F0273,contractsInformation_Load,273,FM_Editor.UserControls.contractsInformation::contractsInformation_Load,evento,vazio,,266/IL_1D6B,499 85 84 116 126 267 266 273,1,0,0,,
+F0275,Limpar insatisfação,275,FM_Editor.UserControls.contractsInformation::btnClearUnhappy_Click,evento,corpo,,266/IL_0613,499 85 84 116 126 267 266 275,1,0,0,,
+F0276,Selecionar insatisfações,276,FM_Editor.UserControls.contractsInformation::btnSetAllUnhappy_Click,evento,corpo,,266/IL_0585,499 85 84 116 126 267 266 276,1,0,0,,
+F0277,txt_enterEvent,277,FM_Editor.UserControls.contractsInformation::txt_enterEvent,evento,corpo,,266/IL_08EF 266/IL_0A1B 266/IL_0B6E 266/IL_0C1D 266/IL_0CCC 266/IL_0E09 266/IL_1AFF 266/IL_1BAE 266/IL_1C5D,499 85 84 116 126 267 266 277,1,0,0,,
+F0278,txt_leaveEvent,278,FM_Editor.UserControls.contractsInformation::txt_leaveEvent,evento,corpo,,266/IL_08D8 266/IL_0A04 266/IL_0B57 266/IL_0C06 266/IL_0CB5 266/IL_0DF2 266/IL_1AE8 266/IL_1B97 266/IL_1C46,499 85 84 116 126 267 266 278,1,0,0,,
+F0279,FM_Editor.UserControls.contractsInformation::load,279,FM_Editor.UserControls.contractsInformation::load,página,corpo,,,499 85 84 116 126 279,96,274,0,K01 K05,C01 F05 H01 H02 K02 K03 K04 L06 M01 M02 M04 M07 P01 P02 P03 P07 P08 Q03 Q06 R01
+F0280,Ocultar opções de contrato técnico,280,FM_Editor.UserControls.contractsInformation::SetVisible,interno ou entrada,parcial,Controles ocultos ainda podem ser analisados,,499 85 84 116 126 279 280,1,0,0,K05,
+F0281,FM_Editor.UserControls.contractsInformation::save,281,FM_Editor.UserControls.contractsInformation::save,página,parcial,Ver K02 K05,,499 85 84 131 281,40,0,18,K01 K02 K05,M01 M03 M04
+F0283,Carregar modalidades de vínculo,283,FM_Editor.UserControls.contractsInformation::fillPlayerStatusCombos,interno ou entrada,corpo,,,499 85 84 116 126 279 270 283,8,0,0,,
+F0284,cmbContrTransfStatus_SelectedIndexChanged,284,FM_Editor.UserControls.contractsInformation::cmbContrTransfStatus_SelectedIndexChanged,evento,corpo,,266/IL_072B 266/IL_0840,499 85 84 116 126 267 266 284,2,0,0,,
+F0285,txtContrWage_TextChanged,285,FM_Editor.UserControls.contractsInformation::txtContrWage_TextChanged,evento,vazio,,266/IL_0B40,499 85 84 116 126 267 266 285,1,0,0,,
+F0286,grpContractDetails_Enter,286,FM_Editor.UserControls.contractsInformation::grpContractDetails_Enter,evento,vazio,,266/IL_04F8,499 85 84 116 126 267 266 286,1,0,0,,
+F0374,txt_enterEvent,374,FM_Editor.UserControls.playersPositions::txt_enterEvent,evento,corpo,,371/IL_069F 371/IL_0771 371/IL_094E 371/IL_0A1D 371/IL_0AEC 371/IL_0BBB 371/IL_0C8D 371/IL_0D5C 371/IL_0E2E 371/IL_0EFD 371/IL_0FCF 371/IL_10A1 371/IL_1173 371/IL_1AA5 371/IL_1B74 371/IL_1C43 371/IL_1D15 371/IL_1DE4 371/IL_1EB6 371/IL_1F85 371/IL_2057 371/IL_2126 371/IL_21F8 371/IL_22CA 371/IL_239C,499 85 84 116 124 372 371 374,5,0,0,,
+F0375,txt_leaveEvent,375,FM_Editor.UserControls.playersPositions::txt_leaveEvent,evento,corpo,,371/IL_0688 371/IL_075A 371/IL_0937 371/IL_0A06 371/IL_0AD5 371/IL_0BA4 371/IL_0C76 371/IL_0D45 371/IL_0E17 371/IL_0EE6 371/IL_0FB8 371/IL_108A 371/IL_115C 371/IL_1A8E 371/IL_1B5D 371/IL_1C2C 371/IL_1CFE 371/IL_1DCD 371/IL_1E9F 371/IL_1F6E 371/IL_2040 371/IL_210F 371/IL_21E1 371/IL_22B3 371/IL_2385,499 85 84 116 124 372 371 375,1,0,0,,
+F0376,txt_validatedEvent,376,FM_Editor.UserControls.playersPositions::txt_validatedEvent,evento,corpo,,371/IL_0671 371/IL_0743 371/IL_0920 371/IL_09EF 371/IL_0ABE 371/IL_0B8D 371/IL_0C5F 371/IL_0D2E 371/IL_0E00 371/IL_0ECF 371/IL_0FA1 371/IL_1073 371/IL_1145 371/IL_1A77 371/IL_1B46 371/IL_1C15 371/IL_1CE7 371/IL_1DB6 371/IL_1E88 371/IL_1F57 371/IL_2029 371/IL_20F8 371/IL_21CA 371/IL_229C 371/IL_236E,499 85 84 116 124 372 371 376,2,0,0,,
+F0379,Posição — AC,379,FM_Editor.UserControls.playersPositions::btnPositionAC_Click,evento,corpo,,371/IL_2AAA,499 85 84 116 124 372 371 379,1,0,0,,
+F0380,Posição — MAE,380,FM_Editor.UserControls.playersPositions::btnPositionMAE_Click,evento,corpo,,371/IL_2D05,499 85 84 116 124 372 371 380,1,0,0,,
+F0381,Posição — MAC,381,FM_Editor.UserControls.playersPositions::btnPositionMAC_Click,evento,corpo,,371/IL_2C3C,499 85 84 116 124 372 371 381,1,0,0,,
+F0382,Posição — MAD,382,FM_Editor.UserControls.playersPositions::btnPositionMAD_Click,evento,corpo,,371/IL_2B73,499 85 84 116 124 372 371 382,1,0,0,,
+F0383,Posição — ME,383,FM_Editor.UserControls.playersPositions::btnPositionME_Click,evento,corpo,,371/IL_34EB,499 85 84 116 124 372 371 383,1,0,0,,
+F0384,Posição — MC,384,FM_Editor.UserControls.playersPositions::btnPositionMC_Click,evento,corpo,,371/IL_3422,499 85 84 116 124 372 371 384,1,0,0,,
+F0385,Posição — MD,385,FM_Editor.UserControls.playersPositions::btnPositionMD_Click,evento,corpo,,371/IL_3359,499 85 84 116 124 372 371 385,1,0,0,,
+F0386,Posição — AlaE,386,FM_Editor.UserControls.playersPositions::btnPositionAlaE_Click,evento,corpo,,371/IL_31C4,499 85 84 116 124 372 371 386,1,0,0,,
+F0387,Posição — AlaD,387,FM_Editor.UserControls.playersPositions::btnPositionAlaD_Click,evento,corpo,,371/IL_3032,499 85 84 116 124 372 371 387,1,0,0,,
+F0388,Posição — MDC,388,FM_Editor.UserControls.playersPositions::btnPositionMDC_Click,evento,corpo,,371/IL_30FB,499 85 84 116 124 372 371 388,1,0,0,,
+F0389,Posição — DE,389,FM_Editor.UserControls.playersPositions::btnPositionDE_Click,evento,corpo,,371/IL_2F69,499 85 84 116 124 372 371 389,1,0,0,,
+F0390,Posição — DD,390,FM_Editor.UserControls.playersPositions::btnPositionDD_Click,evento,corpo,,371/IL_2DD1,499 85 84 116 124 372 371 390,1,0,0,,
+F0391,Posição — DC,391,FM_Editor.UserControls.playersPositions::btnPositionDC_Click,evento,corpo,,371/IL_2E9D,499 85 84 116 124 372 371 391,1,0,0,,
+F0392,Posição — Sw,392,FM_Editor.UserControls.playersPositions::btnPositionSw_Click,evento,corpo,,371/IL_3290,499 85 84 116 124 372 371 392,1,0,0,,
+F0393,Posição — GK,393,FM_Editor.UserControls.playersPositions::btnPositionGK_Click,evento,corpo,,371/IL_35B7,499 85 84 116 124 372 371 393,1,0,0,,
+F0394,FM_Editor.UserControls.playersPositions::load,394,FM_Editor.UserControls.playersPositions::load,página,corpo,,,499 85 84 116 124 394,77,31,0,,F05 M01 M02 M04 P07 Q06
+F0395,FM_Editor.UserControls.playersPositions::save,395,FM_Editor.UserControls.playersPositions::save,página,parcial,Ver P07,,499 85 84 131 395,11,0,25,P07,M01 M03 M04
+F0400,txtMAX1000_enterEvent,400,FM_Editor.UserControls.personInformation::txtMAX1000_enterEvent,evento,corpo,,397/IL_0494 397/IL_06AD 397/IL_16A6 397/IL_176E 397/IL_1836,499 85 84 116 129 398 397 400,5,0,0,,
+F0401,txtMAX20_enterEvent,401,FM_Editor.UserControls.personInformation::txtMAX20_enterEvent,evento,corpo,,397/IL_03CE 397/IL_0ADD 397/IL_0BA3 397/IL_0C6C 397/IL_0D35 397/IL_103B 397/IL_1194 397/IL_140D 397/IL_14D3,499 85 84 116 129 398 397 401,5,0,0,,
+F0402,txtMaxMin1000_enterEvent,402,FM_Editor.UserControls.personInformation::txtMaxMin1000_enterEvent,evento,corpo,,397/IL_05E7,499 85 84 116 129 398 397 402,5,0,0,,
+F0403,txtMoney_enterEvent,403,FM_Editor.UserControls.personInformation::txtMoney_enterEvent,evento,corpo,,397/IL_075F 397/IL_0811,499 85 84 116 129 398 397 403,6,0,0,,
+F0404,txt_enterEvent,404,FM_Editor.UserControls.personInformation::txt_enterEvent,evento,corpo,,397/IL_1A7A 397/IL_1B2C 397/IL_2213 397/IL_234B 397/IL_269B 397/IL_274D,499 85 84 116 129 398 397 404,1,0,0,,
+F0405,txtMAX200_enterEvent,405,FM_Editor.UserControls.personInformation::txtMAX200_enterEvent,evento,corpo,,397/IL_18FF 397/IL_19C8,499 85 84 116 129 398 397 405,5,0,0,,
+F0406,txt_leaveEvent,406,FM_Editor.UserControls.personInformation::txt_leaveEvent,evento,corpo,,397/IL_03B7 397/IL_047D 397/IL_05D0 397/IL_0696 397/IL_0748 397/IL_07FA 397/IL_0AC6 397/IL_0B8C 397/IL_0C55 397/IL_0D1E 397/IL_1024 397/IL_117D 397/IL_13F6 397/IL_14BC 397/IL_168F 397/IL_1757 397/IL_181F 397/IL_18E8 397/IL_19B1 397/IL_1A63 397/IL_1B15 397/IL_21FC 397/IL_2334 397/IL_2684 397/IL_2736,499 85 84 116 129 398 397 406,1,0,0,,
+F0407,txtMAX20_validatedEvent,407,FM_Editor.UserControls.personInformation::txtMAX20_validatedEvent,evento,corpo,,397/IL_03A0 397/IL_0AAF 397/IL_0B75 397/IL_0C3E 397/IL_0D07 397/IL_100D 397/IL_1166 397/IL_13DF 397/IL_14A5,499 85 84 116 129 398 397 407,1,0,0,P04,
+F0408,txtMAX200_validatedEvent,408,FM_Editor.UserControls.personInformation::txtMAX200_validatedEvent,evento,corpo,,397/IL_18D1 397/IL_199A,499 85 84 116 129 398 397 408,1,0,0,,
+F0409,txtMaxMin1000_validatedEvent,409,FM_Editor.UserControls.personInformation::txtMaxMin1000_validatedEvent,evento,corpo,,397/IL_05B9,499 85 84 116 129 398 397 409,1,0,0,,
+F0410,txtMAX10000_validatedEvent,410,FM_Editor.UserControls.personInformation::txtMAX10000_validatedEvent,evento,corpo,,397/IL_0466 397/IL_067F 397/IL_1678 397/IL_1740 397/IL_1808,499 85 84 116 129 398 397 410,1,0,0,,
+F0416,Escolher primeiro nome de jogador,416,FM_Editor.UserControls.personInformation::btnPlayerFirstName_Click,evento,corpo,,397/IL_2A97,499 85 84 116 129 398 397 416,24,3,0,,M01 M02 M04 M07 Q03
+F0417,Escolher sobrenome de jogador,417,FM_Editor.UserControls.personInformation::btnPlayerLastName_Click,evento,corpo,,397/IL_2BCC,499 85 84 116 129 398 397 417,24,3,0,,M01 M02 M04 M07 Q03
+F0418,Escolher nome comum de jogador,418,FM_Editor.UserControls.personInformation::btnPlayerCommonName_Click,evento,corpo,,397/IL_2D01,499 85 84 116 129 398 397 418,24,3,0,,M01 M02 M04 M07 Q03
+F0419,personInformation_Load,419,FM_Editor.UserControls.personInformation::personInformation_Load,evento,vazio,,397/IL_32C0,499 85 84 116 129 398 397 419,1,0,0,,
+F0422,FM_Editor.UserControls.personInformation::load,422,FM_Editor.UserControls.personInformation::load,página,corpo,,,499 85 84 116 129 422,131,199,0,,F05 H01 H02 K01 K03 K04 L06 M01 M02 M04 M07 P01 P02 P03 P04 P07 P08 Q03 R01
+F0423,FM_Editor.UserControls.personInformation::save,423,FM_Editor.UserControls.personInformation::save,página,parcial,Ver H03,,499 85 84 131 423,38,3,151,H03,A05 A06 H01 H02 M01 M02 M03 M04 M05 P02 P07 P08
+F0424,Alternar suspensão,424,FM_Editor.UserControls.personInformation::chk_Ban_CheckedChanged,evento,parcial,Remarcar não restaura contagem,397/IL_2E3A,499 85 84 116 129 398 397 424,2,0,0,H03,
+F0425,Alternar lesão,425,FM_Editor.UserControls.personInformation::chk_Injury_CheckedChanged,evento,parcial,Remarcar não restaura contagem,397/IL_2EF0,499 85 84 116 129 398 397 425,2,0,0,H03,
+F0483,searchForm_Load,483,FM_Editor.searchForm::searchForm_Load,evento,vazio,,498/IL_04AE,499 85 84 116 119 213 212 228 482 498 483,1,0,0,,
+F0484,Pesquisar em diálogo,484,FM_Editor.searchForm::btnSearch_Click,evento,corpo,,498/IL_01AA,499 85 84 116 119 213 212 228 482 498 484,61,53,0,S08,B01 L06 M01 M02 M04 M07 Q01 Q03 Q04 Q05
+F0485,Despachar diálogo por nome,485,FM_Editor.searchForm::searchByName,interno ou entrada,corpo,,,499 85 84 116 119 213 212 228 482 498 484 485,50,47,0,,B01 L06 M01 M02 M04 M07 Q01 Q03 Q04 Q05
+F0486,Despachar diálogo por ID,486,FM_Editor.searchForm::searchByID,interno ou entrada,corpo,,,499 85 84 116 119 213 212 228 482 498 484 486,36,32,0,,L06 M01 M02 M04 M07 Q01 Q03
+F0487,Buscar seleção por ID no diálogo,487,FM_Editor.searchForm::searchNationsByID,interno ou entrada,corpo,,,499 85 84 116 119 213 212 228 482 498 484 486 487,19,11,0,,L06 M01 M02 M04 M07 Q03
+F0488,Buscar seleção por nome no diálogo,488,FM_Editor.searchForm::searchNationsByName,interno ou entrada,corpo,,,499 85 84 116 119 213 212 228 482 498 484 485 488,21,13,0,,B01 L06 M01 M02 M04 M07 Q03
+F0489,Buscar pessoa por ID no diálogo,489,FM_Editor.searchForm::searchPlayersByID,interno ou entrada,corpo,,,499 85 84 116 119 213 212 228 482 498 484 486 489,25,21,0,,M01 M02 M04 M07 Q01 Q03
+F0490,Buscar pessoa por nome no diálogo,490,FM_Editor.searchForm::searchPlayersByName,interno ou entrada,corpo,,,499 85 84 116 119 213 212 228 482 498 484 485 490,26,24,0,,M01 M02 M04 M07 Q01 Q03 Q04 Q05
+F0491,Buscar componentes do nome,491,FM_Editor.searchForm::searchPlayerByName,interno ou entrada,parcial,Somente texto nos modos 1 a 3,,499 85 84 116 119 213 212 228 482 498 484 485 491,28,22,0,,M01 M02 M04 M07 Q03 Q04
+F0492,Buscar clube por ID no diálogo,492,FM_Editor.searchForm::searchClubByID,interno ou entrada,corpo,,,499 85 84 116 119 213 212 228 482 498 484 486 492,19,11,0,,L06 M01 M02 M04 M07 Q03
+F0493,Buscar clube por nome no diálogo,493,FM_Editor.searchForm::searchClubByName,interno ou entrada,corpo,,,499 85 84 116 119 213 212 228 482 498 484 485 493,21,13,0,,B01 L06 M01 M02 M04 M07 Q03
+F0494,listSearchResult_SelectedIndexChanged,494,FM_Editor.searchForm::listSearchResult_SelectedIndexChanged,evento,vazio,,498/IL_0393,499 85 84 116 119 213 212 228 482 498 494,1,0,0,,
+F0495,Confirmar seleção,495,FM_Editor.searchForm::btnOK_Click,evento,corpo,,498/IL_025C,499 85 84 116 119 213 212 228 482 498 495,1,0,0,,
+F0496,Cancelar seleção,496,FM_Editor.searchForm::btnReject_Click,evento,corpo,,498/IL_031A,499 85 84 116 119 213 212 228 482 498 496,1,0,0,,
+F0499,Iniciar aplicação,499,FMRTE.Program::Main,interno ou entrada,corpo,,,499,18,0,0,,
+F0543,relation_Leave,543,FM_Editor.UserControls.relation::relation_Leave,evento,corpo,,561/IL_0460,499 85 84 116 122 1154 542 561 543,1,0,0,,
+F0544,relation_Enter,544,FM_Editor.UserControls.relation::relation_Enter,evento,corpo,,561/IL_0472,499 85 84 116 122 1154 542 561 544,5,0,0,,
+F0547,relation_Load,547,FM_Editor.UserControls.relation::relation_Load,evento,vazio,,561/IL_044E,499 85 84 116 122 1154 542 561 547,1,0,0,,
+F0548,Trocar tipo de relação,548,FM_Editor.UserControls.relation::cmbType_SelectedIndexChanged,evento,corpo,,561/IL_00D3,499 85 84 116 122 1154 542 561 548,5,0,0,R02 R03,
+F0549,Escolher alvo de relação,549,FM_Editor.UserControls.relation::btnSelect_Click,evento,corpo,,561/IL_0246,499 85 84 116 122 1154 542 561 549,32,14,0,,L06 M01 M02 M04 M07 Q03
+F0550,Resolver relação com pessoa,550,FM_Editor.UserControls.relation::searchPlayer,interno ou entrada,corpo,,,499 85 84 116 122 1154 542 561 549 550,23,6,0,,M01 M02 M04 M07 Q03
+F0551,Resolver relação com seleção,551,FM_Editor.UserControls.relation::searchNation,interno ou entrada,corpo,,,499 85 84 116 122 1154 542 561 549 551,23,5,0,,M01 M02 M04 M07 Q03
+F0552,Resolver relação com clube,552,FM_Editor.UserControls.relation::searchClub,interno ou entrada,corpo,,,499 85 84 116 122 1154 542 561 549 552,23,5,0,,L06 M01 M02 M04 M07 Q03
+F0557,Gravar relação,557,FM_Editor.UserControls.relation::save,interno ou entrada,parcial,Sem redimensionamento da coleção,,499 85 84 131 1155 1152 557,19,0,4,R01 R03,M01 M03 M04 R02
+F0558,txtMAX100_enterEvent,558,FM_Editor.UserControls.relation::txtMAX100_enterEvent,evento,corpo,,561/IL_0316,499 85 84 116 122 1154 542 561 558,5,0,0,,
+F0559,txtMAX100_validatedEvent,559,FM_Editor.UserControls.relation::txtMAX100_validatedEvent,evento,corpo,,561/IL_02FF,499 85 84 116 122 1154 542 561 559,1,0,0,,
+F0566,txtMoney_enterEvent,566,FM_Editor.UserControls.clubInformation::txtMoney_enterEvent,evento,corpo,,563/IL_04D3 563/IL_059C 563/IL_0665 563/IL_07F7 563/IL_08BC,499 85 84 116 130 564 563 566,1,0,0,,
+F0567,txtMAX200000_enterEvent,567,FM_Editor.UserControls.clubInformation::txtMAX200000_enterEvent,evento,corpo,,563/IL_1076 563/IL_13C6 563/IL_1795,499 85 84 116 130 564 563 567,1,0,0,,
+F0568,txtMAX20_enterEvent,568,FM_Editor.UserControls.clubInformation::txtMAX20_enterEvent,evento,corpo,,563/IL_153A 563/IL_15FC 563/IL_16C2,499 85 84 116 130 564 563 568,1,0,0,,
+F0569,txtMAX100_enterEvent,569,FM_Editor.UserControls.clubInformation::txtMAX100_enterEvent,evento,corpo,,563/IL_072E,499 85 84 116 130 564 563 569,1,0,0,,
+F0570,txt_enterEvent,570,FM_Editor.UserControls.clubInformation::txt_enterEvent,evento,vazio,,563/IL_1257 563/IL_1475,499 85 84 116 130 564 563 570,1,0,0,,
+F0571,txt_leaveEvent,571,FM_Editor.UserControls.clubInformation::txt_leaveEvent,evento,corpo,,563/IL_04A5 563/IL_056E 563/IL_0637 563/IL_0717 563/IL_07C9 563/IL_088E 563/IL_105F 563/IL_1240 563/IL_13AF 563/IL_145E 563/IL_1523 563/IL_15E5 563/IL_16AB 563/IL_177E,499 85 84 116 130 564 563 571,1,0,0,,
+F0572,txtMAX200000_validatedEvent,572,FM_Editor.UserControls.clubInformation::txtMAX200000_validatedEvent,evento,corpo,,563/IL_1048 563/IL_1398 563/IL_1767,499 85 84 116 130 564 563 572,1,0,0,,
+F0573,txtMAX20_validatedEvent,573,FM_Editor.UserControls.clubInformation::txtMAX20_validatedEvent,evento,corpo,,563/IL_150C 563/IL_15CE 563/IL_1694,499 85 84 116 130 564 563 573,1,0,0,,
+F0574,txtNumericOnly_KeyPressEvent,574,FM_Editor.UserControls.clubInformation::txtNumericOnly_KeyPressEvent,evento,corpo,,563/IL_04BC 563/IL_0585 563/IL_064E 563/IL_07E0 563/IL_08A5,499 85 84 116 130 564 563 574,1,0,0,,
+F0575,txtMAX100_validatedEvent,575,FM_Editor.UserControls.clubInformation::txtMAX100_validatedEvent,evento,corpo,,563/IL_0700,499 85 84 116 130 564 563 575,1,0,0,,
+F0577,FM_Editor.UserControls.clubInformation::load,577,FM_Editor.UserControls.clubInformation::load,página,corpo,,,499 85 84 116 130 577,123,248,0,,A01 B03 B04 B05 B06 F05 H01 H02 K01 K03 K04 L06 M01 M02 M04 M07 N01 N02 N03 P01 P02 P03 P07 P08 Q03 R01
+F0578,FM_Editor.UserControls.clubInformation::save,578,FM_Editor.UserControls.clubInformation::save,página,parcial,Ver B05,,499 85 84 131 578,31,1,28,B05,B04 B06 M01 M02 M03 M04
+F0584,Localizar processo,584,FM_Editor.ScanFunctions::listProcesses,interno ou entrada,parcial,Vetor inclui posições sem correspondência,,499 85 84 132 585 584,1,0,0,S01,
+F0585,Selecionar versão e lançar carga,585,FM_Editor.ScanFunctions::loadFMProcess,interno ou entrada,corpo,,,499 85 84 132 585,69,17,0,S01,K02 M01 M02 M04 Q01 S03 S04 S09
+F0586,Inicializar pessoas,586,FM_Editor.ScanFunctions::startLoadingPersons,interno ou entrada,corpo,,,499 85 84 132 585 586,42,6,0,,M01 M02 M04 Q01 S03 S09
+F0587,Inicializar jogadores,587,FM_Editor.ScanFunctions::startLoadingPlayers,interno ou entrada,corpo,,,499 85 84 132 585 587,19,3,0,,M01 M02 M04 S03 S09
+F0588,Inicializador nacional independente,588,FM_Editor.ScanFunctions::startLoadingNations,sem caminho,corpo,,,,29,0,0,,M01 M02 M04
+F0589,Inicializador de clubes independente,589,FM_Editor.ScanFunctions::startLoadingClubs,sem caminho,corpo,,,,29,0,0,,M01 M02 M04 S10
+F0590,Inicializar equipes,590,FM_Editor.ScanFunctions::startLoadingTeams,interno ou entrada,corpo,,,499 85 84 132 585 590,43,4,0,,M01 M02 M04 S03 S09
+F0591,Inicializar competições,591,FM_Editor.ScanFunctions::startLoadingLeagues,interno ou entrada,corpo,,,499 85 84 132 585 591,38,4,0,,M01 M02 M04 S03 S09
+F0592,scan_ScanCanceled,592,FM_Editor.ScanFunctions::scan_ScanCanceled,interno ou entrada,vazio,,,499 85 84 132 585 586 592,1,0,0,,
+F0593,scan_ScanProgressChanged,593,FM_Editor.ScanFunctions::scan_ScanProgressChanged,interno ou entrada,vazio,,,499 85 84 132 585 586 593,1,0,0,,
+F0594,readStringValue,594,FM_Editor.ScanFunctions::readStringValue,interno ou entrada,corpo,,,499 85 84 167 110 509 512 594,9,0,0,M07 Q03,M01 M02 M04
+F0595,compareStringValueAtPtr,595,FM_Editor.ScanFunctions::compareStringValueAtPtr,interno ou entrada,corpo,,,499 85 84 89 95 101 106 775 764 770 595,9,0,0,Q04,M01 M02 M04
+F0596,Leitor alternativo de texto,596,FM_Editor.ScanFunctions::readStringValue2,sem caminho,corpo,,,,9,0,0,M07,M01 M02 M04
+F0597,readByteValue,597,FM_Editor.ScanFunctions::readByteValue,interno ou entrada,corpo,,,499 85 84 167 110 304 305 597,9,0,0,,M01 M02 M04
+F0598,read16BitsValue,598,FM_Editor.ScanFunctions::read16BitsValue,interno ou entrada,corpo,,,499 85 84 167 110 1099 598,9,0,0,,M01 M02 M04
+F0599,read32BitsValue,599,FM_Editor.ScanFunctions::read32BitsValue,interno ou entrada,corpo,,,499 85 84 169 297 599,9,0,0,M02,M01 M04
+F0600,Leitura genérica de bytes,600,FM_Editor.ScanFunctions::readXBytesValue,sem caminho,corpo,,,,9,0,0,,M01 M02 M04
+F0601,read64BitsValue,601,FM_Editor.ScanFunctions::read64BitsValue,interno ou entrada,corpo,,,499 85 84 167 110 744 747 356 601,9,0,0,,M01 M02 M04
+F0602,save64BitsValue,602,FM_Editor.ScanFunctions::save64BitsValue,interno ou entrada,corpo,,,499 85 84 131 281 357 602,9,0,0,,M01 M03 M04
+F0603,save32BitsValue,603,FM_Editor.ScanFunctions::save32BitsValue,interno ou entrada,corpo,,,499 85 84 131 281 357 603,9,0,0,,M01 M03 M04
+F0604,save16BitsValue,604,FM_Editor.ScanFunctions::save16BitsValue,interno ou entrada,corpo,,,499 85 84 131 281 357 604,9,0,0,,M01 M03 M04
+F0605,saveByteValue,605,FM_Editor.ScanFunctions::saveByteValue,interno ou entrada,corpo,,,499 85 84 131 281 357 605,9,0,0,,M01 M03 M04
+F0607,startLoadingTeams_ScanCompleted,607,FM_Editor.ScanFunctions::startLoadingTeams_ScanCompleted,interno ou entrada,corpo,,,499 85 84 132 585 590 607,16,4,0,,M01 M02 M04 S03 S09
+F0608,startLoadingLeagues_ScanCompleted,608,FM_Editor.ScanFunctions::startLoadingLeagues_ScanCompleted,interno ou entrada,corpo,,,499 85 84 132 585 591 608,16,4,0,,M01 M02 M04 S03 S09
+F0609,startLoadingPersons_ScanCompleted,609,FM_Editor.ScanFunctions::startLoadingPersons_ScanCompleted,interno ou entrada,corpo,,,499 85 84 132 585 586 609,17,6,0,,M01 M02 M04 Q01 S03 S09
+F0611,Contar zonas concluídas,611,FM_Editor.ScanFunctions::incZonesLoaded,interno ou entrada,parcial,Sem identificação de geração,,499 85 84 132 585 587 611,4,0,0,S03 S09,
+F0623,loadFile,623,FM_Editor.Multilang::loadFile,interno ou entrada,corpo,,,499 85 84 86 115 625 623,39,0,0,,P06
+F0624,saveFile,624,FM_Editor.Multilang::saveFile,sem caminho,corpo,,,,31,0,0,,F02 F06 P06
+F0627,getString,627,FM_Editor.Multilang::getString,interno ou entrada,corpo,,,499 85 84 86 627,4,0,0,,
+F0638,loadConfig,638,FM_Editor.AppConfig::loadConfig,interno ou entrada,corpo,,,499 85 84 86 113 638,42,0,0,,P06
+F0639,Persistir configuração,639,FM_Editor.AppConfig::saveConfig,interno ou entrada,corpo,,,499 85 84 168 64 63 68 639,30,0,0,F01,F02 F06 P06
+F0969,Selecionar lista independente de clubes,969,FMRTE.GameClasses.Clubs::getClubsListsOffset,sem caminho,parcial,Retorno −1 na 52395,,,2,0,0,S10,
+F1080,cloneCenter_Load,1080,FM_Editor.UserControls.cloneCenter::cloneCenter_Load,evento,corpo,,1088/IL_06CB,499 85 84 116 121 1079 1088 1080,6,0,0,,
+F1083,FM_Editor.UserControls.cloneCenter::load,1083,FM_Editor.UserControls.cloneCenter::load,página,corpo,,,499 85 84 116 121 1083,58,190,0,,F05 H01 H02 K03 K04 M01 M02 M04 M07 P01 P02 P03 P07 P08 Q03 R01
+F1084,Incluir destino de clonagem,1084,FM_Editor.UserControls.cloneCenter::btnCloneCentAddPlayer_Click,evento,corpo,,1088/IL_0512,499 85 84 116 121 1079 1088 1084,24,10,0,A03,M01 M02 M04 M07 Q01 Q02 Q03
+F1085,Clonar jogador,1085,FM_Editor.UserControls.cloneCenter::btnClone_Click,evento,parcial,Até 18 escritas contratuais na origem,1088/IL_03AA,499 85 84 116 121 1079 1088 1085,112,193,131,A04 A05 A06,H01 H02 K03 K04 M01 M02 M03 M04 M05 M07 P01 P02 P03 P07 P08 Q03 R01
+F1086,Excluir destino da lista,1086,FM_Editor.UserControls.cloneCenter::btnCloneCentRemPlayer_Click,evento,corpo,,1088/IL_0458,499 85 84 116 121 1079 1088 1086,1,0,0,,
+F1090,setTopPanelClickable,1090,FMRTE.GameClasses.Common::setTopPanelClickable,interno ou entrada,corpo,,,499 85 84 167 110 1090,8,0,0,,
+F1091,setNationClickable,1091,FMRTE.GameClasses.Common::setNationClickable,interno ou entrada,corpo,,,499 85 84 167 110 1091,10,0,0,,
+F1092,setClubClickable,1092,FMRTE.GameClasses.Common::setClubClickable,interno ou entrada,corpo,,,499 85 84 167 110 1092,10,0,0,,
+F1093,Converter libras em euros,1093,FMRTE.GameClasses.Common::poundToEuro,interno ou entrada,corpo,,,499 85 84 116 126 279 1093,1,0,0,K01,
+F1094,Converter libras em dólares,1094,FMRTE.GameClasses.Common::poundToDollar,interno ou entrada,corpo,,,499 85 84 116 126 279 1094,1,0,0,K01,
+F1095,Converter euros em libras,1095,FMRTE.GameClasses.Common::euroToPound,interno ou entrada,corpo,,,499 85 84 131 217 1095,1,0,0,,
+F1096,Converter dólares em libras,1096,FMRTE.GameClasses.Common::dollarToPound,interno ou entrada,corpo,,,499 85 84 131 217 1096,1,0,0,,
+F1097,Calcular data,1097,FMRTE.GameClasses.Common::dataCalculation,interno ou entrada,corpo,,,499 85 84 167 110 1097,1,0,0,,
+F1098,Ler referência da tela,1098,FMRTE.GameClasses.Common::getCurrentScreenID,interno ou entrada,corpo,,,499 85 84 169 1098,10,3,0,,M01 M02 M04
+F1099,Ler calendário do jogo,1099,FMRTE.GameClasses.Common::getCurrentTimeStamp,interno ou entrada,corpo,,,499 85 84 167 110 1099,11,8,0,P11,M01 M02 M04
+F1102,Compare,1102,FMRTE.GameClasses.Common+SortByKeyComparer`2::Compare,interno ou entrada,corpo,,,499 85 84 116 117 263 240 1102,1,0,0,,
+F1104,Ordenar pelo valor do par,1104,FMRTE.GameClasses.Common+SortByValueComparer`2::Compare,sem caminho,corpo,,,,1,0,0,,
+F1115,txt_enterEvent,1115,FM_Editor.UserControls.playersAttributes::txt_enterEvent,evento,corpo,,1112/IL_08A4 1112/IL_0967 1112/IL_0A2A 1112/IL_0AED 1112/IL_0BB3 1112/IL_0C76 1112/IL_0D3C 1112/IL_0DFF 1112/IL_0EC5 1112/IL_0F8B 1112/IL_1051 1112/IL_1B0F 1112/IL_1BD5 1112/IL_1C98 1112/IL_1D61 1112/IL_1E24 1112/IL_1EED 1112/IL_1FB0 1112/IL_2076 1112/IL_2139 1112/IL_21FF 1112/IL_22C2 1112/IL_2388 1112/IL_244E 1112/IL_2514 1112/IL_25D7 1112/IL_269D 1112/IL_2763 1112/IL_2829 1112/IL_363E 1112/IL_3700 1112/IL_37C2 1112/IL_3888 1112/IL_394A 1112/IL_3A10 1112/IL_3AD2 1112/IL_3B98 1112/IL_3C61 1112/IL_3D26 1112/IL_3DE8 1112/IL_3EAD 1112/IL_3F73 1112/IL_4039 1112/IL_532E 1112/IL_53F0 1112/IL_54B2 1112/IL_5574 1112/IL_5636 1112/IL_56FC 1112/IL_57BE 1112/IL_5883 1112/IL_5945 1112/IL_5A0A 1112/IL_5AD0 1112/IL_5B96,499 85 84 116 123 1113 1112 1115,6,0,0,,P06
+F1116,txt_leaveEvent,1116,FM_Editor.UserControls.playersAttributes::txt_leaveEvent,evento,corpo,,1112/IL_088D 1112/IL_0950 1112/IL_0A13 1112/IL_0AD6 1112/IL_0B9C 1112/IL_0C5F 1112/IL_0D25 1112/IL_0DE8 1112/IL_0EAE 1112/IL_0F74 1112/IL_103A 1112/IL_1AF8 1112/IL_1BBE 1112/IL_1C81 1112/IL_1D4A 1112/IL_1E0D 1112/IL_1ED6 1112/IL_1F99 1112/IL_205F 1112/IL_2122 1112/IL_21E8 1112/IL_22AB 1112/IL_2371 1112/IL_2437 1112/IL_24FD 1112/IL_25C0 1112/IL_2686 1112/IL_274C 1112/IL_2812 1112/IL_3627 1112/IL_36E9 1112/IL_37AB 1112/IL_3871 1112/IL_3933 1112/IL_39F9 1112/IL_3ABB 1112/IL_3B81 1112/IL_3C4A 1112/IL_3D0F 1112/IL_3DD1 1112/IL_3E96 1112/IL_3F5C 1112/IL_4022 1112/IL_5317 1112/IL_53D9 1112/IL_549B 1112/IL_555D 1112/IL_561F 1112/IL_56E5 1112/IL_57A7 1112/IL_586C 1112/IL_592E 1112/IL_59F3 1112/IL_5AB9 1112/IL_5B7F,499 85 84 116 123 1113 1112 1116,1,0,0,,
+F1117,txt_validatedEvent,1117,FM_Editor.UserControls.playersAttributes::txt_validatedEvent,evento,corpo,,1112/IL_0876 1112/IL_0939 1112/IL_09FC 1112/IL_0ABF 1112/IL_0B85 1112/IL_0C48 1112/IL_0D0E 1112/IL_0DD1 1112/IL_0E97 1112/IL_0F5D 1112/IL_1023 1112/IL_1AE1 1112/IL_1BA7 1112/IL_1C6A 1112/IL_1D33 1112/IL_1DF6 1112/IL_1EBF 1112/IL_1F82 1112/IL_2048 1112/IL_210B 1112/IL_21D1 1112/IL_2294 1112/IL_235A 1112/IL_2420 1112/IL_24E6 1112/IL_25A9 1112/IL_266F 1112/IL_2735 1112/IL_27FB 1112/IL_3610 1112/IL_36D2 1112/IL_3794 1112/IL_385A 1112/IL_391C 1112/IL_39E2 1112/IL_3AA4 1112/IL_3B6A 1112/IL_3C33 1112/IL_3CF8 1112/IL_3DBA 1112/IL_3E7F 1112/IL_3F45 1112/IL_400B 1112/IL_5300 1112/IL_53C2 1112/IL_5484 1112/IL_5546 1112/IL_5608 1112/IL_56CE 1112/IL_5790 1112/IL_5855 1112/IL_5917 1112/IL_59DC 1112/IL_5AA2 1112/IL_5B68,499 85 84 116 123 1113 1112 1117,3,0,0,P06,
+F1120,playersAttributes_Load,1120,FM_Editor.UserControls.playersAttributes::playersAttributes_Load,evento,vazio,,1112/IL_6336,499 85 84 116 123 1113 1112 1120,1,0,0,,
+F1123,Atributos de jogador — Legend,1123,FM_Editor.UserControls.playersAttributes::btnPlayerLegend_Click,evento,corpo,,1112/IL_4924,499 85 84 116 123 1113 1112 1123,66,271,0,,C01 H01 H02 K03 K04 M01 M02 M04 M07 P01 P02 P03 P05 P06 P07 P08 Q03 Q06 R01
+F1125,Atributos de jogador — WClass,1125,FM_Editor.UserControls.playersAttributes::btnPlayerWClass_Click,evento,corpo,,1112/IL_4A0D,499 85 84 116 123 1113 1112 1125,66,271,0,,C01 H01 H02 K03 K04 M01 M02 M04 M07 P01 P02 P03 P05 P06 P07 P08 Q03 Q06 R01
+F1126,Atributos de jogador — Inter,1126,FM_Editor.UserControls.playersAttributes::btnPlayerInter_Click,evento,corpo,,1112/IL_4BDF,499 85 84 116 123 1113 1112 1126,66,271,0,,C01 H01 H02 K03 K04 M01 M02 M04 M07 P01 P02 P03 P05 P06 P07 P08 Q03 Q06 R01
+F1127,Atributos de jogador — Pro,1127,FM_Editor.UserControls.playersAttributes::btnPlayerPro_Click,evento,corpo,,1112/IL_4AF6,499 85 84 116 123 1113 1112 1127,66,271,0,,C01 H01 H02 K03 K04 M01 M02 M04 M07 P01 P02 P03 P05 P06 P07 P08 Q03 Q06 R01
+F1128,Atributos de jogador — Average,1128,FM_Editor.UserControls.playersAttributes::btnPlayerAverage_Click,evento,corpo,,1112/IL_4F83,499 85 84 116 123 1113 1112 1128,66,271,0,,C01 H01 H02 K03 K04 M01 M02 M04 M07 P01 P02 P03 P05 P06 P07 P08 Q03 Q06 R01
+F1129,Atributos de jogador — Poor,1129,FM_Editor.UserControls.playersAttributes::btnPlayerPoor_Click,evento,corpo,,1112/IL_4E9A,499 85 84 116 123 1113 1112 1129,66,271,0,,C01 H01 H02 K03 K04 M01 M02 M04 M07 P01 P02 P03 P05 P06 P07 P08 Q03 Q06 R01
+F1130,Atributos de jogador — VeryPoor,1130,FM_Editor.UserControls.playersAttributes::btnPlayerVeryPoor_Click,evento,corpo,,1112/IL_4DB1,499 85 84 116 123 1113 1112 1130,66,271,0,,C01 H01 H02 K03 K04 M01 M02 M04 M07 P01 P02 P03 P05 P06 P07 P08 Q03 Q06 R01
+F1131,Atributos de jogador — IncOne,1131,FM_Editor.UserControls.playersAttributes::btnPlayerIncOne_Click,evento,corpo,,1112/IL_506C,499 85 84 116 123 1113 1112 1131,2,0,0,,
+F1132,Atributos de jogador — DecOne,1132,FM_Editor.UserControls.playersAttributes::btnPlayerDecOne_Click,evento,corpo,,1112/IL_4CC8,499 85 84 116 123 1113 1112 1132,2,0,0,,
+F1133,FM_Editor.UserControls.playersAttributes::load,1133,FM_Editor.UserControls.playersAttributes::load,página,corpo,,,499 85 84 116 123 1133,136,60,0,,F05 M01 M02 M04 P06 Q06
+F1134,FM_Editor.UserControls.playersAttributes::save,1134,FM_Editor.UserControls.playersAttributes::save,página,parcial,Ver P05,,499 85 84 131 1134,11,0,54,P05,M01 M03 M04
+F1138,FMRTE.UserControls.clubsPlayers::load,1138,FMRTE.UserControls.clubsPlayers::load,página,parcial,Ver B02 B03,,499 85 84 116 120 1138,75,242,0,B01 B02 B03 N01,A01 B04 B05 B06 H01 H02 K03 K04 L06 M01 M02 M04 M07 N02 N03 P01 P02 P03 P07 P08 Q03 R01
+F1141,Selecionar equipe do elenco,1141,FMRTE.UserControls.clubsPlayers::cmbTeams_SelectedIndexChanged,evento,corpo,,1136/IL_067C,499 85 84 116 120 1137 1136 1141,29,11,0,A01 A02 P11,M01 M02 M04 M07 Q03
+F1142,Abrir jogador por duplo clique,1142,FMRTE.UserControls.clubsPlayers::dataPlayers_CellDoubleClick,evento,corpo,,1136/IL_0386,499 85 84 116 120 1137 1136 1142,13,1,0,Q08,M01 M02 M04
+F1143,Listar jogadores no histórico,1143,FMRTE.UserControls.clubsPlayers::btnListAll_Click,evento,corpo,,1136/IL_06F5,499 85 84 116 120 1137 1136 1143,13,1,0,Q08,M01 M02 M04
+F1144,Curar elenco,1144,FMRTE.UserControls.clubsPlayers::btnHealAll_Click,evento,parcial,Exclui último índice,1136/IL_076E,499 85 84 116 120 1137 1136 1144,31,3,131,A01 A02 H01,A05 A06 H02 H03 M01 M02 M03 M04 M05 P02 P07 P08
+F1145,Remover suspensões do elenco,1145,FMRTE.UserControls.clubsPlayers::btnUnbanAll_Click,evento,parcial,Exclui último índice,1136/IL_07E7,499 85 84 116 120 1137 1136 1145,31,3,131,A01 A02 H01,A05 A06 H02 H03 M01 M02 M03 M04 M05 P02 P07 P08
+F1146,Inspirar elenco,1146,FMRTE.UserControls.clubsPlayers::btnInspireTeam_Click,evento,parcial,Exclui último índice e altera cinco valores,1136/IL_0860,499 85 84 116 120 1137 1136 1146,35,3,131,A01 A02 P04,A05 A06 H01 H02 M01 M02 M03 M04 M05 P02 P07 P08
+F1150,relations_Load,1150,FM_Editor.UserControls.relations::relations_Load,evento,vazio,,1148/IL_01FE,499 85 84 116 122 1149 1148 1150,1,0,0,,
+F1154,FM_Editor.UserControls.relations::load,1154,FM_Editor.UserControls.relations::load,página,corpo,,,499 85 84 116 122 1154,89,284,0,,C01 F05 H01 H02 K03 K04 L06 M01 M02 M04 M07 P01 P02 P03 P07 P08 Q01 Q03 Q06 R01
+F1155,FM_Editor.UserControls.relations::save,1155,FM_Editor.UserControls.relations::save,página,parcial,Ver R01,,499 85 84 131 1155,21,0,4,R01,M01 M03 M04 R02 R03
+F1161,FM_Editor.UserControls.nationsInformation::load,1161,FM_Editor.UserControls.nationsInformation::load,página,corpo,,,499 85 84 116 127 1161,93,216,0,,A01 B03 F05 H01 H02 K03 K04 L06 M01 M02 M04 M07 P01 P02 P03 P07 P08 Q03 R01
+F1162,FM_Editor.UserControls.nationsInformation::save,1162,FM_Editor.UserControls.nationsInformation::save,página,corpo,,,499 85 84 131 1162,19,0,12,,M01 M03 M04
+F1163,Acessar Settings padrão,1163,FMRTE.Properties.Settings::get_Default,sem caminho,corpo,,,,1,0,0,,
+F1341,StartScanForInt32,1341,FM_Editor.MemoryScanner.RegularMemoryScan::StartScanForInt32,interno ou entrada,corpo,,,499 85 84 132 585 586 1341,17,0,0,,M01 M02 M04
+F1345,Varredura regular Int32,1345,FM_Editor.MemoryScanner.RegularMemoryScan::Int32Scaner,interno ou entrada,corpo,,,499 85 84 132 585 586 1341 1345,14,0,0,M04,M01 M02
+F1373,Varredura irregular Int32,1373,FM_Editor.MemoryScanner.IrregularMemoryScan::Int32Scaner,sem caminho,corpo,,,,9,0,0,,M01 M02 M04
+F1392,Iniciar congelamento,1392,FM_Editor.MemoryScanner.MemoryFreeze::StartFreezing,sem caminho,corpo,,,,1,0,0,,
+F1393,Parar congelamento,1393,FM_Editor.MemoryScanner.MemoryFreeze::StopFreezing,sem caminho,corpo,,,,1,0,0,,
+F1394,Reenviar valores por temporizador,1394,FM_Editor.MemoryScanner.MemoryFreeze::timer_Elapsed,sem caminho,corpo,,,,7,0,0,M08,M01 M03 M04

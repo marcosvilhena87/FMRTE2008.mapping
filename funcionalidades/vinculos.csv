@@ -1,0 +1,218 @@
+rid,IL,controle,propriedade_UI,mecanismo,classe,membro,getter,setter,funcoes
+205,IL_006B,txtStaffCoachAttackTrend,Text,binding,CoachAttributes,CoachAttackTrend,1234,1235,F0116 F0205
+205,IL_00A1,txtStaffCoachBusiness,Text,binding,CoachAttributes,CoachBusiness,1236,1237,F0116 F0205
+205,IL_00D7,txtStaffCoachTechnique,Text,binding,CoachAttributes,CoachTechnique,1238,1239,F0116 F0205
+205,IL_010D,txtStaffCoachDirectness,Text,binding,CoachAttributes,CoachDirectness,1240,1241,F0116 F0205
+205,IL_0143,txtStaffCoachDiscipline,Text,binding,CoachAttributes,CoachDiscipline,1242,1243,F0116 F0205
+205,IL_0179,txtStaffCoachFreeRoles,Text,binding,CoachAttributes,CoachFreeRoles,1244,1245,F0116 F0205
+205,IL_01AF,txtStaffCoachInterference,Text,binding,CoachAttributes,CoachInterference,1246,1247,F0116 F0205
+205,IL_01E5,txtStaffCoachMarking,Text,binding,CoachAttributes,CoachMarking,1248,1249,F0116 F0205
+205,IL_021B,txtStaffCoachOffside,Text,binding,CoachAttributes,CoachOffside,1250,1251,F0116 F0205
+205,IL_0251,txtStaffCoachPatience,Text,binding,CoachAttributes,CoachPatience,1252,1253,F0116 F0205
+205,IL_0287,txtStaffCoachPressing,Text,binding,CoachAttributes,CoachPressing,1254,1255,F0116 F0205
+205,IL_02BD,txtStaffCoachResources,Text,binding,CoachAttributes,CoachResources,1256,1257,F0116 F0205
+205,IL_02F3,txtStaffCoachYoungsters,Text,binding,CoachAttributes,CoachYoungsters,1258,1259,F0116 F0205
+205,IL_0329,txtStaffCoachDetermination,Text,binding,CoachAttributes,CoachDetermination,1260,1261,F0116 F0205
+205,IL_035F,txtStaffCoachBuyingPlayer,Text,binding,CoachAttributes,CoachBuyingPlayer,1262,1263,F0116 F0205
+205,IL_0395,txtStaffCoachMindGames,Text,binding,CoachAttributes,CoachMindGames,1264,1265,F0116 F0205
+205,IL_03CB,txtStaffCoachSittingBack,Text,binding,CoachAttributes,CoachSittingBack,1266,1267,F0116 F0205
+205,IL_0401,txtStaffCoachPlaymaker,Text,binding,CoachAttributes,CoachPlaymaker,1268,1269,F0116 F0205
+205,IL_0437,txtStaffCoachUseOfSubs,Text,binding,CoachAttributes,CoachUseOfSubs,1270,1271,F0116 F0205
+205,IL_046D,txtStaffCoachDepth,Text,binding,CoachAttributes,CoachDepth,1272,1273,F0116 F0205
+205,IL_04A3,txtStaffCoachFlamboyancy,Text,binding,CoachAttributes,CoachFlamboyancy,1274,1275,F0116 F0205
+205,IL_04D9,txtStaffCoachFlexibility,Text,binding,CoachAttributes,CoachFlexibility,1276,1277,F0116 F0205
+205,IL_050F,txtStaffCoachTrainHard,Text,binding,CoachAttributes,CoachTrainHard,1278,1279,F0116 F0205
+205,IL_0545,txtStaffCoachRotation,Text,binding,CoachAttributes,CoachRotation,1280,1281,F0116 F0205
+205,IL_057B,txtStaffCoachTempo,Text,binding,CoachAttributes,CoachTempo,1282,1283,F0116 F0205
+205,IL_05B1,txtStaffCoachWidth,Text,binding,CoachAttributes,CoachWidth,1284,1285,F0116 F0205
+205,IL_05E7,txtStaffCoachOutfield,Text,binding,CoachAttributes,CoachOutfield,1286,1287,F0116 F0205
+205,IL_061D,txtStaffCoachGoalkeepers,Text,binding,CoachAttributes,CoachGoalkeepers,1288,1289,F0116 F0205
+205,IL_0653,txtStaffCoachJudgingCA,Text,binding,CoachAttributes,CoachJudgingCA,1290,1291,F0116 F0205
+205,IL_0689,txtStaffCoachJudgingPA,Text,binding,CoachAttributes,CoachJudgingPA,1292,1293,F0116 F0205
+205,IL_06BF,txtStaffCoachManHandle,Text,binding,CoachAttributes,CoachManHandle,1294,1295,F0116 F0205
+205,IL_06F5,txtStaffCoachMotivating,Text,binding,CoachAttributes,CoachMotivating,1296,1297,F0116 F0205
+205,IL_072B,txtStaffCoachPhysio,Text,binding,CoachAttributes,CoachPhysio,1298,1299,F0116 F0205
+205,IL_0761,txtStaffCoachTactics,Text,binding,CoachAttributes,CoachTactics,1300,1301,F0116 F0205
+205,IL_0797,txtStaffCoachAttacking,Text,binding,CoachAttributes,CoachAttacking,1302,1303,F0116 F0205
+205,IL_07CD,txtStaffCoachDefending,Text,binding,CoachAttributes,CoachDefending,1304,1305,F0116 F0205
+205,IL_0803,txtStaffCoachFitness,Text,binding,CoachAttributes,CoachFitness,1306,1307,F0116 F0205
+205,IL_0839,txtStaffCoachMental,Text,binding,CoachAttributes,CoachMental,1308,1309,F0116 F0205
+205,IL_086F,txtStaffCoachTechnical,Text,binding,CoachAttributes,CoachTechnical,1310,1311,F0116 F0205
+205,IL_08A5,txtStaffCoachTactical,Text,binding,CoachAttributes,CoachTactical,1312,1313,F0116 F0205
+263,IL_0152,txtSquadDiscp,Text,binding,Coach,SquadDiscipline,1196,1197,F0116 F0263
+263,IL_0185,txtCA,Text,binding,Coach,Ca,1212,1213,F0116 F0263
+263,IL_01B8,txtPA,Text,binding,Coach,Pa,1214,1215,F0116 F0263
+263,IL_01EB,txtCurRep,Text,binding,Coach,CurRep,1208,1209,F0116 F0263
+263,IL_021E,txtHomeRep,Text,binding,Coach,HomeRep,1206,1207,F0116 F0263
+263,IL_0251,txtIntCaps,Text,binding,Coach,IntCaps,1220,1221,F0116 F0263
+263,IL_0284,txtIntGoals,Text,binding,Coach,IntGoals,1222,1223,F0116 F0263
+263,IL_02B7,txtHandsOnAproach,Text,binding,Coach,HandsOnAproach,1204,1205,F0116 F0263
+263,IL_02EA,txtDomesticPlayers,Text,binding,Coach,DomesticPlayerBias,1202,1203,F0116 F0263
+263,IL_031D,txtFinancControl,Text,binding,Coach,FinancialControl,1194,1195,F0116 F0263
+263,IL_0350,txtClubPlayerLoyalty,Text,binding,Coach,Loaylty,1198,1199,F0116 F0263
+263,IL_0383,txtTacConsitency,Text,binding,Coach,TacticalConsitency,1200,1201,F0116 F0263
+263,IL_03D6,txtSubCaps,Text,binding,Coach,SubCaps,1224,1225,F0116 F0263
+263,IL_0409,txtSubGoals,Text,binding,Coach,SubGoals,1226,1227,F0116 F0263
+263,IL_043C,txtWorldRep,Text,binding,Coach,WorldRep,1210,1211,F0116 F0263
+263,IL_04B0,txtPerAdaptability,Text,binding,Personality,Adaptability,656,657,F0116 F0263
+263,IL_04E8,txtPerAmbition,Text,binding,Personality,Ambition,658,659,F0116 F0263
+263,IL_0520,txtPerControversy,Text,binding,Personality,Controversy,670,671,F0116 F0263
+263,IL_0558,txtPerLoyalty,Text,binding,Personality,Loyalty,660,661,F0116 F0263
+263,IL_0590,txtPerPressure,Text,binding,Personality,Pressure,662,663,F0116 F0263
+263,IL_05C8,txtPerProfessional,Text,binding,Personality,Professional,664,665,F0116 F0263
+263,IL_0600,txtPerSportmanship,Text,binding,Personality,Sportmanship,666,667,F0116 F0263
+263,IL_0638,txtPerTemperament,Text,binding,Personality,Temperament,668,669,F0116 F0263
+394,IL_008D,txtPlayerPosGK,Text,binding,Positions,PosGK,840,841,F0116 F0394
+394,IL_00BE,txtPlayerPosSweeper,Text,binding,Positions,PosSweeper,838,839,F0116 F0394
+394,IL_00EF,txtPlayerPosDefender,Text,binding,Positions,PosDefender,836,837,F0116 F0394
+394,IL_0120,txtPlayerPosDefMid,Text,binding,Positions,PosDefMid,834,835,F0116 F0394
+394,IL_0151,txtPlayerPosMidfielder,Text,binding,Positions,PosMidfielder,832,833,F0116 F0394
+394,IL_0182,txtPlayerPosAtcMid,Text,binding,Positions,PosAtcMid,830,831,F0116 F0394
+394,IL_01B3,txtPlayerPosAtacker,Text,binding,Positions,PosAtacker,828,829,F0116 F0394
+394,IL_01E4,txtPlayerPosWingBack,Text,binding,Positions,PosWingBack,826,827,F0116 F0394
+394,IL_0215,txtPlayerPosFreeRole,Text,binding,Positions,PosFreeRole,824,825,F0116 F0394
+394,IL_0246,txtPlayerPosRightSide,Text,binding,Positions,PosRightSide,822,823,F0116 F0394
+394,IL_0277,txtPlayerPosLeftSide,Text,binding,Positions,PosLeftSide,820,821,F0116 F0394
+394,IL_02A8,txtPlayerPosCenterSide,Text,binding,Positions,PosCenterSide,818,819,F0116 F0394
+394,IL_02D9,txtPlayerNewPosLeftDefender,Text,binding,Positions,NewPosLeftDefender,816,817,F0116 F0394
+394,IL_030A,txtPlayerNewPosCenterDefender,Text,binding,Positions,NewPosCenterDefender,814,815,F0116 F0394
+394,IL_033B,txtPlayerNewPosRightDefender,Text,binding,Positions,NewPosRightDefender,812,813,F0116 F0394
+394,IL_036C,txtPlayerNewPosDefCM,Text,binding,Positions,NewPosDefCM,810,811,F0116 F0394
+394,IL_039D,txtPlayerNewPosMidLeft,Text,binding,Positions,NewPosMidLeft,808,809,F0116 F0394
+394,IL_03CE,txtPlayerNewPosMidCenter,Text,binding,Positions,NewPosMidCenter,806,807,F0116 F0394
+394,IL_03FF,txtPlayerNewPosMidRight,Text,binding,Positions,NewPosMidRight,804,805,F0116 F0394
+394,IL_0430,txtPlayerNewPosAtcMidLeft,Text,binding,Positions,NewPosAtcMidLeft,802,803,F0116 F0394
+394,IL_0461,txtPlayerNewPosAtcMidRight,Text,binding,Positions,NewPosAtcMidRight,792,793,F0116 F0394
+394,IL_0492,txtPlayerNewPosAtcMidCenter,Text,binding,Positions,NewPosAtcMidCenter,794,795,F0116 F0394
+394,IL_04C3,txtPlayerNewPosAtcCenter,Text,binding,Positions,NewPosAtcCenter,796,797,F0116 F0394
+394,IL_04F4,txtPlayerNewPosWingBL,Text,binding,Positions,NewPosWingBL,798,799,F0116 F0394
+394,IL_0525,txtPlayerNewPosWingBR,Text,binding,Positions,NewPosWingBR,800,801,F0116 F0394
+422,IL_0146,txtAltura,Text,binding,PlayerInfo,Altura,694,695,F0116 F0422
+422,IL_017E,txtCA,Text,binding,PlayerInfo,Ca,688,689,F0116 F0422
+422,IL_01B6,txtPA,Text,binding,PlayerInfo,Pa,690,691,F0116 F0422
+422,IL_01EE,txtCurRep,Text,binding,PlayerInfo,CurRep,684,685,F0116 F0422
+422,IL_0226,txtHomeRep,Text,binding,PlayerInfo,HomeRep,682,683,F0116 F0422
+422,IL_025E,txtIntCaps,Text,binding,PlayerInfo,IntCaps,706,707,F0116 F0422
+422,IL_0296,txtIntGoals,Text,binding,PlayerInfo,IntGoals,708,709,F0116 F0422
+422,IL_02CE,txtJadeness,Text,binding,PlayerInfo,Jadeness,680,681,F0116 F0422
+422,IL_0306,txtMatchExerc,Text,binding,PlayerInfo,MatchEx,678,679,F0116 F0422
+422,IL_033E,txtMorale,Text,binding,PlayerInfo,Morale,696,697,F0116 F0422
+422,IL_0376,txtPeso,Text,binding,PlayerInfo,Peso,692,693,F0116 F0422
+422,IL_04E0,txtSubCaps,Text,binding,PlayerInfo,SubCaps,710,711,F0116 F0422
+422,IL_0518,txtSubGoals,Text,binding,PlayerInfo,SubGoals,712,713,F0116 F0422
+422,IL_0550,txtWorldRep,Text,binding,PlayerInfo,WorldRep,686,687,F0116 F0422
+422,IL_0588,txtFitness,Text,binding,PlayerInfo,Fitness,676,677,F0116 F0422
+422,IL_060B,txtPerAdaptability,Text,binding,Personality,Adaptability,656,657,F0116 F0422
+422,IL_0643,txtPerAmbition,Text,binding,Personality,Ambition,658,659,F0116 F0422
+422,IL_067B,txtPerControversy,Text,binding,Personality,Controversy,670,671,F0116 F0422
+422,IL_06B3,txtPerLoyalty,Text,binding,Personality,Loyalty,660,661,F0116 F0422
+422,IL_06EB,txtPerPressure,Text,binding,Personality,Pressure,662,663,F0116 F0422
+422,IL_0723,txtPerProfessional,Text,binding,Personality,Professional,664,665,F0116 F0422
+422,IL_075B,txtPerSportmanship,Text,binding,Personality,Sportmanship,666,667,F0116 F0422
+422,IL_0793,txtPerTemperament,Text,binding,Personality,Temperament,668,669,F0116 F0422
+577,IL_02EF,txtClub_avaiablePercentage,Text,binding,ClubFinances,AvaiablePercentage,1012,1013,F0116 F0577
+577,IL_032E,txtTeam_reputation,Text,binding,Club,Reputation,1032,1033,F0116 F0577
+577,IL_035F,txtTeam_LastPosition,Text,binding,Club,LastPosition,1030,1031,F0116 F0577
+577,IL_0390,txtTeam_League,Text,binding,Club,LeagueName,1028,,F0116 F0577
+577,IL_03C6,txtStadiumCap,Text,binding,Stadium,Capacity,1072,1073,F0116 F0577
+577,IL_03FC,txtStadiumExpCap,Text,binding,Stadium,ExpCap,1066,1067,F0116 F0577
+577,IL_0432,txtStadiumName,Text,binding,Stadium,Name,1065,,F0116 F0577
+577,IL_0468,txtStadiumSeating,Text,binding,Stadium,Seating,1070,1071,F0116 F0577
+577,IL_049E,txtStadiumUsedCap,Text,binding,Stadium,UsedCap,1068,1069,F0116 F0577
+577,IL_04D4,txtPicthLen,Text,binding,Stadium,PitchLength,1061,1062,F0116 F0577
+577,IL_050A,txtPitchW,Text,binding,Stadium,PitchWidth,1063,1064,F0116 F0577
+577,IL_053B,txtClub_NationName,Text,binding,Club,NationName,1029,,F0116 F0577
+577,IL_056C,txtClub_youthSetup,Text,binding,Club,YouthSetup,1048,1049,F0116 F0577
+577,IL_059D,txtClub_morale,Text,binding,Club,Morale,1046,1047,F0116 F0577
+577,IL_05E6,txtClub_facilities,Text,binding,Club,Facilities,1042,1043,F0116 F0577
+577,IL_0617,txtClub_averageAttend,Text,binding,Club,AverageAttend,1040,1041,F0116 F0577
+577,IL_0648,txtClub_minimumAttend,Text,binding,Club,MinimumAttend,1038,1039,F0116 F0577
+577,IL_0679,txtClub_maximumAttend,Text,binding,Club,MaximumAttend,1036,1037,F0116 F0577
+577,IL_06AA,chkBoxClub_youthAcademy,Checked,binding,Club,YouthAcademy,1050,1051,F0116 F0577
+1133,IL_008D,txtPlayerGkHandling,Text,binding,PlayerAttributes,GkHandling,952,953,F0116 F1133
+1133,IL_00BE,txtPlayerGkAerialAbility,Text,binding,PlayerAttributes,GkAerialAbility,950,951,F0116 F1133
+1133,IL_00EF,txtPlayerGkCmdOfArea,Text,binding,PlayerAttributes,GkCmdOfArea,948,949,F0116 F1133
+1133,IL_0120,txtPlayerGkCommunication,Text,binding,PlayerAttributes,GkCommunication,946,947,F0116 F1133
+1133,IL_0151,txtPlayerGkKicking,Text,binding,PlayerAttributes,GkKicking,944,945,F0116 F1133
+1133,IL_0182,txtPlayerGkThrowing,Text,binding,PlayerAttributes,GkThrowing,942,943,F0116 F1133
+1133,IL_01B3,txtPlayerGkEccentricity,Text,binding,PlayerAttributes,GkEccentricity,940,941,F0116 F1133
+1133,IL_01E4,txtPlayerGkRushingOut,Text,binding,PlayerAttributes,GkRushingOut,938,939,F0116 F1133
+1133,IL_0215,txtPlayerGkTendencyToPunch,Text,binding,PlayerAttributes,GkTendencyToPunch,936,937,F0116 F1133
+1133,IL_0246,txtPlayerGkReflexes,Text,binding,PlayerAttributes,GkReflexes,934,935,F0116 F1133
+1133,IL_0277,txtPlayerGkOneOnOnes,Text,binding,PlayerAttributes,GkOneOnOnes,932,933,F0116 F1133
+1133,IL_02A8,txtPlayerCrossing,Text,binding,PlayerAttributes,Crossing,930,931,F0116 F1133
+1133,IL_02D9,txtPlayerDribling,Text,binding,PlayerAttributes,Dribling,928,929,F0116 F1133
+1133,IL_030A,txtPlayerFinishing,Text,binding,PlayerAttributes,Finishing,926,927,F0116 F1133
+1133,IL_033B,txtPlayerHeading,Text,binding,PlayerAttributes,Heading,924,925,F0116 F1133
+1133,IL_036C,txtPlayerLongShots,Text,binding,PlayerAttributes,LongShots,922,923,F0116 F1133
+1133,IL_039D,txtPlayerMarking,Text,binding,PlayerAttributes,Marking,920,921,F0116 F1133
+1133,IL_03CE,txtPlayerOffTheBall,Text,binding,PlayerAttributes,OffTheBall,918,919,F0116 F1133
+1133,IL_03FF,txtPlayerPassing,Text,binding,PlayerAttributes,Passing,916,917,F0116 F1133
+1133,IL_0430,txtPlayerPenalty,Text,binding,PlayerAttributes,Penalty,914,915,F0116 F1133
+1133,IL_0461,txtPlayerTackling,Text,binding,PlayerAttributes,Tackling,912,913,F0116 F1133
+1133,IL_0492,txtPlayerCreativity,Text,binding,PlayerAttributes,Creativity,910,911,F0116 F1133
+1133,IL_04C3,txtPlayerAnticipation,Text,binding,PlayerAttributes,Anticipation,908,909,F0116 F1133
+1133,IL_04F4,txtPlayerDecision,Text,binding,PlayerAttributes,Decision,906,907,F0116 F1133
+1133,IL_0525,txtPlayerPositioning,Text,binding,PlayerAttributes,Positioning,904,905,F0116 F1133
+1133,IL_0556,txtPlayerFirstTouch,Text,binding,PlayerAttributes,FirstTouch,902,903,F0116 F1133
+1133,IL_0587,txtPlayerTechnique,Text,binding,PlayerAttributes,Technique,900,901,F0116 F1133
+1133,IL_05B8,txtPlayerLeftFoot,Text,binding,PlayerAttributes,LeftFoot,898,899,F0116 F1133
+1133,IL_05E9,txtPlayerRightFoot,Text,binding,PlayerAttributes,RightFoot,896,897,F0116 F1133
+1133,IL_061A,txtPlayerFlair,Text,binding,PlayerAttributes,Flair,894,895,F0116 F1133
+1133,IL_064B,txtPlayerCorner,Text,binding,PlayerAttributes,Corner,892,893,F0116 F1133
+1133,IL_067C,txtPlayerTeamWork,Text,binding,PlayerAttributes,TeamWork,890,891,F0116 F1133
+1133,IL_06AD,txtPlayerWorkRate,Text,binding,PlayerAttributes,WorkRate,888,889,F0116 F1133
+1133,IL_06DE,txtPlayerLongThrows,Text,binding,PlayerAttributes,LongThrows,886,887,F0116 F1133
+1133,IL_070F,txtPlayerAcceleration,Text,binding,PlayerAttributes,Acceleration,884,885,F0116 F1133
+1133,IL_0740,txtPlayerSetPieces,Text,binding,PlayerAttributes,SetPieces,882,883,F0116 F1133
+1133,IL_0771,txtPlayerStrength,Text,binding,PlayerAttributes,Strength,880,881,F0116 F1133
+1133,IL_07A2,txtPlayerStamia,Text,binding,PlayerAttributes,Stamia,878,879,F0116 F1133
+1133,IL_07D3,txtPlayerPace,Text,binding,PlayerAttributes,Pace,876,877,F0116 F1133
+1133,IL_0804,txtPlayerJumping,Text,binding,PlayerAttributes,Jumping,874,875,F0116 F1133
+1133,IL_0835,txtPlayerInfluence,Text,binding,PlayerAttributes,Influence,872,873,F0116 F1133
+1133,IL_0866,txtPlayerDirtiness,Text,binding,PlayerAttributes,Dirtiness,870,871,F0116 F1133
+1133,IL_0897,txtPlayerBalance,Text,binding,PlayerAttributes,Balance,868,869,F0116 F1133
+1133,IL_08C8,txtPlayerBravery,Text,binding,PlayerAttributes,Bravery,866,867,F0116 F1133
+1133,IL_08F9,txtPlayerConsistency,Text,binding,PlayerAttributes,Consistency,864,865,F0116 F1133
+1133,IL_092A,txtPlayerAggression,Text,binding,PlayerAttributes,Aggression,862,863,F0116 F1133
+1133,IL_095B,txtPlayerAgility,Text,binding,PlayerAttributes,Agility,860,861,F0116 F1133
+1133,IL_098C,txtPlayerImpMatch,Text,binding,PlayerAttributes,ImpMatch,858,859,F0116 F1133
+1133,IL_09BD,txtPlayerInjuryProne,Text,binding,PlayerAttributes,InjuryProne,856,857,F0116 F1133
+1133,IL_09EE,txtPlayerVersatility,Text,binding,PlayerAttributes,Versatility,854,855,F0116 F1133
+1133,IL_0A1F,txtPlayerNaturalFitness,Text,binding,PlayerAttributes,NaturalFitness,852,853,F0116 F1133
+1133,IL_0A50,txtPlayerDetermination,Text,binding,PlayerAttributes,Determination,850,851,F0116 F1133
+1133,IL_0A81,txtPlayerComposure,Text,binding,PlayerAttributes,Composure,848,849,F0116 F1133
+1133,IL_0AB2,txtPlayerConcentration,Text,binding,PlayerAttributes,Concentration,846,847,F0116 F1133
+1161,IL_00AD,txtNationEcFactor,Text,binding,NationInformation,NationEconomicFactor,529,530,F0116 F1161
+1161,IL_0109,txtNationLeagueStd,Text,binding,NationInformation,NationLeagueStandard,531,532,F0116 F1161
+1161,IL_0141,txtNationRep,Text,binding,NationInformation,NationRep,533,534,F0116 F1161
+1161,IL_0187,txtStadiumCap,Text,binding,Stadium,Capacity,1072,1073,F0116 F1161
+1161,IL_01BD,txtStadiumExpCap,Text,binding,Stadium,ExpCap,1066,1067,F0116 F1161
+1161,IL_01F3,txtStadiumName,Text,binding,Stadium,Name,1065,,F0116 F1161
+1161,IL_0229,txtStadiumSeating,Text,binding,Stadium,Seating,1070,1071,F0116 F1161
+1161,IL_025F,txtStadiumUsedCap,Text,binding,Stadium,UsedCap,1068,1069,F0116 F1161
+1161,IL_0295,txtPicthLen,Text,binding,Stadium,PitchLength,1061,1062,F0116 F1161
+1161,IL_02CB,txtPitchW,Text,binding,Stadium,PitchWidth,1063,1064,F0116 F1161
+231,IL_0444,,,grade,Standing,Position,307,,F0116
+231,IL_048D,,,grade,Standing,TeamName,310,,F0116
+231,IL_04D6,,,grade,Standing,GamesPlayed,323,324,F0116
+231,IL_0513,,,grade,Standing,Wins,321,322,F0116
+231,IL_0550,,,grade,Standing,Draws,317,318,F0116
+231,IL_058D,,,grade,Standing,Losts,319,320,F0116
+231,IL_05CA,,,grade,Standing,GoalsScored,315,316,F0116
+231,IL_0607,,,grade,Standing,GoalsAllowed,313,314,F0116
+231,IL_0650,,,grade,Standing,TotalPts,311,312,F0116
+231,IL_068D,,,grade,Standing,Position,307,,F0116
+231,IL_06E2,,,grade,Standing,TeamPtr,308,,F0116
+231,IL_072B,,,grade,Standing,TeamName,310,,F0116
+231,IL_0780,,,grade,Standing,TotalPts,311,,F0116
+231,IL_07C9,,,grade,Standing,GoalsAllowed,313,,F0116
+231,IL_0812,,,grade,Standing,GoalsScored,315,,F0116
+231,IL_085B,,,grade,Standing,Draws,317,,F0116
+231,IL_08A4,,,grade,Standing,Losts,319,,F0116
+231,IL_08ED,,,grade,Standing,Wins,321,,F0116
+231,IL_0936,,,grade,Standing,GamesPlayed,323,,F0116
+283,IL_012D,,,combo,Common+ValuePair,Val,1107,,F0116 F0279 F0283
+283,IL_013D,,,combo,Common+ValuePair,Val,1107,,F0116 F0279 F0283
+283,IL_014D,,,combo,Common+ValuePair,Key,1109,,F0116 F0279 F0283
+283,IL_015D,,,combo,Common+ValuePair,Key,1109,,F0116 F0279 F0283

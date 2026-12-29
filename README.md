@@ -2,6 +2,10 @@
 
 Este repositório documenta como o editor [FMRTE2008](https://github.com/marcosvilhena87/FMRTE2008) se organiza internamente e como suas rotinas se relacionam. O executável original é a fonte primária. A reconstrução modernizada e os testes em partidas pertencem a projetos separados.
 
+## [Fase 10.1 — Auditoria consolidada da interface](interface/auditoria/README.md)
+
+Conferência das 715 inscrições, 17 destinos vazios, 29 rotas de salvamento, histórico, descarte, concorrência e encerramento.
+
 ## [Fase 10 — Interface gráfica e ciclo de vida](interface/README.md)
 
 [Janela principal](interface/janela.svg), [715 inscrições em eventos](interface/eventos.csv) e [29 rotas](interface/paginas.csv) com os métodos de carga e salvamento. Inclui histórico, diálogos, controles personalizados, bandeja e encerramento.

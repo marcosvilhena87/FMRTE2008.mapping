@@ -1,0 +1,30 @@
+grupo,chave,auxiliar,descarte,limpar,carga,save,efeito,exemplo_estatico
+s técnico,staffDetails,117,IL_0030,IL_0048 IL_005E,263,264,corpo,264/IL_006E → 1233/IL_004B → 603/IL_0026 → FM_Editor.MemoryScanner.ProcessMemoryReader::WriteProcessMemory
+s técnico,staffAttributes,118,IL_0030,IL_0048 IL_005E,205,206,corpo,206/IL_000E → 1233/IL_004B → 603/IL_0026 → FM_Editor.MemoryScanner.ProcessMemoryReader::WriteProcessMemory
+s técnico,staffContract,126,IL_0033,IL_004B IL_006C,279,281,corpo,281/IL_0283 → 357/IL_0012 → 603/IL_0026 → FM_Editor.MemoryScanner.ProcessMemoryReader::WriteProcessMemory
+s técnico,staffRelations,122,IL_0030,IL_0048 IL_005E,1154,1155,corpo,1155/IL_0001 → 1152/IL_0032 → 557/IL_0039 → 1332/IL_000E → 605/IL_0026 → FM_Editor.MemoryScanner.ProcessMemoryReader::WriteProcessMemoryByte
+s humano,staffDetails,117,IL_0030,IL_0048 IL_005E,263,264,corpo,264/IL_006E → 1233/IL_004B → 603/IL_0026 → FM_Editor.MemoryScanner.ProcessMemoryReader::WriteProcessMemory
+s humano,staffAttributes,118,IL_0030,IL_0048 IL_005E,205,206,corpo,206/IL_000E → 1233/IL_004B → 603/IL_0026 → FM_Editor.MemoryScanner.ProcessMemoryReader::WriteProcessMemory
+s humano,staffContract,126,IL_0033,IL_004B IL_006C,279,281,corpo,281/IL_0283 → 357/IL_0012 → 603/IL_0026 → FM_Editor.MemoryScanner.ProcessMemoryReader::WriteProcessMemory
+s híbrido,playerAndStaffDetails,129,IL_0030,IL_0048,422,423,corpo,423/IL_0156 → 749/IL_0034 → 605/IL_0026 → FM_Editor.MemoryScanner.ProcessMemoryReader::WriteProcessMemoryByte
+s híbrido,staffAttributes,118,IL_0030,IL_0048 IL_005E,205,206,corpo,206/IL_000E → 1233/IL_004B → 603/IL_0026 → FM_Editor.MemoryScanner.ProcessMemoryReader::WriteProcessMemory
+s híbrido,playerAndStaffAttributes,123,IL_0030,IL_0048 IL_005E,1133,1134,corpo,1134/IL_000E → 959/IL_0012 → 605/IL_0026 → FM_Editor.MemoryScanner.ProcessMemoryReader::WriteProcessMemoryByte
+s híbrido,playerAndStaffPositions,124,IL_0030,IL_0048 IL_005E,394,395,corpo,395/IL_000E → 845/IL_0012 → 605/IL_0026 → FM_Editor.MemoryScanner.ProcessMemoryReader::WriteProcessMemoryByte
+s híbrido,playerStaffPrefMoves,125,IL_0033,IL_004B IL_006C,19,20,corpo,20/IL_001C → 749/IL_0034 → 605/IL_0026 → FM_Editor.MemoryScanner.ProcessMemoryReader::WriteProcessMemoryByte
+s híbrido,staffContract,126,IL_0033,IL_004B IL_006C,279,281,corpo,281/IL_0283 → 357/IL_0012 → 603/IL_0026 → FM_Editor.MemoryScanner.ProcessMemoryReader::WriteProcessMemory
+s híbrido,playerAndStaffRelations,122,IL_0030,IL_0048 IL_005E,1154,1155,corpo,1155/IL_0001 → 1152/IL_0032 → 557/IL_0039 → 1332/IL_000E → 605/IL_0026 → FM_Editor.MemoryScanner.ProcessMemoryReader::WriteProcessMemoryByte
+p,playerDetails,129,IL_0030,IL_0048,422,423,corpo,423/IL_0156 → 749/IL_0034 → 605/IL_0026 → FM_Editor.MemoryScanner.ProcessMemoryReader::WriteProcessMemoryByte
+p,playerAttributes,123,IL_0030,IL_0048 IL_005E,1133,1134,corpo,1134/IL_000E → 959/IL_0012 → 605/IL_0026 → FM_Editor.MemoryScanner.ProcessMemoryReader::WriteProcessMemoryByte
+p,playerPositions,124,IL_0030,IL_0048 IL_005E,394,395,corpo,395/IL_000E → 845/IL_0012 → 605/IL_0026 → FM_Editor.MemoryScanner.ProcessMemoryReader::WriteProcessMemoryByte
+p,playersPrefMoves,125,IL_0033,IL_004B IL_006C,19,20,corpo,20/IL_001C → 749/IL_0034 → 605/IL_0026 → FM_Editor.MemoryScanner.ProcessMemoryReader::WriteProcessMemoryByte
+p,playerContract,126,IL_0033,IL_004B IL_006C,279,281,corpo,281/IL_0283 → 357/IL_0012 → 603/IL_0026 → FM_Editor.MemoryScanner.ProcessMemoryReader::WriteProcessMemory
+p,playerRelations,122,IL_0030,IL_0048 IL_005E,1154,1155,corpo,1155/IL_0001 → 1152/IL_0032 → 557/IL_0039 → 1332/IL_000E → 605/IL_0026 → FM_Editor.MemoryScanner.ProcessMemoryReader::WriteProcessMemoryByte
+p,cloneCenter,121,IL_0030,IL_0048 IL_005E,1083,5,ret,sem caminho direto
+n,nationDetails,127,IL_0033,IL_004B IL_006C,1161,1162,corpo,1162/IL_0060 → 520/IL_0006 → 541/IL_0012 → 605/IL_0026 → FM_Editor.MemoryScanner.ProcessMemoryReader::WriteProcessMemoryByte
+n,clubPlayers,120,IL_0030,IL_0048 IL_005E,1138,5,ret,sem caminho direto
+c clube,clubDetails,130,IL_0033,IL_004B IL_006C,577,578,corpo,578/IL_025A → 1054/IL_003D → 603/IL_0026 → FM_Editor.MemoryScanner.ProcessMemoryReader::WriteProcessMemory
+c clube,clubPlayers,120,IL_0030,IL_0048 IL_005E,1138,5,ret,sem caminho direto
+c clube,clubAffiliations,119,IL_0030,IL_0048 IL_005E,216,217,corpo,217/IL_0163 → 1057/IL_0015 → 1060/IL_0012 → 603/IL_0026 → FM_Editor.MemoryScanner.ProcessMemoryReader::WriteProcessMemory
+c seleção,nationDetails,127,IL_0033,IL_004B IL_006C,1161,1162,corpo,1162/IL_0060 → 520/IL_0006 → 541/IL_0012 → 605/IL_0026 → FM_Editor.MemoryScanner.ProcessMemoryReader::WriteProcessMemoryByte
+c seleção,clubPlayers,120,IL_0030,IL_0048 IL_005E,1138,5,ret,sem caminho direto
+l,leagueStandings,128,IL_0030,IL_0048 IL_005E,234,235,corpo,235/IL_0006 → 306/IL_0015 → 327/IL_0012 → 605/IL_0026 → FM_Editor.MemoryScanner.ProcessMemoryReader::WriteProcessMemoryByte

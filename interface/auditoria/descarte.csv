@@ -1,0 +1,22 @@
+rid,tipo,componentes,recipiente,base
+1,FMRTE.UserControls.commonUserControl,IL_0004 IL_000C,IL_0011 System.IDisposable::Dispose,IL_0018 System.Windows.Forms.ContainerControl::Dispose
+8,FM_Editor.UserControls.playersPrefMoves,IL_0004 IL_000C,IL_0011 System.IDisposable::Dispose,IL_0018 FMRTE.UserControls.commonUserControl::Dispose
+31,FMRTE.UserControls.clickableLabel,IL_0004 IL_000C,IL_0011 System.IDisposable::Dispose,IL_0018 System.Windows.Forms.ContainerControl::Dispose
+62,FM_Editor.frmOptions,IL_0004 IL_000C,IL_0011 System.IDisposable::Dispose,IL_0018 System.Windows.Forms.Form::Dispose
+76,FM_Editor.frmLoading,IL_0004 IL_000C,IL_0011 System.IDisposable::Dispose,IL_0018 System.Windows.Forms.Form::Dispose
+83,FMRTE.frmMain,IL_0004 IL_000C,IL_0011 System.IDisposable::Dispose,IL_0018 System.Windows.Forms.Form::Dispose
+183,FM_Editor.UserControls.staffAttributes,IL_0004 IL_000C,IL_0011 System.IDisposable::Dispose,IL_0018 FMRTE.UserControls.commonUserControl::Dispose
+211,FM_Editor.UserControls.clubsAffiliations,IL_0004 IL_000C,IL_0011 System.IDisposable::Dispose,IL_0018 FMRTE.UserControls.commonUserControl::Dispose
+230,FMRTE.UserControls.leagueStandings,IL_0004 IL_000C,IL_0011 System.IDisposable::Dispose,IL_0018 FMRTE.UserControls.commonUserControl::Dispose
+237,FM_Editor.UserControls.staffInformation,IL_0004 IL_000C IL_0018,IL_0011 System.IDisposable::Dispose,IL_001F FMRTE.UserControls.commonUserControl::Dispose
+265,FM_Editor.UserControls.contractsInformation,IL_0004 IL_000C,IL_0011 System.IDisposable::Dispose,IL_0018 FMRTE.UserControls.commonUserControl::Dispose
+370,FM_Editor.UserControls.playersPositions,IL_0004 IL_000C,IL_0011 System.IDisposable::Dispose,IL_0018 FMRTE.UserControls.commonUserControl::Dispose
+396,FM_Editor.UserControls.personInformation,IL_0004 IL_000C IL_0018,IL_0011 System.IDisposable::Dispose,IL_001F FMRTE.UserControls.commonUserControl::Dispose
+497,FM_Editor.searchForm,IL_0004 IL_000C,IL_0011 System.IDisposable::Dispose,IL_0018 System.Windows.Forms.Form::Dispose
+560,FM_Editor.UserControls.relation,IL_0004 IL_000C,IL_0011 System.IDisposable::Dispose,IL_0018 FMRTE.UserControls.commonUserControl::Dispose
+562,FM_Editor.UserControls.clubInformation,IL_0004 IL_000C,IL_0011 System.IDisposable::Dispose,IL_0018 FMRTE.UserControls.commonUserControl::Dispose
+1087,FM_Editor.UserControls.cloneCenter,IL_0004 IL_000C,IL_0011 System.IDisposable::Dispose,IL_0018 FMRTE.UserControls.commonUserControl::Dispose
+1111,FM_Editor.UserControls.playersAttributes,IL_0004 IL_000C,IL_0011 System.IDisposable::Dispose,IL_0018 FMRTE.UserControls.commonUserControl::Dispose
+1135,FMRTE.UserControls.clubsPlayers,IL_0004 IL_000C,IL_0011 System.IDisposable::Dispose,IL_0018 FMRTE.UserControls.commonUserControl::Dispose
+1147,FM_Editor.UserControls.relations,IL_0004 IL_000C,IL_0011 System.IDisposable::Dispose,IL_0018 FMRTE.UserControls.commonUserControl::Dispose
+1156,FM_Editor.UserControls.nationsInformation,IL_0004 IL_000C,IL_0011 System.IDisposable::Dispose,IL_0018 FMRTE.UserControls.commonUserControl::Dispose

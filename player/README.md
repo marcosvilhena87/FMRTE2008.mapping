@@ -1,5 +1,7 @@
 # Fase 04 — Player no FMRTE 2008 original
 
+A [auditoria final da Fase 04.13](consolidacao/README.md) consolida as doze especializações e distingue cobertura estática de homologação em partida.
+
 **Conclusão principal.** Salvar os dados pessoais pode regravar posições, atributos e contratos mesmo quando o usuário alterou apenas o nome. O caminho 423 → 749 → 845 chega a uma inversão comprovada entre os bytes de meia-atacante central e direito. Para jogadores-técnicos há ainda uma diferença entre as bases usadas na leitura e na gravação da identidade. As rotinas originais foram preservadas. A correção fica para a modernização.
 
 ## 1. Fonte e rastreabilidade

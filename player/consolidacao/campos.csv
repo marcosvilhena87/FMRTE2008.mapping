@@ -1,0 +1,1437 @@
+build,perfil,grupo,campo,bytes,RID_R,IL_R,aux_R,origem,RID_W,IL_W,aux_W,destino,resultado
+44497,comum,lesoes,B+32,1,747,IL_0031,597,B+32,749,IL_0034,605,B+32,simétrico
+44497,comum,lesoes,B+20,1,747,IL_0058,597,B+20,749,IL_005C,605,B+20,simétrico
+44497,comum,Player,primeiro,4,761,IL_0012,599,P+280,749,IL_00E6,603,P+280,simétrico
+44497,comum,Player,sobrenome,4,762,IL_0012,599,P+284,749,IL_00FE,603,P+284,simétrico
+44497,comum,Player,comum,4,763,IL_0012,599,P+288,749,IL_0116,603,P+288,simétrico
+44497,comum,Player,país,4,747,IL_0250,599,P+316,749,IL_012E,603,P+316,simétrico
+44497,comum,PlayerInfo,PrefMoves,8,715,IL_02DA,601,P+208,716,IL_03C7,602,P+208,simétrico
+44497,comum,PlayerInfo,Fitness,2,715,IL_0280,598,P+8,716,IL_034F,604,P+8,simétrico
+44497,comum,PlayerInfo,MatchEx,2,715,IL_026E,598,P+10,716,IL_0337,604,P+10,simétrico
+44497,comum,PlayerInfo,Jadeness,2,715,IL_025C,598,P+12,716,IL_031F,604,P+12,simétrico
+44497,comum,PlayerInfo,HomeRep,2,715,IL_024A,598,P+14,716,IL_0307,604,P+14,simétrico
+44497,comum,PlayerInfo,CurRep,2,715,IL_0238,598,P+16,716,IL_02EF,604,P+16,simétrico
+44497,comum,PlayerInfo,WorldRep,2,715,IL_0226,598,P+18,716,IL_02D7,604,P+18,simétrico
+44497,comum,PlayerInfo,Ca,2,715,IL_01DE,598,P+20,716,IL_0277,604,P+20,simétrico
+44497,comum,PlayerInfo,Pa,2,715,IL_01F0,598,P+22,716,IL_028F,604,P+22,simétrico
+44497,comum,PlayerInfo,Peso,2,715,IL_0214,598,P+28,716,IL_02BF,604,P+28,simétrico
+44497,comum,PlayerInfo,Altura,2,715,IL_0202,598,P+30,716,IL_02A7,604,P+30,simétrico
+44497,comum,PlayerInfo,Morale,1,715,IL_01CC,597,P+72,716,IL_025F,605,P+72,simétrico
+44497,comum,PlayerInfo,Value,4,715,IL_02C8,599,P+36,716,IL_03AF,603,P+36,simétrico
+44497,comum,PlayerInfo,AskValue,4,715,IL_02B6,599,P+40,716,IL_0397,603,P+40,simétrico
+44497,comum,PlayerInfo,DiaMesNasc,2,715,IL_0292,598,P+308,716,IL_0367,604,P+308,simétrico
+44497,comum,PlayerInfo,AnoNasc,2,715,IL_02A4,598,P+310,716,IL_037F,604,P+310,simétrico
+44497,comum,PlayerInfo,IntCaps,1,715,IL_0184,597,P+327,716,IL_01FF,605,P+327,simétrico
+44497,comum,PlayerInfo,IntGoals,1,715,IL_0196,597,P+329,716,IL_0217,605,P+329,simétrico
+44497,comum,PlayerInfo,SubCaps,1,715,IL_01A8,597,P+328,716,IL_022F,605,P+328,simétrico
+44497,comum,PlayerInfo,SubGoals,1,715,IL_01BA,597,P+330,716,IL_0247,605,P+330,simétrico
+44497,comum,Personalidade Player,Adaptability,1,672,IL_000F,597,S+28,673,IL_0012,605,S+28,simétrico
+44497,comum,Personalidade Player,Ambition,1,672,IL_0021,597,S+29,673,IL_002A,605,S+29,simétrico
+44497,comum,Personalidade Player,Loyalty,1,672,IL_0045,597,S+30,673,IL_005A,605,S+30,simétrico
+44497,comum,Personalidade Player,Pressure,1,672,IL_0057,597,S+31,673,IL_0072,605,S+31,simétrico
+44497,comum,Personalidade Player,Professional,1,672,IL_0069,597,S+32,673,IL_008A,605,S+32,simétrico
+44497,comum,Personalidade Player,Sportmanship,1,672,IL_007B,597,S+33,673,IL_00A2,605,S+33,simétrico
+44497,comum,Personalidade Player,Temperament,1,672,IL_008D,597,S+34,673,IL_00BA,605,S+34,simétrico
+44497,comum,Personalidade Player,Controversy,1,672,IL_0033,597,S+35,673,IL_0042,605,S+35,simétrico
+44497,comum,atributos,GkHandling,1,958,IL_000D,597,A+64,959,IL_0012,605,A+64,simétrico
+44497,comum,atributos,GkAerialAbility,1,958,IL_0024,597,A+65,959,IL_002A,605,A+65,simétrico
+44497,comum,atributos,GkCmdOfArea,1,958,IL_003B,597,A+66,959,IL_0042,605,A+66,simétrico
+44497,comum,atributos,GkCommunication,1,958,IL_0052,597,A+67,959,IL_005A,605,A+67,simétrico
+44497,comum,atributos,GkKicking,1,958,IL_0069,597,A+68,959,IL_0072,605,A+68,simétrico
+44497,comum,atributos,GkThrowing,1,958,IL_0080,597,A+69,959,IL_008A,605,A+69,simétrico
+44497,comum,atributos,GkEccentricity,1,958,IL_0097,597,A+85,959,IL_00A2,605,A+85,simétrico
+44497,comum,atributos,GkRushingOut,1,958,IL_00AE,597,A+86,959,IL_00BA,605,A+86,simétrico
+44497,comum,atributos,GkTendencyToPunch,1,958,IL_00C5,597,A+87,959,IL_00D2,605,A+87,simétrico
+44497,comum,atributos,GkReflexes,1,958,IL_00DC,597,A+75,959,IL_00EA,605,A+75,simétrico
+44497,comum,atributos,GkOneOnOnes,1,958,IL_00F3,597,A+73,959,IL_0102,605,A+73,simétrico
+44497,comum,atributos,Crossing,1,958,IL_010A,597,A+53,959,IL_011A,605,A+53,simétrico
+44497,comum,atributos,Dribling,1,958,IL_0121,597,A+54,959,IL_0132,605,A+54,simétrico
+44497,comum,atributos,Finishing,1,958,IL_0138,597,A+55,959,IL_014A,605,A+55,simétrico
+44497,comum,atributos,Heading,1,958,IL_014F,597,A+56,959,IL_0162,605,A+56,simétrico
+44497,comum,atributos,LongShots,1,958,IL_0166,597,A+57,959,IL_017A,605,A+57,simétrico
+44497,comum,atributos,Marking,1,958,IL_017D,597,A+58,959,IL_0192,605,A+58,simétrico
+44497,comum,atributos,OffTheBall,1,958,IL_0194,597,A+59,959,IL_01AA,605,A+59,simétrico
+44497,comum,atributos,Passing,1,958,IL_01AB,597,A+60,959,IL_01C2,605,A+60,simétrico
+44497,comum,atributos,Penalty,1,958,IL_01C2,597,A+61,959,IL_01DA,605,A+61,simétrico
+44497,comum,atributos,Tackling,1,958,IL_01D9,597,A+62,959,IL_01F2,605,A+62,simétrico
+44497,comum,atributos,Creativity,1,958,IL_01F0,597,A+63,959,IL_020A,605,A+63,simétrico
+44497,comum,atributos,Anticipation,1,958,IL_0207,597,A+71,959,IL_0222,605,A+71,simétrico
+44497,comum,atributos,Decision,1,958,IL_021E,597,A+72,959,IL_023A,605,A+72,simétrico
+44497,comum,atributos,Positioning,1,958,IL_0235,597,A+74,959,IL_0252,605,A+74,simétrico
+44497,comum,atributos,FirstTouch,1,958,IL_024C,597,A+76,959,IL_026A,605,A+76,simétrico
+44497,comum,atributos,Technique,1,958,IL_0263,597,A+77,959,IL_0282,605,A+77,simétrico
+44497,comum,atributos,LeftFoot,1,958,IL_027A,597,A+78,959,IL_029A,605,A+78,simétrico
+44497,comum,atributos,RightFoot,1,958,IL_0291,597,A+79,959,IL_02B2,605,A+79,simétrico
+44497,comum,atributos,Flair,1,958,IL_02A8,597,A+80,959,IL_02CA,605,A+80,simétrico
+44497,comum,atributos,Corner,1,958,IL_02BF,597,A+81,959,IL_02E2,605,A+81,simétrico
+44497,comum,atributos,TeamWork,1,958,IL_02D6,597,A+82,959,IL_02FA,605,A+82,simétrico
+44497,comum,atributos,WorkRate,1,958,IL_02ED,597,A+83,959,IL_0312,605,A+83,simétrico
+44497,comum,atributos,LongThrows,1,958,IL_0304,597,A+84,959,IL_032A,605,A+84,simétrico
+44497,comum,atributos,Acceleration,1,958,IL_031B,597,A+88,959,IL_0342,605,A+88,simétrico
+44497,comum,atributos,SetPieces,1,958,IL_0332,597,A+89,959,IL_035A,605,A+89,simétrico
+44497,comum,atributos,Strength,1,958,IL_0349,597,A+90,959,IL_0372,605,A+90,simétrico
+44497,comum,atributos,Stamia,1,958,IL_0360,597,A+91,959,IL_038A,605,A+91,simétrico
+44497,comum,atributos,Pace,1,958,IL_0377,597,A+92,959,IL_03A2,605,A+92,simétrico
+44497,comum,atributos,Jumping,1,958,IL_038E,597,A+93,959,IL_03BA,605,A+93,simétrico
+44497,comum,atributos,Influence,1,958,IL_03A5,597,A+94,959,IL_03D2,605,A+94,simétrico
+44497,comum,atributos,Dirtiness,1,958,IL_03BC,597,A+95,959,IL_03EA,605,A+95,simétrico
+44497,comum,atributos,Balance,1,958,IL_03D3,597,A+96,959,IL_0402,605,A+96,simétrico
+44497,comum,atributos,Bravery,1,958,IL_03EA,597,A+97,959,IL_041A,605,A+97,simétrico
+44497,comum,atributos,Consistency,1,958,IL_0401,597,A+98,959,IL_0432,605,A+98,simétrico
+44497,comum,atributos,Aggression,1,958,IL_0418,597,A+99,959,IL_044A,605,A+99,simétrico
+44497,comum,atributos,Agility,1,958,IL_042F,597,A+100,959,IL_0462,605,A+100,simétrico
+44497,comum,atributos,ImpMatch,1,958,IL_0446,597,A+101,959,IL_047A,605,A+101,simétrico
+44497,comum,atributos,InjuryProne,1,958,IL_045D,597,A+102,959,IL_0492,605,A+102,simétrico
+44497,comum,atributos,Versatility,1,958,IL_0474,597,A+103,959,IL_04AA,605,A+103,simétrico
+44497,comum,atributos,NaturalFitness,1,958,IL_048B,597,A+104,959,IL_04C2,605,A+104,simétrico
+44497,comum,atributos,Determination,1,958,IL_04A2,597,A+105,959,IL_04DA,605,A+105,simétrico
+44497,comum,atributos,Composure,1,958,IL_04B9,597,A+106,959,IL_04F2,605,A+106,simétrico
+44497,comum,atributos,Concentration,1,958,IL_04D0,597,A+107,959,IL_050A,605,A+107,simétrico
+44497,comum,posicoes,PosGK,1,844,IL_000D,597,A+28,845,IL_0012,605,A+28,simétrico
+44497,comum,posicoes,PosSweeper,1,844,IL_0024,597,A+29,845,IL_002A,605,A+29,simétrico
+44497,comum,posicoes,PosDefender,1,844,IL_003B,597,A+30,845,IL_0042,605,A+30,simétrico
+44497,comum,posicoes,PosDefMid,1,844,IL_0052,597,A+31,845,IL_005A,605,A+31,simétrico
+44497,comum,posicoes,PosMidfielder,1,844,IL_0069,597,A+32,845,IL_0072,605,A+32,simétrico
+44497,comum,posicoes,PosAtcMid,1,844,IL_0080,597,A+33,845,IL_008A,605,A+33,simétrico
+44497,comum,posicoes,PosAtacker,1,844,IL_0097,597,A+34,845,IL_00A2,605,A+34,simétrico
+44497,comum,posicoes,PosWingBack,1,844,IL_00AE,597,A+35,845,IL_00BA,605,A+35,simétrico
+44497,comum,posicoes,PosFreeRole,1,844,IL_00C5,597,A+36,845,IL_00D2,605,A+36,simétrico
+44497,comum,posicoes,PosRightSide,1,844,IL_00DC,597,A+37,845,IL_00EA,605,A+37,simétrico
+44497,comum,posicoes,PosLeftSide,1,844,IL_00F3,597,A+38,845,IL_0102,605,A+38,simétrico
+44497,comum,posicoes,PosCenterSide,1,844,IL_010A,597,A+39,845,IL_011A,605,A+39,simétrico
+44497,comum,posicoes,NewPosLeftDefender,1,844,IL_0121,597,A+40,845,IL_0132,605,A+40,simétrico
+44497,comum,posicoes,NewPosCenterDefender,1,844,IL_0138,597,A+41,845,IL_014A,605,A+41,simétrico
+44497,comum,posicoes,NewPosRightDefender,1,844,IL_014F,597,A+42,845,IL_0162,605,A+42,simétrico
+44497,comum,posicoes,NewPosDefCM,1,844,IL_0166,597,A+43,845,IL_017A,605,A+43,simétrico
+44497,comum,posicoes,NewPosMidLeft,1,844,IL_017D,597,A+44,845,IL_0192,605,A+44,simétrico
+44497,comum,posicoes,NewPosMidCenter,1,844,IL_0194,597,A+45,845,IL_01AA,605,A+45,simétrico
+44497,comum,posicoes,NewPosMidRight,1,844,IL_01AB,597,A+46,845,IL_01C2,605,A+46,simétrico
+44497,comum,posicoes,NewPosAtcMidLeft,1,844,IL_01C2,597,A+47,845,IL_01DA,605,A+47,simétrico
+44497,comum,posicoes,NewPosAtcMidRight,1,844,IL_01D9,597,A+49,845,IL_01F2,605,A+48,divergente
+44497,comum,posicoes,NewPosAtcMidCenter,1,844,IL_01F0,597,A+48,845,IL_020A,605,A+49,divergente
+44497,comum,posicoes,NewPosAtcCenter,1,844,IL_0207,597,A+50,845,IL_0222,605,A+50,simétrico
+44497,comum,posicoes,NewPosWingBL,1,844,IL_021E,597,A+51,845,IL_023A,605,A+51,simétrico
+44497,comum,posicoes,NewPosWingBR,1,844,IL_0235,597,A+52,845,IL_0252,605,A+52,simétrico
+44497,comum,Contrato Player,apearsBonus,4,356,IL_0015,599,C+72,357,IL_0012,603,C+72,simétrico
+44497,comum,Contrato Player,cleanSheetBonus,4,356,IL_0027,599,C+80,357,IL_002A,603,C+80,simétrico
+44497,comum,Contrato Player,salario,4,356,IL_005D,599,C+16,357,IL_0042,603,C+16,simétrico
+44497,comum,Contrato Player,squadNumber,1,356,IL_006F,597,C+49,357,IL_005A,605,C+49,simétrico
+44497,comum,Contrato Player,squadStatus,1,356,IL_0081,597,C+37,357,IL_0072,605,C+37,simétrico
+44497,comum,Contrato Player,transfLoanStatus,1,356,IL_0093,597,C+39,357,IL_008A,605,C+39,simétrico
+44497,comum,Contrato Player,unhappy,8,356,IL_00A5,601,C+40,357,IL_00A2,602,C+40,simétrico
+44497,comum,Contrato Player,happiness,1,356,IL_00B7,597,C+48,357,IL_00BA,605,C+48,simétrico
+44497,comum,Contrato Player,dataFimAno,2,356,IL_00C9,598,C+34,357,IL_00D2,604,C+34,simétrico
+44497,comum,Contrato Player,dataFimDM,2,356,IL_00DB,598,C+32,357,IL_00EA,604,C+32,simétrico
+44497,comum,Contrato Player,dataInicioAno,2,356,IL_00ED,598,C+26,357,IL_0102,604,C+26,simétrico
+44497,comum,Contrato Player,dataInicioDM,2,356,IL_00FF,598,C+24,357,IL_011A,604,C+24,simétrico
+44497,comum,LoanContract,salario,4,363,IL_0046,599,L+16,364,IL_0012,603,L+16,simétrico
+44497,comum,LoanContract,dataFimAno,2,363,IL_006A,598,L+34,364,IL_002A,604,L+34,simétrico
+44497,comum,LoanContract,dataFimDM,2,363,IL_007C,598,L+32,364,IL_0042,604,L+32,simétrico
+44497,comum,LoanContract,dataInicioAno,2,363,IL_008E,598,L+26,364,IL_005A,604,L+26,simétrico
+44497,comum,LoanContract,dataInicioDM,2,363,IL_00A0,598,L+24,364,IL_0072,604,L+24,simétrico
+44497,comum,LoanContract,agreedPrice,4,363,IL_0058,599,L+56,364,IL_008A,603,L+56,simétrico
+44497,comum,Player,ID,4,747,IL_007C,599,P+256,,,,,só leitura
+44497,comum,Contrato Player,cPointer,4,356,IL_0039,599,C+8,,,,,só leitura
+44497,comum,Contrato Player,pPointer,4,356,IL_004B,599,C+4,,,,,só leitura
+44497,comum,LoanContract,cPointer,4,363,IL_0022,599,L+8,,,,,só leitura
+44497,comum,LoanContract,pPointer,4,363,IL_0034,599,L+4,,,,,só leitura
+44497,comum,relacoes,P+444,4,747,IL_0186,599,P+444,,,,,só leitura
+44497,comum,relacoes,H+8,4,747,IL_018F,599,H+8,,,,,só leitura
+44497,comum,relacoes,H+4,4,747,IL_0199,599,H+4,,,,,só leitura
+44497,comum,relacoes,type1,1,1331,IL_000B,597,E+4,1332,IL_000E,605,E+4,simétrico
+44497,comum,relacoes,type3,1,1331,IL_0019,597,E+6,1332,IL_0022,605,E+6,simétrico
+44497,comum,relacoes,value,1,1331,IL_0027,597,E+7,1332,IL_0036,605,E+7,simétrico
+44497,comum,relacoes,referencePtr,4,1331,IL_0033,599,E+0,1332,IL_0048,603,E+0,simétrico
+44497,híbrido,Coach,ID,4,1232,IL_0252,599,P+20,,,,,só leitura
+44497,híbrido,Coach,anoNasc,2,1232,IL_02AC,598,P+74,1233,IL_00AB,604,P+74,simétrico
+44497,híbrido,Coach,ca,2,1232,IL_0043,598,P-38,,,,,só leitura
+44497,híbrido,Coach,comum,4,1232,IL_0288,599,P+52,1233,IL_007B,603,P+52,simétrico
+44497,híbrido,Coach,curRep,2,1232,IL_0079,598,P-42,,,,,só leitura
+44497,híbrido,Coach,diaMesNasc,2,1232,IL_02BE,598,P+72,1233,IL_00C3,604,P+72,simétrico
+44497,híbrido,Coach,homeRep,2,1232,IL_0067,598,P-44,,,,,só leitura
+44497,híbrido,Coach,intCaps,1,1232,IL_02D0,597,P+91,1233,IL_00DB,605,P+91,simétrico
+44497,híbrido,Coach,intGoals,1,1232,IL_02E2,597,P+93,1233,IL_00F3,605,P+93,simétrico
+44497,híbrido,Coach,pa,2,1232,IL_0055,598,P-36,,,,,só leitura
+44497,híbrido,Coach,país,4,1232,IL_029A,599,P+80,1233,IL_0093,603,P+80,simétrico
+44497,híbrido,Coach,primeiro,4,1232,IL_0264,599,P+44,1233,IL_004B,603,P+44,simétrico
+44497,híbrido,Coach,sobrenome,4,1232,IL_0276,599,P+48,1233,IL_0063,603,P+48,simétrico
+44497,híbrido,Coach,subCaps,1,1232,IL_02F4,597,P+92,1233,IL_0123,605,P+92,simétrico
+44497,híbrido,Coach,subGoals,1,1232,IL_0306,597,P+94,1233,IL_010B,605,P+94,simétrico
+44497,híbrido,Coach,worldRep,2,1232,IL_008B,598,P-40,,,,,só leitura
+44497,híbrido,CoachAttributes,coachAttackTrend,1,1315,IL_000F,597,T+28,1316,IL_0012,605,T+28,simétrico
+44497,híbrido,CoachAttributes,coachAttacking,1,1315,IL_0273,597,T+62,1316,IL_0342,605,T+62,simétrico
+44497,híbrido,CoachAttributes,coachBusiness,1,1315,IL_0021,597,T+29,1316,IL_002A,605,T+29,simétrico
+44497,híbrido,CoachAttributes,coachBuyingPlayer,1,1315,IL_010B,597,T+42,1316,IL_0162,605,T+42,simétrico
+44497,híbrido,CoachAttributes,coachDefending,1,1315,IL_0285,597,T+63,1316,IL_035A,605,T+63,simétrico
+44497,híbrido,CoachAttributes,coachDepth,1,1315,IL_0165,597,T+47,1316,IL_01DA,605,T+47,simétrico
+44497,híbrido,CoachAttributes,coachDetermination,1,1315,IL_00F9,597,T+41,1316,IL_014A,605,T+41,simétrico
+44497,híbrido,CoachAttributes,coachDirectness,1,1315,IL_0045,597,T+31,1316,IL_005A,605,T+31,simétrico
+44497,híbrido,CoachAttributes,coachDiscipline,1,1315,IL_0057,597,T+32,1316,IL_0072,605,T+32,simétrico
+44497,híbrido,CoachAttributes,coachFitness,1,1315,IL_0297,597,T+64,1316,IL_0372,605,T+64,simétrico
+44497,híbrido,CoachAttributes,coachFlamboyancy,1,1315,IL_0177,597,T+48,1316,IL_01F2,605,T+48,simétrico
+44497,híbrido,CoachAttributes,coachFlexibility,1,1315,IL_0189,597,T+49,1316,IL_020A,605,T+49,simétrico
+44497,híbrido,CoachAttributes,coachFreeRoles,1,1315,IL_0069,597,T+33,1316,IL_008A,605,T+33,simétrico
+44497,híbrido,CoachAttributes,coachGoalkeepers,1,1315,IL_01F5,597,T+55,1316,IL_029A,605,T+55,simétrico
+44497,híbrido,CoachAttributes,coachInterference,1,1315,IL_007B,597,T+34,1316,IL_00A2,605,T+34,simétrico
+44497,híbrido,CoachAttributes,coachJudgingCA,1,1315,IL_0207,597,T+56,1316,IL_02B2,605,T+56,simétrico
+44497,híbrido,CoachAttributes,coachJudgingPA,1,1315,IL_0219,597,T+57,1316,IL_02CA,605,T+57,simétrico
+44497,híbrido,CoachAttributes,coachManHandle,1,1315,IL_022B,597,T+58,1316,IL_02E2,605,T+58,simétrico
+44497,híbrido,CoachAttributes,coachMarking,1,1315,IL_008D,597,T+35,1316,IL_00BA,605,T+35,simétrico
+44497,híbrido,CoachAttributes,coachMental,1,1315,IL_02A9,597,T+65,1316,IL_038A,605,T+65,simétrico
+44497,híbrido,CoachAttributes,coachMindGames,1,1315,IL_011D,597,T+43,1316,IL_017A,605,T+43,simétrico
+44497,híbrido,CoachAttributes,coachMotivating,1,1315,IL_023D,597,T+59,1316,IL_02FA,605,T+59,simétrico
+44497,híbrido,CoachAttributes,coachOffside,1,1315,IL_009F,597,T+36,1316,IL_00D2,605,T+36,simétrico
+44497,híbrido,CoachAttributes,coachOutfield,1,1315,IL_01E3,597,T+54,1316,IL_0282,605,T+54,simétrico
+44497,híbrido,CoachAttributes,coachPatience,1,1315,IL_00B1,597,T+37,1316,IL_00EA,605,T+37,simétrico
+44497,híbrido,CoachAttributes,coachPhysio,1,1315,IL_024F,597,T+60,1316,IL_0312,605,T+60,simétrico
+44497,híbrido,CoachAttributes,coachPlaymaker,1,1315,IL_0141,597,T+45,1316,IL_01AA,605,T+45,simétrico
+44497,híbrido,CoachAttributes,coachPressing,1,1315,IL_00C3,597,T+38,1316,IL_0102,605,T+38,simétrico
+44497,híbrido,CoachAttributes,coachResources,1,1315,IL_00D5,597,T+39,1316,IL_011A,605,T+39,simétrico
+44497,híbrido,CoachAttributes,coachRotation,1,1315,IL_01AD,597,T+51,1316,IL_023A,605,T+51,simétrico
+44497,híbrido,CoachAttributes,coachSittingBack,1,1315,IL_012F,597,T+44,1316,IL_0192,605,T+44,simétrico
+44497,híbrido,CoachAttributes,coachTactical,1,1315,IL_02CD,597,T+67,1316,IL_03BA,605,T+67,simétrico
+44497,híbrido,CoachAttributes,coachTactics,1,1315,IL_0261,597,T+61,1316,IL_032A,605,T+61,simétrico
+44497,híbrido,CoachAttributes,coachTechnical,1,1315,IL_02BB,597,T+66,1316,IL_03A2,605,T+66,simétrico
+44497,híbrido,CoachAttributes,coachTechnique,1,1315,IL_0033,597,T+30,1316,IL_0042,605,T+30,simétrico
+44497,híbrido,CoachAttributes,coachTempo,1,1315,IL_01BF,597,T+52,1316,IL_0252,605,T+52,simétrico
+44497,híbrido,CoachAttributes,coachTrainHard,1,1315,IL_019B,597,T+50,1316,IL_0222,605,T+50,simétrico
+44497,híbrido,CoachAttributes,coachUseOfSubs,1,1315,IL_0153,597,T+46,1316,IL_01C2,605,T+46,simétrico
+44497,híbrido,CoachAttributes,coachWidth,1,1315,IL_01D1,597,T+53,1316,IL_026A,605,T+53,simétrico
+44497,híbrido,CoachAttributes,coachYoungsters,1,1315,IL_00E7,597,T+40,1316,IL_0132,605,T+40,simétrico
+44497,híbrido,Contrato Coach,apearsBonus,4,356,IL_0015,599,C+72,357,IL_0012,603,C+72,simétrico
+44497,híbrido,Contrato Coach,cPointer,4,356,IL_0039,599,C+8,,,,,só leitura
+44497,híbrido,Contrato Coach,cleanSheetBonus,4,356,IL_0027,599,C+80,357,IL_002A,603,C+80,simétrico
+44497,híbrido,Contrato Coach,contrato,4,1181,IL_0015,599,R+0,,,,,só leitura
+44497,híbrido,Contrato Coach,dataFimAno,2,356,IL_00C9,598,C+34,357,IL_00D2,604,C+34,simétrico
+44497,híbrido,Contrato Coach,dataFimDM,2,356,IL_00DB,598,C+32,357,IL_00EA,604,C+32,simétrico
+44497,híbrido,Contrato Coach,dataInicioAno,2,356,IL_00ED,598,C+26,357,IL_0102,604,C+26,simétrico
+44497,híbrido,Contrato Coach,dataInicioDM,2,356,IL_00FF,598,C+24,357,IL_011A,604,C+24,simétrico
+44497,híbrido,Contrato Coach,happiness,1,356,IL_00B7,597,C+48,357,IL_00BA,605,C+48,simétrico
+44497,híbrido,Contrato Coach,pPointer,4,356,IL_004B,599,C+4,,,,,só leitura
+44497,híbrido,Contrato Coach,salario,4,356,IL_005D,599,C+16,357,IL_0042,603,C+16,simétrico
+44497,híbrido,Contrato Coach,squadNumber,1,356,IL_006F,597,C+49,357,IL_005A,605,C+49,simétrico
+44497,híbrido,Contrato Coach,squadStatus,1,356,IL_0081,597,C+37,357,IL_0072,605,C+37,simétrico
+44497,híbrido,Contrato Coach,transfLoanStatus,1,356,IL_0093,597,C+39,357,IL_008A,605,C+39,simétrico
+44497,híbrido,Contrato Coach,unhappy,8,356,IL_00A5,601,C+40,357,IL_00A2,602,C+40,simétrico
+44497,híbrido,Contrato Player,apearsBonus,4,356,IL_0015,599,C+72,357,IL_0012,603,C+72,simétrico
+44497,híbrido,Contrato Player,cPointer,4,356,IL_0039,599,C+8,,,,,só leitura
+44497,híbrido,Contrato Player,cleanSheetBonus,4,356,IL_0027,599,C+80,357,IL_002A,603,C+80,simétrico
+44497,híbrido,Contrato Player,contrato,4,1181,IL_0015,599,R+0,,,,,só leitura
+44497,híbrido,Contrato Player,dataFimAno,2,356,IL_00C9,598,C+34,357,IL_00D2,604,C+34,simétrico
+44497,híbrido,Contrato Player,dataFimDM,2,356,IL_00DB,598,C+32,357,IL_00EA,604,C+32,simétrico
+44497,híbrido,Contrato Player,dataInicioAno,2,356,IL_00ED,598,C+26,357,IL_0102,604,C+26,simétrico
+44497,híbrido,Contrato Player,dataInicioDM,2,356,IL_00FF,598,C+24,357,IL_011A,604,C+24,simétrico
+44497,híbrido,Contrato Player,happiness,1,356,IL_00B7,597,C+48,357,IL_00BA,605,C+48,simétrico
+44497,híbrido,Contrato Player,pPointer,4,356,IL_004B,599,C+4,,,,,só leitura
+44497,híbrido,Contrato Player,salario,4,356,IL_005D,599,C+16,357,IL_0042,603,C+16,simétrico
+44497,híbrido,Contrato Player,squadNumber,1,356,IL_006F,597,C+49,357,IL_005A,605,C+49,simétrico
+44497,híbrido,Contrato Player,squadStatus,1,356,IL_0081,597,C+37,357,IL_0072,605,C+37,simétrico
+44497,híbrido,Contrato Player,transfLoanStatus,1,356,IL_0093,597,C+39,357,IL_008A,605,C+39,simétrico
+44497,híbrido,Contrato Player,unhappy,8,356,IL_00A5,601,C+40,357,IL_00A2,602,C+40,simétrico
+44497,híbrido,Personalidade Coach,Adaptability,1,672,IL_000F,597,S+28,673,IL_0012,605,S+28,simétrico
+44497,híbrido,Personalidade Coach,Ambition,1,672,IL_0021,597,S+29,673,IL_002A,605,S+29,simétrico
+44497,híbrido,Personalidade Coach,Controversy,1,672,IL_0033,597,S+35,673,IL_0042,605,S+35,simétrico
+44497,híbrido,Personalidade Coach,Loyalty,1,672,IL_0045,597,S+30,673,IL_005A,605,S+30,simétrico
+44497,híbrido,Personalidade Coach,Pressure,1,672,IL_0057,597,S+31,673,IL_0072,605,S+31,simétrico
+44497,híbrido,Personalidade Coach,Professional,1,672,IL_0069,597,S+32,673,IL_008A,605,S+32,simétrico
+44497,híbrido,Personalidade Coach,Sportmanship,1,672,IL_007B,597,S+33,673,IL_00A2,605,S+33,simétrico
+44497,híbrido,Personalidade Coach,Temperament,1,672,IL_008D,597,S+34,673,IL_00BA,605,S+34,simétrico
+44497,híbrido,Personalidade Player,Adaptability,1,672,IL_000F,597,S+28,673,IL_0012,605,S+28,simétrico
+44497,híbrido,Personalidade Player,Ambition,1,672,IL_0021,597,S+29,673,IL_002A,605,S+29,simétrico
+44497,híbrido,Personalidade Player,Controversy,1,672,IL_0033,597,S+35,673,IL_0042,605,S+35,simétrico
+44497,híbrido,Personalidade Player,Loyalty,1,672,IL_0045,597,S+30,673,IL_005A,605,S+30,simétrico
+44497,híbrido,Personalidade Player,Pressure,1,672,IL_0057,597,S+31,673,IL_0072,605,S+31,simétrico
+44497,híbrido,Personalidade Player,Professional,1,672,IL_0069,597,S+32,673,IL_008A,605,S+32,simétrico
+44497,híbrido,Personalidade Player,Sportmanship,1,672,IL_007B,597,S+33,673,IL_00A2,605,S+33,simétrico
+44497,híbrido,Personalidade Player,Temperament,1,672,IL_008D,597,S+34,673,IL_00BA,605,S+34,simétrico
+44497,híbrido,Player,ID,4,747,IL_01BE,599,P+20,,,,,só leitura
+44497,híbrido,Player,ID preliminar,4,747,IL_007C,599,P+256,,,,,só leitura
+44497,híbrido,Player,comum,4,747,IL_01F4,599,P+52,749,IL_0116,603,P+288,divergente
+44497,híbrido,Player,país,4,747,IL_0206,599,P+80,749,IL_012E,603,P+316,divergente
+44497,híbrido,Player,primeiro,4,747,IL_01D0,599,P+44,749,IL_00E6,603,P+280,divergente
+44497,híbrido,Player,sobrenome,4,747,IL_01E2,599,P+48,749,IL_00FE,603,P+284,divergente
+44497,híbrido,PlayerInfo,Altura,2,715,IL_003F,598,P-262,716,IL_004E,604,P-262,simétrico
+44497,híbrido,PlayerInfo,AnoNasc,2,715,IL_00E1,598,P+74,716,IL_0126,604,P+74,simétrico
+44497,híbrido,PlayerInfo,AskValue,4,715,IL_00F3,599,P-252,716,IL_013E,603,P-252,simétrico
+44497,híbrido,PlayerInfo,Ca,2,715,IL_001B,598,P-272,716,IL_001E,604,P-272,simétrico
+44497,híbrido,PlayerInfo,CurRep,2,715,IL_0075,598,P-276,716,IL_0096,604,P-276,simétrico
+44497,híbrido,PlayerInfo,DiaMesNasc,2,715,IL_00CF,598,P+72,716,IL_010E,604,P+72,simétrico
+44497,híbrido,PlayerInfo,Fitness,2,715,IL_00BD,598,P-284,716,IL_00F6,604,P-284,simétrico
+44497,híbrido,PlayerInfo,HomeRep,2,715,IL_0063,598,P-278,716,IL_007E,604,P-278,simétrico
+44497,híbrido,PlayerInfo,IntCaps,1,715,IL_0129,597,P+91,716,IL_0186,605,P+91,simétrico
+44497,híbrido,PlayerInfo,IntGoals,1,715,IL_013B,597,P+93,716,IL_019E,605,P+93,simétrico
+44497,híbrido,PlayerInfo,Jadeness,2,715,IL_0099,598,P-280,716,IL_00C6,604,P-280,simétrico
+44497,híbrido,PlayerInfo,MatchEx,2,715,IL_00AB,598,P-282,716,IL_00DE,604,P-282,simétrico
+44497,híbrido,PlayerInfo,Morale,1,715,IL_0171,597,P-220,716,IL_01E6,605,P-220,simétrico
+44497,híbrido,PlayerInfo,Pa,2,715,IL_002D,598,P-270,716,IL_0036,604,P-270,simétrico
+44497,híbrido,PlayerInfo,Peso,2,715,IL_0051,598,P-264,716,IL_0066,604,P-264,simétrico
+44497,híbrido,PlayerInfo,PrefMoves,8,715,IL_0117,601,P-84,716,IL_016E,602,P-84,simétrico
+44497,híbrido,PlayerInfo,SubCaps,1,715,IL_014D,597,P+92,716,IL_01B6,605,P+92,simétrico
+44497,híbrido,PlayerInfo,SubGoals,1,715,IL_015F,597,P+94,716,IL_01CE,605,P+94,simétrico
+44497,híbrido,PlayerInfo,Value,4,715,IL_0105,599,P-256,716,IL_0156,603,P-256,simétrico
+44497,híbrido,PlayerInfo,WorldRep,2,715,IL_0087,598,P-274,716,IL_00AE,604,P-274,simétrico
+44497,híbrido,atributos,Acceleration,1,958,IL_031B,597,A+88,959,IL_0342,605,A+88,simétrico
+44497,híbrido,atributos,Aggression,1,958,IL_0418,597,A+99,959,IL_044A,605,A+99,simétrico
+44497,híbrido,atributos,Agility,1,958,IL_042F,597,A+100,959,IL_0462,605,A+100,simétrico
+44497,híbrido,atributos,Anticipation,1,958,IL_0207,597,A+71,959,IL_0222,605,A+71,simétrico
+44497,híbrido,atributos,Balance,1,958,IL_03D3,597,A+96,959,IL_0402,605,A+96,simétrico
+44497,híbrido,atributos,Bravery,1,958,IL_03EA,597,A+97,959,IL_041A,605,A+97,simétrico
+44497,híbrido,atributos,Composure,1,958,IL_04B9,597,A+106,959,IL_04F2,605,A+106,simétrico
+44497,híbrido,atributos,Concentration,1,958,IL_04D0,597,A+107,959,IL_050A,605,A+107,simétrico
+44497,híbrido,atributos,Consistency,1,958,IL_0401,597,A+98,959,IL_0432,605,A+98,simétrico
+44497,híbrido,atributos,Corner,1,958,IL_02BF,597,A+81,959,IL_02E2,605,A+81,simétrico
+44497,híbrido,atributos,Creativity,1,958,IL_01F0,597,A+63,959,IL_020A,605,A+63,simétrico
+44497,híbrido,atributos,Crossing,1,958,IL_010A,597,A+53,959,IL_011A,605,A+53,simétrico
+44497,híbrido,atributos,Decision,1,958,IL_021E,597,A+72,959,IL_023A,605,A+72,simétrico
+44497,híbrido,atributos,Determination,1,958,IL_04A2,597,A+105,959,IL_04DA,605,A+105,simétrico
+44497,híbrido,atributos,Dirtiness,1,958,IL_03BC,597,A+95,959,IL_03EA,605,A+95,simétrico
+44497,híbrido,atributos,Dribling,1,958,IL_0121,597,A+54,959,IL_0132,605,A+54,simétrico
+44497,híbrido,atributos,Finishing,1,958,IL_0138,597,A+55,959,IL_014A,605,A+55,simétrico
+44497,híbrido,atributos,FirstTouch,1,958,IL_024C,597,A+76,959,IL_026A,605,A+76,simétrico
+44497,híbrido,atributos,Flair,1,958,IL_02A8,597,A+80,959,IL_02CA,605,A+80,simétrico
+44497,híbrido,atributos,GkAerialAbility,1,958,IL_0024,597,A+65,959,IL_002A,605,A+65,simétrico
+44497,híbrido,atributos,GkCmdOfArea,1,958,IL_003B,597,A+66,959,IL_0042,605,A+66,simétrico
+44497,híbrido,atributos,GkCommunication,1,958,IL_0052,597,A+67,959,IL_005A,605,A+67,simétrico
+44497,híbrido,atributos,GkEccentricity,1,958,IL_0097,597,A+85,959,IL_00A2,605,A+85,simétrico
+44497,híbrido,atributos,GkHandling,1,958,IL_000D,597,A+64,959,IL_0012,605,A+64,simétrico
+44497,híbrido,atributos,GkKicking,1,958,IL_0069,597,A+68,959,IL_0072,605,A+68,simétrico
+44497,híbrido,atributos,GkOneOnOnes,1,958,IL_00F3,597,A+73,959,IL_0102,605,A+73,simétrico
+44497,híbrido,atributos,GkReflexes,1,958,IL_00DC,597,A+75,959,IL_00EA,605,A+75,simétrico
+44497,híbrido,atributos,GkRushingOut,1,958,IL_00AE,597,A+86,959,IL_00BA,605,A+86,simétrico
+44497,híbrido,atributos,GkTendencyToPunch,1,958,IL_00C5,597,A+87,959,IL_00D2,605,A+87,simétrico
+44497,híbrido,atributos,GkThrowing,1,958,IL_0080,597,A+69,959,IL_008A,605,A+69,simétrico
+44497,híbrido,atributos,Heading,1,958,IL_014F,597,A+56,959,IL_0162,605,A+56,simétrico
+44497,híbrido,atributos,ImpMatch,1,958,IL_0446,597,A+101,959,IL_047A,605,A+101,simétrico
+44497,híbrido,atributos,Influence,1,958,IL_03A5,597,A+94,959,IL_03D2,605,A+94,simétrico
+44497,híbrido,atributos,InjuryProne,1,958,IL_045D,597,A+102,959,IL_0492,605,A+102,simétrico
+44497,híbrido,atributos,Jumping,1,958,IL_038E,597,A+93,959,IL_03BA,605,A+93,simétrico
+44497,híbrido,atributos,LeftFoot,1,958,IL_027A,597,A+78,959,IL_029A,605,A+78,simétrico
+44497,híbrido,atributos,LongShots,1,958,IL_0166,597,A+57,959,IL_017A,605,A+57,simétrico
+44497,híbrido,atributos,LongThrows,1,958,IL_0304,597,A+84,959,IL_032A,605,A+84,simétrico
+44497,híbrido,atributos,Marking,1,958,IL_017D,597,A+58,959,IL_0192,605,A+58,simétrico
+44497,híbrido,atributos,NaturalFitness,1,958,IL_048B,597,A+104,959,IL_04C2,605,A+104,simétrico
+44497,híbrido,atributos,OffTheBall,1,958,IL_0194,597,A+59,959,IL_01AA,605,A+59,simétrico
+44497,híbrido,atributos,Pace,1,958,IL_0377,597,A+92,959,IL_03A2,605,A+92,simétrico
+44497,híbrido,atributos,Passing,1,958,IL_01AB,597,A+60,959,IL_01C2,605,A+60,simétrico
+44497,híbrido,atributos,Penalty,1,958,IL_01C2,597,A+61,959,IL_01DA,605,A+61,simétrico
+44497,híbrido,atributos,Positioning,1,958,IL_0235,597,A+74,959,IL_0252,605,A+74,simétrico
+44497,híbrido,atributos,RightFoot,1,958,IL_0291,597,A+79,959,IL_02B2,605,A+79,simétrico
+44497,híbrido,atributos,SetPieces,1,958,IL_0332,597,A+89,959,IL_035A,605,A+89,simétrico
+44497,híbrido,atributos,Stamia,1,958,IL_0360,597,A+91,959,IL_038A,605,A+91,simétrico
+44497,híbrido,atributos,Strength,1,958,IL_0349,597,A+90,959,IL_0372,605,A+90,simétrico
+44497,híbrido,atributos,Tackling,1,958,IL_01D9,597,A+62,959,IL_01F2,605,A+62,simétrico
+44497,híbrido,atributos,TeamWork,1,958,IL_02D6,597,A+82,959,IL_02FA,605,A+82,simétrico
+44497,híbrido,atributos,Technique,1,958,IL_0263,597,A+77,959,IL_0282,605,A+77,simétrico
+44497,híbrido,atributos,Versatility,1,958,IL_0474,597,A+103,959,IL_04AA,605,A+103,simétrico
+44497,híbrido,atributos,WorkRate,1,958,IL_02ED,597,A+83,959,IL_0312,605,A+83,simétrico
+44497,híbrido,lesoes,B+20,1,747,IL_0058,597,B+20,749,IL_005C,605,B+20,simétrico
+44497,híbrido,lesoes,B+32,1,747,IL_0031,597,B+32,749,IL_0034,605,B+32,simétrico
+44497,híbrido,posicoes,NewPosAtcCenter,1,844,IL_0207,597,A+50,845,IL_0222,605,A+50,simétrico
+44497,híbrido,posicoes,NewPosAtcMidCenter,1,844,IL_01F0,597,A+48,845,IL_020A,605,A+49,divergente
+44497,híbrido,posicoes,NewPosAtcMidLeft,1,844,IL_01C2,597,A+47,845,IL_01DA,605,A+47,simétrico
+44497,híbrido,posicoes,NewPosAtcMidRight,1,844,IL_01D9,597,A+49,845,IL_01F2,605,A+48,divergente
+44497,híbrido,posicoes,NewPosCenterDefender,1,844,IL_0138,597,A+41,845,IL_014A,605,A+41,simétrico
+44497,híbrido,posicoes,NewPosDefCM,1,844,IL_0166,597,A+43,845,IL_017A,605,A+43,simétrico
+44497,híbrido,posicoes,NewPosLeftDefender,1,844,IL_0121,597,A+40,845,IL_0132,605,A+40,simétrico
+44497,híbrido,posicoes,NewPosMidCenter,1,844,IL_0194,597,A+45,845,IL_01AA,605,A+45,simétrico
+44497,híbrido,posicoes,NewPosMidLeft,1,844,IL_017D,597,A+44,845,IL_0192,605,A+44,simétrico
+44497,híbrido,posicoes,NewPosMidRight,1,844,IL_01AB,597,A+46,845,IL_01C2,605,A+46,simétrico
+44497,híbrido,posicoes,NewPosRightDefender,1,844,IL_014F,597,A+42,845,IL_0162,605,A+42,simétrico
+44497,híbrido,posicoes,NewPosWingBL,1,844,IL_021E,597,A+51,845,IL_023A,605,A+51,simétrico
+44497,híbrido,posicoes,NewPosWingBR,1,844,IL_0235,597,A+52,845,IL_0252,605,A+52,simétrico
+44497,híbrido,posicoes,PosAtacker,1,844,IL_0097,597,A+34,845,IL_00A2,605,A+34,simétrico
+44497,híbrido,posicoes,PosAtcMid,1,844,IL_0080,597,A+33,845,IL_008A,605,A+33,simétrico
+44497,híbrido,posicoes,PosCenterSide,1,844,IL_010A,597,A+39,845,IL_011A,605,A+39,simétrico
+44497,híbrido,posicoes,PosDefMid,1,844,IL_0052,597,A+31,845,IL_005A,605,A+31,simétrico
+44497,híbrido,posicoes,PosDefender,1,844,IL_003B,597,A+30,845,IL_0042,605,A+30,simétrico
+44497,híbrido,posicoes,PosFreeRole,1,844,IL_00C5,597,A+36,845,IL_00D2,605,A+36,simétrico
+44497,híbrido,posicoes,PosGK,1,844,IL_000D,597,A+28,845,IL_0012,605,A+28,simétrico
+44497,híbrido,posicoes,PosLeftSide,1,844,IL_00F3,597,A+38,845,IL_0102,605,A+38,simétrico
+44497,híbrido,posicoes,PosMidfielder,1,844,IL_0069,597,A+32,845,IL_0072,605,A+32,simétrico
+44497,híbrido,posicoes,PosRightSide,1,844,IL_00DC,597,A+37,845,IL_00EA,605,A+37,simétrico
+44497,híbrido,posicoes,PosSweeper,1,844,IL_0024,597,A+29,845,IL_002A,605,A+29,simétrico
+44497,híbrido,posicoes,PosWingBack,1,844,IL_00AE,597,A+35,845,IL_00BA,605,A+35,simétrico
+44497,híbrido,relacoes,H+4,4,747,IL_0136,599,H+4,,,,,só leitura
+44497,híbrido,relacoes,H+8,4,747,IL_012D,599,H+8,,,,,só leitura
+44497,híbrido,relacoes,P+208,4,747,IL_0124,599,P+208,,,,,só leitura
+44497,híbrido,relacoes,referencePtr,4,1331,IL_0033,599,E+0,1332,IL_0048,603,E+0,simétrico
+44497,híbrido,relacoes,type1,1,1331,IL_000B,597,E+4,1332,IL_000E,605,E+4,simétrico
+44497,híbrido,relacoes,type3,1,1331,IL_0019,597,E+6,1332,IL_0022,605,E+6,simétrico
+44497,híbrido,relacoes,value,1,1331,IL_0027,597,E+7,1332,IL_0036,605,E+7,simétrico
+48774,comum,lesoes,B+32,1,747,IL_0031,597,B+32,749,IL_0034,605,B+32,simétrico
+48774,comum,lesoes,B+20,1,747,IL_0058,597,B+20,749,IL_005C,605,B+20,simétrico
+48774,comum,Player,primeiro,4,761,IL_0012,599,P+280,749,IL_00E6,603,P+280,simétrico
+48774,comum,Player,sobrenome,4,762,IL_0012,599,P+284,749,IL_00FE,603,P+284,simétrico
+48774,comum,Player,comum,4,763,IL_0012,599,P+288,749,IL_0116,603,P+288,simétrico
+48774,comum,Player,país,4,747,IL_0250,599,P+316,749,IL_012E,603,P+316,simétrico
+48774,comum,PlayerInfo,PrefMoves,8,715,IL_02DA,601,P+208,716,IL_03C7,602,P+208,simétrico
+48774,comum,PlayerInfo,Fitness,2,715,IL_0280,598,P+8,716,IL_034F,604,P+8,simétrico
+48774,comum,PlayerInfo,MatchEx,2,715,IL_026E,598,P+10,716,IL_0337,604,P+10,simétrico
+48774,comum,PlayerInfo,Jadeness,2,715,IL_025C,598,P+12,716,IL_031F,604,P+12,simétrico
+48774,comum,PlayerInfo,HomeRep,2,715,IL_024A,598,P+14,716,IL_0307,604,P+14,simétrico
+48774,comum,PlayerInfo,CurRep,2,715,IL_0238,598,P+16,716,IL_02EF,604,P+16,simétrico
+48774,comum,PlayerInfo,WorldRep,2,715,IL_0226,598,P+18,716,IL_02D7,604,P+18,simétrico
+48774,comum,PlayerInfo,Ca,2,715,IL_01DE,598,P+20,716,IL_0277,604,P+20,simétrico
+48774,comum,PlayerInfo,Pa,2,715,IL_01F0,598,P+22,716,IL_028F,604,P+22,simétrico
+48774,comum,PlayerInfo,Peso,2,715,IL_0214,598,P+28,716,IL_02BF,604,P+28,simétrico
+48774,comum,PlayerInfo,Altura,2,715,IL_0202,598,P+30,716,IL_02A7,604,P+30,simétrico
+48774,comum,PlayerInfo,Morale,1,715,IL_01CC,597,P+72,716,IL_025F,605,P+72,simétrico
+48774,comum,PlayerInfo,Value,4,715,IL_02C8,599,P+36,716,IL_03AF,603,P+36,simétrico
+48774,comum,PlayerInfo,AskValue,4,715,IL_02B6,599,P+40,716,IL_0397,603,P+40,simétrico
+48774,comum,PlayerInfo,DiaMesNasc,2,715,IL_0292,598,P+308,716,IL_0367,604,P+308,simétrico
+48774,comum,PlayerInfo,AnoNasc,2,715,IL_02A4,598,P+310,716,IL_037F,604,P+310,simétrico
+48774,comum,PlayerInfo,IntCaps,1,715,IL_0184,597,P+327,716,IL_01FF,605,P+327,simétrico
+48774,comum,PlayerInfo,IntGoals,1,715,IL_0196,597,P+329,716,IL_0217,605,P+329,simétrico
+48774,comum,PlayerInfo,SubCaps,1,715,IL_01A8,597,P+328,716,IL_022F,605,P+328,simétrico
+48774,comum,PlayerInfo,SubGoals,1,715,IL_01BA,597,P+330,716,IL_0247,605,P+330,simétrico
+48774,comum,Personalidade Player,Adaptability,1,672,IL_000F,597,S+28,673,IL_0012,605,S+28,simétrico
+48774,comum,Personalidade Player,Ambition,1,672,IL_0021,597,S+29,673,IL_002A,605,S+29,simétrico
+48774,comum,Personalidade Player,Loyalty,1,672,IL_0045,597,S+30,673,IL_005A,605,S+30,simétrico
+48774,comum,Personalidade Player,Pressure,1,672,IL_0057,597,S+31,673,IL_0072,605,S+31,simétrico
+48774,comum,Personalidade Player,Professional,1,672,IL_0069,597,S+32,673,IL_008A,605,S+32,simétrico
+48774,comum,Personalidade Player,Sportmanship,1,672,IL_007B,597,S+33,673,IL_00A2,605,S+33,simétrico
+48774,comum,Personalidade Player,Temperament,1,672,IL_008D,597,S+34,673,IL_00BA,605,S+34,simétrico
+48774,comum,Personalidade Player,Controversy,1,672,IL_0033,597,S+35,673,IL_0042,605,S+35,simétrico
+48774,comum,atributos,GkHandling,1,958,IL_000D,597,A+64,959,IL_0012,605,A+64,simétrico
+48774,comum,atributos,GkAerialAbility,1,958,IL_0024,597,A+65,959,IL_002A,605,A+65,simétrico
+48774,comum,atributos,GkCmdOfArea,1,958,IL_003B,597,A+66,959,IL_0042,605,A+66,simétrico
+48774,comum,atributos,GkCommunication,1,958,IL_0052,597,A+67,959,IL_005A,605,A+67,simétrico
+48774,comum,atributos,GkKicking,1,958,IL_0069,597,A+68,959,IL_0072,605,A+68,simétrico
+48774,comum,atributos,GkThrowing,1,958,IL_0080,597,A+69,959,IL_008A,605,A+69,simétrico
+48774,comum,atributos,GkEccentricity,1,958,IL_0097,597,A+85,959,IL_00A2,605,A+85,simétrico
+48774,comum,atributos,GkRushingOut,1,958,IL_00AE,597,A+86,959,IL_00BA,605,A+86,simétrico
+48774,comum,atributos,GkTendencyToPunch,1,958,IL_00C5,597,A+87,959,IL_00D2,605,A+87,simétrico
+48774,comum,atributos,GkReflexes,1,958,IL_00DC,597,A+75,959,IL_00EA,605,A+75,simétrico
+48774,comum,atributos,GkOneOnOnes,1,958,IL_00F3,597,A+73,959,IL_0102,605,A+73,simétrico
+48774,comum,atributos,Crossing,1,958,IL_010A,597,A+53,959,IL_011A,605,A+53,simétrico
+48774,comum,atributos,Dribling,1,958,IL_0121,597,A+54,959,IL_0132,605,A+54,simétrico
+48774,comum,atributos,Finishing,1,958,IL_0138,597,A+55,959,IL_014A,605,A+55,simétrico
+48774,comum,atributos,Heading,1,958,IL_014F,597,A+56,959,IL_0162,605,A+56,simétrico
+48774,comum,atributos,LongShots,1,958,IL_0166,597,A+57,959,IL_017A,605,A+57,simétrico
+48774,comum,atributos,Marking,1,958,IL_017D,597,A+58,959,IL_0192,605,A+58,simétrico
+48774,comum,atributos,OffTheBall,1,958,IL_0194,597,A+59,959,IL_01AA,605,A+59,simétrico
+48774,comum,atributos,Passing,1,958,IL_01AB,597,A+60,959,IL_01C2,605,A+60,simétrico
+48774,comum,atributos,Penalty,1,958,IL_01C2,597,A+61,959,IL_01DA,605,A+61,simétrico
+48774,comum,atributos,Tackling,1,958,IL_01D9,597,A+62,959,IL_01F2,605,A+62,simétrico
+48774,comum,atributos,Creativity,1,958,IL_01F0,597,A+63,959,IL_020A,605,A+63,simétrico
+48774,comum,atributos,Anticipation,1,958,IL_0207,597,A+71,959,IL_0222,605,A+71,simétrico
+48774,comum,atributos,Decision,1,958,IL_021E,597,A+72,959,IL_023A,605,A+72,simétrico
+48774,comum,atributos,Positioning,1,958,IL_0235,597,A+74,959,IL_0252,605,A+74,simétrico
+48774,comum,atributos,FirstTouch,1,958,IL_024C,597,A+76,959,IL_026A,605,A+76,simétrico
+48774,comum,atributos,Technique,1,958,IL_0263,597,A+77,959,IL_0282,605,A+77,simétrico
+48774,comum,atributos,LeftFoot,1,958,IL_027A,597,A+78,959,IL_029A,605,A+78,simétrico
+48774,comum,atributos,RightFoot,1,958,IL_0291,597,A+79,959,IL_02B2,605,A+79,simétrico
+48774,comum,atributos,Flair,1,958,IL_02A8,597,A+80,959,IL_02CA,605,A+80,simétrico
+48774,comum,atributos,Corner,1,958,IL_02BF,597,A+81,959,IL_02E2,605,A+81,simétrico
+48774,comum,atributos,TeamWork,1,958,IL_02D6,597,A+82,959,IL_02FA,605,A+82,simétrico
+48774,comum,atributos,WorkRate,1,958,IL_02ED,597,A+83,959,IL_0312,605,A+83,simétrico
+48774,comum,atributos,LongThrows,1,958,IL_0304,597,A+84,959,IL_032A,605,A+84,simétrico
+48774,comum,atributos,Acceleration,1,958,IL_031B,597,A+88,959,IL_0342,605,A+88,simétrico
+48774,comum,atributos,SetPieces,1,958,IL_0332,597,A+89,959,IL_035A,605,A+89,simétrico
+48774,comum,atributos,Strength,1,958,IL_0349,597,A+90,959,IL_0372,605,A+90,simétrico
+48774,comum,atributos,Stamia,1,958,IL_0360,597,A+91,959,IL_038A,605,A+91,simétrico
+48774,comum,atributos,Pace,1,958,IL_0377,597,A+92,959,IL_03A2,605,A+92,simétrico
+48774,comum,atributos,Jumping,1,958,IL_038E,597,A+93,959,IL_03BA,605,A+93,simétrico
+48774,comum,atributos,Influence,1,958,IL_03A5,597,A+94,959,IL_03D2,605,A+94,simétrico
+48774,comum,atributos,Dirtiness,1,958,IL_03BC,597,A+95,959,IL_03EA,605,A+95,simétrico
+48774,comum,atributos,Balance,1,958,IL_03D3,597,A+96,959,IL_0402,605,A+96,simétrico
+48774,comum,atributos,Bravery,1,958,IL_03EA,597,A+97,959,IL_041A,605,A+97,simétrico
+48774,comum,atributos,Consistency,1,958,IL_0401,597,A+98,959,IL_0432,605,A+98,simétrico
+48774,comum,atributos,Aggression,1,958,IL_0418,597,A+99,959,IL_044A,605,A+99,simétrico
+48774,comum,atributos,Agility,1,958,IL_042F,597,A+100,959,IL_0462,605,A+100,simétrico
+48774,comum,atributos,ImpMatch,1,958,IL_0446,597,A+101,959,IL_047A,605,A+101,simétrico
+48774,comum,atributos,InjuryProne,1,958,IL_045D,597,A+102,959,IL_0492,605,A+102,simétrico
+48774,comum,atributos,Versatility,1,958,IL_0474,597,A+103,959,IL_04AA,605,A+103,simétrico
+48774,comum,atributos,NaturalFitness,1,958,IL_048B,597,A+104,959,IL_04C2,605,A+104,simétrico
+48774,comum,atributos,Determination,1,958,IL_04A2,597,A+105,959,IL_04DA,605,A+105,simétrico
+48774,comum,atributos,Composure,1,958,IL_04B9,597,A+106,959,IL_04F2,605,A+106,simétrico
+48774,comum,atributos,Concentration,1,958,IL_04D0,597,A+107,959,IL_050A,605,A+107,simétrico
+48774,comum,posicoes,PosGK,1,844,IL_000D,597,A+28,845,IL_0012,605,A+28,simétrico
+48774,comum,posicoes,PosSweeper,1,844,IL_0024,597,A+29,845,IL_002A,605,A+29,simétrico
+48774,comum,posicoes,PosDefender,1,844,IL_003B,597,A+30,845,IL_0042,605,A+30,simétrico
+48774,comum,posicoes,PosDefMid,1,844,IL_0052,597,A+31,845,IL_005A,605,A+31,simétrico
+48774,comum,posicoes,PosMidfielder,1,844,IL_0069,597,A+32,845,IL_0072,605,A+32,simétrico
+48774,comum,posicoes,PosAtcMid,1,844,IL_0080,597,A+33,845,IL_008A,605,A+33,simétrico
+48774,comum,posicoes,PosAtacker,1,844,IL_0097,597,A+34,845,IL_00A2,605,A+34,simétrico
+48774,comum,posicoes,PosWingBack,1,844,IL_00AE,597,A+35,845,IL_00BA,605,A+35,simétrico
+48774,comum,posicoes,PosFreeRole,1,844,IL_00C5,597,A+36,845,IL_00D2,605,A+36,simétrico
+48774,comum,posicoes,PosRightSide,1,844,IL_00DC,597,A+37,845,IL_00EA,605,A+37,simétrico
+48774,comum,posicoes,PosLeftSide,1,844,IL_00F3,597,A+38,845,IL_0102,605,A+38,simétrico
+48774,comum,posicoes,PosCenterSide,1,844,IL_010A,597,A+39,845,IL_011A,605,A+39,simétrico
+48774,comum,posicoes,NewPosLeftDefender,1,844,IL_0121,597,A+40,845,IL_0132,605,A+40,simétrico
+48774,comum,posicoes,NewPosCenterDefender,1,844,IL_0138,597,A+41,845,IL_014A,605,A+41,simétrico
+48774,comum,posicoes,NewPosRightDefender,1,844,IL_014F,597,A+42,845,IL_0162,605,A+42,simétrico
+48774,comum,posicoes,NewPosDefCM,1,844,IL_0166,597,A+43,845,IL_017A,605,A+43,simétrico
+48774,comum,posicoes,NewPosMidLeft,1,844,IL_017D,597,A+44,845,IL_0192,605,A+44,simétrico
+48774,comum,posicoes,NewPosMidCenter,1,844,IL_0194,597,A+45,845,IL_01AA,605,A+45,simétrico
+48774,comum,posicoes,NewPosMidRight,1,844,IL_01AB,597,A+46,845,IL_01C2,605,A+46,simétrico
+48774,comum,posicoes,NewPosAtcMidLeft,1,844,IL_01C2,597,A+47,845,IL_01DA,605,A+47,simétrico
+48774,comum,posicoes,NewPosAtcMidRight,1,844,IL_01D9,597,A+49,845,IL_01F2,605,A+48,divergente
+48774,comum,posicoes,NewPosAtcMidCenter,1,844,IL_01F0,597,A+48,845,IL_020A,605,A+49,divergente
+48774,comum,posicoes,NewPosAtcCenter,1,844,IL_0207,597,A+50,845,IL_0222,605,A+50,simétrico
+48774,comum,posicoes,NewPosWingBL,1,844,IL_021E,597,A+51,845,IL_023A,605,A+51,simétrico
+48774,comum,posicoes,NewPosWingBR,1,844,IL_0235,597,A+52,845,IL_0252,605,A+52,simétrico
+48774,comum,Contrato Player,apearsBonus,4,356,IL_0015,599,C+72,357,IL_0012,603,C+72,simétrico
+48774,comum,Contrato Player,cleanSheetBonus,4,356,IL_0027,599,C+80,357,IL_002A,603,C+80,simétrico
+48774,comum,Contrato Player,salario,4,356,IL_005D,599,C+16,357,IL_0042,603,C+16,simétrico
+48774,comum,Contrato Player,squadNumber,1,356,IL_006F,597,C+49,357,IL_005A,605,C+49,simétrico
+48774,comum,Contrato Player,squadStatus,1,356,IL_0081,597,C+37,357,IL_0072,605,C+37,simétrico
+48774,comum,Contrato Player,transfLoanStatus,1,356,IL_0093,597,C+39,357,IL_008A,605,C+39,simétrico
+48774,comum,Contrato Player,unhappy,8,356,IL_00A5,601,C+40,357,IL_00A2,602,C+40,simétrico
+48774,comum,Contrato Player,happiness,1,356,IL_00B7,597,C+48,357,IL_00BA,605,C+48,simétrico
+48774,comum,Contrato Player,dataFimAno,2,356,IL_00C9,598,C+34,357,IL_00D2,604,C+34,simétrico
+48774,comum,Contrato Player,dataFimDM,2,356,IL_00DB,598,C+32,357,IL_00EA,604,C+32,simétrico
+48774,comum,Contrato Player,dataInicioAno,2,356,IL_00ED,598,C+26,357,IL_0102,604,C+26,simétrico
+48774,comum,Contrato Player,dataInicioDM,2,356,IL_00FF,598,C+24,357,IL_011A,604,C+24,simétrico
+48774,comum,LoanContract,salario,4,363,IL_0046,599,L+16,364,IL_0012,603,L+16,simétrico
+48774,comum,LoanContract,dataFimAno,2,363,IL_006A,598,L+34,364,IL_002A,604,L+34,simétrico
+48774,comum,LoanContract,dataFimDM,2,363,IL_007C,598,L+32,364,IL_0042,604,L+32,simétrico
+48774,comum,LoanContract,dataInicioAno,2,363,IL_008E,598,L+26,364,IL_005A,604,L+26,simétrico
+48774,comum,LoanContract,dataInicioDM,2,363,IL_00A0,598,L+24,364,IL_0072,604,L+24,simétrico
+48774,comum,LoanContract,agreedPrice,4,363,IL_0058,599,L+56,364,IL_008A,603,L+56,simétrico
+48774,comum,Player,ID,4,747,IL_007C,599,P+256,,,,,só leitura
+48774,comum,Contrato Player,cPointer,4,356,IL_0039,599,C+8,,,,,só leitura
+48774,comum,Contrato Player,pPointer,4,356,IL_004B,599,C+4,,,,,só leitura
+48774,comum,LoanContract,cPointer,4,363,IL_0022,599,L+8,,,,,só leitura
+48774,comum,LoanContract,pPointer,4,363,IL_0034,599,L+4,,,,,só leitura
+48774,comum,relacoes,P+444,4,747,IL_0186,599,P+444,,,,,só leitura
+48774,comum,relacoes,H+8,4,747,IL_018F,599,H+8,,,,,só leitura
+48774,comum,relacoes,H+4,4,747,IL_0199,599,H+4,,,,,só leitura
+48774,comum,relacoes,type1,1,1331,IL_000B,597,E+4,1332,IL_000E,605,E+4,simétrico
+48774,comum,relacoes,type3,1,1331,IL_0019,597,E+6,1332,IL_0022,605,E+6,simétrico
+48774,comum,relacoes,value,1,1331,IL_0027,597,E+7,1332,IL_0036,605,E+7,simétrico
+48774,comum,relacoes,referencePtr,4,1331,IL_0033,599,E+0,1332,IL_0048,603,E+0,simétrico
+48774,híbrido,Coach,ID,4,1232,IL_0252,599,P+20,,,,,só leitura
+48774,híbrido,Coach,anoNasc,2,1232,IL_02AC,598,P+74,1233,IL_00AB,604,P+74,simétrico
+48774,híbrido,Coach,ca,2,1232,IL_0043,598,P-38,,,,,só leitura
+48774,híbrido,Coach,comum,4,1232,IL_0288,599,P+52,1233,IL_007B,603,P+52,simétrico
+48774,híbrido,Coach,curRep,2,1232,IL_0079,598,P-42,,,,,só leitura
+48774,híbrido,Coach,diaMesNasc,2,1232,IL_02BE,598,P+72,1233,IL_00C3,604,P+72,simétrico
+48774,híbrido,Coach,homeRep,2,1232,IL_0067,598,P-44,,,,,só leitura
+48774,híbrido,Coach,intCaps,1,1232,IL_02D0,597,P+91,1233,IL_00DB,605,P+91,simétrico
+48774,híbrido,Coach,intGoals,1,1232,IL_02E2,597,P+93,1233,IL_00F3,605,P+93,simétrico
+48774,híbrido,Coach,pa,2,1232,IL_0055,598,P-36,,,,,só leitura
+48774,híbrido,Coach,país,4,1232,IL_029A,599,P+80,1233,IL_0093,603,P+80,simétrico
+48774,híbrido,Coach,primeiro,4,1232,IL_0264,599,P+44,1233,IL_004B,603,P+44,simétrico
+48774,híbrido,Coach,sobrenome,4,1232,IL_0276,599,P+48,1233,IL_0063,603,P+48,simétrico
+48774,híbrido,Coach,subCaps,1,1232,IL_02F4,597,P+92,1233,IL_0123,605,P+92,simétrico
+48774,híbrido,Coach,subGoals,1,1232,IL_0306,597,P+94,1233,IL_010B,605,P+94,simétrico
+48774,híbrido,Coach,worldRep,2,1232,IL_008B,598,P-40,,,,,só leitura
+48774,híbrido,CoachAttributes,coachAttackTrend,1,1315,IL_000F,597,T+28,1316,IL_0012,605,T+28,simétrico
+48774,híbrido,CoachAttributes,coachAttacking,1,1315,IL_0273,597,T+62,1316,IL_0342,605,T+62,simétrico
+48774,híbrido,CoachAttributes,coachBusiness,1,1315,IL_0021,597,T+29,1316,IL_002A,605,T+29,simétrico
+48774,híbrido,CoachAttributes,coachBuyingPlayer,1,1315,IL_010B,597,T+42,1316,IL_0162,605,T+42,simétrico
+48774,híbrido,CoachAttributes,coachDefending,1,1315,IL_0285,597,T+63,1316,IL_035A,605,T+63,simétrico
+48774,híbrido,CoachAttributes,coachDepth,1,1315,IL_0165,597,T+47,1316,IL_01DA,605,T+47,simétrico
+48774,híbrido,CoachAttributes,coachDetermination,1,1315,IL_00F9,597,T+41,1316,IL_014A,605,T+41,simétrico
+48774,híbrido,CoachAttributes,coachDirectness,1,1315,IL_0045,597,T+31,1316,IL_005A,605,T+31,simétrico
+48774,híbrido,CoachAttributes,coachDiscipline,1,1315,IL_0057,597,T+32,1316,IL_0072,605,T+32,simétrico
+48774,híbrido,CoachAttributes,coachFitness,1,1315,IL_0297,597,T+64,1316,IL_0372,605,T+64,simétrico
+48774,híbrido,CoachAttributes,coachFlamboyancy,1,1315,IL_0177,597,T+48,1316,IL_01F2,605,T+48,simétrico
+48774,híbrido,CoachAttributes,coachFlexibility,1,1315,IL_0189,597,T+49,1316,IL_020A,605,T+49,simétrico
+48774,híbrido,CoachAttributes,coachFreeRoles,1,1315,IL_0069,597,T+33,1316,IL_008A,605,T+33,simétrico
+48774,híbrido,CoachAttributes,coachGoalkeepers,1,1315,IL_01F5,597,T+55,1316,IL_029A,605,T+55,simétrico
+48774,híbrido,CoachAttributes,coachInterference,1,1315,IL_007B,597,T+34,1316,IL_00A2,605,T+34,simétrico
+48774,híbrido,CoachAttributes,coachJudgingCA,1,1315,IL_0207,597,T+56,1316,IL_02B2,605,T+56,simétrico
+48774,híbrido,CoachAttributes,coachJudgingPA,1,1315,IL_0219,597,T+57,1316,IL_02CA,605,T+57,simétrico
+48774,híbrido,CoachAttributes,coachManHandle,1,1315,IL_022B,597,T+58,1316,IL_02E2,605,T+58,simétrico
+48774,híbrido,CoachAttributes,coachMarking,1,1315,IL_008D,597,T+35,1316,IL_00BA,605,T+35,simétrico
+48774,híbrido,CoachAttributes,coachMental,1,1315,IL_02A9,597,T+65,1316,IL_038A,605,T+65,simétrico
+48774,híbrido,CoachAttributes,coachMindGames,1,1315,IL_011D,597,T+43,1316,IL_017A,605,T+43,simétrico
+48774,híbrido,CoachAttributes,coachMotivating,1,1315,IL_023D,597,T+59,1316,IL_02FA,605,T+59,simétrico
+48774,híbrido,CoachAttributes,coachOffside,1,1315,IL_009F,597,T+36,1316,IL_00D2,605,T+36,simétrico
+48774,híbrido,CoachAttributes,coachOutfield,1,1315,IL_01E3,597,T+54,1316,IL_0282,605,T+54,simétrico
+48774,híbrido,CoachAttributes,coachPatience,1,1315,IL_00B1,597,T+37,1316,IL_00EA,605,T+37,simétrico
+48774,híbrido,CoachAttributes,coachPhysio,1,1315,IL_024F,597,T+60,1316,IL_0312,605,T+60,simétrico
+48774,híbrido,CoachAttributes,coachPlaymaker,1,1315,IL_0141,597,T+45,1316,IL_01AA,605,T+45,simétrico
+48774,híbrido,CoachAttributes,coachPressing,1,1315,IL_00C3,597,T+38,1316,IL_0102,605,T+38,simétrico
+48774,híbrido,CoachAttributes,coachResources,1,1315,IL_00D5,597,T+39,1316,IL_011A,605,T+39,simétrico
+48774,híbrido,CoachAttributes,coachRotation,1,1315,IL_01AD,597,T+51,1316,IL_023A,605,T+51,simétrico
+48774,híbrido,CoachAttributes,coachSittingBack,1,1315,IL_012F,597,T+44,1316,IL_0192,605,T+44,simétrico
+48774,híbrido,CoachAttributes,coachTactical,1,1315,IL_02CD,597,T+67,1316,IL_03BA,605,T+67,simétrico
+48774,híbrido,CoachAttributes,coachTactics,1,1315,IL_0261,597,T+61,1316,IL_032A,605,T+61,simétrico
+48774,híbrido,CoachAttributes,coachTechnical,1,1315,IL_02BB,597,T+66,1316,IL_03A2,605,T+66,simétrico
+48774,híbrido,CoachAttributes,coachTechnique,1,1315,IL_0033,597,T+30,1316,IL_0042,605,T+30,simétrico
+48774,híbrido,CoachAttributes,coachTempo,1,1315,IL_01BF,597,T+52,1316,IL_0252,605,T+52,simétrico
+48774,híbrido,CoachAttributes,coachTrainHard,1,1315,IL_019B,597,T+50,1316,IL_0222,605,T+50,simétrico
+48774,híbrido,CoachAttributes,coachUseOfSubs,1,1315,IL_0153,597,T+46,1316,IL_01C2,605,T+46,simétrico
+48774,híbrido,CoachAttributes,coachWidth,1,1315,IL_01D1,597,T+53,1316,IL_026A,605,T+53,simétrico
+48774,híbrido,CoachAttributes,coachYoungsters,1,1315,IL_00E7,597,T+40,1316,IL_0132,605,T+40,simétrico
+48774,híbrido,Contrato Coach,apearsBonus,4,356,IL_0015,599,C+72,357,IL_0012,603,C+72,simétrico
+48774,híbrido,Contrato Coach,cPointer,4,356,IL_0039,599,C+8,,,,,só leitura
+48774,híbrido,Contrato Coach,cleanSheetBonus,4,356,IL_0027,599,C+80,357,IL_002A,603,C+80,simétrico
+48774,híbrido,Contrato Coach,contrato,4,1181,IL_0015,599,R+0,,,,,só leitura
+48774,híbrido,Contrato Coach,dataFimAno,2,356,IL_00C9,598,C+34,357,IL_00D2,604,C+34,simétrico
+48774,híbrido,Contrato Coach,dataFimDM,2,356,IL_00DB,598,C+32,357,IL_00EA,604,C+32,simétrico
+48774,híbrido,Contrato Coach,dataInicioAno,2,356,IL_00ED,598,C+26,357,IL_0102,604,C+26,simétrico
+48774,híbrido,Contrato Coach,dataInicioDM,2,356,IL_00FF,598,C+24,357,IL_011A,604,C+24,simétrico
+48774,híbrido,Contrato Coach,happiness,1,356,IL_00B7,597,C+48,357,IL_00BA,605,C+48,simétrico
+48774,híbrido,Contrato Coach,pPointer,4,356,IL_004B,599,C+4,,,,,só leitura
+48774,híbrido,Contrato Coach,salario,4,356,IL_005D,599,C+16,357,IL_0042,603,C+16,simétrico
+48774,híbrido,Contrato Coach,squadNumber,1,356,IL_006F,597,C+49,357,IL_005A,605,C+49,simétrico
+48774,híbrido,Contrato Coach,squadStatus,1,356,IL_0081,597,C+37,357,IL_0072,605,C+37,simétrico
+48774,híbrido,Contrato Coach,transfLoanStatus,1,356,IL_0093,597,C+39,357,IL_008A,605,C+39,simétrico
+48774,híbrido,Contrato Coach,unhappy,8,356,IL_00A5,601,C+40,357,IL_00A2,602,C+40,simétrico
+48774,híbrido,Contrato Player,apearsBonus,4,356,IL_0015,599,C+72,357,IL_0012,603,C+72,simétrico
+48774,híbrido,Contrato Player,cPointer,4,356,IL_0039,599,C+8,,,,,só leitura
+48774,híbrido,Contrato Player,cleanSheetBonus,4,356,IL_0027,599,C+80,357,IL_002A,603,C+80,simétrico
+48774,híbrido,Contrato Player,contrato,4,1181,IL_0015,599,R+0,,,,,só leitura
+48774,híbrido,Contrato Player,dataFimAno,2,356,IL_00C9,598,C+34,357,IL_00D2,604,C+34,simétrico
+48774,híbrido,Contrato Player,dataFimDM,2,356,IL_00DB,598,C+32,357,IL_00EA,604,C+32,simétrico
+48774,híbrido,Contrato Player,dataInicioAno,2,356,IL_00ED,598,C+26,357,IL_0102,604,C+26,simétrico
+48774,híbrido,Contrato Player,dataInicioDM,2,356,IL_00FF,598,C+24,357,IL_011A,604,C+24,simétrico
+48774,híbrido,Contrato Player,happiness,1,356,IL_00B7,597,C+48,357,IL_00BA,605,C+48,simétrico
+48774,híbrido,Contrato Player,pPointer,4,356,IL_004B,599,C+4,,,,,só leitura
+48774,híbrido,Contrato Player,salario,4,356,IL_005D,599,C+16,357,IL_0042,603,C+16,simétrico
+48774,híbrido,Contrato Player,squadNumber,1,356,IL_006F,597,C+49,357,IL_005A,605,C+49,simétrico
+48774,híbrido,Contrato Player,squadStatus,1,356,IL_0081,597,C+37,357,IL_0072,605,C+37,simétrico
+48774,híbrido,Contrato Player,transfLoanStatus,1,356,IL_0093,597,C+39,357,IL_008A,605,C+39,simétrico
+48774,híbrido,Contrato Player,unhappy,8,356,IL_00A5,601,C+40,357,IL_00A2,602,C+40,simétrico
+48774,híbrido,Personalidade Coach,Adaptability,1,672,IL_000F,597,S+28,673,IL_0012,605,S+28,simétrico
+48774,híbrido,Personalidade Coach,Ambition,1,672,IL_0021,597,S+29,673,IL_002A,605,S+29,simétrico
+48774,híbrido,Personalidade Coach,Controversy,1,672,IL_0033,597,S+35,673,IL_0042,605,S+35,simétrico
+48774,híbrido,Personalidade Coach,Loyalty,1,672,IL_0045,597,S+30,673,IL_005A,605,S+30,simétrico
+48774,híbrido,Personalidade Coach,Pressure,1,672,IL_0057,597,S+31,673,IL_0072,605,S+31,simétrico
+48774,híbrido,Personalidade Coach,Professional,1,672,IL_0069,597,S+32,673,IL_008A,605,S+32,simétrico
+48774,híbrido,Personalidade Coach,Sportmanship,1,672,IL_007B,597,S+33,673,IL_00A2,605,S+33,simétrico
+48774,híbrido,Personalidade Coach,Temperament,1,672,IL_008D,597,S+34,673,IL_00BA,605,S+34,simétrico
+48774,híbrido,Personalidade Player,Adaptability,1,672,IL_000F,597,S+28,673,IL_0012,605,S+28,simétrico
+48774,híbrido,Personalidade Player,Ambition,1,672,IL_0021,597,S+29,673,IL_002A,605,S+29,simétrico
+48774,híbrido,Personalidade Player,Controversy,1,672,IL_0033,597,S+35,673,IL_0042,605,S+35,simétrico
+48774,híbrido,Personalidade Player,Loyalty,1,672,IL_0045,597,S+30,673,IL_005A,605,S+30,simétrico
+48774,híbrido,Personalidade Player,Pressure,1,672,IL_0057,597,S+31,673,IL_0072,605,S+31,simétrico
+48774,híbrido,Personalidade Player,Professional,1,672,IL_0069,597,S+32,673,IL_008A,605,S+32,simétrico
+48774,híbrido,Personalidade Player,Sportmanship,1,672,IL_007B,597,S+33,673,IL_00A2,605,S+33,simétrico
+48774,híbrido,Personalidade Player,Temperament,1,672,IL_008D,597,S+34,673,IL_00BA,605,S+34,simétrico
+48774,híbrido,Player,ID,4,747,IL_01BE,599,P+20,,,,,só leitura
+48774,híbrido,Player,ID preliminar,4,747,IL_007C,599,P+256,,,,,só leitura
+48774,híbrido,Player,comum,4,747,IL_01F4,599,P+52,749,IL_0116,603,P+288,divergente
+48774,híbrido,Player,país,4,747,IL_0206,599,P+80,749,IL_012E,603,P+316,divergente
+48774,híbrido,Player,primeiro,4,747,IL_01D0,599,P+44,749,IL_00E6,603,P+280,divergente
+48774,híbrido,Player,sobrenome,4,747,IL_01E2,599,P+48,749,IL_00FE,603,P+284,divergente
+48774,híbrido,PlayerInfo,Altura,2,715,IL_003F,598,P-262,716,IL_004E,604,P-262,simétrico
+48774,híbrido,PlayerInfo,AnoNasc,2,715,IL_00E1,598,P+74,716,IL_0126,604,P+74,simétrico
+48774,híbrido,PlayerInfo,AskValue,4,715,IL_00F3,599,P-252,716,IL_013E,603,P-252,simétrico
+48774,híbrido,PlayerInfo,Ca,2,715,IL_001B,598,P-272,716,IL_001E,604,P-272,simétrico
+48774,híbrido,PlayerInfo,CurRep,2,715,IL_0075,598,P-276,716,IL_0096,604,P-276,simétrico
+48774,híbrido,PlayerInfo,DiaMesNasc,2,715,IL_00CF,598,P+72,716,IL_010E,604,P+72,simétrico
+48774,híbrido,PlayerInfo,Fitness,2,715,IL_00BD,598,P-284,716,IL_00F6,604,P-284,simétrico
+48774,híbrido,PlayerInfo,HomeRep,2,715,IL_0063,598,P-278,716,IL_007E,604,P-278,simétrico
+48774,híbrido,PlayerInfo,IntCaps,1,715,IL_0129,597,P+91,716,IL_0186,605,P+91,simétrico
+48774,híbrido,PlayerInfo,IntGoals,1,715,IL_013B,597,P+93,716,IL_019E,605,P+93,simétrico
+48774,híbrido,PlayerInfo,Jadeness,2,715,IL_0099,598,P-280,716,IL_00C6,604,P-280,simétrico
+48774,híbrido,PlayerInfo,MatchEx,2,715,IL_00AB,598,P-282,716,IL_00DE,604,P-282,simétrico
+48774,híbrido,PlayerInfo,Morale,1,715,IL_0171,597,P-220,716,IL_01E6,605,P-220,simétrico
+48774,híbrido,PlayerInfo,Pa,2,715,IL_002D,598,P-270,716,IL_0036,604,P-270,simétrico
+48774,híbrido,PlayerInfo,Peso,2,715,IL_0051,598,P-264,716,IL_0066,604,P-264,simétrico
+48774,híbrido,PlayerInfo,PrefMoves,8,715,IL_0117,601,P-84,716,IL_016E,602,P-84,simétrico
+48774,híbrido,PlayerInfo,SubCaps,1,715,IL_014D,597,P+92,716,IL_01B6,605,P+92,simétrico
+48774,híbrido,PlayerInfo,SubGoals,1,715,IL_015F,597,P+94,716,IL_01CE,605,P+94,simétrico
+48774,híbrido,PlayerInfo,Value,4,715,IL_0105,599,P-256,716,IL_0156,603,P-256,simétrico
+48774,híbrido,PlayerInfo,WorldRep,2,715,IL_0087,598,P-274,716,IL_00AE,604,P-274,simétrico
+48774,híbrido,atributos,Acceleration,1,958,IL_031B,597,A+88,959,IL_0342,605,A+88,simétrico
+48774,híbrido,atributos,Aggression,1,958,IL_0418,597,A+99,959,IL_044A,605,A+99,simétrico
+48774,híbrido,atributos,Agility,1,958,IL_042F,597,A+100,959,IL_0462,605,A+100,simétrico
+48774,híbrido,atributos,Anticipation,1,958,IL_0207,597,A+71,959,IL_0222,605,A+71,simétrico
+48774,híbrido,atributos,Balance,1,958,IL_03D3,597,A+96,959,IL_0402,605,A+96,simétrico
+48774,híbrido,atributos,Bravery,1,958,IL_03EA,597,A+97,959,IL_041A,605,A+97,simétrico
+48774,híbrido,atributos,Composure,1,958,IL_04B9,597,A+106,959,IL_04F2,605,A+106,simétrico
+48774,híbrido,atributos,Concentration,1,958,IL_04D0,597,A+107,959,IL_050A,605,A+107,simétrico
+48774,híbrido,atributos,Consistency,1,958,IL_0401,597,A+98,959,IL_0432,605,A+98,simétrico
+48774,híbrido,atributos,Corner,1,958,IL_02BF,597,A+81,959,IL_02E2,605,A+81,simétrico
+48774,híbrido,atributos,Creativity,1,958,IL_01F0,597,A+63,959,IL_020A,605,A+63,simétrico
+48774,híbrido,atributos,Crossing,1,958,IL_010A,597,A+53,959,IL_011A,605,A+53,simétrico
+48774,híbrido,atributos,Decision,1,958,IL_021E,597,A+72,959,IL_023A,605,A+72,simétrico
+48774,híbrido,atributos,Determination,1,958,IL_04A2,597,A+105,959,IL_04DA,605,A+105,simétrico
+48774,híbrido,atributos,Dirtiness,1,958,IL_03BC,597,A+95,959,IL_03EA,605,A+95,simétrico
+48774,híbrido,atributos,Dribling,1,958,IL_0121,597,A+54,959,IL_0132,605,A+54,simétrico
+48774,híbrido,atributos,Finishing,1,958,IL_0138,597,A+55,959,IL_014A,605,A+55,simétrico
+48774,híbrido,atributos,FirstTouch,1,958,IL_024C,597,A+76,959,IL_026A,605,A+76,simétrico
+48774,híbrido,atributos,Flair,1,958,IL_02A8,597,A+80,959,IL_02CA,605,A+80,simétrico
+48774,híbrido,atributos,GkAerialAbility,1,958,IL_0024,597,A+65,959,IL_002A,605,A+65,simétrico
+48774,híbrido,atributos,GkCmdOfArea,1,958,IL_003B,597,A+66,959,IL_0042,605,A+66,simétrico
+48774,híbrido,atributos,GkCommunication,1,958,IL_0052,597,A+67,959,IL_005A,605,A+67,simétrico
+48774,híbrido,atributos,GkEccentricity,1,958,IL_0097,597,A+85,959,IL_00A2,605,A+85,simétrico
+48774,híbrido,atributos,GkHandling,1,958,IL_000D,597,A+64,959,IL_0012,605,A+64,simétrico
+48774,híbrido,atributos,GkKicking,1,958,IL_0069,597,A+68,959,IL_0072,605,A+68,simétrico
+48774,híbrido,atributos,GkOneOnOnes,1,958,IL_00F3,597,A+73,959,IL_0102,605,A+73,simétrico
+48774,híbrido,atributos,GkReflexes,1,958,IL_00DC,597,A+75,959,IL_00EA,605,A+75,simétrico
+48774,híbrido,atributos,GkRushingOut,1,958,IL_00AE,597,A+86,959,IL_00BA,605,A+86,simétrico
+48774,híbrido,atributos,GkTendencyToPunch,1,958,IL_00C5,597,A+87,959,IL_00D2,605,A+87,simétrico
+48774,híbrido,atributos,GkThrowing,1,958,IL_0080,597,A+69,959,IL_008A,605,A+69,simétrico
+48774,híbrido,atributos,Heading,1,958,IL_014F,597,A+56,959,IL_0162,605,A+56,simétrico
+48774,híbrido,atributos,ImpMatch,1,958,IL_0446,597,A+101,959,IL_047A,605,A+101,simétrico
+48774,híbrido,atributos,Influence,1,958,IL_03A5,597,A+94,959,IL_03D2,605,A+94,simétrico
+48774,híbrido,atributos,InjuryProne,1,958,IL_045D,597,A+102,959,IL_0492,605,A+102,simétrico
+48774,híbrido,atributos,Jumping,1,958,IL_038E,597,A+93,959,IL_03BA,605,A+93,simétrico
+48774,híbrido,atributos,LeftFoot,1,958,IL_027A,597,A+78,959,IL_029A,605,A+78,simétrico
+48774,híbrido,atributos,LongShots,1,958,IL_0166,597,A+57,959,IL_017A,605,A+57,simétrico
+48774,híbrido,atributos,LongThrows,1,958,IL_0304,597,A+84,959,IL_032A,605,A+84,simétrico
+48774,híbrido,atributos,Marking,1,958,IL_017D,597,A+58,959,IL_0192,605,A+58,simétrico
+48774,híbrido,atributos,NaturalFitness,1,958,IL_048B,597,A+104,959,IL_04C2,605,A+104,simétrico
+48774,híbrido,atributos,OffTheBall,1,958,IL_0194,597,A+59,959,IL_01AA,605,A+59,simétrico
+48774,híbrido,atributos,Pace,1,958,IL_0377,597,A+92,959,IL_03A2,605,A+92,simétrico
+48774,híbrido,atributos,Passing,1,958,IL_01AB,597,A+60,959,IL_01C2,605,A+60,simétrico
+48774,híbrido,atributos,Penalty,1,958,IL_01C2,597,A+61,959,IL_01DA,605,A+61,simétrico
+48774,híbrido,atributos,Positioning,1,958,IL_0235,597,A+74,959,IL_0252,605,A+74,simétrico
+48774,híbrido,atributos,RightFoot,1,958,IL_0291,597,A+79,959,IL_02B2,605,A+79,simétrico
+48774,híbrido,atributos,SetPieces,1,958,IL_0332,597,A+89,959,IL_035A,605,A+89,simétrico
+48774,híbrido,atributos,Stamia,1,958,IL_0360,597,A+91,959,IL_038A,605,A+91,simétrico
+48774,híbrido,atributos,Strength,1,958,IL_0349,597,A+90,959,IL_0372,605,A+90,simétrico
+48774,híbrido,atributos,Tackling,1,958,IL_01D9,597,A+62,959,IL_01F2,605,A+62,simétrico
+48774,híbrido,atributos,TeamWork,1,958,IL_02D6,597,A+82,959,IL_02FA,605,A+82,simétrico
+48774,híbrido,atributos,Technique,1,958,IL_0263,597,A+77,959,IL_0282,605,A+77,simétrico
+48774,híbrido,atributos,Versatility,1,958,IL_0474,597,A+103,959,IL_04AA,605,A+103,simétrico
+48774,híbrido,atributos,WorkRate,1,958,IL_02ED,597,A+83,959,IL_0312,605,A+83,simétrico
+48774,híbrido,lesoes,B+20,1,747,IL_0058,597,B+20,749,IL_005C,605,B+20,simétrico
+48774,híbrido,lesoes,B+32,1,747,IL_0031,597,B+32,749,IL_0034,605,B+32,simétrico
+48774,híbrido,posicoes,NewPosAtcCenter,1,844,IL_0207,597,A+50,845,IL_0222,605,A+50,simétrico
+48774,híbrido,posicoes,NewPosAtcMidCenter,1,844,IL_01F0,597,A+48,845,IL_020A,605,A+49,divergente
+48774,híbrido,posicoes,NewPosAtcMidLeft,1,844,IL_01C2,597,A+47,845,IL_01DA,605,A+47,simétrico
+48774,híbrido,posicoes,NewPosAtcMidRight,1,844,IL_01D9,597,A+49,845,IL_01F2,605,A+48,divergente
+48774,híbrido,posicoes,NewPosCenterDefender,1,844,IL_0138,597,A+41,845,IL_014A,605,A+41,simétrico
+48774,híbrido,posicoes,NewPosDefCM,1,844,IL_0166,597,A+43,845,IL_017A,605,A+43,simétrico
+48774,híbrido,posicoes,NewPosLeftDefender,1,844,IL_0121,597,A+40,845,IL_0132,605,A+40,simétrico
+48774,híbrido,posicoes,NewPosMidCenter,1,844,IL_0194,597,A+45,845,IL_01AA,605,A+45,simétrico
+48774,híbrido,posicoes,NewPosMidLeft,1,844,IL_017D,597,A+44,845,IL_0192,605,A+44,simétrico
+48774,híbrido,posicoes,NewPosMidRight,1,844,IL_01AB,597,A+46,845,IL_01C2,605,A+46,simétrico
+48774,híbrido,posicoes,NewPosRightDefender,1,844,IL_014F,597,A+42,845,IL_0162,605,A+42,simétrico
+48774,híbrido,posicoes,NewPosWingBL,1,844,IL_021E,597,A+51,845,IL_023A,605,A+51,simétrico
+48774,híbrido,posicoes,NewPosWingBR,1,844,IL_0235,597,A+52,845,IL_0252,605,A+52,simétrico
+48774,híbrido,posicoes,PosAtacker,1,844,IL_0097,597,A+34,845,IL_00A2,605,A+34,simétrico
+48774,híbrido,posicoes,PosAtcMid,1,844,IL_0080,597,A+33,845,IL_008A,605,A+33,simétrico
+48774,híbrido,posicoes,PosCenterSide,1,844,IL_010A,597,A+39,845,IL_011A,605,A+39,simétrico
+48774,híbrido,posicoes,PosDefMid,1,844,IL_0052,597,A+31,845,IL_005A,605,A+31,simétrico
+48774,híbrido,posicoes,PosDefender,1,844,IL_003B,597,A+30,845,IL_0042,605,A+30,simétrico
+48774,híbrido,posicoes,PosFreeRole,1,844,IL_00C5,597,A+36,845,IL_00D2,605,A+36,simétrico
+48774,híbrido,posicoes,PosGK,1,844,IL_000D,597,A+28,845,IL_0012,605,A+28,simétrico
+48774,híbrido,posicoes,PosLeftSide,1,844,IL_00F3,597,A+38,845,IL_0102,605,A+38,simétrico
+48774,híbrido,posicoes,PosMidfielder,1,844,IL_0069,597,A+32,845,IL_0072,605,A+32,simétrico
+48774,híbrido,posicoes,PosRightSide,1,844,IL_00DC,597,A+37,845,IL_00EA,605,A+37,simétrico
+48774,híbrido,posicoes,PosSweeper,1,844,IL_0024,597,A+29,845,IL_002A,605,A+29,simétrico
+48774,híbrido,posicoes,PosWingBack,1,844,IL_00AE,597,A+35,845,IL_00BA,605,A+35,simétrico
+48774,híbrido,relacoes,H+4,4,747,IL_0136,599,H+4,,,,,só leitura
+48774,híbrido,relacoes,H+8,4,747,IL_012D,599,H+8,,,,,só leitura
+48774,híbrido,relacoes,P+208,4,747,IL_0124,599,P+208,,,,,só leitura
+48774,híbrido,relacoes,referencePtr,4,1331,IL_0033,599,E+0,1332,IL_0048,603,E+0,simétrico
+48774,híbrido,relacoes,type1,1,1331,IL_000B,597,E+4,1332,IL_000E,605,E+4,simétrico
+48774,híbrido,relacoes,type3,1,1331,IL_0019,597,E+6,1332,IL_0022,605,E+6,simétrico
+48774,híbrido,relacoes,value,1,1331,IL_0027,597,E+7,1332,IL_0036,605,E+7,simétrico
+52395,comum,lesoes,B+32,1,747,IL_0031,597,B+32,749,IL_0034,605,B+32,simétrico
+52395,comum,lesoes,B+20,1,747,IL_0058,597,B+20,749,IL_005C,605,B+20,simétrico
+52395,comum,Player,primeiro,4,761,IL_0012,599,P+280,749,IL_00E6,603,P+280,simétrico
+52395,comum,Player,sobrenome,4,762,IL_0012,599,P+284,749,IL_00FE,603,P+284,simétrico
+52395,comum,Player,comum,4,763,IL_0012,599,P+288,749,IL_0116,603,P+288,simétrico
+52395,comum,Player,país,4,747,IL_0250,599,P+316,749,IL_012E,603,P+316,simétrico
+52395,comum,PlayerInfo,PrefMoves,8,715,IL_02DA,601,P+208,716,IL_03C7,602,P+208,simétrico
+52395,comum,PlayerInfo,Fitness,2,715,IL_0280,598,P+8,716,IL_034F,604,P+8,simétrico
+52395,comum,PlayerInfo,MatchEx,2,715,IL_026E,598,P+10,716,IL_0337,604,P+10,simétrico
+52395,comum,PlayerInfo,Jadeness,2,715,IL_025C,598,P+12,716,IL_031F,604,P+12,simétrico
+52395,comum,PlayerInfo,HomeRep,2,715,IL_024A,598,P+14,716,IL_0307,604,P+14,simétrico
+52395,comum,PlayerInfo,CurRep,2,715,IL_0238,598,P+16,716,IL_02EF,604,P+16,simétrico
+52395,comum,PlayerInfo,WorldRep,2,715,IL_0226,598,P+18,716,IL_02D7,604,P+18,simétrico
+52395,comum,PlayerInfo,Ca,2,715,IL_01DE,598,P+20,716,IL_0277,604,P+20,simétrico
+52395,comum,PlayerInfo,Pa,2,715,IL_01F0,598,P+22,716,IL_028F,604,P+22,simétrico
+52395,comum,PlayerInfo,Peso,2,715,IL_0214,598,P+28,716,IL_02BF,604,P+28,simétrico
+52395,comum,PlayerInfo,Altura,2,715,IL_0202,598,P+30,716,IL_02A7,604,P+30,simétrico
+52395,comum,PlayerInfo,Morale,1,715,IL_01CC,597,P+72,716,IL_025F,605,P+72,simétrico
+52395,comum,PlayerInfo,Value,4,715,IL_02C8,599,P+36,716,IL_03AF,603,P+36,simétrico
+52395,comum,PlayerInfo,AskValue,4,715,IL_02B6,599,P+40,716,IL_0397,603,P+40,simétrico
+52395,comum,PlayerInfo,DiaMesNasc,2,715,IL_0292,598,P+308,716,IL_0367,604,P+308,simétrico
+52395,comum,PlayerInfo,AnoNasc,2,715,IL_02A4,598,P+310,716,IL_037F,604,P+310,simétrico
+52395,comum,PlayerInfo,IntCaps,1,715,IL_0184,597,P+327,716,IL_01FF,605,P+327,simétrico
+52395,comum,PlayerInfo,IntGoals,1,715,IL_0196,597,P+329,716,IL_0217,605,P+329,simétrico
+52395,comum,PlayerInfo,SubCaps,1,715,IL_01A8,597,P+328,716,IL_022F,605,P+328,simétrico
+52395,comum,PlayerInfo,SubGoals,1,715,IL_01BA,597,P+330,716,IL_0247,605,P+330,simétrico
+52395,comum,Personalidade Player,Adaptability,1,672,IL_000F,597,S+28,673,IL_0012,605,S+28,simétrico
+52395,comum,Personalidade Player,Ambition,1,672,IL_0021,597,S+29,673,IL_002A,605,S+29,simétrico
+52395,comum,Personalidade Player,Loyalty,1,672,IL_0045,597,S+30,673,IL_005A,605,S+30,simétrico
+52395,comum,Personalidade Player,Pressure,1,672,IL_0057,597,S+31,673,IL_0072,605,S+31,simétrico
+52395,comum,Personalidade Player,Professional,1,672,IL_0069,597,S+32,673,IL_008A,605,S+32,simétrico
+52395,comum,Personalidade Player,Sportmanship,1,672,IL_007B,597,S+33,673,IL_00A2,605,S+33,simétrico
+52395,comum,Personalidade Player,Temperament,1,672,IL_008D,597,S+34,673,IL_00BA,605,S+34,simétrico
+52395,comum,Personalidade Player,Controversy,1,672,IL_0033,597,S+35,673,IL_0042,605,S+35,simétrico
+52395,comum,atributos,GkHandling,1,958,IL_000D,597,A+64,959,IL_0012,605,A+64,simétrico
+52395,comum,atributos,GkAerialAbility,1,958,IL_0024,597,A+65,959,IL_002A,605,A+65,simétrico
+52395,comum,atributos,GkCmdOfArea,1,958,IL_003B,597,A+66,959,IL_0042,605,A+66,simétrico
+52395,comum,atributos,GkCommunication,1,958,IL_0052,597,A+67,959,IL_005A,605,A+67,simétrico
+52395,comum,atributos,GkKicking,1,958,IL_0069,597,A+68,959,IL_0072,605,A+68,simétrico
+52395,comum,atributos,GkThrowing,1,958,IL_0080,597,A+69,959,IL_008A,605,A+69,simétrico
+52395,comum,atributos,GkEccentricity,1,958,IL_0097,597,A+85,959,IL_00A2,605,A+85,simétrico
+52395,comum,atributos,GkRushingOut,1,958,IL_00AE,597,A+86,959,IL_00BA,605,A+86,simétrico
+52395,comum,atributos,GkTendencyToPunch,1,958,IL_00C5,597,A+87,959,IL_00D2,605,A+87,simétrico
+52395,comum,atributos,GkReflexes,1,958,IL_00DC,597,A+75,959,IL_00EA,605,A+75,simétrico
+52395,comum,atributos,GkOneOnOnes,1,958,IL_00F3,597,A+73,959,IL_0102,605,A+73,simétrico
+52395,comum,atributos,Crossing,1,958,IL_010A,597,A+53,959,IL_011A,605,A+53,simétrico
+52395,comum,atributos,Dribling,1,958,IL_0121,597,A+54,959,IL_0132,605,A+54,simétrico
+52395,comum,atributos,Finishing,1,958,IL_0138,597,A+55,959,IL_014A,605,A+55,simétrico
+52395,comum,atributos,Heading,1,958,IL_014F,597,A+56,959,IL_0162,605,A+56,simétrico
+52395,comum,atributos,LongShots,1,958,IL_0166,597,A+57,959,IL_017A,605,A+57,simétrico
+52395,comum,atributos,Marking,1,958,IL_017D,597,A+58,959,IL_0192,605,A+58,simétrico
+52395,comum,atributos,OffTheBall,1,958,IL_0194,597,A+59,959,IL_01AA,605,A+59,simétrico
+52395,comum,atributos,Passing,1,958,IL_01AB,597,A+60,959,IL_01C2,605,A+60,simétrico
+52395,comum,atributos,Penalty,1,958,IL_01C2,597,A+61,959,IL_01DA,605,A+61,simétrico
+52395,comum,atributos,Tackling,1,958,IL_01D9,597,A+62,959,IL_01F2,605,A+62,simétrico
+52395,comum,atributos,Creativity,1,958,IL_01F0,597,A+63,959,IL_020A,605,A+63,simétrico
+52395,comum,atributos,Anticipation,1,958,IL_0207,597,A+71,959,IL_0222,605,A+71,simétrico
+52395,comum,atributos,Decision,1,958,IL_021E,597,A+72,959,IL_023A,605,A+72,simétrico
+52395,comum,atributos,Positioning,1,958,IL_0235,597,A+74,959,IL_0252,605,A+74,simétrico
+52395,comum,atributos,FirstTouch,1,958,IL_024C,597,A+76,959,IL_026A,605,A+76,simétrico
+52395,comum,atributos,Technique,1,958,IL_0263,597,A+77,959,IL_0282,605,A+77,simétrico
+52395,comum,atributos,LeftFoot,1,958,IL_027A,597,A+78,959,IL_029A,605,A+78,simétrico
+52395,comum,atributos,RightFoot,1,958,IL_0291,597,A+79,959,IL_02B2,605,A+79,simétrico
+52395,comum,atributos,Flair,1,958,IL_02A8,597,A+80,959,IL_02CA,605,A+80,simétrico
+52395,comum,atributos,Corner,1,958,IL_02BF,597,A+81,959,IL_02E2,605,A+81,simétrico
+52395,comum,atributos,TeamWork,1,958,IL_02D6,597,A+82,959,IL_02FA,605,A+82,simétrico
+52395,comum,atributos,WorkRate,1,958,IL_02ED,597,A+83,959,IL_0312,605,A+83,simétrico
+52395,comum,atributos,LongThrows,1,958,IL_0304,597,A+84,959,IL_032A,605,A+84,simétrico
+52395,comum,atributos,Acceleration,1,958,IL_031B,597,A+88,959,IL_0342,605,A+88,simétrico
+52395,comum,atributos,SetPieces,1,958,IL_0332,597,A+89,959,IL_035A,605,A+89,simétrico
+52395,comum,atributos,Strength,1,958,IL_0349,597,A+90,959,IL_0372,605,A+90,simétrico
+52395,comum,atributos,Stamia,1,958,IL_0360,597,A+91,959,IL_038A,605,A+91,simétrico
+52395,comum,atributos,Pace,1,958,IL_0377,597,A+92,959,IL_03A2,605,A+92,simétrico
+52395,comum,atributos,Jumping,1,958,IL_038E,597,A+93,959,IL_03BA,605,A+93,simétrico
+52395,comum,atributos,Influence,1,958,IL_03A5,597,A+94,959,IL_03D2,605,A+94,simétrico
+52395,comum,atributos,Dirtiness,1,958,IL_03BC,597,A+95,959,IL_03EA,605,A+95,simétrico
+52395,comum,atributos,Balance,1,958,IL_03D3,597,A+96,959,IL_0402,605,A+96,simétrico
+52395,comum,atributos,Bravery,1,958,IL_03EA,597,A+97,959,IL_041A,605,A+97,simétrico
+52395,comum,atributos,Consistency,1,958,IL_0401,597,A+98,959,IL_0432,605,A+98,simétrico
+52395,comum,atributos,Aggression,1,958,IL_0418,597,A+99,959,IL_044A,605,A+99,simétrico
+52395,comum,atributos,Agility,1,958,IL_042F,597,A+100,959,IL_0462,605,A+100,simétrico
+52395,comum,atributos,ImpMatch,1,958,IL_0446,597,A+101,959,IL_047A,605,A+101,simétrico
+52395,comum,atributos,InjuryProne,1,958,IL_045D,597,A+102,959,IL_0492,605,A+102,simétrico
+52395,comum,atributos,Versatility,1,958,IL_0474,597,A+103,959,IL_04AA,605,A+103,simétrico
+52395,comum,atributos,NaturalFitness,1,958,IL_048B,597,A+104,959,IL_04C2,605,A+104,simétrico
+52395,comum,atributos,Determination,1,958,IL_04A2,597,A+105,959,IL_04DA,605,A+105,simétrico
+52395,comum,atributos,Composure,1,958,IL_04B9,597,A+106,959,IL_04F2,605,A+106,simétrico
+52395,comum,atributos,Concentration,1,958,IL_04D0,597,A+107,959,IL_050A,605,A+107,simétrico
+52395,comum,posicoes,PosGK,1,844,IL_000D,597,A+28,845,IL_0012,605,A+28,simétrico
+52395,comum,posicoes,PosSweeper,1,844,IL_0024,597,A+29,845,IL_002A,605,A+29,simétrico
+52395,comum,posicoes,PosDefender,1,844,IL_003B,597,A+30,845,IL_0042,605,A+30,simétrico
+52395,comum,posicoes,PosDefMid,1,844,IL_0052,597,A+31,845,IL_005A,605,A+31,simétrico
+52395,comum,posicoes,PosMidfielder,1,844,IL_0069,597,A+32,845,IL_0072,605,A+32,simétrico
+52395,comum,posicoes,PosAtcMid,1,844,IL_0080,597,A+33,845,IL_008A,605,A+33,simétrico
+52395,comum,posicoes,PosAtacker,1,844,IL_0097,597,A+34,845,IL_00A2,605,A+34,simétrico
+52395,comum,posicoes,PosWingBack,1,844,IL_00AE,597,A+35,845,IL_00BA,605,A+35,simétrico
+52395,comum,posicoes,PosFreeRole,1,844,IL_00C5,597,A+36,845,IL_00D2,605,A+36,simétrico
+52395,comum,posicoes,PosRightSide,1,844,IL_00DC,597,A+37,845,IL_00EA,605,A+37,simétrico
+52395,comum,posicoes,PosLeftSide,1,844,IL_00F3,597,A+38,845,IL_0102,605,A+38,simétrico
+52395,comum,posicoes,PosCenterSide,1,844,IL_010A,597,A+39,845,IL_011A,605,A+39,simétrico
+52395,comum,posicoes,NewPosLeftDefender,1,844,IL_0121,597,A+40,845,IL_0132,605,A+40,simétrico
+52395,comum,posicoes,NewPosCenterDefender,1,844,IL_0138,597,A+41,845,IL_014A,605,A+41,simétrico
+52395,comum,posicoes,NewPosRightDefender,1,844,IL_014F,597,A+42,845,IL_0162,605,A+42,simétrico
+52395,comum,posicoes,NewPosDefCM,1,844,IL_0166,597,A+43,845,IL_017A,605,A+43,simétrico
+52395,comum,posicoes,NewPosMidLeft,1,844,IL_017D,597,A+44,845,IL_0192,605,A+44,simétrico
+52395,comum,posicoes,NewPosMidCenter,1,844,IL_0194,597,A+45,845,IL_01AA,605,A+45,simétrico
+52395,comum,posicoes,NewPosMidRight,1,844,IL_01AB,597,A+46,845,IL_01C2,605,A+46,simétrico
+52395,comum,posicoes,NewPosAtcMidLeft,1,844,IL_01C2,597,A+47,845,IL_01DA,605,A+47,simétrico
+52395,comum,posicoes,NewPosAtcMidRight,1,844,IL_01D9,597,A+49,845,IL_01F2,605,A+48,divergente
+52395,comum,posicoes,NewPosAtcMidCenter,1,844,IL_01F0,597,A+48,845,IL_020A,605,A+49,divergente
+52395,comum,posicoes,NewPosAtcCenter,1,844,IL_0207,597,A+50,845,IL_0222,605,A+50,simétrico
+52395,comum,posicoes,NewPosWingBL,1,844,IL_021E,597,A+51,845,IL_023A,605,A+51,simétrico
+52395,comum,posicoes,NewPosWingBR,1,844,IL_0235,597,A+52,845,IL_0252,605,A+52,simétrico
+52395,comum,Contrato Player,apearsBonus,4,356,IL_0015,599,C+72,357,IL_0012,603,C+72,simétrico
+52395,comum,Contrato Player,cleanSheetBonus,4,356,IL_0027,599,C+80,357,IL_002A,603,C+80,simétrico
+52395,comum,Contrato Player,salario,4,356,IL_005D,599,C+16,357,IL_0042,603,C+16,simétrico
+52395,comum,Contrato Player,squadNumber,1,356,IL_006F,597,C+49,357,IL_005A,605,C+49,simétrico
+52395,comum,Contrato Player,squadStatus,1,356,IL_0081,597,C+37,357,IL_0072,605,C+37,simétrico
+52395,comum,Contrato Player,transfLoanStatus,1,356,IL_0093,597,C+39,357,IL_008A,605,C+39,simétrico
+52395,comum,Contrato Player,unhappy,8,356,IL_00A5,601,C+40,357,IL_00A2,602,C+40,simétrico
+52395,comum,Contrato Player,happiness,1,356,IL_00B7,597,C+48,357,IL_00BA,605,C+48,simétrico
+52395,comum,Contrato Player,dataFimAno,2,356,IL_00C9,598,C+34,357,IL_00D2,604,C+34,simétrico
+52395,comum,Contrato Player,dataFimDM,2,356,IL_00DB,598,C+32,357,IL_00EA,604,C+32,simétrico
+52395,comum,Contrato Player,dataInicioAno,2,356,IL_00ED,598,C+26,357,IL_0102,604,C+26,simétrico
+52395,comum,Contrato Player,dataInicioDM,2,356,IL_00FF,598,C+24,357,IL_011A,604,C+24,simétrico
+52395,comum,LoanContract,salario,4,363,IL_0046,599,L+16,364,IL_0012,603,L+16,simétrico
+52395,comum,LoanContract,dataFimAno,2,363,IL_006A,598,L+34,364,IL_002A,604,L+34,simétrico
+52395,comum,LoanContract,dataFimDM,2,363,IL_007C,598,L+32,364,IL_0042,604,L+32,simétrico
+52395,comum,LoanContract,dataInicioAno,2,363,IL_008E,598,L+26,364,IL_005A,604,L+26,simétrico
+52395,comum,LoanContract,dataInicioDM,2,363,IL_00A0,598,L+24,364,IL_0072,604,L+24,simétrico
+52395,comum,LoanContract,agreedPrice,4,363,IL_0058,599,L+56,364,IL_008A,603,L+56,simétrico
+52395,comum,Player,ID,4,747,IL_007C,599,P+256,,,,,só leitura
+52395,comum,Contrato Player,cPointer,4,356,IL_0039,599,C+8,,,,,só leitura
+52395,comum,Contrato Player,pPointer,4,356,IL_004B,599,C+4,,,,,só leitura
+52395,comum,LoanContract,cPointer,4,363,IL_0022,599,L+8,,,,,só leitura
+52395,comum,LoanContract,pPointer,4,363,IL_0034,599,L+4,,,,,só leitura
+52395,comum,relacoes,P+444,4,747,IL_0186,599,P+444,,,,,só leitura
+52395,comum,relacoes,H+8,4,747,IL_018F,599,H+8,,,,,só leitura
+52395,comum,relacoes,H+4,4,747,IL_0199,599,H+4,,,,,só leitura
+52395,comum,relacoes,type1,1,1331,IL_000B,597,E+4,1332,IL_000E,605,E+4,simétrico
+52395,comum,relacoes,type3,1,1331,IL_0019,597,E+6,1332,IL_0022,605,E+6,simétrico
+52395,comum,relacoes,value,1,1331,IL_0027,597,E+7,1332,IL_0036,605,E+7,simétrico
+52395,comum,relacoes,referencePtr,4,1331,IL_0033,599,E+0,1332,IL_0048,603,E+0,simétrico
+52395,híbrido,Coach,ID,4,1232,IL_0252,599,P+20,,,,,só leitura
+52395,híbrido,Coach,anoNasc,2,1232,IL_02AC,598,P+74,1233,IL_00AB,604,P+74,simétrico
+52395,híbrido,Coach,ca,2,1232,IL_0043,598,P-38,,,,,só leitura
+52395,híbrido,Coach,comum,4,1232,IL_0288,599,P+52,1233,IL_007B,603,P+52,simétrico
+52395,híbrido,Coach,curRep,2,1232,IL_0079,598,P-42,,,,,só leitura
+52395,híbrido,Coach,diaMesNasc,2,1232,IL_02BE,598,P+72,1233,IL_00C3,604,P+72,simétrico
+52395,híbrido,Coach,homeRep,2,1232,IL_0067,598,P-44,,,,,só leitura
+52395,híbrido,Coach,intCaps,1,1232,IL_02D0,597,P+91,1233,IL_00DB,605,P+91,simétrico
+52395,híbrido,Coach,intGoals,1,1232,IL_02E2,597,P+93,1233,IL_00F3,605,P+93,simétrico
+52395,híbrido,Coach,pa,2,1232,IL_0055,598,P-36,,,,,só leitura
+52395,híbrido,Coach,país,4,1232,IL_029A,599,P+80,1233,IL_0093,603,P+80,simétrico
+52395,híbrido,Coach,primeiro,4,1232,IL_0264,599,P+44,1233,IL_004B,603,P+44,simétrico
+52395,híbrido,Coach,sobrenome,4,1232,IL_0276,599,P+48,1233,IL_0063,603,P+48,simétrico
+52395,híbrido,Coach,subCaps,1,1232,IL_02F4,597,P+92,1233,IL_0123,605,P+92,simétrico
+52395,híbrido,Coach,subGoals,1,1232,IL_0306,597,P+94,1233,IL_010B,605,P+94,simétrico
+52395,híbrido,Coach,worldRep,2,1232,IL_008B,598,P-40,,,,,só leitura
+52395,híbrido,CoachAttributes,coachAttackTrend,1,1315,IL_000F,597,T+28,1316,IL_0012,605,T+28,simétrico
+52395,híbrido,CoachAttributes,coachAttacking,1,1315,IL_0273,597,T+62,1316,IL_0342,605,T+62,simétrico
+52395,híbrido,CoachAttributes,coachBusiness,1,1315,IL_0021,597,T+29,1316,IL_002A,605,T+29,simétrico
+52395,híbrido,CoachAttributes,coachBuyingPlayer,1,1315,IL_010B,597,T+42,1316,IL_0162,605,T+42,simétrico
+52395,híbrido,CoachAttributes,coachDefending,1,1315,IL_0285,597,T+63,1316,IL_035A,605,T+63,simétrico
+52395,híbrido,CoachAttributes,coachDepth,1,1315,IL_0165,597,T+47,1316,IL_01DA,605,T+47,simétrico
+52395,híbrido,CoachAttributes,coachDetermination,1,1315,IL_00F9,597,T+41,1316,IL_014A,605,T+41,simétrico
+52395,híbrido,CoachAttributes,coachDirectness,1,1315,IL_0045,597,T+31,1316,IL_005A,605,T+31,simétrico
+52395,híbrido,CoachAttributes,coachDiscipline,1,1315,IL_0057,597,T+32,1316,IL_0072,605,T+32,simétrico
+52395,híbrido,CoachAttributes,coachFitness,1,1315,IL_0297,597,T+64,1316,IL_0372,605,T+64,simétrico
+52395,híbrido,CoachAttributes,coachFlamboyancy,1,1315,IL_0177,597,T+48,1316,IL_01F2,605,T+48,simétrico
+52395,híbrido,CoachAttributes,coachFlexibility,1,1315,IL_0189,597,T+49,1316,IL_020A,605,T+49,simétrico
+52395,híbrido,CoachAttributes,coachFreeRoles,1,1315,IL_0069,597,T+33,1316,IL_008A,605,T+33,simétrico
+52395,híbrido,CoachAttributes,coachGoalkeepers,1,1315,IL_01F5,597,T+55,1316,IL_029A,605,T+55,simétrico
+52395,híbrido,CoachAttributes,coachInterference,1,1315,IL_007B,597,T+34,1316,IL_00A2,605,T+34,simétrico
+52395,híbrido,CoachAttributes,coachJudgingCA,1,1315,IL_0207,597,T+56,1316,IL_02B2,605,T+56,simétrico
+52395,híbrido,CoachAttributes,coachJudgingPA,1,1315,IL_0219,597,T+57,1316,IL_02CA,605,T+57,simétrico
+52395,híbrido,CoachAttributes,coachManHandle,1,1315,IL_022B,597,T+58,1316,IL_02E2,605,T+58,simétrico
+52395,híbrido,CoachAttributes,coachMarking,1,1315,IL_008D,597,T+35,1316,IL_00BA,605,T+35,simétrico
+52395,híbrido,CoachAttributes,coachMental,1,1315,IL_02A9,597,T+65,1316,IL_038A,605,T+65,simétrico
+52395,híbrido,CoachAttributes,coachMindGames,1,1315,IL_011D,597,T+43,1316,IL_017A,605,T+43,simétrico
+52395,híbrido,CoachAttributes,coachMotivating,1,1315,IL_023D,597,T+59,1316,IL_02FA,605,T+59,simétrico
+52395,híbrido,CoachAttributes,coachOffside,1,1315,IL_009F,597,T+36,1316,IL_00D2,605,T+36,simétrico
+52395,híbrido,CoachAttributes,coachOutfield,1,1315,IL_01E3,597,T+54,1316,IL_0282,605,T+54,simétrico
+52395,híbrido,CoachAttributes,coachPatience,1,1315,IL_00B1,597,T+37,1316,IL_00EA,605,T+37,simétrico
+52395,híbrido,CoachAttributes,coachPhysio,1,1315,IL_024F,597,T+60,1316,IL_0312,605,T+60,simétrico
+52395,híbrido,CoachAttributes,coachPlaymaker,1,1315,IL_0141,597,T+45,1316,IL_01AA,605,T+45,simétrico
+52395,híbrido,CoachAttributes,coachPressing,1,1315,IL_00C3,597,T+38,1316,IL_0102,605,T+38,simétrico
+52395,híbrido,CoachAttributes,coachResources,1,1315,IL_00D5,597,T+39,1316,IL_011A,605,T+39,simétrico
+52395,híbrido,CoachAttributes,coachRotation,1,1315,IL_01AD,597,T+51,1316,IL_023A,605,T+51,simétrico
+52395,híbrido,CoachAttributes,coachSittingBack,1,1315,IL_012F,597,T+44,1316,IL_0192,605,T+44,simétrico
+52395,híbrido,CoachAttributes,coachTactical,1,1315,IL_02CD,597,T+67,1316,IL_03BA,605,T+67,simétrico
+52395,híbrido,CoachAttributes,coachTactics,1,1315,IL_0261,597,T+61,1316,IL_032A,605,T+61,simétrico
+52395,híbrido,CoachAttributes,coachTechnical,1,1315,IL_02BB,597,T+66,1316,IL_03A2,605,T+66,simétrico
+52395,híbrido,CoachAttributes,coachTechnique,1,1315,IL_0033,597,T+30,1316,IL_0042,605,T+30,simétrico
+52395,híbrido,CoachAttributes,coachTempo,1,1315,IL_01BF,597,T+52,1316,IL_0252,605,T+52,simétrico
+52395,híbrido,CoachAttributes,coachTrainHard,1,1315,IL_019B,597,T+50,1316,IL_0222,605,T+50,simétrico
+52395,híbrido,CoachAttributes,coachUseOfSubs,1,1315,IL_0153,597,T+46,1316,IL_01C2,605,T+46,simétrico
+52395,híbrido,CoachAttributes,coachWidth,1,1315,IL_01D1,597,T+53,1316,IL_026A,605,T+53,simétrico
+52395,híbrido,CoachAttributes,coachYoungsters,1,1315,IL_00E7,597,T+40,1316,IL_0132,605,T+40,simétrico
+52395,híbrido,Contrato Coach,apearsBonus,4,356,IL_0015,599,C+72,357,IL_0012,603,C+72,simétrico
+52395,híbrido,Contrato Coach,cPointer,4,356,IL_0039,599,C+8,,,,,só leitura
+52395,híbrido,Contrato Coach,cleanSheetBonus,4,356,IL_0027,599,C+80,357,IL_002A,603,C+80,simétrico
+52395,híbrido,Contrato Coach,contrato,4,1181,IL_0015,599,R+0,,,,,só leitura
+52395,híbrido,Contrato Coach,dataFimAno,2,356,IL_00C9,598,C+34,357,IL_00D2,604,C+34,simétrico
+52395,híbrido,Contrato Coach,dataFimDM,2,356,IL_00DB,598,C+32,357,IL_00EA,604,C+32,simétrico
+52395,híbrido,Contrato Coach,dataInicioAno,2,356,IL_00ED,598,C+26,357,IL_0102,604,C+26,simétrico
+52395,híbrido,Contrato Coach,dataInicioDM,2,356,IL_00FF,598,C+24,357,IL_011A,604,C+24,simétrico
+52395,híbrido,Contrato Coach,happiness,1,356,IL_00B7,597,C+48,357,IL_00BA,605,C+48,simétrico
+52395,híbrido,Contrato Coach,pPointer,4,356,IL_004B,599,C+4,,,,,só leitura
+52395,híbrido,Contrato Coach,salario,4,356,IL_005D,599,C+16,357,IL_0042,603,C+16,simétrico
+52395,híbrido,Contrato Coach,squadNumber,1,356,IL_006F,597,C+49,357,IL_005A,605,C+49,simétrico
+52395,híbrido,Contrato Coach,squadStatus,1,356,IL_0081,597,C+37,357,IL_0072,605,C+37,simétrico
+52395,híbrido,Contrato Coach,transfLoanStatus,1,356,IL_0093,597,C+39,357,IL_008A,605,C+39,simétrico
+52395,híbrido,Contrato Coach,unhappy,8,356,IL_00A5,601,C+40,357,IL_00A2,602,C+40,simétrico
+52395,híbrido,Contrato Player,apearsBonus,4,356,IL_0015,599,C+72,357,IL_0012,603,C+72,simétrico
+52395,híbrido,Contrato Player,cPointer,4,356,IL_0039,599,C+8,,,,,só leitura
+52395,híbrido,Contrato Player,cleanSheetBonus,4,356,IL_0027,599,C+80,357,IL_002A,603,C+80,simétrico
+52395,híbrido,Contrato Player,contrato,4,1181,IL_0015,599,R+0,,,,,só leitura
+52395,híbrido,Contrato Player,dataFimAno,2,356,IL_00C9,598,C+34,357,IL_00D2,604,C+34,simétrico
+52395,híbrido,Contrato Player,dataFimDM,2,356,IL_00DB,598,C+32,357,IL_00EA,604,C+32,simétrico
+52395,híbrido,Contrato Player,dataInicioAno,2,356,IL_00ED,598,C+26,357,IL_0102,604,C+26,simétrico
+52395,híbrido,Contrato Player,dataInicioDM,2,356,IL_00FF,598,C+24,357,IL_011A,604,C+24,simétrico
+52395,híbrido,Contrato Player,happiness,1,356,IL_00B7,597,C+48,357,IL_00BA,605,C+48,simétrico
+52395,híbrido,Contrato Player,pPointer,4,356,IL_004B,599,C+4,,,,,só leitura
+52395,híbrido,Contrato Player,salario,4,356,IL_005D,599,C+16,357,IL_0042,603,C+16,simétrico
+52395,híbrido,Contrato Player,squadNumber,1,356,IL_006F,597,C+49,357,IL_005A,605,C+49,simétrico
+52395,híbrido,Contrato Player,squadStatus,1,356,IL_0081,597,C+37,357,IL_0072,605,C+37,simétrico
+52395,híbrido,Contrato Player,transfLoanStatus,1,356,IL_0093,597,C+39,357,IL_008A,605,C+39,simétrico
+52395,híbrido,Contrato Player,unhappy,8,356,IL_00A5,601,C+40,357,IL_00A2,602,C+40,simétrico
+52395,híbrido,Personalidade Coach,Adaptability,1,672,IL_000F,597,S+28,673,IL_0012,605,S+28,simétrico
+52395,híbrido,Personalidade Coach,Ambition,1,672,IL_0021,597,S+29,673,IL_002A,605,S+29,simétrico
+52395,híbrido,Personalidade Coach,Controversy,1,672,IL_0033,597,S+35,673,IL_0042,605,S+35,simétrico
+52395,híbrido,Personalidade Coach,Loyalty,1,672,IL_0045,597,S+30,673,IL_005A,605,S+30,simétrico
+52395,híbrido,Personalidade Coach,Pressure,1,672,IL_0057,597,S+31,673,IL_0072,605,S+31,simétrico
+52395,híbrido,Personalidade Coach,Professional,1,672,IL_0069,597,S+32,673,IL_008A,605,S+32,simétrico
+52395,híbrido,Personalidade Coach,Sportmanship,1,672,IL_007B,597,S+33,673,IL_00A2,605,S+33,simétrico
+52395,híbrido,Personalidade Coach,Temperament,1,672,IL_008D,597,S+34,673,IL_00BA,605,S+34,simétrico
+52395,híbrido,Personalidade Player,Adaptability,1,672,IL_000F,597,S+28,673,IL_0012,605,S+28,simétrico
+52395,híbrido,Personalidade Player,Ambition,1,672,IL_0021,597,S+29,673,IL_002A,605,S+29,simétrico
+52395,híbrido,Personalidade Player,Controversy,1,672,IL_0033,597,S+35,673,IL_0042,605,S+35,simétrico
+52395,híbrido,Personalidade Player,Loyalty,1,672,IL_0045,597,S+30,673,IL_005A,605,S+30,simétrico
+52395,híbrido,Personalidade Player,Pressure,1,672,IL_0057,597,S+31,673,IL_0072,605,S+31,simétrico
+52395,híbrido,Personalidade Player,Professional,1,672,IL_0069,597,S+32,673,IL_008A,605,S+32,simétrico
+52395,híbrido,Personalidade Player,Sportmanship,1,672,IL_007B,597,S+33,673,IL_00A2,605,S+33,simétrico
+52395,híbrido,Personalidade Player,Temperament,1,672,IL_008D,597,S+34,673,IL_00BA,605,S+34,simétrico
+52395,híbrido,Player,ID,4,747,IL_01BE,599,P+20,,,,,só leitura
+52395,híbrido,Player,ID preliminar,4,747,IL_007C,599,P+256,,,,,só leitura
+52395,híbrido,Player,comum,4,747,IL_01F4,599,P+52,749,IL_0116,603,P+288,divergente
+52395,híbrido,Player,país,4,747,IL_0206,599,P+80,749,IL_012E,603,P+316,divergente
+52395,híbrido,Player,primeiro,4,747,IL_01D0,599,P+44,749,IL_00E6,603,P+280,divergente
+52395,híbrido,Player,sobrenome,4,747,IL_01E2,599,P+48,749,IL_00FE,603,P+284,divergente
+52395,híbrido,PlayerInfo,Altura,2,715,IL_003F,598,P-262,716,IL_004E,604,P-262,simétrico
+52395,híbrido,PlayerInfo,AnoNasc,2,715,IL_00E1,598,P+74,716,IL_0126,604,P+74,simétrico
+52395,híbrido,PlayerInfo,AskValue,4,715,IL_00F3,599,P-252,716,IL_013E,603,P-252,simétrico
+52395,híbrido,PlayerInfo,Ca,2,715,IL_001B,598,P-272,716,IL_001E,604,P-272,simétrico
+52395,híbrido,PlayerInfo,CurRep,2,715,IL_0075,598,P-276,716,IL_0096,604,P-276,simétrico
+52395,híbrido,PlayerInfo,DiaMesNasc,2,715,IL_00CF,598,P+72,716,IL_010E,604,P+72,simétrico
+52395,híbrido,PlayerInfo,Fitness,2,715,IL_00BD,598,P-284,716,IL_00F6,604,P-284,simétrico
+52395,híbrido,PlayerInfo,HomeRep,2,715,IL_0063,598,P-278,716,IL_007E,604,P-278,simétrico
+52395,híbrido,PlayerInfo,IntCaps,1,715,IL_0129,597,P+91,716,IL_0186,605,P+91,simétrico
+52395,híbrido,PlayerInfo,IntGoals,1,715,IL_013B,597,P+93,716,IL_019E,605,P+93,simétrico
+52395,híbrido,PlayerInfo,Jadeness,2,715,IL_0099,598,P-280,716,IL_00C6,604,P-280,simétrico
+52395,híbrido,PlayerInfo,MatchEx,2,715,IL_00AB,598,P-282,716,IL_00DE,604,P-282,simétrico
+52395,híbrido,PlayerInfo,Morale,1,715,IL_0171,597,P-220,716,IL_01E6,605,P-220,simétrico
+52395,híbrido,PlayerInfo,Pa,2,715,IL_002D,598,P-270,716,IL_0036,604,P-270,simétrico
+52395,híbrido,PlayerInfo,Peso,2,715,IL_0051,598,P-264,716,IL_0066,604,P-264,simétrico
+52395,híbrido,PlayerInfo,PrefMoves,8,715,IL_0117,601,P-84,716,IL_016E,602,P-84,simétrico
+52395,híbrido,PlayerInfo,SubCaps,1,715,IL_014D,597,P+92,716,IL_01B6,605,P+92,simétrico
+52395,híbrido,PlayerInfo,SubGoals,1,715,IL_015F,597,P+94,716,IL_01CE,605,P+94,simétrico
+52395,híbrido,PlayerInfo,Value,4,715,IL_0105,599,P-256,716,IL_0156,603,P-256,simétrico
+52395,híbrido,PlayerInfo,WorldRep,2,715,IL_0087,598,P-274,716,IL_00AE,604,P-274,simétrico
+52395,híbrido,atributos,Acceleration,1,958,IL_031B,597,A+88,959,IL_0342,605,A+88,simétrico
+52395,híbrido,atributos,Aggression,1,958,IL_0418,597,A+99,959,IL_044A,605,A+99,simétrico
+52395,híbrido,atributos,Agility,1,958,IL_042F,597,A+100,959,IL_0462,605,A+100,simétrico
+52395,híbrido,atributos,Anticipation,1,958,IL_0207,597,A+71,959,IL_0222,605,A+71,simétrico
+52395,híbrido,atributos,Balance,1,958,IL_03D3,597,A+96,959,IL_0402,605,A+96,simétrico
+52395,híbrido,atributos,Bravery,1,958,IL_03EA,597,A+97,959,IL_041A,605,A+97,simétrico
+52395,híbrido,atributos,Composure,1,958,IL_04B9,597,A+106,959,IL_04F2,605,A+106,simétrico
+52395,híbrido,atributos,Concentration,1,958,IL_04D0,597,A+107,959,IL_050A,605,A+107,simétrico
+52395,híbrido,atributos,Consistency,1,958,IL_0401,597,A+98,959,IL_0432,605,A+98,simétrico
+52395,híbrido,atributos,Corner,1,958,IL_02BF,597,A+81,959,IL_02E2,605,A+81,simétrico
+52395,híbrido,atributos,Creativity,1,958,IL_01F0,597,A+63,959,IL_020A,605,A+63,simétrico
+52395,híbrido,atributos,Crossing,1,958,IL_010A,597,A+53,959,IL_011A,605,A+53,simétrico
+52395,híbrido,atributos,Decision,1,958,IL_021E,597,A+72,959,IL_023A,605,A+72,simétrico
+52395,híbrido,atributos,Determination,1,958,IL_04A2,597,A+105,959,IL_04DA,605,A+105,simétrico
+52395,híbrido,atributos,Dirtiness,1,958,IL_03BC,597,A+95,959,IL_03EA,605,A+95,simétrico
+52395,híbrido,atributos,Dribling,1,958,IL_0121,597,A+54,959,IL_0132,605,A+54,simétrico
+52395,híbrido,atributos,Finishing,1,958,IL_0138,597,A+55,959,IL_014A,605,A+55,simétrico
+52395,híbrido,atributos,FirstTouch,1,958,IL_024C,597,A+76,959,IL_026A,605,A+76,simétrico
+52395,híbrido,atributos,Flair,1,958,IL_02A8,597,A+80,959,IL_02CA,605,A+80,simétrico
+52395,híbrido,atributos,GkAerialAbility,1,958,IL_0024,597,A+65,959,IL_002A,605,A+65,simétrico
+52395,híbrido,atributos,GkCmdOfArea,1,958,IL_003B,597,A+66,959,IL_0042,605,A+66,simétrico
+52395,híbrido,atributos,GkCommunication,1,958,IL_0052,597,A+67,959,IL_005A,605,A+67,simétrico
+52395,híbrido,atributos,GkEccentricity,1,958,IL_0097,597,A+85,959,IL_00A2,605,A+85,simétrico
+52395,híbrido,atributos,GkHandling,1,958,IL_000D,597,A+64,959,IL_0012,605,A+64,simétrico
+52395,híbrido,atributos,GkKicking,1,958,IL_0069,597,A+68,959,IL_0072,605,A+68,simétrico
+52395,híbrido,atributos,GkOneOnOnes,1,958,IL_00F3,597,A+73,959,IL_0102,605,A+73,simétrico
+52395,híbrido,atributos,GkReflexes,1,958,IL_00DC,597,A+75,959,IL_00EA,605,A+75,simétrico
+52395,híbrido,atributos,GkRushingOut,1,958,IL_00AE,597,A+86,959,IL_00BA,605,A+86,simétrico
+52395,híbrido,atributos,GkTendencyToPunch,1,958,IL_00C5,597,A+87,959,IL_00D2,605,A+87,simétrico
+52395,híbrido,atributos,GkThrowing,1,958,IL_0080,597,A+69,959,IL_008A,605,A+69,simétrico
+52395,híbrido,atributos,Heading,1,958,IL_014F,597,A+56,959,IL_0162,605,A+56,simétrico
+52395,híbrido,atributos,ImpMatch,1,958,IL_0446,597,A+101,959,IL_047A,605,A+101,simétrico
+52395,híbrido,atributos,Influence,1,958,IL_03A5,597,A+94,959,IL_03D2,605,A+94,simétrico
+52395,híbrido,atributos,InjuryProne,1,958,IL_045D,597,A+102,959,IL_0492,605,A+102,simétrico
+52395,híbrido,atributos,Jumping,1,958,IL_038E,597,A+93,959,IL_03BA,605,A+93,simétrico
+52395,híbrido,atributos,LeftFoot,1,958,IL_027A,597,A+78,959,IL_029A,605,A+78,simétrico
+52395,híbrido,atributos,LongShots,1,958,IL_0166,597,A+57,959,IL_017A,605,A+57,simétrico
+52395,híbrido,atributos,LongThrows,1,958,IL_0304,597,A+84,959,IL_032A,605,A+84,simétrico
+52395,híbrido,atributos,Marking,1,958,IL_017D,597,A+58,959,IL_0192,605,A+58,simétrico
+52395,híbrido,atributos,NaturalFitness,1,958,IL_048B,597,A+104,959,IL_04C2,605,A+104,simétrico
+52395,híbrido,atributos,OffTheBall,1,958,IL_0194,597,A+59,959,IL_01AA,605,A+59,simétrico
+52395,híbrido,atributos,Pace,1,958,IL_0377,597,A+92,959,IL_03A2,605,A+92,simétrico
+52395,híbrido,atributos,Passing,1,958,IL_01AB,597,A+60,959,IL_01C2,605,A+60,simétrico
+52395,híbrido,atributos,Penalty,1,958,IL_01C2,597,A+61,959,IL_01DA,605,A+61,simétrico
+52395,híbrido,atributos,Positioning,1,958,IL_0235,597,A+74,959,IL_0252,605,A+74,simétrico
+52395,híbrido,atributos,RightFoot,1,958,IL_0291,597,A+79,959,IL_02B2,605,A+79,simétrico
+52395,híbrido,atributos,SetPieces,1,958,IL_0332,597,A+89,959,IL_035A,605,A+89,simétrico
+52395,híbrido,atributos,Stamia,1,958,IL_0360,597,A+91,959,IL_038A,605,A+91,simétrico
+52395,híbrido,atributos,Strength,1,958,IL_0349,597,A+90,959,IL_0372,605,A+90,simétrico
+52395,híbrido,atributos,Tackling,1,958,IL_01D9,597,A+62,959,IL_01F2,605,A+62,simétrico
+52395,híbrido,atributos,TeamWork,1,958,IL_02D6,597,A+82,959,IL_02FA,605,A+82,simétrico
+52395,híbrido,atributos,Technique,1,958,IL_0263,597,A+77,959,IL_0282,605,A+77,simétrico
+52395,híbrido,atributos,Versatility,1,958,IL_0474,597,A+103,959,IL_04AA,605,A+103,simétrico
+52395,híbrido,atributos,WorkRate,1,958,IL_02ED,597,A+83,959,IL_0312,605,A+83,simétrico
+52395,híbrido,lesoes,B+20,1,747,IL_0058,597,B+20,749,IL_005C,605,B+20,simétrico
+52395,híbrido,lesoes,B+32,1,747,IL_0031,597,B+32,749,IL_0034,605,B+32,simétrico
+52395,híbrido,posicoes,NewPosAtcCenter,1,844,IL_0207,597,A+50,845,IL_0222,605,A+50,simétrico
+52395,híbrido,posicoes,NewPosAtcMidCenter,1,844,IL_01F0,597,A+48,845,IL_020A,605,A+49,divergente
+52395,híbrido,posicoes,NewPosAtcMidLeft,1,844,IL_01C2,597,A+47,845,IL_01DA,605,A+47,simétrico
+52395,híbrido,posicoes,NewPosAtcMidRight,1,844,IL_01D9,597,A+49,845,IL_01F2,605,A+48,divergente
+52395,híbrido,posicoes,NewPosCenterDefender,1,844,IL_0138,597,A+41,845,IL_014A,605,A+41,simétrico
+52395,híbrido,posicoes,NewPosDefCM,1,844,IL_0166,597,A+43,845,IL_017A,605,A+43,simétrico
+52395,híbrido,posicoes,NewPosLeftDefender,1,844,IL_0121,597,A+40,845,IL_0132,605,A+40,simétrico
+52395,híbrido,posicoes,NewPosMidCenter,1,844,IL_0194,597,A+45,845,IL_01AA,605,A+45,simétrico
+52395,híbrido,posicoes,NewPosMidLeft,1,844,IL_017D,597,A+44,845,IL_0192,605,A+44,simétrico
+52395,híbrido,posicoes,NewPosMidRight,1,844,IL_01AB,597,A+46,845,IL_01C2,605,A+46,simétrico
+52395,híbrido,posicoes,NewPosRightDefender,1,844,IL_014F,597,A+42,845,IL_0162,605,A+42,simétrico
+52395,híbrido,posicoes,NewPosWingBL,1,844,IL_021E,597,A+51,845,IL_023A,605,A+51,simétrico
+52395,híbrido,posicoes,NewPosWingBR,1,844,IL_0235,597,A+52,845,IL_0252,605,A+52,simétrico
+52395,híbrido,posicoes,PosAtacker,1,844,IL_0097,597,A+34,845,IL_00A2,605,A+34,simétrico
+52395,híbrido,posicoes,PosAtcMid,1,844,IL_0080,597,A+33,845,IL_008A,605,A+33,simétrico
+52395,híbrido,posicoes,PosCenterSide,1,844,IL_010A,597,A+39,845,IL_011A,605,A+39,simétrico
+52395,híbrido,posicoes,PosDefMid,1,844,IL_0052,597,A+31,845,IL_005A,605,A+31,simétrico
+52395,híbrido,posicoes,PosDefender,1,844,IL_003B,597,A+30,845,IL_0042,605,A+30,simétrico
+52395,híbrido,posicoes,PosFreeRole,1,844,IL_00C5,597,A+36,845,IL_00D2,605,A+36,simétrico
+52395,híbrido,posicoes,PosGK,1,844,IL_000D,597,A+28,845,IL_0012,605,A+28,simétrico
+52395,híbrido,posicoes,PosLeftSide,1,844,IL_00F3,597,A+38,845,IL_0102,605,A+38,simétrico
+52395,híbrido,posicoes,PosMidfielder,1,844,IL_0069,597,A+32,845,IL_0072,605,A+32,simétrico
+52395,híbrido,posicoes,PosRightSide,1,844,IL_00DC,597,A+37,845,IL_00EA,605,A+37,simétrico
+52395,híbrido,posicoes,PosSweeper,1,844,IL_0024,597,A+29,845,IL_002A,605,A+29,simétrico
+52395,híbrido,posicoes,PosWingBack,1,844,IL_00AE,597,A+35,845,IL_00BA,605,A+35,simétrico
+52395,híbrido,relacoes,H+4,4,747,IL_0136,599,H+4,,,,,só leitura
+52395,híbrido,relacoes,H+8,4,747,IL_012D,599,H+8,,,,,só leitura
+52395,híbrido,relacoes,P+208,4,747,IL_0124,599,P+208,,,,,só leitura
+52395,híbrido,relacoes,referencePtr,4,1331,IL_0033,599,E+0,1332,IL_0048,603,E+0,simétrico
+52395,híbrido,relacoes,type1,1,1331,IL_000B,597,E+4,1332,IL_000E,605,E+4,simétrico
+52395,híbrido,relacoes,type3,1,1331,IL_0019,597,E+6,1332,IL_0022,605,E+6,simétrico
+52395,híbrido,relacoes,value,1,1331,IL_0027,597,E+7,1332,IL_0036,605,E+7,simétrico
+52512,comum,lesoes,B+32,1,747,IL_0031,597,B+32,749,IL_0034,605,B+32,simétrico
+52512,comum,lesoes,B+20,1,747,IL_0058,597,B+20,749,IL_005C,605,B+20,simétrico
+52512,comum,Player,primeiro,4,761,IL_0012,599,P+280,749,IL_00E6,603,P+280,simétrico
+52512,comum,Player,sobrenome,4,762,IL_0012,599,P+284,749,IL_00FE,603,P+284,simétrico
+52512,comum,Player,comum,4,763,IL_0012,599,P+288,749,IL_0116,603,P+288,simétrico
+52512,comum,Player,país,4,747,IL_0250,599,P+316,749,IL_012E,603,P+316,simétrico
+52512,comum,PlayerInfo,PrefMoves,8,715,IL_02DA,601,P+208,716,IL_03C7,602,P+208,simétrico
+52512,comum,PlayerInfo,Fitness,2,715,IL_0280,598,P+8,716,IL_034F,604,P+8,simétrico
+52512,comum,PlayerInfo,MatchEx,2,715,IL_026E,598,P+10,716,IL_0337,604,P+10,simétrico
+52512,comum,PlayerInfo,Jadeness,2,715,IL_025C,598,P+12,716,IL_031F,604,P+12,simétrico
+52512,comum,PlayerInfo,HomeRep,2,715,IL_024A,598,P+14,716,IL_0307,604,P+14,simétrico
+52512,comum,PlayerInfo,CurRep,2,715,IL_0238,598,P+16,716,IL_02EF,604,P+16,simétrico
+52512,comum,PlayerInfo,WorldRep,2,715,IL_0226,598,P+18,716,IL_02D7,604,P+18,simétrico
+52512,comum,PlayerInfo,Ca,2,715,IL_01DE,598,P+20,716,IL_0277,604,P+20,simétrico
+52512,comum,PlayerInfo,Pa,2,715,IL_01F0,598,P+22,716,IL_028F,604,P+22,simétrico
+52512,comum,PlayerInfo,Peso,2,715,IL_0214,598,P+28,716,IL_02BF,604,P+28,simétrico
+52512,comum,PlayerInfo,Altura,2,715,IL_0202,598,P+30,716,IL_02A7,604,P+30,simétrico
+52512,comum,PlayerInfo,Morale,1,715,IL_01CC,597,P+72,716,IL_025F,605,P+72,simétrico
+52512,comum,PlayerInfo,Value,4,715,IL_02C8,599,P+36,716,IL_03AF,603,P+36,simétrico
+52512,comum,PlayerInfo,AskValue,4,715,IL_02B6,599,P+40,716,IL_0397,603,P+40,simétrico
+52512,comum,PlayerInfo,DiaMesNasc,2,715,IL_0292,598,P+308,716,IL_0367,604,P+308,simétrico
+52512,comum,PlayerInfo,AnoNasc,2,715,IL_02A4,598,P+310,716,IL_037F,604,P+310,simétrico
+52512,comum,PlayerInfo,IntCaps,1,715,IL_0184,597,P+327,716,IL_01FF,605,P+327,simétrico
+52512,comum,PlayerInfo,IntGoals,1,715,IL_0196,597,P+329,716,IL_0217,605,P+329,simétrico
+52512,comum,PlayerInfo,SubCaps,1,715,IL_01A8,597,P+328,716,IL_022F,605,P+328,simétrico
+52512,comum,PlayerInfo,SubGoals,1,715,IL_01BA,597,P+330,716,IL_0247,605,P+330,simétrico
+52512,comum,Personalidade Player,Adaptability,1,672,IL_000F,597,S+28,673,IL_0012,605,S+28,simétrico
+52512,comum,Personalidade Player,Ambition,1,672,IL_0021,597,S+29,673,IL_002A,605,S+29,simétrico
+52512,comum,Personalidade Player,Loyalty,1,672,IL_0045,597,S+30,673,IL_005A,605,S+30,simétrico
+52512,comum,Personalidade Player,Pressure,1,672,IL_0057,597,S+31,673,IL_0072,605,S+31,simétrico
+52512,comum,Personalidade Player,Professional,1,672,IL_0069,597,S+32,673,IL_008A,605,S+32,simétrico
+52512,comum,Personalidade Player,Sportmanship,1,672,IL_007B,597,S+33,673,IL_00A2,605,S+33,simétrico
+52512,comum,Personalidade Player,Temperament,1,672,IL_008D,597,S+34,673,IL_00BA,605,S+34,simétrico
+52512,comum,Personalidade Player,Controversy,1,672,IL_0033,597,S+35,673,IL_0042,605,S+35,simétrico
+52512,comum,atributos,GkHandling,1,958,IL_000D,597,A+64,959,IL_0012,605,A+64,simétrico
+52512,comum,atributos,GkAerialAbility,1,958,IL_0024,597,A+65,959,IL_002A,605,A+65,simétrico
+52512,comum,atributos,GkCmdOfArea,1,958,IL_003B,597,A+66,959,IL_0042,605,A+66,simétrico
+52512,comum,atributos,GkCommunication,1,958,IL_0052,597,A+67,959,IL_005A,605,A+67,simétrico
+52512,comum,atributos,GkKicking,1,958,IL_0069,597,A+68,959,IL_0072,605,A+68,simétrico
+52512,comum,atributos,GkThrowing,1,958,IL_0080,597,A+69,959,IL_008A,605,A+69,simétrico
+52512,comum,atributos,GkEccentricity,1,958,IL_0097,597,A+85,959,IL_00A2,605,A+85,simétrico
+52512,comum,atributos,GkRushingOut,1,958,IL_00AE,597,A+86,959,IL_00BA,605,A+86,simétrico
+52512,comum,atributos,GkTendencyToPunch,1,958,IL_00C5,597,A+87,959,IL_00D2,605,A+87,simétrico
+52512,comum,atributos,GkReflexes,1,958,IL_00DC,597,A+75,959,IL_00EA,605,A+75,simétrico
+52512,comum,atributos,GkOneOnOnes,1,958,IL_00F3,597,A+73,959,IL_0102,605,A+73,simétrico
+52512,comum,atributos,Crossing,1,958,IL_010A,597,A+53,959,IL_011A,605,A+53,simétrico
+52512,comum,atributos,Dribling,1,958,IL_0121,597,A+54,959,IL_0132,605,A+54,simétrico
+52512,comum,atributos,Finishing,1,958,IL_0138,597,A+55,959,IL_014A,605,A+55,simétrico
+52512,comum,atributos,Heading,1,958,IL_014F,597,A+56,959,IL_0162,605,A+56,simétrico
+52512,comum,atributos,LongShots,1,958,IL_0166,597,A+57,959,IL_017A,605,A+57,simétrico
+52512,comum,atributos,Marking,1,958,IL_017D,597,A+58,959,IL_0192,605,A+58,simétrico
+52512,comum,atributos,OffTheBall,1,958,IL_0194,597,A+59,959,IL_01AA,605,A+59,simétrico
+52512,comum,atributos,Passing,1,958,IL_01AB,597,A+60,959,IL_01C2,605,A+60,simétrico
+52512,comum,atributos,Penalty,1,958,IL_01C2,597,A+61,959,IL_01DA,605,A+61,simétrico
+52512,comum,atributos,Tackling,1,958,IL_01D9,597,A+62,959,IL_01F2,605,A+62,simétrico
+52512,comum,atributos,Creativity,1,958,IL_01F0,597,A+63,959,IL_020A,605,A+63,simétrico
+52512,comum,atributos,Anticipation,1,958,IL_0207,597,A+71,959,IL_0222,605,A+71,simétrico
+52512,comum,atributos,Decision,1,958,IL_021E,597,A+72,959,IL_023A,605,A+72,simétrico
+52512,comum,atributos,Positioning,1,958,IL_0235,597,A+74,959,IL_0252,605,A+74,simétrico
+52512,comum,atributos,FirstTouch,1,958,IL_024C,597,A+76,959,IL_026A,605,A+76,simétrico
+52512,comum,atributos,Technique,1,958,IL_0263,597,A+77,959,IL_0282,605,A+77,simétrico
+52512,comum,atributos,LeftFoot,1,958,IL_027A,597,A+78,959,IL_029A,605,A+78,simétrico
+52512,comum,atributos,RightFoot,1,958,IL_0291,597,A+79,959,IL_02B2,605,A+79,simétrico
+52512,comum,atributos,Flair,1,958,IL_02A8,597,A+80,959,IL_02CA,605,A+80,simétrico
+52512,comum,atributos,Corner,1,958,IL_02BF,597,A+81,959,IL_02E2,605,A+81,simétrico
+52512,comum,atributos,TeamWork,1,958,IL_02D6,597,A+82,959,IL_02FA,605,A+82,simétrico
+52512,comum,atributos,WorkRate,1,958,IL_02ED,597,A+83,959,IL_0312,605,A+83,simétrico
+52512,comum,atributos,LongThrows,1,958,IL_0304,597,A+84,959,IL_032A,605,A+84,simétrico
+52512,comum,atributos,Acceleration,1,958,IL_031B,597,A+88,959,IL_0342,605,A+88,simétrico
+52512,comum,atributos,SetPieces,1,958,IL_0332,597,A+89,959,IL_035A,605,A+89,simétrico
+52512,comum,atributos,Strength,1,958,IL_0349,597,A+90,959,IL_0372,605,A+90,simétrico
+52512,comum,atributos,Stamia,1,958,IL_0360,597,A+91,959,IL_038A,605,A+91,simétrico
+52512,comum,atributos,Pace,1,958,IL_0377,597,A+92,959,IL_03A2,605,A+92,simétrico
+52512,comum,atributos,Jumping,1,958,IL_038E,597,A+93,959,IL_03BA,605,A+93,simétrico
+52512,comum,atributos,Influence,1,958,IL_03A5,597,A+94,959,IL_03D2,605,A+94,simétrico
+52512,comum,atributos,Dirtiness,1,958,IL_03BC,597,A+95,959,IL_03EA,605,A+95,simétrico
+52512,comum,atributos,Balance,1,958,IL_03D3,597,A+96,959,IL_0402,605,A+96,simétrico
+52512,comum,atributos,Bravery,1,958,IL_03EA,597,A+97,959,IL_041A,605,A+97,simétrico
+52512,comum,atributos,Consistency,1,958,IL_0401,597,A+98,959,IL_0432,605,A+98,simétrico
+52512,comum,atributos,Aggression,1,958,IL_0418,597,A+99,959,IL_044A,605,A+99,simétrico
+52512,comum,atributos,Agility,1,958,IL_042F,597,A+100,959,IL_0462,605,A+100,simétrico
+52512,comum,atributos,ImpMatch,1,958,IL_0446,597,A+101,959,IL_047A,605,A+101,simétrico
+52512,comum,atributos,InjuryProne,1,958,IL_045D,597,A+102,959,IL_0492,605,A+102,simétrico
+52512,comum,atributos,Versatility,1,958,IL_0474,597,A+103,959,IL_04AA,605,A+103,simétrico
+52512,comum,atributos,NaturalFitness,1,958,IL_048B,597,A+104,959,IL_04C2,605,A+104,simétrico
+52512,comum,atributos,Determination,1,958,IL_04A2,597,A+105,959,IL_04DA,605,A+105,simétrico
+52512,comum,atributos,Composure,1,958,IL_04B9,597,A+106,959,IL_04F2,605,A+106,simétrico
+52512,comum,atributos,Concentration,1,958,IL_04D0,597,A+107,959,IL_050A,605,A+107,simétrico
+52512,comum,posicoes,PosGK,1,844,IL_000D,597,A+28,845,IL_0012,605,A+28,simétrico
+52512,comum,posicoes,PosSweeper,1,844,IL_0024,597,A+29,845,IL_002A,605,A+29,simétrico
+52512,comum,posicoes,PosDefender,1,844,IL_003B,597,A+30,845,IL_0042,605,A+30,simétrico
+52512,comum,posicoes,PosDefMid,1,844,IL_0052,597,A+31,845,IL_005A,605,A+31,simétrico
+52512,comum,posicoes,PosMidfielder,1,844,IL_0069,597,A+32,845,IL_0072,605,A+32,simétrico
+52512,comum,posicoes,PosAtcMid,1,844,IL_0080,597,A+33,845,IL_008A,605,A+33,simétrico
+52512,comum,posicoes,PosAtacker,1,844,IL_0097,597,A+34,845,IL_00A2,605,A+34,simétrico
+52512,comum,posicoes,PosWingBack,1,844,IL_00AE,597,A+35,845,IL_00BA,605,A+35,simétrico
+52512,comum,posicoes,PosFreeRole,1,844,IL_00C5,597,A+36,845,IL_00D2,605,A+36,simétrico
+52512,comum,posicoes,PosRightSide,1,844,IL_00DC,597,A+37,845,IL_00EA,605,A+37,simétrico
+52512,comum,posicoes,PosLeftSide,1,844,IL_00F3,597,A+38,845,IL_0102,605,A+38,simétrico
+52512,comum,posicoes,PosCenterSide,1,844,IL_010A,597,A+39,845,IL_011A,605,A+39,simétrico
+52512,comum,posicoes,NewPosLeftDefender,1,844,IL_0121,597,A+40,845,IL_0132,605,A+40,simétrico
+52512,comum,posicoes,NewPosCenterDefender,1,844,IL_0138,597,A+41,845,IL_014A,605,A+41,simétrico
+52512,comum,posicoes,NewPosRightDefender,1,844,IL_014F,597,A+42,845,IL_0162,605,A+42,simétrico
+52512,comum,posicoes,NewPosDefCM,1,844,IL_0166,597,A+43,845,IL_017A,605,A+43,simétrico
+52512,comum,posicoes,NewPosMidLeft,1,844,IL_017D,597,A+44,845,IL_0192,605,A+44,simétrico
+52512,comum,posicoes,NewPosMidCenter,1,844,IL_0194,597,A+45,845,IL_01AA,605,A+45,simétrico
+52512,comum,posicoes,NewPosMidRight,1,844,IL_01AB,597,A+46,845,IL_01C2,605,A+46,simétrico
+52512,comum,posicoes,NewPosAtcMidLeft,1,844,IL_01C2,597,A+47,845,IL_01DA,605,A+47,simétrico
+52512,comum,posicoes,NewPosAtcMidRight,1,844,IL_01D9,597,A+49,845,IL_01F2,605,A+48,divergente
+52512,comum,posicoes,NewPosAtcMidCenter,1,844,IL_01F0,597,A+48,845,IL_020A,605,A+49,divergente
+52512,comum,posicoes,NewPosAtcCenter,1,844,IL_0207,597,A+50,845,IL_0222,605,A+50,simétrico
+52512,comum,posicoes,NewPosWingBL,1,844,IL_021E,597,A+51,845,IL_023A,605,A+51,simétrico
+52512,comum,posicoes,NewPosWingBR,1,844,IL_0235,597,A+52,845,IL_0252,605,A+52,simétrico
+52512,comum,Contrato Player,apearsBonus,4,356,IL_0015,599,C+72,357,IL_0012,603,C+72,simétrico
+52512,comum,Contrato Player,cleanSheetBonus,4,356,IL_0027,599,C+80,357,IL_002A,603,C+80,simétrico
+52512,comum,Contrato Player,salario,4,356,IL_005D,599,C+16,357,IL_0042,603,C+16,simétrico
+52512,comum,Contrato Player,squadNumber,1,356,IL_006F,597,C+49,357,IL_005A,605,C+49,simétrico
+52512,comum,Contrato Player,squadStatus,1,356,IL_0081,597,C+37,357,IL_0072,605,C+37,simétrico
+52512,comum,Contrato Player,transfLoanStatus,1,356,IL_0093,597,C+39,357,IL_008A,605,C+39,simétrico
+52512,comum,Contrato Player,unhappy,8,356,IL_00A5,601,C+40,357,IL_00A2,602,C+40,simétrico
+52512,comum,Contrato Player,happiness,1,356,IL_00B7,597,C+48,357,IL_00BA,605,C+48,simétrico
+52512,comum,Contrato Player,dataFimAno,2,356,IL_00C9,598,C+34,357,IL_00D2,604,C+34,simétrico
+52512,comum,Contrato Player,dataFimDM,2,356,IL_00DB,598,C+32,357,IL_00EA,604,C+32,simétrico
+52512,comum,Contrato Player,dataInicioAno,2,356,IL_00ED,598,C+26,357,IL_0102,604,C+26,simétrico
+52512,comum,Contrato Player,dataInicioDM,2,356,IL_00FF,598,C+24,357,IL_011A,604,C+24,simétrico
+52512,comum,LoanContract,salario,4,363,IL_0046,599,L+16,364,IL_0012,603,L+16,simétrico
+52512,comum,LoanContract,dataFimAno,2,363,IL_006A,598,L+34,364,IL_002A,604,L+34,simétrico
+52512,comum,LoanContract,dataFimDM,2,363,IL_007C,598,L+32,364,IL_0042,604,L+32,simétrico
+52512,comum,LoanContract,dataInicioAno,2,363,IL_008E,598,L+26,364,IL_005A,604,L+26,simétrico
+52512,comum,LoanContract,dataInicioDM,2,363,IL_00A0,598,L+24,364,IL_0072,604,L+24,simétrico
+52512,comum,LoanContract,agreedPrice,4,363,IL_0058,599,L+56,364,IL_008A,603,L+56,simétrico
+52512,comum,Player,ID,4,747,IL_007C,599,P+256,,,,,só leitura
+52512,comum,Contrato Player,cPointer,4,356,IL_0039,599,C+8,,,,,só leitura
+52512,comum,Contrato Player,pPointer,4,356,IL_004B,599,C+4,,,,,só leitura
+52512,comum,LoanContract,cPointer,4,363,IL_0022,599,L+8,,,,,só leitura
+52512,comum,LoanContract,pPointer,4,363,IL_0034,599,L+4,,,,,só leitura
+52512,comum,relacoes,P+444,4,747,IL_0186,599,P+444,,,,,só leitura
+52512,comum,relacoes,H+8,4,747,IL_018F,599,H+8,,,,,só leitura
+52512,comum,relacoes,H+4,4,747,IL_0199,599,H+4,,,,,só leitura
+52512,comum,relacoes,type1,1,1331,IL_000B,597,E+4,1332,IL_000E,605,E+4,simétrico
+52512,comum,relacoes,type3,1,1331,IL_0019,597,E+6,1332,IL_0022,605,E+6,simétrico
+52512,comum,relacoes,value,1,1331,IL_0027,597,E+7,1332,IL_0036,605,E+7,simétrico
+52512,comum,relacoes,referencePtr,4,1331,IL_0033,599,E+0,1332,IL_0048,603,E+0,simétrico
+52512,híbrido,Coach,ID,4,1232,IL_0252,599,P+20,,,,,só leitura
+52512,híbrido,Coach,anoNasc,2,1232,IL_02AC,598,P+74,1233,IL_00AB,604,P+74,simétrico
+52512,híbrido,Coach,ca,2,1232,IL_0043,598,P-38,,,,,só leitura
+52512,híbrido,Coach,comum,4,1232,IL_0288,599,P+52,1233,IL_007B,603,P+52,simétrico
+52512,híbrido,Coach,curRep,2,1232,IL_0079,598,P-42,,,,,só leitura
+52512,híbrido,Coach,diaMesNasc,2,1232,IL_02BE,598,P+72,1233,IL_00C3,604,P+72,simétrico
+52512,híbrido,Coach,homeRep,2,1232,IL_0067,598,P-44,,,,,só leitura
+52512,híbrido,Coach,intCaps,1,1232,IL_02D0,597,P+91,1233,IL_00DB,605,P+91,simétrico
+52512,híbrido,Coach,intGoals,1,1232,IL_02E2,597,P+93,1233,IL_00F3,605,P+93,simétrico
+52512,híbrido,Coach,pa,2,1232,IL_0055,598,P-36,,,,,só leitura
+52512,híbrido,Coach,país,4,1232,IL_029A,599,P+80,1233,IL_0093,603,P+80,simétrico
+52512,híbrido,Coach,primeiro,4,1232,IL_0264,599,P+44,1233,IL_004B,603,P+44,simétrico
+52512,híbrido,Coach,sobrenome,4,1232,IL_0276,599,P+48,1233,IL_0063,603,P+48,simétrico
+52512,híbrido,Coach,subCaps,1,1232,IL_02F4,597,P+92,1233,IL_0123,605,P+92,simétrico
+52512,híbrido,Coach,subGoals,1,1232,IL_0306,597,P+94,1233,IL_010B,605,P+94,simétrico
+52512,híbrido,Coach,worldRep,2,1232,IL_008B,598,P-40,,,,,só leitura
+52512,híbrido,CoachAttributes,coachAttackTrend,1,1315,IL_000F,597,T+28,1316,IL_0012,605,T+28,simétrico
+52512,híbrido,CoachAttributes,coachAttacking,1,1315,IL_0273,597,T+62,1316,IL_0342,605,T+62,simétrico
+52512,híbrido,CoachAttributes,coachBusiness,1,1315,IL_0021,597,T+29,1316,IL_002A,605,T+29,simétrico
+52512,híbrido,CoachAttributes,coachBuyingPlayer,1,1315,IL_010B,597,T+42,1316,IL_0162,605,T+42,simétrico
+52512,híbrido,CoachAttributes,coachDefending,1,1315,IL_0285,597,T+63,1316,IL_035A,605,T+63,simétrico
+52512,híbrido,CoachAttributes,coachDepth,1,1315,IL_0165,597,T+47,1316,IL_01DA,605,T+47,simétrico
+52512,híbrido,CoachAttributes,coachDetermination,1,1315,IL_00F9,597,T+41,1316,IL_014A,605,T+41,simétrico
+52512,híbrido,CoachAttributes,coachDirectness,1,1315,IL_0045,597,T+31,1316,IL_005A,605,T+31,simétrico
+52512,híbrido,CoachAttributes,coachDiscipline,1,1315,IL_0057,597,T+32,1316,IL_0072,605,T+32,simétrico
+52512,híbrido,CoachAttributes,coachFitness,1,1315,IL_0297,597,T+64,1316,IL_0372,605,T+64,simétrico
+52512,híbrido,CoachAttributes,coachFlamboyancy,1,1315,IL_0177,597,T+48,1316,IL_01F2,605,T+48,simétrico
+52512,híbrido,CoachAttributes,coachFlexibility,1,1315,IL_0189,597,T+49,1316,IL_020A,605,T+49,simétrico
+52512,híbrido,CoachAttributes,coachFreeRoles,1,1315,IL_0069,597,T+33,1316,IL_008A,605,T+33,simétrico
+52512,híbrido,CoachAttributes,coachGoalkeepers,1,1315,IL_01F5,597,T+55,1316,IL_029A,605,T+55,simétrico
+52512,híbrido,CoachAttributes,coachInterference,1,1315,IL_007B,597,T+34,1316,IL_00A2,605,T+34,simétrico
+52512,híbrido,CoachAttributes,coachJudgingCA,1,1315,IL_0207,597,T+56,1316,IL_02B2,605,T+56,simétrico
+52512,híbrido,CoachAttributes,coachJudgingPA,1,1315,IL_0219,597,T+57,1316,IL_02CA,605,T+57,simétrico
+52512,híbrido,CoachAttributes,coachManHandle,1,1315,IL_022B,597,T+58,1316,IL_02E2,605,T+58,simétrico
+52512,híbrido,CoachAttributes,coachMarking,1,1315,IL_008D,597,T+35,1316,IL_00BA,605,T+35,simétrico
+52512,híbrido,CoachAttributes,coachMental,1,1315,IL_02A9,597,T+65,1316,IL_038A,605,T+65,simétrico
+52512,híbrido,CoachAttributes,coachMindGames,1,1315,IL_011D,597,T+43,1316,IL_017A,605,T+43,simétrico
+52512,híbrido,CoachAttributes,coachMotivating,1,1315,IL_023D,597,T+59,1316,IL_02FA,605,T+59,simétrico
+52512,híbrido,CoachAttributes,coachOffside,1,1315,IL_009F,597,T+36,1316,IL_00D2,605,T+36,simétrico
+52512,híbrido,CoachAttributes,coachOutfield,1,1315,IL_01E3,597,T+54,1316,IL_0282,605,T+54,simétrico
+52512,híbrido,CoachAttributes,coachPatience,1,1315,IL_00B1,597,T+37,1316,IL_00EA,605,T+37,simétrico
+52512,híbrido,CoachAttributes,coachPhysio,1,1315,IL_024F,597,T+60,1316,IL_0312,605,T+60,simétrico
+52512,híbrido,CoachAttributes,coachPlaymaker,1,1315,IL_0141,597,T+45,1316,IL_01AA,605,T+45,simétrico
+52512,híbrido,CoachAttributes,coachPressing,1,1315,IL_00C3,597,T+38,1316,IL_0102,605,T+38,simétrico
+52512,híbrido,CoachAttributes,coachResources,1,1315,IL_00D5,597,T+39,1316,IL_011A,605,T+39,simétrico
+52512,híbrido,CoachAttributes,coachRotation,1,1315,IL_01AD,597,T+51,1316,IL_023A,605,T+51,simétrico
+52512,híbrido,CoachAttributes,coachSittingBack,1,1315,IL_012F,597,T+44,1316,IL_0192,605,T+44,simétrico
+52512,híbrido,CoachAttributes,coachTactical,1,1315,IL_02CD,597,T+67,1316,IL_03BA,605,T+67,simétrico
+52512,híbrido,CoachAttributes,coachTactics,1,1315,IL_0261,597,T+61,1316,IL_032A,605,T+61,simétrico
+52512,híbrido,CoachAttributes,coachTechnical,1,1315,IL_02BB,597,T+66,1316,IL_03A2,605,T+66,simétrico
+52512,híbrido,CoachAttributes,coachTechnique,1,1315,IL_0033,597,T+30,1316,IL_0042,605,T+30,simétrico
+52512,híbrido,CoachAttributes,coachTempo,1,1315,IL_01BF,597,T+52,1316,IL_0252,605,T+52,simétrico
+52512,híbrido,CoachAttributes,coachTrainHard,1,1315,IL_019B,597,T+50,1316,IL_0222,605,T+50,simétrico
+52512,híbrido,CoachAttributes,coachUseOfSubs,1,1315,IL_0153,597,T+46,1316,IL_01C2,605,T+46,simétrico
+52512,híbrido,CoachAttributes,coachWidth,1,1315,IL_01D1,597,T+53,1316,IL_026A,605,T+53,simétrico
+52512,híbrido,CoachAttributes,coachYoungsters,1,1315,IL_00E7,597,T+40,1316,IL_0132,605,T+40,simétrico
+52512,híbrido,Contrato Coach,apearsBonus,4,356,IL_0015,599,C+72,357,IL_0012,603,C+72,simétrico
+52512,híbrido,Contrato Coach,cPointer,4,356,IL_0039,599,C+8,,,,,só leitura
+52512,híbrido,Contrato Coach,cleanSheetBonus,4,356,IL_0027,599,C+80,357,IL_002A,603,C+80,simétrico
+52512,híbrido,Contrato Coach,contrato,4,1181,IL_0015,599,R+0,,,,,só leitura
+52512,híbrido,Contrato Coach,dataFimAno,2,356,IL_00C9,598,C+34,357,IL_00D2,604,C+34,simétrico
+52512,híbrido,Contrato Coach,dataFimDM,2,356,IL_00DB,598,C+32,357,IL_00EA,604,C+32,simétrico
+52512,híbrido,Contrato Coach,dataInicioAno,2,356,IL_00ED,598,C+26,357,IL_0102,604,C+26,simétrico
+52512,híbrido,Contrato Coach,dataInicioDM,2,356,IL_00FF,598,C+24,357,IL_011A,604,C+24,simétrico
+52512,híbrido,Contrato Coach,happiness,1,356,IL_00B7,597,C+48,357,IL_00BA,605,C+48,simétrico
+52512,híbrido,Contrato Coach,pPointer,4,356,IL_004B,599,C+4,,,,,só leitura
+52512,híbrido,Contrato Coach,salario,4,356,IL_005D,599,C+16,357,IL_0042,603,C+16,simétrico
+52512,híbrido,Contrato Coach,squadNumber,1,356,IL_006F,597,C+49,357,IL_005A,605,C+49,simétrico
+52512,híbrido,Contrato Coach,squadStatus,1,356,IL_0081,597,C+37,357,IL_0072,605,C+37,simétrico
+52512,híbrido,Contrato Coach,transfLoanStatus,1,356,IL_0093,597,C+39,357,IL_008A,605,C+39,simétrico
+52512,híbrido,Contrato Coach,unhappy,8,356,IL_00A5,601,C+40,357,IL_00A2,602,C+40,simétrico
+52512,híbrido,Contrato Player,apearsBonus,4,356,IL_0015,599,C+72,357,IL_0012,603,C+72,simétrico
+52512,híbrido,Contrato Player,cPointer,4,356,IL_0039,599,C+8,,,,,só leitura
+52512,híbrido,Contrato Player,cleanSheetBonus,4,356,IL_0027,599,C+80,357,IL_002A,603,C+80,simétrico
+52512,híbrido,Contrato Player,contrato,4,1181,IL_0015,599,R+0,,,,,só leitura
+52512,híbrido,Contrato Player,dataFimAno,2,356,IL_00C9,598,C+34,357,IL_00D2,604,C+34,simétrico
+52512,híbrido,Contrato Player,dataFimDM,2,356,IL_00DB,598,C+32,357,IL_00EA,604,C+32,simétrico
+52512,híbrido,Contrato Player,dataInicioAno,2,356,IL_00ED,598,C+26,357,IL_0102,604,C+26,simétrico
+52512,híbrido,Contrato Player,dataInicioDM,2,356,IL_00FF,598,C+24,357,IL_011A,604,C+24,simétrico
+52512,híbrido,Contrato Player,happiness,1,356,IL_00B7,597,C+48,357,IL_00BA,605,C+48,simétrico
+52512,híbrido,Contrato Player,pPointer,4,356,IL_004B,599,C+4,,,,,só leitura
+52512,híbrido,Contrato Player,salario,4,356,IL_005D,599,C+16,357,IL_0042,603,C+16,simétrico
+52512,híbrido,Contrato Player,squadNumber,1,356,IL_006F,597,C+49,357,IL_005A,605,C+49,simétrico
+52512,híbrido,Contrato Player,squadStatus,1,356,IL_0081,597,C+37,357,IL_0072,605,C+37,simétrico
+52512,híbrido,Contrato Player,transfLoanStatus,1,356,IL_0093,597,C+39,357,IL_008A,605,C+39,simétrico
+52512,híbrido,Contrato Player,unhappy,8,356,IL_00A5,601,C+40,357,IL_00A2,602,C+40,simétrico
+52512,híbrido,Personalidade Coach,Adaptability,1,672,IL_000F,597,S+28,673,IL_0012,605,S+28,simétrico
+52512,híbrido,Personalidade Coach,Ambition,1,672,IL_0021,597,S+29,673,IL_002A,605,S+29,simétrico
+52512,híbrido,Personalidade Coach,Controversy,1,672,IL_0033,597,S+35,673,IL_0042,605,S+35,simétrico
+52512,híbrido,Personalidade Coach,Loyalty,1,672,IL_0045,597,S+30,673,IL_005A,605,S+30,simétrico
+52512,híbrido,Personalidade Coach,Pressure,1,672,IL_0057,597,S+31,673,IL_0072,605,S+31,simétrico
+52512,híbrido,Personalidade Coach,Professional,1,672,IL_0069,597,S+32,673,IL_008A,605,S+32,simétrico
+52512,híbrido,Personalidade Coach,Sportmanship,1,672,IL_007B,597,S+33,673,IL_00A2,605,S+33,simétrico
+52512,híbrido,Personalidade Coach,Temperament,1,672,IL_008D,597,S+34,673,IL_00BA,605,S+34,simétrico
+52512,híbrido,Personalidade Player,Adaptability,1,672,IL_000F,597,S+28,673,IL_0012,605,S+28,simétrico
+52512,híbrido,Personalidade Player,Ambition,1,672,IL_0021,597,S+29,673,IL_002A,605,S+29,simétrico
+52512,híbrido,Personalidade Player,Controversy,1,672,IL_0033,597,S+35,673,IL_0042,605,S+35,simétrico
+52512,híbrido,Personalidade Player,Loyalty,1,672,IL_0045,597,S+30,673,IL_005A,605,S+30,simétrico
+52512,híbrido,Personalidade Player,Pressure,1,672,IL_0057,597,S+31,673,IL_0072,605,S+31,simétrico
+52512,híbrido,Personalidade Player,Professional,1,672,IL_0069,597,S+32,673,IL_008A,605,S+32,simétrico
+52512,híbrido,Personalidade Player,Sportmanship,1,672,IL_007B,597,S+33,673,IL_00A2,605,S+33,simétrico
+52512,híbrido,Personalidade Player,Temperament,1,672,IL_008D,597,S+34,673,IL_00BA,605,S+34,simétrico
+52512,híbrido,Player,ID,4,747,IL_01BE,599,P+20,,,,,só leitura
+52512,híbrido,Player,ID preliminar,4,747,IL_007C,599,P+256,,,,,só leitura
+52512,híbrido,Player,comum,4,747,IL_01F4,599,P+52,749,IL_0116,603,P+288,divergente
+52512,híbrido,Player,país,4,747,IL_0206,599,P+80,749,IL_012E,603,P+316,divergente
+52512,híbrido,Player,primeiro,4,747,IL_01D0,599,P+44,749,IL_00E6,603,P+280,divergente
+52512,híbrido,Player,sobrenome,4,747,IL_01E2,599,P+48,749,IL_00FE,603,P+284,divergente
+52512,híbrido,PlayerInfo,Altura,2,715,IL_003F,598,P-262,716,IL_004E,604,P-262,simétrico
+52512,híbrido,PlayerInfo,AnoNasc,2,715,IL_00E1,598,P+74,716,IL_0126,604,P+74,simétrico
+52512,híbrido,PlayerInfo,AskValue,4,715,IL_00F3,599,P-252,716,IL_013E,603,P-252,simétrico
+52512,híbrido,PlayerInfo,Ca,2,715,IL_001B,598,P-272,716,IL_001E,604,P-272,simétrico
+52512,híbrido,PlayerInfo,CurRep,2,715,IL_0075,598,P-276,716,IL_0096,604,P-276,simétrico
+52512,híbrido,PlayerInfo,DiaMesNasc,2,715,IL_00CF,598,P+72,716,IL_010E,604,P+72,simétrico
+52512,híbrido,PlayerInfo,Fitness,2,715,IL_00BD,598,P-284,716,IL_00F6,604,P-284,simétrico
+52512,híbrido,PlayerInfo,HomeRep,2,715,IL_0063,598,P-278,716,IL_007E,604,P-278,simétrico
+52512,híbrido,PlayerInfo,IntCaps,1,715,IL_0129,597,P+91,716,IL_0186,605,P+91,simétrico
+52512,híbrido,PlayerInfo,IntGoals,1,715,IL_013B,597,P+93,716,IL_019E,605,P+93,simétrico
+52512,híbrido,PlayerInfo,Jadeness,2,715,IL_0099,598,P-280,716,IL_00C6,604,P-280,simétrico
+52512,híbrido,PlayerInfo,MatchEx,2,715,IL_00AB,598,P-282,716,IL_00DE,604,P-282,simétrico
+52512,híbrido,PlayerInfo,Morale,1,715,IL_0171,597,P-220,716,IL_01E6,605,P-220,simétrico
+52512,híbrido,PlayerInfo,Pa,2,715,IL_002D,598,P-270,716,IL_0036,604,P-270,simétrico
+52512,híbrido,PlayerInfo,Peso,2,715,IL_0051,598,P-264,716,IL_0066,604,P-264,simétrico
+52512,híbrido,PlayerInfo,PrefMoves,8,715,IL_0117,601,P-84,716,IL_016E,602,P-84,simétrico
+52512,híbrido,PlayerInfo,SubCaps,1,715,IL_014D,597,P+92,716,IL_01B6,605,P+92,simétrico
+52512,híbrido,PlayerInfo,SubGoals,1,715,IL_015F,597,P+94,716,IL_01CE,605,P+94,simétrico
+52512,híbrido,PlayerInfo,Value,4,715,IL_0105,599,P-256,716,IL_0156,603,P-256,simétrico
+52512,híbrido,PlayerInfo,WorldRep,2,715,IL_0087,598,P-274,716,IL_00AE,604,P-274,simétrico
+52512,híbrido,atributos,Acceleration,1,958,IL_031B,597,A+88,959,IL_0342,605,A+88,simétrico
+52512,híbrido,atributos,Aggression,1,958,IL_0418,597,A+99,959,IL_044A,605,A+99,simétrico
+52512,híbrido,atributos,Agility,1,958,IL_042F,597,A+100,959,IL_0462,605,A+100,simétrico
+52512,híbrido,atributos,Anticipation,1,958,IL_0207,597,A+71,959,IL_0222,605,A+71,simétrico
+52512,híbrido,atributos,Balance,1,958,IL_03D3,597,A+96,959,IL_0402,605,A+96,simétrico
+52512,híbrido,atributos,Bravery,1,958,IL_03EA,597,A+97,959,IL_041A,605,A+97,simétrico
+52512,híbrido,atributos,Composure,1,958,IL_04B9,597,A+106,959,IL_04F2,605,A+106,simétrico
+52512,híbrido,atributos,Concentration,1,958,IL_04D0,597,A+107,959,IL_050A,605,A+107,simétrico
+52512,híbrido,atributos,Consistency,1,958,IL_0401,597,A+98,959,IL_0432,605,A+98,simétrico
+52512,híbrido,atributos,Corner,1,958,IL_02BF,597,A+81,959,IL_02E2,605,A+81,simétrico
+52512,híbrido,atributos,Creativity,1,958,IL_01F0,597,A+63,959,IL_020A,605,A+63,simétrico
+52512,híbrido,atributos,Crossing,1,958,IL_010A,597,A+53,959,IL_011A,605,A+53,simétrico
+52512,híbrido,atributos,Decision,1,958,IL_021E,597,A+72,959,IL_023A,605,A+72,simétrico
+52512,híbrido,atributos,Determination,1,958,IL_04A2,597,A+105,959,IL_04DA,605,A+105,simétrico
+52512,híbrido,atributos,Dirtiness,1,958,IL_03BC,597,A+95,959,IL_03EA,605,A+95,simétrico
+52512,híbrido,atributos,Dribling,1,958,IL_0121,597,A+54,959,IL_0132,605,A+54,simétrico
+52512,híbrido,atributos,Finishing,1,958,IL_0138,597,A+55,959,IL_014A,605,A+55,simétrico
+52512,híbrido,atributos,FirstTouch,1,958,IL_024C,597,A+76,959,IL_026A,605,A+76,simétrico
+52512,híbrido,atributos,Flair,1,958,IL_02A8,597,A+80,959,IL_02CA,605,A+80,simétrico
+52512,híbrido,atributos,GkAerialAbility,1,958,IL_0024,597,A+65,959,IL_002A,605,A+65,simétrico
+52512,híbrido,atributos,GkCmdOfArea,1,958,IL_003B,597,A+66,959,IL_0042,605,A+66,simétrico
+52512,híbrido,atributos,GkCommunication,1,958,IL_0052,597,A+67,959,IL_005A,605,A+67,simétrico
+52512,híbrido,atributos,GkEccentricity,1,958,IL_0097,597,A+85,959,IL_00A2,605,A+85,simétrico
+52512,híbrido,atributos,GkHandling,1,958,IL_000D,597,A+64,959,IL_0012,605,A+64,simétrico
+52512,híbrido,atributos,GkKicking,1,958,IL_0069,597,A+68,959,IL_0072,605,A+68,simétrico
+52512,híbrido,atributos,GkOneOnOnes,1,958,IL_00F3,597,A+73,959,IL_0102,605,A+73,simétrico
+52512,híbrido,atributos,GkReflexes,1,958,IL_00DC,597,A+75,959,IL_00EA,605,A+75,simétrico
+52512,híbrido,atributos,GkRushingOut,1,958,IL_00AE,597,A+86,959,IL_00BA,605,A+86,simétrico
+52512,híbrido,atributos,GkTendencyToPunch,1,958,IL_00C5,597,A+87,959,IL_00D2,605,A+87,simétrico
+52512,híbrido,atributos,GkThrowing,1,958,IL_0080,597,A+69,959,IL_008A,605,A+69,simétrico
+52512,híbrido,atributos,Heading,1,958,IL_014F,597,A+56,959,IL_0162,605,A+56,simétrico
+52512,híbrido,atributos,ImpMatch,1,958,IL_0446,597,A+101,959,IL_047A,605,A+101,simétrico
+52512,híbrido,atributos,Influence,1,958,IL_03A5,597,A+94,959,IL_03D2,605,A+94,simétrico
+52512,híbrido,atributos,InjuryProne,1,958,IL_045D,597,A+102,959,IL_0492,605,A+102,simétrico
+52512,híbrido,atributos,Jumping,1,958,IL_038E,597,A+93,959,IL_03BA,605,A+93,simétrico
+52512,híbrido,atributos,LeftFoot,1,958,IL_027A,597,A+78,959,IL_029A,605,A+78,simétrico
+52512,híbrido,atributos,LongShots,1,958,IL_0166,597,A+57,959,IL_017A,605,A+57,simétrico
+52512,híbrido,atributos,LongThrows,1,958,IL_0304,597,A+84,959,IL_032A,605,A+84,simétrico
+52512,híbrido,atributos,Marking,1,958,IL_017D,597,A+58,959,IL_0192,605,A+58,simétrico
+52512,híbrido,atributos,NaturalFitness,1,958,IL_048B,597,A+104,959,IL_04C2,605,A+104,simétrico
+52512,híbrido,atributos,OffTheBall,1,958,IL_0194,597,A+59,959,IL_01AA,605,A+59,simétrico
+52512,híbrido,atributos,Pace,1,958,IL_0377,597,A+92,959,IL_03A2,605,A+92,simétrico
+52512,híbrido,atributos,Passing,1,958,IL_01AB,597,A+60,959,IL_01C2,605,A+60,simétrico
+52512,híbrido,atributos,Penalty,1,958,IL_01C2,597,A+61,959,IL_01DA,605,A+61,simétrico
+52512,híbrido,atributos,Positioning,1,958,IL_0235,597,A+74,959,IL_0252,605,A+74,simétrico
+52512,híbrido,atributos,RightFoot,1,958,IL_0291,597,A+79,959,IL_02B2,605,A+79,simétrico
+52512,híbrido,atributos,SetPieces,1,958,IL_0332,597,A+89,959,IL_035A,605,A+89,simétrico
+52512,híbrido,atributos,Stamia,1,958,IL_0360,597,A+91,959,IL_038A,605,A+91,simétrico
+52512,híbrido,atributos,Strength,1,958,IL_0349,597,A+90,959,IL_0372,605,A+90,simétrico
+52512,híbrido,atributos,Tackling,1,958,IL_01D9,597,A+62,959,IL_01F2,605,A+62,simétrico
+52512,híbrido,atributos,TeamWork,1,958,IL_02D6,597,A+82,959,IL_02FA,605,A+82,simétrico
+52512,híbrido,atributos,Technique,1,958,IL_0263,597,A+77,959,IL_0282,605,A+77,simétrico
+52512,híbrido,atributos,Versatility,1,958,IL_0474,597,A+103,959,IL_04AA,605,A+103,simétrico
+52512,híbrido,atributos,WorkRate,1,958,IL_02ED,597,A+83,959,IL_0312,605,A+83,simétrico
+52512,híbrido,lesoes,B+20,1,747,IL_0058,597,B+20,749,IL_005C,605,B+20,simétrico
+52512,híbrido,lesoes,B+32,1,747,IL_0031,597,B+32,749,IL_0034,605,B+32,simétrico
+52512,híbrido,posicoes,NewPosAtcCenter,1,844,IL_0207,597,A+50,845,IL_0222,605,A+50,simétrico
+52512,híbrido,posicoes,NewPosAtcMidCenter,1,844,IL_01F0,597,A+48,845,IL_020A,605,A+49,divergente
+52512,híbrido,posicoes,NewPosAtcMidLeft,1,844,IL_01C2,597,A+47,845,IL_01DA,605,A+47,simétrico
+52512,híbrido,posicoes,NewPosAtcMidRight,1,844,IL_01D9,597,A+49,845,IL_01F2,605,A+48,divergente
+52512,híbrido,posicoes,NewPosCenterDefender,1,844,IL_0138,597,A+41,845,IL_014A,605,A+41,simétrico
+52512,híbrido,posicoes,NewPosDefCM,1,844,IL_0166,597,A+43,845,IL_017A,605,A+43,simétrico
+52512,híbrido,posicoes,NewPosLeftDefender,1,844,IL_0121,597,A+40,845,IL_0132,605,A+40,simétrico
+52512,híbrido,posicoes,NewPosMidCenter,1,844,IL_0194,597,A+45,845,IL_01AA,605,A+45,simétrico
+52512,híbrido,posicoes,NewPosMidLeft,1,844,IL_017D,597,A+44,845,IL_0192,605,A+44,simétrico
+52512,híbrido,posicoes,NewPosMidRight,1,844,IL_01AB,597,A+46,845,IL_01C2,605,A+46,simétrico
+52512,híbrido,posicoes,NewPosRightDefender,1,844,IL_014F,597,A+42,845,IL_0162,605,A+42,simétrico
+52512,híbrido,posicoes,NewPosWingBL,1,844,IL_021E,597,A+51,845,IL_023A,605,A+51,simétrico
+52512,híbrido,posicoes,NewPosWingBR,1,844,IL_0235,597,A+52,845,IL_0252,605,A+52,simétrico
+52512,híbrido,posicoes,PosAtacker,1,844,IL_0097,597,A+34,845,IL_00A2,605,A+34,simétrico
+52512,híbrido,posicoes,PosAtcMid,1,844,IL_0080,597,A+33,845,IL_008A,605,A+33,simétrico
+52512,híbrido,posicoes,PosCenterSide,1,844,IL_010A,597,A+39,845,IL_011A,605,A+39,simétrico
+52512,híbrido,posicoes,PosDefMid,1,844,IL_0052,597,A+31,845,IL_005A,605,A+31,simétrico
+52512,híbrido,posicoes,PosDefender,1,844,IL_003B,597,A+30,845,IL_0042,605,A+30,simétrico
+52512,híbrido,posicoes,PosFreeRole,1,844,IL_00C5,597,A+36,845,IL_00D2,605,A+36,simétrico
+52512,híbrido,posicoes,PosGK,1,844,IL_000D,597,A+28,845,IL_0012,605,A+28,simétrico
+52512,híbrido,posicoes,PosLeftSide,1,844,IL_00F3,597,A+38,845,IL_0102,605,A+38,simétrico
+52512,híbrido,posicoes,PosMidfielder,1,844,IL_0069,597,A+32,845,IL_0072,605,A+32,simétrico
+52512,híbrido,posicoes,PosRightSide,1,844,IL_00DC,597,A+37,845,IL_00EA,605,A+37,simétrico
+52512,híbrido,posicoes,PosSweeper,1,844,IL_0024,597,A+29,845,IL_002A,605,A+29,simétrico
+52512,híbrido,posicoes,PosWingBack,1,844,IL_00AE,597,A+35,845,IL_00BA,605,A+35,simétrico
+52512,híbrido,relacoes,H+4,4,747,IL_0136,599,H+4,,,,,só leitura
+52512,híbrido,relacoes,H+8,4,747,IL_012D,599,H+8,,,,,só leitura
+52512,híbrido,relacoes,P+208,4,747,IL_0124,599,P+208,,,,,só leitura
+52512,híbrido,relacoes,referencePtr,4,1331,IL_0033,599,E+0,1332,IL_0048,603,E+0,simétrico
+52512,híbrido,relacoes,type1,1,1331,IL_000B,597,E+4,1332,IL_000E,605,E+4,simétrico
+52512,híbrido,relacoes,type3,1,1331,IL_0019,597,E+6,1332,IL_0022,605,E+6,simétrico
+52512,híbrido,relacoes,value,1,1331,IL_0027,597,E+7,1332,IL_0036,605,E+7,simétrico

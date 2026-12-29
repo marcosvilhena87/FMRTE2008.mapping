@@ -1,0 +1,28 @@
+id,tema,classe,RID_IL,comportamento,pendencia
+P01,Índices,limite,773/001B 774/0091 775/008F 1176/0073 169/0030 1003/0000,Laços excluem o último índice e a tela atual não consulta Persons diretamente,Verificar sentinelas e híbridos no último índice
+P02,Nomes,risco,594/0000 595/0074 1185/0060,Terminação UTF-16LE por zeros adjacentes e Regex sem escape no comparador comum. Persons usa StartsWith,Confrontar nomes não latinos e metacaracteres
+P03,Carga parcial,limitação,745/000F 747/0087,Argumento infoOnly ignorado e constante verdadeira enviada,Verificar consumidores de objetos incompletos
+P04,Identidade híbrida,assimetria,747/01D0 749/00E6 1233/004B,Quatro referências gravadas por Player com deslocamento adicional de 236. Coach é simétrico,Identificar os quatro destinos reais após salvar
+P05,Moral,divergência,407/0000 1146/00EF 697/0002,Validação pessoal limita a 20 e inspiração envia 100,Observar reabertura e validação
+P06,Perfis de jogador,limitação,1124/0020 1124/005D 1134/000E,CA e PA temporárias sem 716. Híbrido usa 744 com base de técnico nesse caminho,Conferir após recarga
+P07,Escala,conversão,648/0000 1117/0000 1121/0000,Divisão inteira seguida de multiplicação pode transformar 99 em 95,Verificar quando o vínculo chama o setter
+P08,Posições,assimetria,844/01F0 845/020A 844/01D9 845/01F2,MAC e MAD trocam os bytes 48 e 49 ao salvar,Verificar rotas indiretas e persistência
+P09,Personalidade,risco,672/000F 673/0012 1233/0021,Base compartilhada e cópias independentes. Sem guarda local da base em 672 e 673,Observar alterações concorrentes e raiz inválida
+P10,Movimentos,limitação,16/0000 15/006D 20/001C,Índices 48 a 63 sem controle e dois bytes altos zerados pelo empacotamento gráfico,Separar falha de abertura de perda ao salvar
+P11,Moeda contratual,conversão,279/0000 281/0090 1093/0000 1094/0000,Multiplicação na exibição e no salvamento em euros e dólares para contrato e empréstimo,Medir ciclos sucessivos em cada moeda
+P12,Bônus por gol,ausência,365/0065 350/0000 351/0000,Offset 76 inicializado sem transferência por 356 ou 357,Determinar significado nativo independente
+P13,Empréstimo,limitação,368/001E 747/0118,Marcador 22335388 fixo e Loan nulo no híbrido,Verificar endereço nas três outras imagens
+P14,Relações,limitação,1320/000E 1332/0048,Coleção descartada a partir de 200 e ausência de criação ou remoção estrutural na tela,Conferir códigos desconhecidos e registros limite
+P15,Alvo e intensidade,risco,548/0000 556/0000 557/0039,Cancelamento pode manter referência antiga e campo oculto pode enviar zero,Testar mudança de categoria seguida de cancelamento
+P16,Marcadores clínicos,nativo 52395,747/001D 747/0044 749/001B 749/0043,Comparandos do editor 16 bytes acima das tabelas nativas da imagem 52395,Verificar marcadores em sessão e nas outras imagens
+P17,Raiz clínica híbrida,risco,747/000E 747/01E2 749/000C,P+48 também contém o ponteiro do sobrenome,Identificar objeto efetivo sem presumir correção
+P18,Salvamento amplo,risco,749/0070 749/0096 1413/0000 131/003A,Reenvios sem teste de alteração e contagens descartadas. Sucesso visual não garante persistência,Comparar antes e depois de falhas e recarga
+P19,Elenco,limite,1078/0043 1141/02DC 1144/00AF 1145/00AF 1146/0169,Grade percorre N e botões alteram até N menos dois. Entradas nulas e contrato ausente podem interromper o lote,Testar elencos esparsos e unitários
+P20,Seleção de clones,risco,1084/0048 1084/004F 1084/0090,Índice menos um sem guarda e duplicidade por par. Sem veto explícito à origem,Conferir duplicatas e candidatos híbridos
+P21,Reutilização de currentP,simulação,1085/0042 1085/004F 1085/0127,Uma nova operação sem recarga pode transmitir dados preservados do destino anterior,Repetir S para A e S para B com opções diferentes
+P22,Alvos de clonagem,risco,1085/00F7 1085/0304 749/00BC 749/00CF,Até 18 reenvios contratuais à origem e 12 campos sem exclusão no destino. Relações não gravadas por 749,Comparar origem e destinos antes e após recarga
+P23,Habilidades técnicas,limitação,195/0014 196/0007 196/0013 1233/0131 1233/02C4,Predefinições alteram CA e PA de currentS. Subtipo 1 retorna sem gravar os cinco valores técnicos,Comparar atributos gravados e habilidades após recarga
+P24,Contrato oculto,risco,279/00CF 281/002B 281/0283,Parse de valores potencialmente ocultos pode interromper o salvamento,Confirmar estado visual em cada rota e moeda
+P25,Calendário,risco,1099/0000 1141/0146 1141/015A,Idade calculada a partir de duração e calendário com fallback local,Conferir aniversários e anos bissextos
+P26,Movimentos traduzidos,divergência,16/0000 22/000A,Descrições divergentes como a chave 4004 e nenhuma exclusividade entre bits opostos,Determinar interpretação pelo jogo
+P27,Estado clínico,limitação,718/000D 720/000D 424/0011 425/0011,Desmarcar zera o estado e remarcar não restaura a contagem,Observar validação e gravação da caixa

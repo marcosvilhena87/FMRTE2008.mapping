@@ -1,0 +1,229 @@
+build,perfil,funcao,etapa,marcador,base,RIDs,efeito,situacao,achados
+44497,comum,Índice,11,22427308,P=ACTUAL_PLAYER,757 758 780 787 789,Players e ponteiro direto,mapeado,
+44497,comum,Busca por ID,10,22427308,P=ACTUAL_PLAYER,759 774,Índice da coleção correspondente,mapeado,P01
+44497,comum,Busca por nome,10,22427308,P=ACTUAL_PLAYER,764 765 766 767 775 595,Comparação de prefixo por Regex,mapeado,P01 P02
+44497,comum,Pessoa da tela atual,10,22427308,P=ACTUAL_PLAYER,84 169 1098 1003 1005 773 110,0x023DD7CC / tentativa via Players,condicional,P01
+44497,comum,Carga completa,11,22427308,P=ACTUAL_PLAYER,744 747,tipo 0,mapeado,
+44497,comum,Carga parcial,0,22427308,P=ACTUAL_PLAYER,745 747,745 força infoOnly e usa tipo 0,parcial,P03
+44497,comum,Identidade e nomes,10,22427308,P=ACTUAL_PLAYER,416 417 418 422 423 747 749 771 594,Referências compartilhadas de nomes,mapeado,P02
+44497,comum,País,10,22427308,P=ACTUAL_PLAYER,399 422 423 731 732 749,Ponteiro de seleção,mapeado,
+44497,comum,Informações pessoais,1,22427308,P=ACTUAL_PLAYER,422 423 715 716 749,20 campos em PlayerInfo,mapeado,P05
+44497,comum,Nascimento e idade,1,22427308,P=ACTUAL_PLAYER,1097 1099 110 1141 715 716,"Ano e dia relativo, idade calculada",mapeado,P25
+44497,comum,"CA, PA e reputações",1,22427308,P=ACTUAL_PLAYER,715 716 1124,Cinco valores de jogador,mapeado,P06
+44497,comum,Atributos,2,22427308,P=ACTUAL_PLAYER,785 957 958 959 1133 1134,54 bytes em A = D(P+200),mapeado,P07
+44497,comum,Predefinições e variações,2,22427308,P=ACTUAL_PLAYER,1121 1122 1123 1124 1125 1126 1127 1128 1129 1130 1131 1132,Sete perfis e ajuste de valores,mapeado,P06 P07
+44497,comum,Posições,3,22427308,P=ACTUAL_PLAYER,394 395 843 844 845,25 bytes na mesma A,mapeado,P08
+44497,comum,Personalidade,4,22427308,P=ACTUAL_PLAYER,786 672 673 749,8 bytes em S = D(P+440),mapeado,P09
+44497,comum,Movimentos,5,22427308,P=ACTUAL_PLAYER,11 12 15 16 19 20 21 22 23 24 25 26 27 28 29 30 715 716 749,"64 bits, 48 opções e 9 predefinições",mapeado,P10 P08 P26
+44497,comum,Contrato,6,22427308,P=ACTUAL_PLAYER,367 279 281 356 357 749,C = D(D(P+396)) se raiz válida,mapeado,P11 P12
+44497,comum,Empréstimo,7,22427308,P=ACTUAL_PLAYER,368 363 364 279 281 749,L via raiz +4 e marcador 22335388,condicional,P13
+44497,comum,Relações,8,22427308,P=ACTUAL_PLAYER,747 1154 1155 1152 557 1331 1332,"H = D(P+444), registros de 8 bytes",mapeado,P14 P15
+44497,comum,Lesão,9,22427308,P=ACTUAL_PLAYER,717 718 425 747 749,"B = D(P+48), B+20",mapeado,P16 P27
+44497,comum,Suspensão,9,22427308,P=ACTUAL_PLAYER,719 720 424 747 749,"B = D(P+48), B+32",mapeado,P16 P27
+44497,comum,Salvar dados,0,22427308,P=ACTUAL_PLAYER,131 423 749 1413,Salvamento amplo sem confirmação individual,mapeado,P18 P08
+44497,comum,Listar,12,22427308,P=ACTUAL_PLAYER,1078 787 744 1141 1143,Grade,condicional,P01
+44497,comum,Curar,12,22427308,P=ACTUAL_PLAYER,1078 787 744 1141 1144,Vetor até N−1 exclusivo,condicional,P19
+44497,comum,Remover suspensões,12,22427308,P=ACTUAL_PLAYER,1078 787 744 1141 1145,Vetor até N−1 exclusivo,condicional,P19
+44497,comum,Inspirar,12,22427308,P=ACTUAL_PLAYER,1078 787 744 1141 1146,Vetor até N−1 exclusivo,condicional,P19 P05
+44497,comum,Clonagem,12,22427308,P=ACTUAL_PLAYER,1083 1084 1085 1086 773 744 749,"15 exclusões, caminho comum",condicional,P20 P21 P22 P08 P18
+44497,híbrido,Índice,11,22721572,P=PERSON,609 1174 1175 1176 1177 1183 1193,Persons e subtipo 1,mapeado,P01
+44497,híbrido,Busca por ID,10,22721572,P=PERSON,1182 1184,Índice da coleção correspondente,mapeado,P01
+44497,híbrido,Busca por nome,10,22721572,P=PERSON,1185 1186 1190 1191 594,StartsWith em nomes carregados,mapeado,P01 P02
+44497,híbrido,Pessoa da tela atual,10,22721572,P=PERSON,84 169 1098 1003 1005 773 110,0x023DD7CC / tentativa via Players,sem ramo Persons,P01
+44497,híbrido,Carga completa,11,22721572,P=PERSON,746 747 1177,tipo 1,mapeado,
+44497,híbrido,Carga parcial,0,22721572,P=PERSON,745 747,745 força infoOnly e usa tipo 0,sem variante híbrida,P03
+44497,híbrido,Identidade e nomes,10,22721572,P=PERSON,416 417 418 422 423 747 749 771 594,Referências compartilhadas de nomes,mapeado,P02 P04
+44497,híbrido,País,10,22721572,P=PERSON,399 422 423 731 732 749,Ponteiro de seleção,mapeado,P04
+44497,híbrido,Informações pessoais,1,22721572,P=PERSON,422 423 715 716 749,20 campos em PlayerInfo,mapeado,P05
+44497,híbrido,Nascimento e idade,1,22721572,P=PERSON,1097 1099 110 1141 715 716,"Ano e dia relativo, idade calculada",mapeado,P25
+44497,híbrido,"CA, PA e reputações",1,22721572,P=PERSON,715 716 1124,Cinco valores de jogador,mapeado,P06
+44497,híbrido,Atributos,2,22721572,P=PERSON,784 957 958 959 1133 1134,54 bytes em A = D(P-92),mapeado,P07
+44497,híbrido,Predefinições e variações,2,22721572,P=PERSON,1121 1122 1123 1124 1125 1126 1127 1128 1129 1130 1131 1132,Sete perfis e ajuste de valores,mapeado,P06 P07
+44497,híbrido,Posições,3,22721572,P=PERSON,394 395 843 844 845,25 bytes na mesma A,mapeado,P08
+44497,híbrido,Personalidade,4,22721572,P=PERSON,1178 672 673 749,8 bytes em S = D(P+204),mapeado,P09
+44497,híbrido,Movimentos,5,22721572,P=PERSON,11 12 15 16 19 20 21 22 23 24 25 26 27 28 29 30 715 716 749,"64 bits, 48 opções e 9 predefinições",mapeado,P10 P08 P26
+44497,híbrido,Contrato,6,22721572,P=PERSON,1181 279 281 356 357 749,C = D(D(P+160)) se raiz válida,mapeado,P11 P12 P24
+44497,híbrido,Empréstimo,7,22721572,P=PERSON,747 279,Loan nulo,ausente,P13
+44497,híbrido,Relações,8,22721572,P=PERSON,747 1154 1155 1152 557 1331 1332,"H = D(P+208), registros de 8 bytes",mapeado,P14 P15
+44497,híbrido,Lesão,9,22721572,P=PERSON,717 718 425 747 749,"B = D(P+48), B+20",mapeado,P16 P17 P27
+44497,híbrido,Suspensão,9,22721572,P=PERSON,719 720 424 747 749,"B = D(P+48), B+32",mapeado,P16 P17 P27
+44497,híbrido,Salvar dados,0,22721572,P=PERSON,131 423 749 1413,Salvamento amplo sem confirmação individual,mapeado,P18 P08 P04
+44497,híbrido,Listar,12,22721572,P=PERSON,1078 787 744 1141 1143,Grade,sem tratamento híbrido,P01
+44497,híbrido,Curar,12,22721572,P=PERSON,1078 787 744 1141 1144,Vetor até N−1 exclusivo,sem tratamento híbrido,P19
+44497,híbrido,Remover suspensões,12,22721572,P=PERSON,1078 787 744 1141 1145,Vetor até N−1 exclusivo,sem tratamento híbrido,P19
+44497,híbrido,Inspirar,12,22721572,P=PERSON,1078 787 744 1141 1146,Vetor até N−1 exclusivo,sem tratamento híbrido,P19 P05
+44497,híbrido,Clonagem,12,22721572,P=PERSON,1083 1084 1085 1086 773 744 749,"15 exclusões, caminho comum",sem rota dedicada,P20 P21 P22 P08 P18
+44497,híbrido,Atributos técnicos,11,22721572,P=PERSON,184 189 210 205 206 1232 1233 1315 1316,40 bytes em T = D(P−16),mapeado,P23
+44497,híbrido,CA e PA técnicas,11,22721572,P=PERSON,195 196 197 198 199 200 201 202 1232 1233,"CA, PA e reputações de técnico não persistem por 1233",leitura sem escrita,P23
+44497,híbrido,Dados compartilhados de Coach,11,22721572,P=PERSON,1232 1233 1178 1181 673 357,Reenvio de dados comuns pelo salvamento técnico,mapeado,P09 P18
+48774,comum,Índice,11,22585628,P=ACTUAL_PLAYER,757 758 780 787 789,Players e ponteiro direto,mapeado,
+48774,comum,Busca por ID,10,22585628,P=ACTUAL_PLAYER,759 774,Índice da coleção correspondente,mapeado,P01
+48774,comum,Busca por nome,10,22585628,P=ACTUAL_PLAYER,764 765 766 767 775 595,Comparação de prefixo por Regex,mapeado,P01 P02
+48774,comum,Pessoa da tela atual,10,22585628,P=ACTUAL_PLAYER,84 169 1098 1003 1005 773 110,0x019043DC / tentativa via Players,condicional,P01
+48774,comum,Carga completa,11,22585628,P=ACTUAL_PLAYER,744 747,tipo 0,mapeado,
+48774,comum,Carga parcial,0,22585628,P=ACTUAL_PLAYER,745 747,745 força infoOnly e usa tipo 0,parcial,P03
+48774,comum,Identidade e nomes,10,22585628,P=ACTUAL_PLAYER,416 417 418 422 423 747 749 771 594,Referências compartilhadas de nomes,mapeado,P02
+48774,comum,País,10,22585628,P=ACTUAL_PLAYER,399 422 423 731 732 749,Ponteiro de seleção,mapeado,
+48774,comum,Informações pessoais,1,22585628,P=ACTUAL_PLAYER,422 423 715 716 749,20 campos em PlayerInfo,mapeado,P05
+48774,comum,Nascimento e idade,1,22585628,P=ACTUAL_PLAYER,1097 1099 110 1141 715 716,"Ano e dia relativo, idade calculada",mapeado,P25
+48774,comum,"CA, PA e reputações",1,22585628,P=ACTUAL_PLAYER,715 716 1124,Cinco valores de jogador,mapeado,P06
+48774,comum,Atributos,2,22585628,P=ACTUAL_PLAYER,785 957 958 959 1133 1134,54 bytes em A = D(P+204),mapeado,P07
+48774,comum,Predefinições e variações,2,22585628,P=ACTUAL_PLAYER,1121 1122 1123 1124 1125 1126 1127 1128 1129 1130 1131 1132,Sete perfis e ajuste de valores,mapeado,P06 P07
+48774,comum,Posições,3,22585628,P=ACTUAL_PLAYER,394 395 843 844 845,25 bytes na mesma A,mapeado,P08
+48774,comum,Personalidade,4,22585628,P=ACTUAL_PLAYER,786 672 673 749,8 bytes em S = D(P+440),mapeado,P09
+48774,comum,Movimentos,5,22585628,P=ACTUAL_PLAYER,11 12 15 16 19 20 21 22 23 24 25 26 27 28 29 30 715 716 749,"64 bits, 48 opções e 9 predefinições",mapeado,P10 P08 P26
+48774,comum,Contrato,6,22585628,P=ACTUAL_PLAYER,367 279 281 356 357 749,C = D(D(P+396)) se raiz válida,mapeado,P11 P12
+48774,comum,Empréstimo,7,22585628,P=ACTUAL_PLAYER,368 363 364 279 281 749,L via raiz +4 e marcador 22335388,condicional,P13
+48774,comum,Relações,8,22585628,P=ACTUAL_PLAYER,747 1154 1155 1152 557 1331 1332,"H = D(P+444), registros de 8 bytes",mapeado,P14 P15
+48774,comum,Lesão,9,22585628,P=ACTUAL_PLAYER,717 718 425 747 749,"B = D(P+48), B+20",mapeado,P16 P27
+48774,comum,Suspensão,9,22585628,P=ACTUAL_PLAYER,719 720 424 747 749,"B = D(P+48), B+32",mapeado,P16 P27
+48774,comum,Salvar dados,0,22585628,P=ACTUAL_PLAYER,131 423 749 1413,Salvamento amplo sem confirmação individual,mapeado,P18 P08
+48774,comum,Listar,12,22585628,P=ACTUAL_PLAYER,1078 787 744 1141 1143,Grade,condicional,P01
+48774,comum,Curar,12,22585628,P=ACTUAL_PLAYER,1078 787 744 1141 1144,Vetor até N−1 exclusivo,condicional,P19
+48774,comum,Remover suspensões,12,22585628,P=ACTUAL_PLAYER,1078 787 744 1141 1145,Vetor até N−1 exclusivo,condicional,P19
+48774,comum,Inspirar,12,22585628,P=ACTUAL_PLAYER,1078 787 744 1141 1146,Vetor até N−1 exclusivo,condicional,P19 P05
+48774,comum,Clonagem,12,22585628,P=ACTUAL_PLAYER,1083 1084 1085 1086 773 744 749,"15 exclusões, caminho comum",condicional,P20 P21 P22 P08 P18
+48774,híbrido,Índice,11,22882132,P=PERSON,609 1174 1175 1176 1177 1183 1193,Persons e subtipo 1,mapeado,P01
+48774,híbrido,Busca por ID,10,22882132,P=PERSON,1182 1184,Índice da coleção correspondente,mapeado,P01
+48774,híbrido,Busca por nome,10,22882132,P=PERSON,1185 1186 1190 1191 594,StartsWith em nomes carregados,mapeado,P01 P02
+48774,híbrido,Pessoa da tela atual,10,22882132,P=PERSON,84 169 1098 1003 1005 773 110,0x019043DC / tentativa via Players,sem ramo Persons,P01
+48774,híbrido,Carga completa,11,22882132,P=PERSON,746 747 1177,tipo 1,mapeado,
+48774,híbrido,Carga parcial,0,22882132,P=PERSON,745 747,745 força infoOnly e usa tipo 0,sem variante híbrida,P03
+48774,híbrido,Identidade e nomes,10,22882132,P=PERSON,416 417 418 422 423 747 749 771 594,Referências compartilhadas de nomes,mapeado,P02 P04
+48774,híbrido,País,10,22882132,P=PERSON,399 422 423 731 732 749,Ponteiro de seleção,mapeado,P04
+48774,híbrido,Informações pessoais,1,22882132,P=PERSON,422 423 715 716 749,20 campos em PlayerInfo,mapeado,P05
+48774,híbrido,Nascimento e idade,1,22882132,P=PERSON,1097 1099 110 1141 715 716,"Ano e dia relativo, idade calculada",mapeado,P25
+48774,híbrido,"CA, PA e reputações",1,22882132,P=PERSON,715 716 1124,Cinco valores de jogador,mapeado,P06
+48774,híbrido,Atributos,2,22882132,P=PERSON,784 957 958 959 1133 1134,54 bytes em A = D(P-88),mapeado,P07
+48774,híbrido,Predefinições e variações,2,22882132,P=PERSON,1121 1122 1123 1124 1125 1126 1127 1128 1129 1130 1131 1132,Sete perfis e ajuste de valores,mapeado,P06 P07
+48774,híbrido,Posições,3,22882132,P=PERSON,394 395 843 844 845,25 bytes na mesma A,mapeado,P08
+48774,híbrido,Personalidade,4,22882132,P=PERSON,1178 672 673 749,8 bytes em S = D(P+204),mapeado,P09
+48774,híbrido,Movimentos,5,22882132,P=PERSON,11 12 15 16 19 20 21 22 23 24 25 26 27 28 29 30 715 716 749,"64 bits, 48 opções e 9 predefinições",mapeado,P10 P08 P26
+48774,híbrido,Contrato,6,22882132,P=PERSON,1181 279 281 356 357 749,C = D(D(P+160)) se raiz válida,mapeado,P11 P12 P24
+48774,híbrido,Empréstimo,7,22882132,P=PERSON,747 279,Loan nulo,ausente,P13
+48774,híbrido,Relações,8,22882132,P=PERSON,747 1154 1155 1152 557 1331 1332,"H = D(P+208), registros de 8 bytes",mapeado,P14 P15
+48774,híbrido,Lesão,9,22882132,P=PERSON,717 718 425 747 749,"B = D(P+48), B+20",mapeado,P16 P17 P27
+48774,híbrido,Suspensão,9,22882132,P=PERSON,719 720 424 747 749,"B = D(P+48), B+32",mapeado,P16 P17 P27
+48774,híbrido,Salvar dados,0,22882132,P=PERSON,131 423 749 1413,Salvamento amplo sem confirmação individual,mapeado,P18 P08 P04
+48774,híbrido,Listar,12,22882132,P=PERSON,1078 787 744 1141 1143,Grade,sem tratamento híbrido,P01
+48774,híbrido,Curar,12,22882132,P=PERSON,1078 787 744 1141 1144,Vetor até N−1 exclusivo,sem tratamento híbrido,P19
+48774,híbrido,Remover suspensões,12,22882132,P=PERSON,1078 787 744 1141 1145,Vetor até N−1 exclusivo,sem tratamento híbrido,P19
+48774,híbrido,Inspirar,12,22882132,P=PERSON,1078 787 744 1141 1146,Vetor até N−1 exclusivo,sem tratamento híbrido,P19 P05
+48774,híbrido,Clonagem,12,22882132,P=PERSON,1083 1084 1085 1086 773 744 749,"15 exclusões, caminho comum",sem rota dedicada,P20 P21 P22 P08 P18
+48774,híbrido,Atributos técnicos,11,22882132,P=PERSON,184 189 210 205 206 1232 1233 1315 1316,40 bytes em T = D(P−16),mapeado,P23
+48774,híbrido,CA e PA técnicas,11,22882132,P=PERSON,195 196 197 198 199 200 201 202 1232 1233,"CA, PA e reputações de técnico não persistem por 1233",leitura sem escrita,P23
+48774,híbrido,Dados compartilhados de Coach,11,22882132,P=PERSON,1232 1233 1178 1181 673 357,Reenvio de dados comuns pelo salvamento técnico,mapeado,P09 P18
+52395,comum,Índice,11,22721556,P=ACTUAL_PLAYER,757 758 780 787 789,Players e ponteiro direto,mapeado,
+52395,comum,Busca por ID,10,22721556,P=ACTUAL_PLAYER,759 774,Índice da coleção correspondente,mapeado,P01
+52395,comum,Busca por nome,10,22721556,P=ACTUAL_PLAYER,764 765 766 767 775 595,Comparação de prefixo por Regex,mapeado,P01 P02
+52395,comum,Pessoa da tela atual,10,22721556,P=ACTUAL_PLAYER,84 169 1098 1003 1005 773 110,0x0191C57C / tentativa via Players,condicional,P01
+52395,comum,Carga completa,11,22721556,P=ACTUAL_PLAYER,744 747,tipo 0,mapeado,
+52395,comum,Carga parcial,0,22721556,P=ACTUAL_PLAYER,745 747,745 força infoOnly e usa tipo 0,parcial,P03
+52395,comum,Identidade e nomes,10,22721556,P=ACTUAL_PLAYER,416 417 418 422 423 747 749 771 594,Referências compartilhadas de nomes,mapeado,P02
+52395,comum,País,10,22721556,P=ACTUAL_PLAYER,399 422 423 731 732 749,Ponteiro de seleção,mapeado,
+52395,comum,Informações pessoais,1,22721556,P=ACTUAL_PLAYER,422 423 715 716 749,20 campos em PlayerInfo,mapeado,P05
+52395,comum,Nascimento e idade,1,22721556,P=ACTUAL_PLAYER,1097 1099 110 1141 715 716,"Ano e dia relativo, idade calculada",mapeado,P25
+52395,comum,"CA, PA e reputações",1,22721556,P=ACTUAL_PLAYER,715 716 1124,Cinco valores de jogador,mapeado,P06
+52395,comum,Atributos,2,22721556,P=ACTUAL_PLAYER,785 957 958 959 1133 1134,54 bytes em A = D(P+204),mapeado,P07
+52395,comum,Predefinições e variações,2,22721556,P=ACTUAL_PLAYER,1121 1122 1123 1124 1125 1126 1127 1128 1129 1130 1131 1132,Sete perfis e ajuste de valores,mapeado,P06 P07
+52395,comum,Posições,3,22721556,P=ACTUAL_PLAYER,394 395 843 844 845,25 bytes na mesma A,mapeado,P08
+52395,comum,Personalidade,4,22721556,P=ACTUAL_PLAYER,786 672 673 749,8 bytes em S = D(P+440),mapeado,P09
+52395,comum,Movimentos,5,22721556,P=ACTUAL_PLAYER,11 12 15 16 19 20 21 22 23 24 25 26 27 28 29 30 715 716 749,"64 bits, 48 opções e 9 predefinições",mapeado,P10 P08 P26
+52395,comum,Contrato,6,22721556,P=ACTUAL_PLAYER,367 279 281 356 357 749,C = D(D(P+396)) se raiz válida,mapeado,P11 P12
+52395,comum,Empréstimo,7,22721556,P=ACTUAL_PLAYER,368 363 364 279 281 749,L via raiz +4 e marcador 22335388,condicional,P13
+52395,comum,Relações,8,22721556,P=ACTUAL_PLAYER,747 1154 1155 1152 557 1331 1332,"H = D(P+444), registros de 8 bytes",mapeado,P14 P15
+52395,comum,Lesão,9,22721556,P=ACTUAL_PLAYER,717 718 425 747 749,"B = D(P+48), B+20",mapeado,P16 P27
+52395,comum,Suspensão,9,22721556,P=ACTUAL_PLAYER,719 720 424 747 749,"B = D(P+48), B+32",mapeado,P16 P27
+52395,comum,Salvar dados,0,22721556,P=ACTUAL_PLAYER,131 423 749 1413,Salvamento amplo sem confirmação individual,mapeado,P18 P08
+52395,comum,Listar,12,22721556,P=ACTUAL_PLAYER,1078 787 744 1141 1143,Grade,condicional,P01
+52395,comum,Curar,12,22721556,P=ACTUAL_PLAYER,1078 787 744 1141 1144,Vetor até N−1 exclusivo,condicional,P19
+52395,comum,Remover suspensões,12,22721556,P=ACTUAL_PLAYER,1078 787 744 1141 1145,Vetor até N−1 exclusivo,condicional,P19
+52395,comum,Inspirar,12,22721556,P=ACTUAL_PLAYER,1078 787 744 1141 1146,Vetor até N−1 exclusivo,condicional,P19 P05
+52395,comum,Clonagem,12,22721556,P=ACTUAL_PLAYER,1083 1084 1085 1086 773 744 749,"15 exclusões, caminho comum",condicional,P20 P21 P22 P08 P18
+52395,híbrido,Índice,11,22977756,P=PERSON,609 1174 1175 1176 1177 1183 1193,Persons e subtipo 1,mapeado,P01
+52395,híbrido,Busca por ID,10,22977756,P=PERSON,1182 1184,Índice da coleção correspondente,mapeado,P01
+52395,híbrido,Busca por nome,10,22977756,P=PERSON,1185 1186 1190 1191 594,StartsWith em nomes carregados,mapeado,P01 P02
+52395,híbrido,Pessoa da tela atual,10,22977756,P=PERSON,84 169 1098 1003 1005 773 110,0x0191C57C / tentativa via Players,sem ramo Persons,P01
+52395,híbrido,Carga completa,11,22977756,P=PERSON,746 747 1177,tipo 1,mapeado,
+52395,híbrido,Carga parcial,0,22977756,P=PERSON,745 747,745 força infoOnly e usa tipo 0,sem variante híbrida,P03
+52395,híbrido,Identidade e nomes,10,22977756,P=PERSON,416 417 418 422 423 747 749 771 594,Referências compartilhadas de nomes,mapeado,P02 P04
+52395,híbrido,País,10,22977756,P=PERSON,399 422 423 731 732 749,Ponteiro de seleção,mapeado,P04
+52395,híbrido,Informações pessoais,1,22977756,P=PERSON,422 423 715 716 749,20 campos em PlayerInfo,mapeado,P05
+52395,híbrido,Nascimento e idade,1,22977756,P=PERSON,1097 1099 110 1141 715 716,"Ano e dia relativo, idade calculada",mapeado,P25
+52395,híbrido,"CA, PA e reputações",1,22977756,P=PERSON,715 716 1124,Cinco valores de jogador,mapeado,P06
+52395,híbrido,Atributos,2,22977756,P=PERSON,784 957 958 959 1133 1134,54 bytes em A = D(P-88),mapeado,P07
+52395,híbrido,Predefinições e variações,2,22977756,P=PERSON,1121 1122 1123 1124 1125 1126 1127 1128 1129 1130 1131 1132,Sete perfis e ajuste de valores,mapeado,P06 P07
+52395,híbrido,Posições,3,22977756,P=PERSON,394 395 843 844 845,25 bytes na mesma A,mapeado,P08
+52395,híbrido,Personalidade,4,22977756,P=PERSON,1178 672 673 749,8 bytes em S = D(P+204),mapeado,P09
+52395,híbrido,Movimentos,5,22977756,P=PERSON,11 12 15 16 19 20 21 22 23 24 25 26 27 28 29 30 715 716 749,"64 bits, 48 opções e 9 predefinições",mapeado,P10 P08 P26
+52395,híbrido,Contrato,6,22977756,P=PERSON,1181 279 281 356 357 749,C = D(D(P+160)) se raiz válida,mapeado,P11 P12 P24
+52395,híbrido,Empréstimo,7,22977756,P=PERSON,747 279,Loan nulo,ausente,P13
+52395,híbrido,Relações,8,22977756,P=PERSON,747 1154 1155 1152 557 1331 1332,"H = D(P+208), registros de 8 bytes",mapeado,P14 P15
+52395,híbrido,Lesão,9,22977756,P=PERSON,717 718 425 747 749,"B = D(P+48), B+20",mapeado,P16 P17 P27
+52395,híbrido,Suspensão,9,22977756,P=PERSON,719 720 424 747 749,"B = D(P+48), B+32",mapeado,P16 P17 P27
+52395,híbrido,Salvar dados,0,22977756,P=PERSON,131 423 749 1413,Salvamento amplo sem confirmação individual,mapeado,P18 P08 P04
+52395,híbrido,Listar,12,22977756,P=PERSON,1078 787 744 1141 1143,Grade,sem tratamento híbrido,P01
+52395,híbrido,Curar,12,22977756,P=PERSON,1078 787 744 1141 1144,Vetor até N−1 exclusivo,sem tratamento híbrido,P19
+52395,híbrido,Remover suspensões,12,22977756,P=PERSON,1078 787 744 1141 1145,Vetor até N−1 exclusivo,sem tratamento híbrido,P19
+52395,híbrido,Inspirar,12,22977756,P=PERSON,1078 787 744 1141 1146,Vetor até N−1 exclusivo,sem tratamento híbrido,P19 P05
+52395,híbrido,Clonagem,12,22977756,P=PERSON,1083 1084 1085 1086 773 744 749,"15 exclusões, caminho comum",sem rota dedicada,P20 P21 P22 P08 P18
+52395,híbrido,Atributos técnicos,11,22977756,P=PERSON,184 189 210 205 206 1232 1233 1315 1316,40 bytes em T = D(P−16),mapeado,P23
+52395,híbrido,CA e PA técnicas,11,22977756,P=PERSON,195 196 197 198 199 200 201 202 1232 1233,"CA, PA e reputações de técnico não persistem por 1233",leitura sem escrita,P23
+52395,híbrido,Dados compartilhados de Coach,11,22977756,P=PERSON,1232 1233 1178 1181 673 357,Reenvio de dados comuns pelo salvamento técnico,mapeado,P09 P18
+52512,comum,Índice,11,22721556,P=ACTUAL_PLAYER,757 758 780 787 789,Players e ponteiro direto,mapeado,
+52512,comum,Busca por ID,10,22721556,P=ACTUAL_PLAYER,759 774,Índice da coleção correspondente,mapeado,P01
+52512,comum,Busca por nome,10,22721556,P=ACTUAL_PLAYER,764 765 766 767 775 595,Comparação de prefixo por Regex,mapeado,P01 P02
+52512,comum,Pessoa da tela atual,10,22721556,P=ACTUAL_PLAYER,84 169 1098 1003 1005 773 110,0x0191C57C / tentativa via Players,condicional,P01
+52512,comum,Carga completa,11,22721556,P=ACTUAL_PLAYER,744 747,tipo 0,mapeado,
+52512,comum,Carga parcial,0,22721556,P=ACTUAL_PLAYER,745 747,745 força infoOnly e usa tipo 0,parcial,P03
+52512,comum,Identidade e nomes,10,22721556,P=ACTUAL_PLAYER,416 417 418 422 423 747 749 771 594,Referências compartilhadas de nomes,mapeado,P02
+52512,comum,País,10,22721556,P=ACTUAL_PLAYER,399 422 423 731 732 749,Ponteiro de seleção,mapeado,
+52512,comum,Informações pessoais,1,22721556,P=ACTUAL_PLAYER,422 423 715 716 749,20 campos em PlayerInfo,mapeado,P05
+52512,comum,Nascimento e idade,1,22721556,P=ACTUAL_PLAYER,1097 1099 110 1141 715 716,"Ano e dia relativo, idade calculada",mapeado,P25
+52512,comum,"CA, PA e reputações",1,22721556,P=ACTUAL_PLAYER,715 716 1124,Cinco valores de jogador,mapeado,P06
+52512,comum,Atributos,2,22721556,P=ACTUAL_PLAYER,785 957 958 959 1133 1134,54 bytes em A = D(P+204),mapeado,P07
+52512,comum,Predefinições e variações,2,22721556,P=ACTUAL_PLAYER,1121 1122 1123 1124 1125 1126 1127 1128 1129 1130 1131 1132,Sete perfis e ajuste de valores,mapeado,P06 P07
+52512,comum,Posições,3,22721556,P=ACTUAL_PLAYER,394 395 843 844 845,25 bytes na mesma A,mapeado,P08
+52512,comum,Personalidade,4,22721556,P=ACTUAL_PLAYER,786 672 673 749,8 bytes em S = D(P+440),mapeado,P09
+52512,comum,Movimentos,5,22721556,P=ACTUAL_PLAYER,11 12 15 16 19 20 21 22 23 24 25 26 27 28 29 30 715 716 749,"64 bits, 48 opções e 9 predefinições",mapeado,P10 P08 P26
+52512,comum,Contrato,6,22721556,P=ACTUAL_PLAYER,367 279 281 356 357 749,C = D(D(P+396)) se raiz válida,mapeado,P11 P12
+52512,comum,Empréstimo,7,22721556,P=ACTUAL_PLAYER,368 363 364 279 281 749,L via raiz +4 e marcador 22335388,condicional,P13
+52512,comum,Relações,8,22721556,P=ACTUAL_PLAYER,747 1154 1155 1152 557 1331 1332,"H = D(P+444), registros de 8 bytes",mapeado,P14 P15
+52512,comum,Lesão,9,22721556,P=ACTUAL_PLAYER,717 718 425 747 749,"B = D(P+48), B+20",mapeado,P16 P27
+52512,comum,Suspensão,9,22721556,P=ACTUAL_PLAYER,719 720 424 747 749,"B = D(P+48), B+32",mapeado,P16 P27
+52512,comum,Salvar dados,0,22721556,P=ACTUAL_PLAYER,131 423 749 1413,Salvamento amplo sem confirmação individual,mapeado,P18 P08
+52512,comum,Listar,12,22721556,P=ACTUAL_PLAYER,1078 787 744 1141 1143,Grade,condicional,P01
+52512,comum,Curar,12,22721556,P=ACTUAL_PLAYER,1078 787 744 1141 1144,Vetor até N−1 exclusivo,condicional,P19
+52512,comum,Remover suspensões,12,22721556,P=ACTUAL_PLAYER,1078 787 744 1141 1145,Vetor até N−1 exclusivo,condicional,P19
+52512,comum,Inspirar,12,22721556,P=ACTUAL_PLAYER,1078 787 744 1141 1146,Vetor até N−1 exclusivo,condicional,P19 P05
+52512,comum,Clonagem,12,22721556,P=ACTUAL_PLAYER,1083 1084 1085 1086 773 744 749,"15 exclusões, caminho comum",condicional,P20 P21 P22 P08 P18
+52512,híbrido,Índice,11,22977772,P=PERSON,609 1174 1175 1176 1177 1183 1193,Persons e subtipo 1,mapeado,P01
+52512,híbrido,Busca por ID,10,22977772,P=PERSON,1182 1184,Índice da coleção correspondente,mapeado,P01
+52512,híbrido,Busca por nome,10,22977772,P=PERSON,1185 1186 1190 1191 594,StartsWith em nomes carregados,mapeado,P01 P02
+52512,híbrido,Pessoa da tela atual,10,22977772,P=PERSON,84 169 1098 1003 1005 773 110,0x0191C57C / tentativa via Players,sem ramo Persons,P01
+52512,híbrido,Carga completa,11,22977772,P=PERSON,746 747 1177,tipo 1,mapeado,
+52512,híbrido,Carga parcial,0,22977772,P=PERSON,745 747,745 força infoOnly e usa tipo 0,sem variante híbrida,P03
+52512,híbrido,Identidade e nomes,10,22977772,P=PERSON,416 417 418 422 423 747 749 771 594,Referências compartilhadas de nomes,mapeado,P02 P04
+52512,híbrido,País,10,22977772,P=PERSON,399 422 423 731 732 749,Ponteiro de seleção,mapeado,P04
+52512,híbrido,Informações pessoais,1,22977772,P=PERSON,422 423 715 716 749,20 campos em PlayerInfo,mapeado,P05
+52512,híbrido,Nascimento e idade,1,22977772,P=PERSON,1097 1099 110 1141 715 716,"Ano e dia relativo, idade calculada",mapeado,P25
+52512,híbrido,"CA, PA e reputações",1,22977772,P=PERSON,715 716 1124,Cinco valores de jogador,mapeado,P06
+52512,híbrido,Atributos,2,22977772,P=PERSON,784 957 958 959 1133 1134,54 bytes em A = D(P-88),mapeado,P07
+52512,híbrido,Predefinições e variações,2,22977772,P=PERSON,1121 1122 1123 1124 1125 1126 1127 1128 1129 1130 1131 1132,Sete perfis e ajuste de valores,mapeado,P06 P07
+52512,híbrido,Posições,3,22977772,P=PERSON,394 395 843 844 845,25 bytes na mesma A,mapeado,P08
+52512,híbrido,Personalidade,4,22977772,P=PERSON,1178 672 673 749,8 bytes em S = D(P+204),mapeado,P09
+52512,híbrido,Movimentos,5,22977772,P=PERSON,11 12 15 16 19 20 21 22 23 24 25 26 27 28 29 30 715 716 749,"64 bits, 48 opções e 9 predefinições",mapeado,P10 P08 P26
+52512,híbrido,Contrato,6,22977772,P=PERSON,1181 279 281 356 357 749,C = D(D(P+160)) se raiz válida,mapeado,P11 P12 P24
+52512,híbrido,Empréstimo,7,22977772,P=PERSON,747 279,Loan nulo,ausente,P13
+52512,híbrido,Relações,8,22977772,P=PERSON,747 1154 1155 1152 557 1331 1332,"H = D(P+208), registros de 8 bytes",mapeado,P14 P15
+52512,híbrido,Lesão,9,22977772,P=PERSON,717 718 425 747 749,"B = D(P+48), B+20",mapeado,P16 P17 P27
+52512,híbrido,Suspensão,9,22977772,P=PERSON,719 720 424 747 749,"B = D(P+48), B+32",mapeado,P16 P17 P27
+52512,híbrido,Salvar dados,0,22977772,P=PERSON,131 423 749 1413,Salvamento amplo sem confirmação individual,mapeado,P18 P08 P04
+52512,híbrido,Listar,12,22977772,P=PERSON,1078 787 744 1141 1143,Grade,sem tratamento híbrido,P01
+52512,híbrido,Curar,12,22977772,P=PERSON,1078 787 744 1141 1144,Vetor até N−1 exclusivo,sem tratamento híbrido,P19
+52512,híbrido,Remover suspensões,12,22977772,P=PERSON,1078 787 744 1141 1145,Vetor até N−1 exclusivo,sem tratamento híbrido,P19
+52512,híbrido,Inspirar,12,22977772,P=PERSON,1078 787 744 1141 1146,Vetor até N−1 exclusivo,sem tratamento híbrido,P19 P05
+52512,híbrido,Clonagem,12,22977772,P=PERSON,1083 1084 1085 1086 773 744 749,"15 exclusões, caminho comum",sem rota dedicada,P20 P21 P22 P08 P18
+52512,híbrido,Atributos técnicos,11,22977772,P=PERSON,184 189 210 205 206 1232 1233 1315 1316,40 bytes em T = D(P−16),mapeado,P23
+52512,híbrido,CA e PA técnicas,11,22977772,P=PERSON,195 196 197 198 199 200 201 202 1232 1233,"CA, PA e reputações de técnico não persistem por 1233",leitura sem escrita,P23
+52512,híbrido,Dados compartilhados de Coach,11,22977772,P=PERSON,1232 1233 1178 1181 673 357,Reenvio de dados comuns pelo salvamento técnico,mapeado,P09 P18

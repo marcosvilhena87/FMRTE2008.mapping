@@ -2,6 +2,10 @@
 
 Este repositório documenta como o editor [FMRTE2008](https://github.com/marcosvilhena87/FMRTE2008) se organiza internamente e como suas rotinas se relacionam. O executável original é a fonte primária. A reconstrução modernizada e os testes em partidas pertencem a projetos separados.
 
+## [Fase 04.13 — Consolidação de Player](player/consolidacao/README.md)
+
+A [matriz funcional](player/consolidacao/funcional.csv) cruza jogadores comuns e híbridos nas quatro builds. Consulte os [campos](player/consolidacao/campos.csv), a [cobertura CIL](player/consolidacao/cobertura.csv) e os [achados](player/consolidacao/achados.csv).
+
 ## [Fase 04.12 — Operações coletivas e clonagem](player/coletivas/README.md)
 
 A [matriz de gravações](player/coletivas/gravacoes.csv) identifica os campos reenviados por cada botão, as [15 exclusões](player/coletivas/exclusoes.csv) e os endereços da origem e do destino nos quatro perfis.

@@ -1,0 +1,1422 @@
+RID,token,tipo,metodo,universo,IL,etapas,listagem
+1,0x06000001,commonUserControl,FMRTE.UserControls.commonUserControl::Dispose,fora,12,,listagens/0001.il
+2,0x06000002,commonUserControl,FMRTE.UserControls.commonUserControl::InitializeComponent,fora,7,,listagens/0001.il
+3,0x06000003,commonUserControl,FMRTE.UserControls.commonUserControl::.ctor,contexto,5,6 8,listagens/0001.il
+4,0x06000004,commonUserControl,FMRTE.UserControls.commonUserControl::load,contexto,1,0 5 6 7 8 9 10 11 12,listagens/0001.il
+5,0x06000005,commonUserControl,FMRTE.UserControls.commonUserControl::save,contexto,1,0 5 6 7 8 9 10 11,listagens/0001.il
+6,0x06000006,commonUserControl,FMRTE.UserControls.commonUserControl::unLoad,fora,1,,listagens/0001.il
+7,0x06000007,commonUserControl,FMRTE.UserControls.commonUserControl::loadLang,contexto,3,5 6 7 8 9 10 11,listagens/0001.il
+8,0x06000008,playersPrefMoves,FM_Editor.UserControls.playersPrefMoves::Dispose,núcleo,12,1 5,listagens/0001.il
+9,0x06000009,playersPrefMoves,FM_Editor.UserControls.playersPrefMoves::InitializeComponent,núcleo,865,1 5,listagens/0001.il
+10,0x0600000A,playersPrefMoves,FM_Editor.UserControls.playersPrefMoves::.ctor,núcleo,5,1 5,listagens/0001.il
+11,0x0600000B,playersPrefMoves,FM_Editor.UserControls.playersPrefMoves::btnSelectAllPrefMoves_Click,núcleo,3,1 5,listagens/0001.il
+12,0x0600000C,playersPrefMoves,FM_Editor.UserControls.playersPrefMoves::btnDeselectAllPrefMoves_Click,núcleo,3,1 5,listagens/0001.il
+13,0x0600000D,playersPrefMoves,FM_Editor.UserControls.playersPrefMoves::selectAll,núcleo,19,1 5,listagens/0001.il
+14,0x0600000E,playersPrefMoves,FM_Editor.UserControls.playersPrefMoves::deselectAll,núcleo,19,1 5,listagens/0001.il
+15,0x0600000F,playersPrefMoves,FM_Editor.UserControls.playersPrefMoves::getPrefMovesValue,núcleo,58,1 5,listagens/0001.il
+16,0x06000010,playersPrefMoves,FM_Editor.UserControls.playersPrefMoves::setPrefMovesValue,núcleo,27,1 5,listagens/0001.il
+17,0x06000011,playersPrefMoves,FM_Editor.UserControls.playersPrefMoves::fillPrefMoves,núcleo,347,1 5,listagens/0001.il
+18,0x06000012,playersPrefMoves,FM_Editor.UserControls.playersPrefMoves::initPlayersPrefMoves,núcleo,23,1 5,listagens/0001.il
+19,0x06000013,playersPrefMoves,FM_Editor.UserControls.playersPrefMoves::load,núcleo,33,0 1 5 11,listagens/0001.il
+20,0x06000014,playersPrefMoves,FM_Editor.UserControls.playersPrefMoves::save,núcleo,10,0 1 3 4 5 9 10 11,listagens/0001.il
+21,0x06000015,playersPrefMoves,FM_Editor.UserControls.playersPrefMoves::BitArrayToByteArray,núcleo,68,1 5,listagens/0001.il
+22,0x06000016,playersPrefMoves,FM_Editor.UserControls.playersPrefMoves::btnPresetIker_Click,núcleo,4,1 5,listagens/0001.il
+23,0x06000017,playersPrefMoves,FM_Editor.UserControls.playersPrefMoves::btnPresetDaniAlves_Click,núcleo,4,1 5,listagens/0001.il
+24,0x06000018,playersPrefMoves,FM_Editor.UserControls.playersPrefMoves::btnPresetCarvalho_Click,núcleo,5,1 5,listagens/0001.il
+25,0x06000019,playersPrefMoves,FM_Editor.UserControls.playersPrefMoves::btnPresetTerry_Click,núcleo,4,1 5,listagens/0001.il
+26,0x0600001A,playersPrefMoves,FM_Editor.UserControls.playersPrefMoves::btnPresetFabregas_Click,núcleo,5,1 5,listagens/0001.il
+27,0x0600001B,playersPrefMoves,FM_Editor.UserControls.playersPrefMoves::btnPresetKaka_Click,núcleo,5,1 5,listagens/0001.il
+28,0x0600001C,playersPrefMoves,FM_Editor.UserControls.playersPrefMoves::btnPresetRonaldo_Click,núcleo,4,1 5,listagens/0001.il
+29,0x0600001D,playersPrefMoves,FM_Editor.UserControls.playersPrefMoves::btnPresetMessi_Click,núcleo,4,1 5,listagens/0001.il
+30,0x0600001E,playersPrefMoves,FM_Editor.UserControls.playersPrefMoves::btnPresetRooney_Click,núcleo,5,1 5,listagens/0001.il
+31,0x0600001F,clickableLabel,FMRTE.UserControls.clickableLabel::Dispose,fora,12,,listagens/0001.il
+32,0x06000020,clickableLabel,FMRTE.UserControls.clickableLabel::InitializeComponent,fora,100,,listagens/0001.il
+33,0x06000021,clickableLabel,FMRTE.UserControls.clickableLabel::get_Index,fora,3,,listagens/0001.il
+34,0x06000022,clickableLabel,FMRTE.UserControls.clickableLabel::set_Index,fora,4,,listagens/0001.il
+35,0x06000023,clickableLabel,FMRTE.UserControls.clickableLabel::get_Type,fora,3,,listagens/0001.il
+36,0x06000024,clickableLabel,FMRTE.UserControls.clickableLabel::set_Type,fora,4,,listagens/0001.il
+37,0x06000025,clickableLabel,FMRTE.UserControls.clickableLabel::get_Clickable,fora,3,,listagens/0001.il
+38,0x06000026,clickableLabel,FMRTE.UserControls.clickableLabel::set_Clickable,fora,4,,listagens/0001.il
+39,0x06000027,clickableLabel,FMRTE.UserControls.clickableLabel::get_LabelText,fora,4,,listagens/0001.il
+40,0x06000028,clickableLabel,FMRTE.UserControls.clickableLabel::set_LabelText,fora,5,,listagens/0001.il
+41,0x06000029,clickableLabel,FMRTE.UserControls.clickableLabel::get_LabelFont,fora,4,,listagens/0001.il
+42,0x0600002A,clickableLabel,FMRTE.UserControls.clickableLabel::set_LabelFont,fora,5,,listagens/0001.il
+43,0x0600002B,clickableLabel,FMRTE.UserControls.clickableLabel::get_LabelForeColor,fora,4,,listagens/0001.il
+44,0x0600002C,clickableLabel,FMRTE.UserControls.clickableLabel::set_LabelForeColor,fora,5,,listagens/0001.il
+45,0x0600002D,clickableLabel,FMRTE.UserControls.clickableLabel::get_LabelLinkColor,fora,4,,listagens/0001.il
+46,0x0600002E,clickableLabel,FMRTE.UserControls.clickableLabel::set_LabelLinkColor,fora,5,,listagens/0001.il
+47,0x0600002F,clickableLabel,FMRTE.UserControls.clickableLabel::get_LabelMouseHoverColor,fora,4,,listagens/0001.il
+48,0x06000030,clickableLabel,FMRTE.UserControls.clickableLabel::set_LabelMouseHoverColor,fora,5,,listagens/0001.il
+49,0x06000031,clickableLabel,FMRTE.UserControls.clickableLabel::get_LabelLinkBehavior,fora,4,,listagens/0001.il
+50,0x06000032,clickableLabel,FMRTE.UserControls.clickableLabel::set_LabelLinkBehavior,fora,5,,listagens/0001.il
+51,0x06000033,clickableLabel,FMRTE.UserControls.clickableLabel::get_LabelBackColor,fora,4,,listagens/0051.il
+52,0x06000034,clickableLabel,FMRTE.UserControls.clickableLabel::set_LabelBackColor,fora,5,,listagens/0051.il
+53,0x06000035,clickableLabel,FMRTE.UserControls.clickableLabel::get_LabelTextAlign,fora,4,,listagens/0051.il
+54,0x06000036,clickableLabel,FMRTE.UserControls.clickableLabel::set_LabelTextAlign,fora,5,,listagens/0051.il
+55,0x06000037,clickableLabel,FMRTE.UserControls.clickableLabel::.ctor,fora,5,,listagens/0051.il
+56,0x06000038,clickableLabel,FMRTE.UserControls.clickableLabel::get_LabelLinkArea,fora,4,,listagens/0051.il
+57,0x06000039,clickableLabel,FMRTE.UserControls.clickableLabel::set_LabelLinkArea,fora,5,,listagens/0051.il
+58,0x0600003A,clickableLabel,FMRTE.UserControls.clickableLabel::get_LabelAutoSize,fora,4,,listagens/0051.il
+59,0x0600003B,clickableLabel,FMRTE.UserControls.clickableLabel::set_LabelAutoSize,fora,5,,listagens/0051.il
+60,0x0600003C,clickableLabel,FMRTE.UserControls.clickableLabel::label_LinkClicked,fora,16,,listagens/0051.il
+61,0x0600003D,clickableLabel,FMRTE.UserControls.clickableLabel::label_MouseMove,fora,7,,listagens/0051.il
+62,0x0600003E,frmOptions,FM_Editor.frmOptions::Dispose,fora,12,,listagens/0051.il
+63,0x0600003F,frmOptions,FM_Editor.frmOptions::InitializeComponent,fora,394,,listagens/0051.il
+64,0x06000040,frmOptions,FM_Editor.frmOptions::.ctor,fora,9,,listagens/0051.il
+65,0x06000041,frmOptions,FM_Editor.frmOptions::frmOptions_Load,contexto,43,2,listagens/0051.il
+66,0x06000042,frmOptions,FM_Editor.frmOptions::loadAllLangNames,fora,118,,listagens/0051.il
+67,0x06000043,frmOptions,FM_Editor.frmOptions::loadAllCurrenciesNames,fora,13,,listagens/0051.il
+68,0x06000044,frmOptions,FM_Editor.frmOptions::btnOtpOk_Click,contexto,37,2,listagens/0051.il
+69,0x06000045,frmOptions,FM_Editor.frmOptions::btnOpCancel_Click,fora,4,,listagens/0051.il
+70,0x06000046,frmOptions,FM_Editor.frmOptions::cmbLang_SelectedIndexChanged,fora,1,,listagens/0051.il
+71,0x06000047,frmOptions,FM_Editor.frmOptions::chkDebug_CheckedChanged,fora,1,,listagens/0051.il
+72,0x06000048,Resources,FMRTE.Properties.Resources::.ctor,fora,3,,listagens/0051.il
+73,0x06000049,Resources,FMRTE.Properties.Resources::get_ResourceManager,fora,14,,listagens/0051.il
+74,0x0600004A,Resources,FMRTE.Properties.Resources::get_Culture,fora,2,,listagens/0051.il
+75,0x0600004B,Resources,FMRTE.Properties.Resources::set_Culture,fora,3,,listagens/0051.il
+76,0x0600004C,frmLoading,FM_Editor.frmLoading::Dispose,fora,12,,listagens/0051.il
+77,0x0600004D,frmLoading,FM_Editor.frmLoading::InitializeComponent,fora,137,,listagens/0051.il
+78,0x0600004E,frmLoading,FM_Editor.frmLoading::.ctor,fora,5,,listagens/0051.il
+79,0x0600004F,frmLoading,FM_Editor.frmLoading::frmLoading_Load,fora,1,,listagens/0051.il
+80,0x06000050,frmLoading,FM_Editor.frmLoading::closeMe,fora,7,,listagens/0051.il
+81,0x06000051,frmLoading,FM_Editor.frmLoading::startLoading,fora,9,,listagens/0051.il
+82,0x06000052,frmLoading,FM_Editor.frmLoading::setLoadText,fora,5,,listagens/0051.il
+83,0x06000053,frmMain,FMRTE.frmMain::Dispose,fora,12,,listagens/0051.il
+84,0x06000054,frmMain,FMRTE.frmMain::InitializeComponent,contexto,2321,13,listagens/0051.il
+85,0x06000055,frmMain,FMRTE.frmMain::.ctor,fora,5,,listagens/0051.il
+86,0x06000056,frmMain,FMRTE.frmMain::Form1_Load,fora,84,,listagens/0051.il
+87,0x06000057,frmMain,FMRTE.frmMain::button1_Click,fora,68,,listagens/0051.il
+88,0x06000058,frmMain,FMRTE.frmMain::button3_Click,fora,1,,listagens/0051.il
+89,0x06000059,frmMain,FMRTE.frmMain::btnSearch_Click,fora,31,,listagens/0051.il
+90,0x0600005A,frmMain,FMRTE.frmMain::searchNationsByID,fora,62,,listagens/0051.il
+91,0x0600005B,frmMain,FMRTE.frmMain::searchClubByID,fora,63,,listagens/0051.il
+92,0x0600005C,frmMain,FMRTE.frmMain::searchPlayersByID,referência,63,10 11,listagens/0051.il
+93,0x0600005D,frmMain,FMRTE.frmMain::searchStaffByID,referência,63,10 11,listagens/0051.il
+94,0x0600005E,frmMain,FMRTE.frmMain::searchByID,contexto,10,10 11,listagens/0051.il
+95,0x0600005F,frmMain,FMRTE.frmMain::searchByName,contexto,75,10 11,listagens/0051.il
+96,0x06000060,frmMain,FMRTE.frmMain::workerSearchStaff_RunWorkerCompleted,fora,33,,listagens/0051.il
+97,0x06000061,frmMain,FMRTE.frmMain::workerSearchNations_RunWorkerCompleted,fora,5,,listagens/0051.il
+98,0x06000062,frmMain,FMRTE.frmMain::workerSearchPlayers_RunWorkerCompleted,fora,33,,listagens/0051.il
+99,0x06000063,frmMain,FMRTE.frmMain::workerSearchClubs_RunWorkerCompleted,fora,33,,listagens/0051.il
+100,0x06000064,frmMain,FMRTE.frmMain::workerSearchNations_DoWork,fora,3,,listagens/0051.il
+101,0x06000065,frmMain,FMRTE.frmMain::workerSearchPlayers_DoWork,fora,3,,listagens/0101.il
+102,0x06000066,frmMain,FMRTE.frmMain::workerSearchClubs_DoWork,fora,3,,listagens/0101.il
+103,0x06000067,frmMain,FMRTE.frmMain::workerSearchStaff_DoWork,fora,3,,listagens/0101.il
+104,0x06000068,frmMain,FMRTE.frmMain::searchStaffBy,referência,65,10 11,listagens/0101.il
+105,0x06000069,frmMain,FMRTE.frmMain::searchNations,fora,64,,listagens/0101.il
+106,0x0600006A,frmMain,FMRTE.frmMain::searchPlayers,referência,65,10 11,listagens/0101.il
+107,0x0600006B,frmMain,FMRTE.frmMain::searchClubs,fora,65,,listagens/0101.il
+108,0x0600006C,frmMain,FMRTE.frmMain::listSearchResult_SelectedIndexChanged,fora,27,,listagens/0101.il
+109,0x0600006D,frmMain,FMRTE.frmMain::mantainCurrentScreen,fora,70,,listagens/0101.il
+110,0x0600006E,frmMain,FMRTE.frmMain::fillTreeView,referência,961,0 1 4 5 6 7 8 9 10 11 12,listagens/0101.il
+111,0x0600006F,frmMain,FMRTE.frmMain::getListSearchResultItemMemoryIndex,fora,20,,listagens/0101.il
+112,0x06000070,frmMain,FMRTE.frmMain::getListSearchResultItemType,fora,20,,listagens/0101.il
+113,0x06000071,frmMain,FMRTE.frmMain::loadConfig,fora,3,,listagens/0101.il
+114,0x06000072,frmMain,FMRTE.frmMain::loadControlsStrings,contexto,47,2 3 4 6 7,listagens/0101.il
+115,0x06000073,frmMain,FMRTE.frmMain::loadLanguage,fora,21,,listagens/0101.il
+116,0x06000074,frmMain,FMRTE.frmMain::treeView_AfterSelect,contexto,386,0 2 3 4 5 6 7 8 9 10 11 12,listagens/0101.il
+117,0x06000075,frmMain,FMRTE.frmMain::addStaffDetails,referência,45,4 11,listagens/0101.il
+118,0x06000076,frmMain,FMRTE.frmMain::addStaffAttributes,referência,45,11,listagens/0101.il
+119,0x06000077,frmMain,FMRTE.frmMain::addClubAffiliations,fora,45,,listagens/0101.il
+120,0x06000078,frmMain,FMRTE.frmMain::addClubPlayers,referência,45,9 12,listagens/0101.il
+121,0x06000079,frmMain,FMRTE.frmMain::addCloneCenter,referência,45,11 12,listagens/0101.il
+122,0x0600007A,frmMain,FMRTE.frmMain::addRelations,referência,48,8 11,listagens/0101.il
+123,0x0600007B,frmMain,FMRTE.frmMain::addPlayerAttributes,referência,48,2 11,listagens/0101.il
+124,0x0600007C,frmMain,FMRTE.frmMain::addPlayerPositions,referência,48,3 11,listagens/0101.il
+125,0x0600007D,frmMain,FMRTE.frmMain::addPlayerPrefMoves,referência,51,5 11,listagens/0101.il
+126,0x0600007E,frmMain,FMRTE.frmMain::addContractInformation,referência,51,6 7 11,listagens/0101.il
+127,0x0600007F,frmMain,FMRTE.frmMain::addNationInformation,fora,48,,listagens/0101.il
+128,0x06000080,frmMain,FMRTE.frmMain::addLeagueStandings,fora,45,,listagens/0101.il
+129,0x06000081,frmMain,FMRTE.frmMain::addPlayerInformation,referência,44,4 9 10 11,listagens/0101.il
+130,0x06000082,frmMain,FMRTE.frmMain::addClubInformation,fora,48,,listagens/0101.il
+131,0x06000083,frmMain,FMRTE.frmMain::btnSave_Click,contexto,36,0 1 2 3 4 5 6 7 8 9 10 11,listagens/0101.il
+132,0x06000084,frmMain,FMRTE.frmMain::btnLoad_Click,fora,105,,listagens/0101.il
+133,0x06000085,frmMain,FMRTE.frmMain::ScanFunctions_ScanProgressChanged,fora,4,,listagens/0101.il
+134,0x06000086,frmMain,FMRTE.frmMain::initLoadingBar,fora,29,,listagens/0101.il
+135,0x06000087,frmMain,FMRTE.frmMain::finishLoadingBar,fora,5,,listagens/0101.il
+136,0x06000088,frmMain,FMRTE.frmMain::scanProgressBarDisable,fora,27,,listagens/0101.il
+137,0x06000089,frmMain,FMRTE.frmMain::ScanFunctions_ScanProgressCompleted,fora,26,,listagens/0101.il
+138,0x0600008A,frmMain,FMRTE.frmMain::frmMain_MouseMove,fora,66,,listagens/0101.il
+139,0x0600008B,frmMain,FMRTE.frmMain::clickableNation_Click,fora,1,,listagens/0101.il
+140,0x0600008C,frmMain,FMRTE.frmMain::btnLoad_MouseHover,fora,9,,listagens/0101.il
+141,0x0600008D,frmMain,FMRTE.frmMain::btnLoad_MouseLeave,fora,9,,listagens/0101.il
+142,0x0600008E,frmMain,FMRTE.frmMain::picClose_Click,fora,3,,listagens/0101.il
+143,0x0600008F,frmMain,FMRTE.frmMain::picClose_MouseHover,fora,12,,listagens/0101.il
+144,0x06000090,frmMain,FMRTE.frmMain::picClose_MouseLeave,fora,12,,listagens/0101.il
+145,0x06000091,frmMain,FMRTE.frmMain::picMinimize_MouseEnter,fora,12,,listagens/0101.il
+146,0x06000092,frmMain,FMRTE.frmMain::picMinimize_MouseLeave,fora,12,,listagens/0101.il
+147,0x06000093,frmMain,FMRTE.frmMain::picMinimize_Click,fora,4,,listagens/0101.il
+148,0x06000094,frmMain,FMRTE.frmMain::btnPrevNode_MouseDown,fora,12,,listagens/0101.il
+149,0x06000095,frmMain,FMRTE.frmMain::btnPrevNode_MouseEnter,fora,12,,listagens/0101.il
+150,0x06000096,frmMain,FMRTE.frmMain::btnPrevNode_MouseLeave,fora,12,,listagens/0101.il
+151,0x06000097,frmMain,FMRTE.frmMain::btnPrevNode_MouseUp,fora,12,,listagens/0151.il
+152,0x06000098,frmMain,FMRTE.frmMain::btnNextNode_MouseDown,fora,12,,listagens/0151.il
+153,0x06000099,frmMain,FMRTE.frmMain::btnNextNode_MouseEnter,fora,12,,listagens/0151.il
+154,0x0600009A,frmMain,FMRTE.frmMain::btnNextNode_MouseLeave,fora,12,,listagens/0151.il
+155,0x0600009B,frmMain,FMRTE.frmMain::btnNextNode_MouseUp,fora,12,,listagens/0151.il
+156,0x0600009C,frmMain,FMRTE.frmMain::btnCurrentPerson_MouseDown,fora,12,,listagens/0151.il
+157,0x0600009D,frmMain,FMRTE.frmMain::btnCurrentPerson_MouseEnter,fora,12,,listagens/0151.il
+158,0x0600009E,frmMain,FMRTE.frmMain::btnCurrentPerson_MouseLeave,fora,12,,listagens/0151.il
+159,0x0600009F,frmMain,FMRTE.frmMain::btnCurrentPerson_MouseUp,fora,12,,listagens/0151.il
+160,0x060000A0,frmMain,FMRTE.frmMain::btnOptions_MouseDown,fora,12,,listagens/0151.il
+161,0x060000A1,frmMain,FMRTE.frmMain::btnOptions_MouseLeave,fora,12,,listagens/0151.il
+162,0x060000A2,frmMain,FMRTE.frmMain::btnOptions_MouseEnter,fora,12,,listagens/0151.il
+163,0x060000A3,frmMain,FMRTE.frmMain::btnOptions_MouseUp,fora,12,,listagens/0151.il
+164,0x060000A4,frmMain,FMRTE.frmMain::loadButtons,fora,23,,listagens/0151.il
+165,0x060000A5,frmMain,FMRTE.frmMain::trayIcon_MouseDoubleClick,fora,5,,listagens/0151.il
+166,0x060000A6,frmMain,FMRTE.frmMain::btnClearList_Click,fora,9,,listagens/0151.il
+167,0x060000A7,frmMain,FMRTE.frmMain::listItems_SelectedIndexChanged,fora,23,,listagens/0151.il
+168,0x060000A8,frmMain,FMRTE.frmMain::btnOptions_Click,fora,41,,listagens/0151.il
+169,0x060000A9,frmMain,FMRTE.frmMain::btnCurrentPerson_Click,referência,55,13,listagens/0151.il
+170,0x060000AA,frmMain,FMRTE.frmMain::btnNextNode_Click,fora,26,,listagens/0151.il
+171,0x060000AB,frmMain,FMRTE.frmMain::btnPrevNode_Click,fora,26,,listagens/0151.il
+172,0x060000AC,frmMain,FMRTE.frmMain::btnHomePage_Click,fora,7,,listagens/0151.il
+173,0x060000AD,frmMain,FMRTE.frmMain::btnHelp_Click,fora,7,,listagens/0151.il
+174,0x060000AE,frmMain,FMRTE.frmMain::btnBugReport_Click,fora,7,,listagens/0151.il
+175,0x060000AF,frmLoadingDel,FMRTE.frmMain+frmLoadingDel::.ctor,fora,0,,
+176,0x060000B0,frmLoadingDel,FMRTE.frmMain+frmLoadingDel::Invoke,fora,0,,
+177,0x060000B1,frmLoadingDel,FMRTE.frmMain+frmLoadingDel::BeginInvoke,fora,0,,
+178,0x060000B2,frmLoadingDel,FMRTE.frmMain+frmLoadingDel::EndInvoke,fora,0,,
+179,0x060000B3,Progress,FMRTE.frmMain+Progress::.ctor,fora,0,,
+180,0x060000B4,Progress,FMRTE.frmMain+Progress::Invoke,fora,0,,
+181,0x060000B5,Progress,FMRTE.frmMain+Progress::BeginInvoke,fora,0,,
+182,0x060000B6,Progress,FMRTE.frmMain+Progress::EndInvoke,fora,0,,
+183,0x060000B7,staffAttributes,FM_Editor.UserControls.staffAttributes::Dispose,núcleo,12,13,listagens/0151.il
+184,0x060000B8,staffAttributes,FM_Editor.UserControls.staffAttributes::InitializeComponent,núcleo,5174,13,listagens/0151.il
+185,0x060000B9,staffAttributes,FM_Editor.UserControls.staffAttributes::.ctor,núcleo,5,13,listagens/0151.il
+186,0x060000BA,staffAttributes,FM_Editor.UserControls.staffAttributes::loadLang,núcleo,3,13,listagens/0151.il
+187,0x060000BB,staffAttributes,FM_Editor.UserControls.staffAttributes::txt_enterEvent,núcleo,26,13,listagens/0151.il
+188,0x060000BC,staffAttributes,FM_Editor.UserControls.staffAttributes::txt_leaveEvent,núcleo,14,13,listagens/0151.il
+189,0x060000BD,staffAttributes,FM_Editor.UserControls.staffAttributes::txt_validatedEvent,núcleo,50,13,listagens/0151.il
+190,0x060000BE,staffAttributes,FM_Editor.UserControls.staffAttributes::colorizeAllTexts,núcleo,32,13,listagens/0151.il
+191,0x060000BF,staffAttributes,FM_Editor.UserControls.staffAttributes::colorizeTextBox,núcleo,62,13,listagens/0151.il
+192,0x060000C0,staffAttributes,FM_Editor.UserControls.staffAttributes::playersAttributes_Load,núcleo,1,13,listagens/0151.il
+193,0x060000C1,staffAttributes,FM_Editor.UserControls.staffAttributes::changePlayerAttributes,núcleo,45,13,listagens/0151.il
+194,0x060000C2,staffAttributes,FM_Editor.UserControls.staffAttributes::incPlayerAttributes,núcleo,64,13,listagens/0151.il
+195,0x060000C3,staffAttributes,FM_Editor.UserControls.staffAttributes::btnPlayerLegend_Click,núcleo,9,13,listagens/0151.il
+196,0x060000C4,staffAttributes,FM_Editor.UserControls.staffAttributes::changeCAandPA,núcleo,9,13,listagens/0151.il
+197,0x060000C5,staffAttributes,FM_Editor.UserControls.staffAttributes::btnPlayerWClass_Click,núcleo,9,13,listagens/0151.il
+198,0x060000C6,staffAttributes,FM_Editor.UserControls.staffAttributes::btnPlayerInter_Click,núcleo,9,13,listagens/0151.il
+199,0x060000C7,staffAttributes,FM_Editor.UserControls.staffAttributes::btnPlayerPro_Click,núcleo,9,13,listagens/0151.il
+200,0x060000C8,staffAttributes,FM_Editor.UserControls.staffAttributes::btnPlayerAverage_Click,núcleo,9,13,listagens/0151.il
+201,0x060000C9,staffAttributes,FM_Editor.UserControls.staffAttributes::btnPlayerPoor_Click,núcleo,9,13,listagens/0201.il
+202,0x060000CA,staffAttributes,FM_Editor.UserControls.staffAttributes::btnPlayerVeryPoor_Click,núcleo,9,13,listagens/0201.il
+203,0x060000CB,staffAttributes,FM_Editor.UserControls.staffAttributes::btnPlayerIncOne_Click,núcleo,5,13,listagens/0201.il
+204,0x060000CC,staffAttributes,FM_Editor.UserControls.staffAttributes::btnPlayerDecOne_Click,núcleo,5,13,listagens/0201.il
+205,0x060000CD,staffAttributes,FM_Editor.UserControls.staffAttributes::load,núcleo,583,4 11,listagens/0201.il
+206,0x060000CE,staffAttributes,FM_Editor.UserControls.staffAttributes::save,núcleo,7,4 11,listagens/0201.il
+207,0x060000CF,staffAttributes,FM_Editor.UserControls.staffAttributes::textBox2_TextChanged,núcleo,1,13,listagens/0201.il
+208,0x060000D0,staffAttributes,FM_Editor.UserControls.staffAttributes::txtMAX20_enterEvent,núcleo,21,13,listagens/0201.il
+209,0x060000D1,staffAttributes,FM_Editor.UserControls.staffAttributes::colorizeMAX20TextBox,núcleo,55,13,listagens/0201.il
+210,0x060000D2,staffAttributes,FM_Editor.UserControls.staffAttributes::txtMAX20_validatedEvent,núcleo,43,13,listagens/0201.il
+211,0x060000D3,clubsAffiliations,FM_Editor.UserControls.clubsAffiliations::Dispose,fora,12,,listagens/0201.il
+212,0x060000D4,clubsAffiliations,FM_Editor.UserControls.clubsAffiliations::InitializeComponent,fora,677,,listagens/0201.il
+213,0x060000D5,clubsAffiliations,FM_Editor.UserControls.clubsAffiliations::.ctor,fora,5,,listagens/0201.il
+214,0x060000D6,clubsAffiliations,FM_Editor.UserControls.clubsAffiliations::cmbAffs_SelectedIndexChanged,fora,12,,listagens/0201.il
+215,0x060000D7,clubsAffiliations,FM_Editor.UserControls.clubsAffiliations::showAff,fora,135,,listagens/0201.il
+216,0x060000D8,clubsAffiliations,FM_Editor.UserControls.clubsAffiliations::load,fora,83,,listagens/0201.il
+217,0x060000D9,clubsAffiliations,FM_Editor.UserControls.clubsAffiliations::save,fora,107,,listagens/0201.il
+218,0x060000DA,clubsAffiliations,FM_Editor.UserControls.clubsAffiliations::getMainBenefictVal,fora,12,,listagens/0201.il
+219,0x060000DB,clubsAffiliations,FM_Editor.UserControls.clubsAffiliations::getBenefitsVal,fora,33,,listagens/0201.il
+220,0x060000DC,clubsAffiliations,FM_Editor.UserControls.clubsAffiliations::selectMainBenefit,fora,58,,listagens/0201.il
+221,0x060000DD,clubsAffiliations,FM_Editor.UserControls.clubsAffiliations::selectBenefits,fora,55,,listagens/0201.il
+222,0x060000DE,clubsAffiliations,FM_Editor.UserControls.clubsAffiliations::saveLangStrings,fora,65,,listagens/0201.il
+223,0x060000DF,clubsAffiliations,FM_Editor.UserControls.clubsAffiliations::fillBenefitsList,fora,89,,listagens/0201.il
+224,0x060000E0,clubsAffiliations,FM_Editor.UserControls.clubsAffiliations::fillMainBenefitCombo,fora,79,,listagens/0201.il
+225,0x060000E1,clubsAffiliations,FM_Editor.UserControls.clubsAffiliations::txtMoney_enterEvent,fora,12,,listagens/0201.il
+226,0x060000E2,clubsAffiliations,FM_Editor.UserControls.clubsAffiliations::txt_leaveEvent,fora,12,,listagens/0201.il
+227,0x060000E3,clubsAffiliations,FM_Editor.UserControls.clubsAffiliations::txtNumericOnly_KeyPressEvent,fora,38,,listagens/0201.il
+228,0x060000E4,clubsAffiliations,FM_Editor.UserControls.clubsAffiliations::btnSearchMainClub_Click,fora,42,,listagens/0201.il
+229,0x060000E5,clubsAffiliations,FM_Editor.UserControls.clubsAffiliations::btnSearchOtherClub_Click,fora,42,,listagens/0201.il
+230,0x060000E6,leagueStandings,FMRTE.UserControls.leagueStandings::Dispose,fora,12,,listagens/0201.il
+231,0x060000E7,leagueStandings,FMRTE.UserControls.leagueStandings::InitializeComponent,fora,769,,listagens/0201.il
+232,0x060000E8,leagueStandings,FMRTE.UserControls.leagueStandings::.ctor,fora,8,,listagens/0201.il
+233,0x060000E9,leagueStandings,FMRTE.UserControls.leagueStandings::loadLang,fora,46,,listagens/0201.il
+234,0x060000EA,leagueStandings,FMRTE.UserControls.leagueStandings::load,fora,17,,listagens/0201.il
+235,0x060000EB,leagueStandings,FMRTE.UserControls.leagueStandings::save,fora,4,,listagens/0201.il
+236,0x060000EC,leagueStandings,FMRTE.UserControls.leagueStandings::dataGridView1_CellContentClick,fora,1,,listagens/0201.il
+237,0x060000ED,staffInformation,FM_Editor.UserControls.staffInformation::Dispose,núcleo,15,13,listagens/0201.il
+238,0x060000EE,staffInformation,FM_Editor.UserControls.staffInformation::InitializeComponent,núcleo,3335,4,listagens/0201.il
+239,0x060000EF,staffInformation,FM_Editor.UserControls.staffInformation::.ctor,núcleo,5,13,listagens/0201.il
+240,0x060000F0,staffInformation,FM_Editor.UserControls.staffInformation::fillNationsCombo,núcleo,58,13,listagens/0201.il
+241,0x060000F1,staffInformation,FM_Editor.UserControls.staffInformation::txtMAX1000_enterEvent,núcleo,21,13,listagens/0201.il
+242,0x060000F2,staffInformation,FM_Editor.UserControls.staffInformation::txtMAX20_enterEvent,núcleo,21,4,listagens/0201.il
+243,0x060000F3,staffInformation,FM_Editor.UserControls.staffInformation::txtMaxMin1000_enterEvent,núcleo,21,13,listagens/0201.il
+244,0x060000F4,staffInformation,FM_Editor.UserControls.staffInformation::txtMoney_enterEvent,núcleo,23,13,listagens/0201.il
+245,0x060000F5,staffInformation,FM_Editor.UserControls.staffInformation::txt_enterEvent,núcleo,18,13,listagens/0201.il
+246,0x060000F6,staffInformation,FM_Editor.UserControls.staffInformation::txtMAX200_enterEvent,núcleo,21,13,listagens/0201.il
+247,0x060000F7,staffInformation,FM_Editor.UserControls.staffInformation::txt_leaveEvent,núcleo,18,4,listagens/0201.il
+248,0x060000F8,staffInformation,FM_Editor.UserControls.staffInformation::txtMAX20_validatedEvent,núcleo,32,4,listagens/0201.il
+249,0x060000F9,staffInformation,FM_Editor.UserControls.staffInformation::txtMAX200_validatedEvent,núcleo,32,13,listagens/0201.il
+250,0x060000FA,staffInformation,FM_Editor.UserControls.staffInformation::txtMaxMin1000_validatedEvent,núcleo,32,13,listagens/0201.il
+251,0x060000FB,staffInformation,FM_Editor.UserControls.staffInformation::txtMAX10000_validatedEvent,núcleo,32,13,listagens/0251.il
+252,0x060000FC,staffInformation,FM_Editor.UserControls.staffInformation::colorizeAllTexts,núcleo,128,4,listagens/0251.il
+253,0x060000FD,staffInformation,FM_Editor.UserControls.staffInformation::colorizeTextBox,núcleo,45,4,listagens/0251.il
+254,0x060000FE,staffInformation,FM_Editor.UserControls.staffInformation::colorizeTextBoxMAXMIN1000,núcleo,45,13,listagens/0251.il
+255,0x060000FF,staffInformation,FM_Editor.UserControls.staffInformation::colorizeTextBoxMAX10000,núcleo,45,13,listagens/0251.il
+256,0x06000100,staffInformation,FM_Editor.UserControls.staffInformation::colorizeTextBoxMAX200,núcleo,45,13,listagens/0251.il
+257,0x06000101,staffInformation,FM_Editor.UserControls.staffInformation::btnPlayerFirstName_Click,núcleo,31,13,listagens/0251.il
+258,0x06000102,staffInformation,FM_Editor.UserControls.staffInformation::btnPlayerLastName_Click,núcleo,31,13,listagens/0251.il
+259,0x06000103,staffInformation,FM_Editor.UserControls.staffInformation::btnPlayerCommonName_Click,núcleo,31,13,listagens/0251.il
+260,0x06000104,staffInformation,FM_Editor.UserControls.staffInformation::personInformation_Load,núcleo,1,13,listagens/0251.il
+261,0x06000105,staffInformation,FM_Editor.UserControls.staffInformation::loadLang,núcleo,8,4,listagens/0251.il
+262,0x06000106,staffInformation,FM_Editor.UserControls.staffInformation::unLoad,núcleo,19,4 6,listagens/0251.il
+263,0x06000107,staffInformation,FM_Editor.UserControls.staffInformation::load,núcleo,476,4 11,listagens/0251.il
+264,0x06000108,staffInformation,FM_Editor.UserControls.staffInformation::save,núcleo,37,4 11,listagens/0251.il
+265,0x06000109,contractsInformation,FM_Editor.UserControls.contractsInformation::Dispose,núcleo,12,6,listagens/0251.il
+266,0x0600010A,contractsInformation,FM_Editor.UserControls.contractsInformation::InitializeComponent,núcleo,2144,6 7,listagens/0251.il
+267,0x0600010B,contractsInformation,FM_Editor.UserControls.contractsInformation::.ctor,núcleo,5,6 7,listagens/0251.il
+268,0x0600010C,contractsInformation,FM_Editor.UserControls.contractsInformation::saveUnhappyStrings,núcleo,257,6,listagens/0251.il
+269,0x0600010D,contractsInformation,FM_Editor.UserControls.contractsInformation::fillUnhappyCheckList,núcleo,459,6,listagens/0251.il
+270,0x0600010E,contractsInformation,FM_Editor.UserControls.contractsInformation::loadLang,núcleo,15,6 7,listagens/0251.il
+271,0x0600010F,contractsInformation,FM_Editor.UserControls.contractsInformation::getUnhappyCksValue,núcleo,36,6,listagens/0251.il
+272,0x06000110,contractsInformation,FM_Editor.UserControls.contractsInformation::setUnhappyCksValue,núcleo,27,6,listagens/0251.il
+273,0x06000111,contractsInformation,FM_Editor.UserControls.contractsInformation::contractsInformation_Load,núcleo,1,6,listagens/0251.il
+274,0x06000112,contractsInformation,FM_Editor.UserControls.contractsInformation::BitArrayToByteArray,núcleo,68,6,listagens/0251.il
+275,0x06000113,contractsInformation,FM_Editor.UserControls.contractsInformation::btnClearUnhappy_Click,núcleo,19,6,listagens/0251.il
+276,0x06000114,contractsInformation,FM_Editor.UserControls.contractsInformation::btnSetAllUnhappy_Click,núcleo,19,6,listagens/0251.il
+277,0x06000115,contractsInformation,FM_Editor.UserControls.contractsInformation::txt_enterEvent,núcleo,12,6,listagens/0251.il
+278,0x06000116,contractsInformation,FM_Editor.UserControls.contractsInformation::txt_leaveEvent,núcleo,12,6,listagens/0251.il
+279,0x06000117,contractsInformation,FM_Editor.UserControls.contractsInformation::load,núcleo,410,0 6 7 11,listagens/0251.il
+280,0x06000118,contractsInformation,FM_Editor.UserControls.contractsInformation::SetVisible,núcleo,85,6 7,listagens/0251.il
+281,0x06000119,contractsInformation,FM_Editor.UserControls.contractsInformation::save,núcleo,285,0 6 7 11,listagens/0251.il
+282,0x0600011A,contractsInformation,FM_Editor.UserControls.contractsInformation::readPlayerTransfStatus,núcleo,126,6 7,listagens/0251.il
+283,0x0600011B,contractsInformation,FM_Editor.UserControls.contractsInformation::fillPlayerStatusCombos,núcleo,121,6 7,listagens/0251.il
+284,0x0600011C,contractsInformation,FM_Editor.UserControls.contractsInformation::cmbContrTransfStatus_SelectedIndexChanged,núcleo,27,6 7,listagens/0251.il
+285,0x0600011D,contractsInformation,FM_Editor.UserControls.contractsInformation::txtContrWage_TextChanged,núcleo,1,6,listagens/0251.il
+286,0x0600011E,contractsInformation,FM_Editor.UserControls.contractsInformation::grpContractDetails_Enter,núcleo,1,6,listagens/0251.il
+287,0x0600011F,Leagues,FMRTE.GameClasses.Leagues::get_LeaguesListPtr,fora,2,,listagens/0251.il
+288,0x06000120,Leagues,FMRTE.GameClasses.Leagues::set_LeaguesListPtr,fora,3,,listagens/0251.il
+289,0x06000121,Leagues,FMRTE.GameClasses.Leagues::get_LeaguesListSize,fora,2,,listagens/0251.il
+290,0x06000122,Leagues,FMRTE.GameClasses.Leagues::set_LeaguesListSize,fora,3,,listagens/0251.il
+291,0x06000123,Leagues,FMRTE.GameClasses.Leagues::loadLeaguesOffsets_8_0_2v2,fora,23,,listagens/0251.il
+292,0x06000124,Leagues,FMRTE.GameClasses.Leagues::initLeaguesList,fora,15,,listagens/0251.il
+293,0x06000125,Leagues,FMRTE.GameClasses.Leagues::getLeaguesListsOffset,fora,27,,listagens/0251.il
+294,0x06000126,Leagues,FMRTE.GameClasses.Leagues::getLeaguePtrAtIndex,fora,9,,listagens/0251.il
+295,0x06000127,Leagues,FMRTE.GameClasses.Leagues::getLeagueIdAtIndex,fora,16,,listagens/0251.il
+296,0x06000128,Leagues,FMRTE.GameClasses.Leagues::getLeagueNameAtIndex,fora,16,,listagens/0251.il
+297,0x06000129,Leagues,FMRTE.GameClasses.Leagues::getLeagueIndexByPtr,contexto,26,13,listagens/0251.il
+298,0x0600012A,Leagues,FMRTE.GameClasses.Leagues::getLeagueNameAtPtr,fora,7,,listagens/0251.il
+299,0x0600012B,Leagues,FMRTE.GameClasses.Leagues::getNameAtPtr,fora,13,,listagens/0251.il
+300,0x0600012C,Leagues,FMRTE.GameClasses.Leagues::.ctor,fora,3,,listagens/0251.il
+301,0x0600012D,Leagues,FMRTE.GameClasses.Leagues::.cctor,fora,5,,listagens/0301.il
+302,0x0600012E,League,FMRTE.GameClasses.League::get_Id,fora,3,,listagens/0301.il
+303,0x0600012F,League,FMRTE.GameClasses.League::get_Name,fora,4,,listagens/0301.il
+304,0x06000130,League,FMRTE.GameClasses.League::.ctor,fora,6,,listagens/0301.il
+305,0x06000131,League,FMRTE.GameClasses.League::loadLeague,fora,72,,listagens/0301.il
+306,0x06000132,League,FMRTE.GameClasses.League::saveLeague,fora,23,,listagens/0301.il
+307,0x06000133,Standing,FMRTE.GameClasses.Standing::get_Position,fora,3,,listagens/0301.il
+308,0x06000134,Standing,FMRTE.GameClasses.Standing::get_TeamPtr,fora,3,,listagens/0301.il
+309,0x06000135,Standing,FMRTE.GameClasses.Standing::set_TeamPtr,fora,4,,listagens/0301.il
+310,0x06000136,Standing,FMRTE.GameClasses.Standing::get_TeamName,fora,4,,listagens/0301.il
+311,0x06000137,Standing,FMRTE.GameClasses.Standing::get_TotalPts,fora,3,,listagens/0301.il
+312,0x06000138,Standing,FMRTE.GameClasses.Standing::set_TotalPts,fora,4,,listagens/0301.il
+313,0x06000139,Standing,FMRTE.GameClasses.Standing::get_GoalsAllowed,fora,3,,listagens/0301.il
+314,0x0600013A,Standing,FMRTE.GameClasses.Standing::set_GoalsAllowed,fora,4,,listagens/0301.il
+315,0x0600013B,Standing,FMRTE.GameClasses.Standing::get_GoalsScored,fora,3,,listagens/0301.il
+316,0x0600013C,Standing,FMRTE.GameClasses.Standing::set_GoalsScored,fora,4,,listagens/0301.il
+317,0x0600013D,Standing,FMRTE.GameClasses.Standing::get_Draws,fora,3,,listagens/0301.il
+318,0x0600013E,Standing,FMRTE.GameClasses.Standing::set_Draws,fora,4,,listagens/0301.il
+319,0x0600013F,Standing,FMRTE.GameClasses.Standing::get_Losts,fora,3,,listagens/0301.il
+320,0x06000140,Standing,FMRTE.GameClasses.Standing::set_Losts,fora,4,,listagens/0301.il
+321,0x06000141,Standing,FMRTE.GameClasses.Standing::get_Wins,fora,3,,listagens/0301.il
+322,0x06000142,Standing,FMRTE.GameClasses.Standing::set_Wins,fora,4,,listagens/0301.il
+323,0x06000143,Standing,FMRTE.GameClasses.Standing::get_GamesPlayed,fora,3,,listagens/0301.il
+324,0x06000144,Standing,FMRTE.GameClasses.Standing::set_GamesPlayed,fora,4,,listagens/0301.il
+325,0x06000145,Standing,FMRTE.GameClasses.Standing::.ctor,fora,6,,listagens/0301.il
+326,0x06000146,Standing,FMRTE.GameClasses.Standing::loadStanding,fora,63,,listagens/0301.il
+327,0x06000147,Standing,FMRTE.GameClasses.Standing::saveStandings,fora,57,,listagens/0301.il
+328,0x06000148,Contract,FMRTE.GameClasses.Contract::get_Salario,núcleo,3,0 6 7,listagens/0301.il
+329,0x06000149,Contract,FMRTE.GameClasses.Contract::set_Salario,núcleo,4,0 6 7,listagens/0301.il
+330,0x0600014A,Contract,FMRTE.GameClasses.Contract::get_DataInicioDM,núcleo,3,0 6 7,listagens/0301.il
+331,0x0600014B,Contract,FMRTE.GameClasses.Contract::set_DataInicioDM,núcleo,4,0 6 7,listagens/0301.il
+332,0x0600014C,Contract,FMRTE.GameClasses.Contract::get_DataInicioAno,núcleo,3,0 6 7,listagens/0301.il
+333,0x0600014D,Contract,FMRTE.GameClasses.Contract::set_DataInicioAno,núcleo,4,0 6 7,listagens/0301.il
+334,0x0600014E,Contract,FMRTE.GameClasses.Contract::get_DataFimDM,núcleo,3,0 6 7,listagens/0301.il
+335,0x0600014F,Contract,FMRTE.GameClasses.Contract::set_DataFimDM,núcleo,4,0 6 7,listagens/0301.il
+336,0x06000150,Contract,FMRTE.GameClasses.Contract::get_DataFimAno,núcleo,3,0 6 7,listagens/0301.il
+337,0x06000151,Contract,FMRTE.GameClasses.Contract::set_DataFimAno,núcleo,4,0 6 7,listagens/0301.il
+338,0x06000152,Contract,FMRTE.GameClasses.Contract::get_SquadStatus,núcleo,3,0 6,listagens/0301.il
+339,0x06000153,Contract,FMRTE.GameClasses.Contract::set_SquadStatus,núcleo,4,0 6,listagens/0301.il
+340,0x06000154,Contract,FMRTE.GameClasses.Contract::get_TransfLoanStatus,núcleo,3,0 6,listagens/0301.il
+341,0x06000155,Contract,FMRTE.GameClasses.Contract::set_TransfLoanStatus,núcleo,4,0 6,listagens/0301.il
+342,0x06000156,Contract,FMRTE.GameClasses.Contract::get_Unhappy,núcleo,3,0 6,listagens/0301.il
+343,0x06000157,Contract,FMRTE.GameClasses.Contract::set_Unhappy,núcleo,4,0 6 12,listagens/0301.il
+344,0x06000158,Contract,FMRTE.GameClasses.Contract::get_Happiness,núcleo,3,0 6 12,listagens/0301.il
+345,0x06000159,Contract,FMRTE.GameClasses.Contract::set_Happiness,núcleo,4,0 6 12,listagens/0301.il
+346,0x0600015A,Contract,FMRTE.GameClasses.Contract::get_SquadNumber,núcleo,3,0 6,listagens/0301.il
+347,0x0600015B,Contract,FMRTE.GameClasses.Contract::set_SquadNumber,núcleo,4,0 6,listagens/0301.il
+348,0x0600015C,Contract,FMRTE.GameClasses.Contract::get_ApearsBonus,núcleo,3,0 6,listagens/0301.il
+349,0x0600015D,Contract,FMRTE.GameClasses.Contract::set_ApearsBonus,núcleo,4,0 6,listagens/0301.il
+350,0x0600015E,Contract,FMRTE.GameClasses.Contract::get_GoalBonus,núcleo,3,0 6,listagens/0301.il
+351,0x0600015F,Contract,FMRTE.GameClasses.Contract::set_GoalBonus,núcleo,4,0 6,listagens/0351.il
+352,0x06000160,Contract,FMRTE.GameClasses.Contract::get_CleanSheetBonus,núcleo,3,0 6,listagens/0351.il
+353,0x06000161,Contract,FMRTE.GameClasses.Contract::set_CleanSheetBonus,núcleo,4,0 6,listagens/0351.il
+354,0x06000162,Contract,FMRTE.GameClasses.Contract::.ctor,núcleo,3,0 6 7,listagens/0351.il
+355,0x06000163,Contract,FMRTE.GameClasses.Contract::.ctor,núcleo,7,0 6 7,listagens/0351.il
+356,0x06000164,Contract,FMRTE.GameClasses.Contract::loadContract,núcleo,93,0 6 7 11 12,listagens/0351.il
+357,0x06000165,Contract,FMRTE.GameClasses.Contract::saveContract,núcleo,97,0 6 7 11 12,listagens/0351.il
+358,0x06000166,Contract,FMRTE.GameClasses.Contract::getClubPointer,núcleo,2,0 6 7 12,listagens/0351.il
+359,0x06000167,LoanContract,FMRTE.GameClasses.LoanContract::get_AgreedPrice,núcleo,3,0 6 7 12,listagens/0351.il
+360,0x06000168,LoanContract,FMRTE.GameClasses.LoanContract::set_AgreedPrice,núcleo,4,0 6 7 12,listagens/0351.il
+361,0x06000169,LoanContract,FMRTE.GameClasses.LoanContract::.ctor,núcleo,10,0 6 7 12,listagens/0351.il
+362,0x0600016A,LoanContract,FMRTE.GameClasses.LoanContract::.ctor,núcleo,3,0 6 7 12,listagens/0351.il
+363,0x0600016B,LoanContract,FMRTE.GameClasses.LoanContract::loadContract,núcleo,61,0 6 7 12,listagens/0351.il
+364,0x0600016C,LoanContract,FMRTE.GameClasses.LoanContract::saveContract,núcleo,49,0 6 7 12,listagens/0351.il
+365,0x0600016D,Contracts,FMRTE.GameClasses.Contracts::loadOffsets_8_0_2v2,núcleo,35,6 7 11 12,listagens/0351.il
+366,0x0600016E,Contracts,FMRTE.GameClasses.Contracts::initContracts,núcleo,13,6 7 11 12,listagens/0351.il
+367,0x0600016F,Contracts,FMRTE.GameClasses.Contracts::getDirectContractPlayerPtr,núcleo,14,0 6 7 11 12,listagens/0351.il
+368,0x06000170,Contracts,FMRTE.GameClasses.Contracts::getDirectLoanPlayerPtr,núcleo,24,0 6 7 11 12,listagens/0351.il
+369,0x06000171,Contracts,FMRTE.GameClasses.Contracts::.ctor,núcleo,3,6,listagens/0351.il
+370,0x06000172,playersPositions,FM_Editor.UserControls.playersPositions::Dispose,núcleo,12,3,listagens/0351.il
+371,0x06000173,playersPositions,FM_Editor.UserControls.playersPositions::InitializeComponent,núcleo,3911,3,listagens/0351.il
+372,0x06000174,playersPositions,FM_Editor.UserControls.playersPositions::.ctor,núcleo,5,3,listagens/0351.il
+373,0x06000175,playersPositions,FM_Editor.UserControls.playersPositions::loadLang,núcleo,13,3,listagens/0351.il
+374,0x06000176,playersPositions,FM_Editor.UserControls.playersPositions::txt_enterEvent,núcleo,21,3,listagens/0351.il
+375,0x06000177,playersPositions,FM_Editor.UserControls.playersPositions::txt_leaveEvent,núcleo,14,3,listagens/0351.il
+376,0x06000178,playersPositions,FM_Editor.UserControls.playersPositions::txt_validatedEvent,núcleo,35,3,listagens/0351.il
+377,0x06000179,playersPositions,FM_Editor.UserControls.playersPositions::colorizeTextBox,núcleo,45,3,listagens/0351.il
+378,0x0600017A,playersPositions,FM_Editor.UserControls.playersPositions::colorizeAllTexts,núcleo,32,3,listagens/0351.il
+379,0x0600017B,playersPositions,FM_Editor.UserControls.playersPositions::btnPositionAC_Click,núcleo,24,3,listagens/0351.il
+380,0x0600017C,playersPositions,FM_Editor.UserControls.playersPositions::btnPositionMAE_Click,núcleo,24,3,listagens/0351.il
+381,0x0600017D,playersPositions,FM_Editor.UserControls.playersPositions::btnPositionMAC_Click,núcleo,24,3,listagens/0351.il
+382,0x0600017E,playersPositions,FM_Editor.UserControls.playersPositions::btnPositionMAD_Click,núcleo,24,3,listagens/0351.il
+383,0x0600017F,playersPositions,FM_Editor.UserControls.playersPositions::btnPositionME_Click,núcleo,24,3,listagens/0351.il
+384,0x06000180,playersPositions,FM_Editor.UserControls.playersPositions::btnPositionMC_Click,núcleo,24,3,listagens/0351.il
+385,0x06000181,playersPositions,FM_Editor.UserControls.playersPositions::btnPositionMD_Click,núcleo,24,3,listagens/0351.il
+386,0x06000182,playersPositions,FM_Editor.UserControls.playersPositions::btnPositionAlaE_Click,núcleo,24,3,listagens/0351.il
+387,0x06000183,playersPositions,FM_Editor.UserControls.playersPositions::btnPositionAlaD_Click,núcleo,24,3,listagens/0351.il
+388,0x06000184,playersPositions,FM_Editor.UserControls.playersPositions::btnPositionMDC_Click,núcleo,24,3,listagens/0351.il
+389,0x06000185,playersPositions,FM_Editor.UserControls.playersPositions::btnPositionDE_Click,núcleo,24,3,listagens/0351.il
+390,0x06000186,playersPositions,FM_Editor.UserControls.playersPositions::btnPositionDD_Click,núcleo,24,3,listagens/0351.il
+391,0x06000187,playersPositions,FM_Editor.UserControls.playersPositions::btnPositionDC_Click,núcleo,24,3,listagens/0351.il
+392,0x06000188,playersPositions,FM_Editor.UserControls.playersPositions::btnPositionSw_Click,núcleo,14,3,listagens/0351.il
+393,0x06000189,playersPositions,FM_Editor.UserControls.playersPositions::btnPositionGK_Click,núcleo,14,3,listagens/0351.il
+394,0x0600018A,playersPositions,FM_Editor.UserControls.playersPositions::load,núcleo,360,0 3 11,listagens/0351.il
+395,0x0600018B,playersPositions,FM_Editor.UserControls.playersPositions::save,núcleo,7,0 3 11,listagens/0351.il
+396,0x0600018C,personInformation,FM_Editor.UserControls.personInformation::Dispose,núcleo,15,1,listagens/0351.il
+397,0x0600018D,personInformation,FM_Editor.UserControls.personInformation::InitializeComponent,núcleo,3641,1 4 9 10,listagens/0351.il
+398,0x0600018E,personInformation,FM_Editor.UserControls.personInformation::.ctor,núcleo,5,1 9 10,listagens/0351.il
+399,0x0600018F,personInformation,FM_Editor.UserControls.personInformation::fillNationsCombo,núcleo,58,1 10,listagens/0351.il
+400,0x06000190,personInformation,FM_Editor.UserControls.personInformation::txtMAX1000_enterEvent,núcleo,21,1,listagens/0351.il
+401,0x06000191,personInformation,FM_Editor.UserControls.personInformation::txtMAX20_enterEvent,núcleo,21,1 4,listagens/0401.il
+402,0x06000192,personInformation,FM_Editor.UserControls.personInformation::txtMaxMin1000_enterEvent,núcleo,21,1,listagens/0401.il
+403,0x06000193,personInformation,FM_Editor.UserControls.personInformation::txtMoney_enterEvent,núcleo,23,1,listagens/0401.il
+404,0x06000194,personInformation,FM_Editor.UserControls.personInformation::txt_enterEvent,núcleo,18,1,listagens/0401.il
+405,0x06000195,personInformation,FM_Editor.UserControls.personInformation::txtMAX200_enterEvent,núcleo,21,1,listagens/0401.il
+406,0x06000196,personInformation,FM_Editor.UserControls.personInformation::txt_leaveEvent,núcleo,18,1 4,listagens/0401.il
+407,0x06000197,personInformation,FM_Editor.UserControls.personInformation::txtMAX20_validatedEvent,núcleo,32,1 4,listagens/0401.il
+408,0x06000198,personInformation,FM_Editor.UserControls.personInformation::txtMAX200_validatedEvent,núcleo,32,1,listagens/0401.il
+409,0x06000199,personInformation,FM_Editor.UserControls.personInformation::txtMaxMin1000_validatedEvent,núcleo,32,1,listagens/0401.il
+410,0x0600019A,personInformation,FM_Editor.UserControls.personInformation::txtMAX10000_validatedEvent,núcleo,32,1,listagens/0401.il
+411,0x0600019B,personInformation,FM_Editor.UserControls.personInformation::colorizeAllTexts,núcleo,128,1 4,listagens/0401.il
+412,0x0600019C,personInformation,FM_Editor.UserControls.personInformation::colorizeTextBox,núcleo,45,1 4,listagens/0401.il
+413,0x0600019D,personInformation,FM_Editor.UserControls.personInformation::colorizeTextBoxMAXMIN1000,núcleo,45,1,listagens/0401.il
+414,0x0600019E,personInformation,FM_Editor.UserControls.personInformation::colorizeTextBoxMAX10000,núcleo,45,1,listagens/0401.il
+415,0x0600019F,personInformation,FM_Editor.UserControls.personInformation::colorizeTextBoxMAX200,núcleo,45,1,listagens/0401.il
+416,0x060001A0,personInformation,FM_Editor.UserControls.personInformation::btnPlayerFirstName_Click,núcleo,34,0 1 10 11,listagens/0401.il
+417,0x060001A1,personInformation,FM_Editor.UserControls.personInformation::btnPlayerLastName_Click,núcleo,34,0 1 10 11,listagens/0401.il
+418,0x060001A2,personInformation,FM_Editor.UserControls.personInformation::btnPlayerCommonName_Click,núcleo,34,0 1 10 11,listagens/0401.il
+419,0x060001A3,personInformation,FM_Editor.UserControls.personInformation::personInformation_Load,núcleo,1,1 10,listagens/0401.il
+420,0x060001A4,personInformation,FM_Editor.UserControls.personInformation::loadLang,núcleo,18,1 4 9 10,listagens/0401.il
+421,0x060001A5,personInformation,FM_Editor.UserControls.personInformation::unLoad,núcleo,26,0 1 4 6 7 9 10,listagens/0401.il
+422,0x060001A6,personInformation,FM_Editor.UserControls.personInformation::load,núcleo,554,0 1 4 9 10 11,listagens/0401.il
+423,0x060001A7,personInformation,FM_Editor.UserControls.personInformation::save,núcleo,105,0 1 3 4 5 9 10 11,listagens/0401.il
+424,0x060001A8,personInformation,FM_Editor.UserControls.personInformation::chk_Ban_CheckedChanged,núcleo,7,0 1 9 11,listagens/0401.il
+425,0x060001A9,personInformation,FM_Editor.UserControls.personInformation::chk_Injury_CheckedChanged,núcleo,7,0 1 9 11,listagens/0401.il
+426,0x060001AA,CustomXmlSerializer,FM_Editor.CustomXmlSerializer::get_CDataStorage,fora,3,,listagens/0401.il
+427,0x060001AB,CustomXmlSerializer,FM_Editor.CustomXmlSerializer::set_CDataStorage,fora,4,,listagens/0401.il
+428,0x060001AC,CustomXmlSerializer,FM_Editor.CustomXmlSerializer::get_IgnoreWarnings,fora,3,,listagens/0401.il
+429,0x060001AD,CustomXmlSerializer,FM_Editor.CustomXmlSerializer::set_IgnoreWarnings,fora,4,,listagens/0401.il
+430,0x060001AE,CustomXmlSerializer,FM_Editor.CustomXmlSerializer::get_IncludeClassNameAttribute,fora,3,,listagens/0401.il
+431,0x060001AF,CustomXmlSerializer,FM_Editor.CustomXmlSerializer::set_IncludeClassNameAttribute,fora,4,,listagens/0401.il
+432,0x060001B0,CustomXmlSerializer,FM_Editor.CustomXmlSerializer::get_Method,fora,3,,listagens/0401.il
+433,0x060001B1,CustomXmlSerializer,FM_Editor.CustomXmlSerializer::set_Method,fora,4,,listagens/0401.il
+434,0x060001B2,CustomXmlSerializer,FM_Editor.CustomXmlSerializer::get_BindingCriteria,fora,12,,listagens/0401.il
+435,0x060001B3,CustomXmlSerializer,FM_Editor.CustomXmlSerializer::ReadXml,fora,178,,listagens/0401.il
+436,0x060001B4,CustomXmlSerializer,FM_Editor.CustomXmlSerializer::ReadXml,fora,10,,listagens/0401.il
+437,0x060001B5,CustomXmlSerializer,FM_Editor.CustomXmlSerializer::ReadXml,fora,10,,listagens/0401.il
+438,0x060001B6,CustomXmlSerializer,FM_Editor.CustomXmlSerializer::ReadXml,fora,24,,listagens/0401.il
+439,0x060001B7,CustomXmlSerializer,FM_Editor.CustomXmlSerializer::ReadXml,fora,14,,listagens/0401.il
+440,0x060001B8,CustomXmlSerializer,FM_Editor.CustomXmlSerializer::WriteDocument,fora,9,,listagens/0401.il
+441,0x060001B9,CustomXmlSerializer,FM_Editor.CustomXmlSerializer::WriteFile,fora,6,,listagens/0401.il
+442,0x060001BA,CustomXmlSerializer,FM_Editor.CustomXmlSerializer::WriteFile,fora,23,,listagens/0401.il
+443,0x060001BB,CustomXmlSerializer,FM_Editor.CustomXmlSerializer::WriteString,fora,5,,listagens/0401.il
+444,0x060001BC,CustomXmlSerializer,FM_Editor.CustomXmlSerializer::WriteText,fora,14,,listagens/0401.il
+445,0x060001BD,CustomXmlSerializer,FM_Editor.CustomXmlSerializer::WriteXml,fora,6,,listagens/0401.il
+446,0x060001BE,CustomXmlSerializer,FM_Editor.CustomXmlSerializer::WriteXml,fora,149,,listagens/0401.il
+447,0x060001BF,CustomXmlSerializer,FM_Editor.CustomXmlSerializer::ReadFields,fora,147,,listagens/0401.il
+448,0x060001C0,CustomXmlSerializer,FM_Editor.CustomXmlSerializer::ReadProperties,fora,149,,listagens/0401.il
+449,0x060001C1,CustomXmlSerializer,FM_Editor.CustomXmlSerializer::ReadChildren,fora,231,,listagens/0401.il
+450,0x060001C2,CustomXmlSerializer,FM_Editor.CustomXmlSerializer::IsNumeric,fora,12,,listagens/0401.il
+451,0x060001C3,CustomXmlSerializer,FM_Editor.CustomXmlSerializer::ReadArray,fora,128,,listagens/0451.il
+452,0x060001C4,CustomXmlSerializer,FM_Editor.CustomXmlSerializer::CreateArray,fora,586,,listagens/0451.il
+453,0x060001C5,CustomXmlSerializer,FM_Editor.CustomXmlSerializer::ReadIndexes,fora,52,,listagens/0451.il
+454,0x060001C6,CustomXmlSerializer,FM_Editor.CustomXmlSerializer::WriteKey,fora,24,,listagens/0451.il
+455,0x060001C7,CustomXmlSerializer,FM_Editor.CustomXmlSerializer::WriteClassName,fora,14,,listagens/0451.il
+456,0x060001C8,CustomXmlSerializer,FM_Editor.CustomXmlSerializer::WriteClassName,fora,8,,listagens/0451.il
+457,0x060001C9,CustomXmlSerializer,FM_Editor.CustomXmlSerializer::WriteString,fora,30,,listagens/0451.il
+458,0x060001CA,CustomXmlSerializer,FM_Editor.CustomXmlSerializer::WriteFields,fora,112,,listagens/0451.il
+459,0x060001CB,CustomXmlSerializer,FM_Editor.CustomXmlSerializer::WriteProperties,fora,142,,listagens/0451.il
+460,0x060001CC,CustomXmlSerializer,FM_Editor.CustomXmlSerializer::GetArraySize,fora,36,,listagens/0451.il
+461,0x060001CD,CustomXmlSerializer,FM_Editor.CustomXmlSerializer::GetArrayType,fora,11,,listagens/0451.il
+462,0x060001CE,CustomXmlSerializer,FM_Editor.CustomXmlSerializer::GetArrayPoint,fora,35,,listagens/0451.il
+463,0x060001CF,CustomXmlSerializer,FM_Editor.CustomXmlSerializer::WriteArray,fora,7,,listagens/0451.il
+464,0x060001D0,CustomXmlSerializer,FM_Editor.CustomXmlSerializer::WriteArray,fora,70,,listagens/0451.il
+465,0x060001D1,CustomXmlSerializer,FM_Editor.CustomXmlSerializer::MoveToRootNode,fora,52,,listagens/0451.il
+466,0x060001D2,CustomXmlSerializer,FM_Editor.CustomXmlSerializer::MoveToValueNode,fora,46,,listagens/0451.il
+467,0x060001D3,CustomXmlSerializer,FM_Editor.CustomXmlSerializer::MoveToNextNode,fora,16,,listagens/0451.il
+468,0x060001D4,CustomXmlSerializer,FM_Editor.CustomXmlSerializer::MoveToNextTag,fora,39,,listagens/0451.il
+469,0x060001D5,CustomXmlSerializer,FM_Editor.CustomXmlSerializer::GetAttributes,fora,41,,listagens/0451.il
+470,0x060001D6,CustomXmlSerializer,FM_Editor.CustomXmlSerializer::IsDataType,fora,5,,listagens/0451.il
+471,0x060001D7,CustomXmlSerializer,FM_Editor.CustomXmlSerializer::IsDataType,fora,392,,listagens/0451.il
+472,0x060001D8,CustomXmlSerializer,FM_Editor.CustomXmlSerializer::CreateClass,fora,109,,listagens/0451.il
+473,0x060001D9,CustomXmlSerializer,FM_Editor.CustomXmlSerializer::InstantiateMember,fora,60,,listagens/0451.il
+474,0x060001DA,CustomXmlSerializer,FM_Editor.CustomXmlSerializer::SaveValue,fora,588,,listagens/0451.il
+475,0x060001DB,CustomXmlSerializer,FM_Editor.CustomXmlSerializer::SaveValue,fora,698,,listagens/0451.il
+476,0x060001DC,CustomXmlSerializer,FM_Editor.CustomXmlSerializer::SaveValue,fora,756,,listagens/0451.il
+477,0x060001DD,CustomXmlSerializer,FM_Editor.CustomXmlSerializer::ExecuteAddMethod,fora,72,,listagens/0451.il
+478,0x060001DE,CustomXmlSerializer,FM_Editor.CustomXmlSerializer::ExecuteEnqueueMethod,fora,72,,listagens/0451.il
+479,0x060001DF,CustomXmlSerializer,FM_Editor.CustomXmlSerializer::ExecutePushMethod,fora,72,,listagens/0451.il
+480,0x060001E0,CustomXmlSerializer,FM_Editor.CustomXmlSerializer::ExecuteClearMethod,fora,37,,listagens/0451.il
+481,0x060001E1,CustomXmlSerializer,FM_Editor.CustomXmlSerializer::.ctor,fora,9,,listagens/0451.il
+482,0x060001E2,searchForm,FM_Editor.searchForm::.ctor,contexto,5,8 10,listagens/0451.il
+483,0x060001E3,searchForm,FM_Editor.searchForm::searchForm_Load,contexto,1,8 10,listagens/0451.il
+484,0x060001E4,searchForm,FM_Editor.searchForm::btnSearch_Click,contexto,43,8 10 11,listagens/0451.il
+485,0x060001E5,searchForm,FM_Editor.searchForm::searchByName,contexto,33,8 10 11,listagens/0451.il
+486,0x060001E6,searchForm,FM_Editor.searchForm::searchByID,contexto,28,8 10 11,listagens/0451.il
+487,0x060001E7,searchForm,FM_Editor.searchForm::searchNationsByID,contexto,51,8 10,listagens/0451.il
+488,0x060001E8,searchForm,FM_Editor.searchForm::searchNationsByName,contexto,53,8 10,listagens/0451.il
+489,0x060001E9,searchForm,FM_Editor.searchForm::searchPlayersByID,referência,83,8 10 11 12,listagens/0451.il
+490,0x060001EA,searchForm,FM_Editor.searchForm::searchPlayersByName,referência,83,8 10 11 12,listagens/0451.il
+491,0x060001EB,searchForm,FM_Editor.searchForm::searchPlayerByName,referência,69,8 10,listagens/0451.il
+492,0x060001EC,searchForm,FM_Editor.searchForm::searchClubByID,contexto,51,8 10,listagens/0451.il
+493,0x060001ED,searchForm,FM_Editor.searchForm::searchClubByName,contexto,53,8 10,listagens/0451.il
+494,0x060001EE,searchForm,FM_Editor.searchForm::listSearchResult_SelectedIndexChanged,contexto,1,8 10,listagens/0451.il
+495,0x060001EF,searchForm,FM_Editor.searchForm::btnOK_Click,contexto,25,8 10 11,listagens/0451.il
+496,0x060001F0,searchForm,FM_Editor.searchForm::btnReject_Click,contexto,4,8 10,listagens/0451.il
+497,0x060001F1,searchForm,FM_Editor.searchForm::Dispose,contexto,12,8 10,listagens/0451.il
+498,0x060001F2,searchForm,FM_Editor.searchForm::InitializeComponent,contexto,355,8 10,listagens/0451.il
+499,0x060001F3,Program,FMRTE.Program::Main,fora,6,,listagens/0451.il
+500,0x060001F4,Nations,FMRTE.GameClasses.Nations::get_NationsListSize,fora,2,,listagens/0451.il
+501,0x060001F5,Nations,FMRTE.GameClasses.Nations::set_NationsListSize,fora,3,,listagens/0501.il
+502,0x060001F6,Nations,FMRTE.GameClasses.Nations::get_NationsListPtr,fora,2,,listagens/0501.il
+503,0x060001F7,Nations,FMRTE.GameClasses.Nations::set_NationsListPtr,fora,3,,listagens/0501.il
+504,0x060001F8,Nations,FMRTE.GameClasses.Nations::loadNationsOffsets_8_0_2v2,contexto,17,8,listagens/0501.il
+505,0x060001F9,Nations,FMRTE.GameClasses.Nations::getNationsListsOffset,contexto,27,8,listagens/0501.il
+506,0x060001FA,Nations,FMRTE.GameClasses.Nations::initNationsList,fora,15,,listagens/0501.il
+507,0x060001FB,Nations,FMRTE.GameClasses.Nations::getNationIdAtIndex,fora,16,,listagens/0501.il
+508,0x060001FC,Nations,FMRTE.GameClasses.Nations::getNationPtrAtIndex,fora,9,,listagens/0501.il
+509,0x060001FD,Nations,FMRTE.GameClasses.Nations::getNationNameAtPtr,contexto,7,8 10,listagens/0501.il
+510,0x060001FE,Nations,FMRTE.GameClasses.Nations::getNationIdAtPtr,fora,7,,listagens/0501.il
+511,0x060001FF,Nations,FMRTE.GameClasses.Nations::getNationNameAtIndex,fora,16,,listagens/0501.il
+512,0x06000200,Nations,FMRTE.GameClasses.Nations::getNameAtPtr,contexto,13,8 10,listagens/0501.il
+513,0x06000201,Nations,FMRTE.GameClasses.Nations::searchNationByName,fora,42,,listagens/0501.il
+514,0x06000202,Nations,FMRTE.GameClasses.Nations::searchNationByID,fora,32,,listagens/0501.il
+515,0x06000203,Nations,FMRTE.GameClasses.Nations::getNationIndexByPtr,contexto,20,13,listagens/0501.il
+516,0x06000204,Nations,FMRTE.GameClasses.Nations::.ctor,fora,3,,listagens/0501.il
+517,0x06000205,Nations,FMRTE.GameClasses.Nations::.cctor,fora,5,,listagens/0501.il
+518,0x06000206,Nation,FMRTE.GameClasses.Nation::.ctor,fora,12,,listagens/0501.il
+519,0x06000207,Nation,FMRTE.GameClasses.Nation::loadNation,referência,60,12,listagens/0501.il
+520,0x06000208,Nation,FMRTE.GameClasses.Nation::saveNation,fora,10,,listagens/0501.il
+521,0x06000209,NationInformation,FMRTE.GameClasses.NationInformation::get_NationName,fora,3,,listagens/0501.il
+522,0x0600020A,NationInformation,FMRTE.GameClasses.NationInformation::set_NationName,fora,4,,listagens/0501.il
+523,0x0600020B,NationInformation,FMRTE.GameClasses.NationInformation::get_NationImportance,fora,3,,listagens/0501.il
+524,0x0600020C,NationInformation,FMRTE.GameClasses.NationInformation::set_NationImportance,fora,4,,listagens/0501.il
+525,0x0600020D,NationInformation,FMRTE.GameClasses.NationInformation::get_NationEUMember,fora,3,,listagens/0501.il
+526,0x0600020E,NationInformation,FMRTE.GameClasses.NationInformation::set_NationEUMember,fora,4,,listagens/0501.il
+527,0x0600020F,NationInformation,FMRTE.GameClasses.NationInformation::get_NationDevelopment,fora,3,,listagens/0501.il
+528,0x06000210,NationInformation,FMRTE.GameClasses.NationInformation::set_NationDevelopment,fora,4,,listagens/0501.il
+529,0x06000211,NationInformation,FMRTE.GameClasses.NationInformation::get_NationEconomicFactor,fora,3,,listagens/0501.il
+530,0x06000212,NationInformation,FMRTE.GameClasses.NationInformation::set_NationEconomicFactor,fora,4,,listagens/0501.il
+531,0x06000213,NationInformation,FMRTE.GameClasses.NationInformation::get_NationLeagueStandard,fora,3,,listagens/0501.il
+532,0x06000214,NationInformation,FMRTE.GameClasses.NationInformation::set_NationLeagueStandard,fora,4,,listagens/0501.il
+533,0x06000215,NationInformation,FMRTE.GameClasses.NationInformation::get_NationRep,fora,3,,listagens/0501.il
+534,0x06000216,NationInformation,FMRTE.GameClasses.NationInformation::set_NationRep,fora,4,,listagens/0501.il
+535,0x06000217,NationInformation,FMRTE.GameClasses.NationInformation::get_NationID,fora,3,,listagens/0501.il
+536,0x06000218,NationInformation,FMRTE.GameClasses.NationInformation::set_NationID,fora,4,,listagens/0501.il
+537,0x06000219,NationInformation,FMRTE.GameClasses.NationInformation::get_Pointer,fora,3,,listagens/0501.il
+538,0x0600021A,NationInformation,FMRTE.GameClasses.NationInformation::set_Pointer,fora,4,,listagens/0501.il
+539,0x0600021B,NationInformation,FMRTE.GameClasses.NationInformation::.ctor,fora,6,,listagens/0501.il
+540,0x0600021C,NationInformation,FMRTE.GameClasses.NationInformation::loadNationInfo,fora,52,,listagens/0501.il
+541,0x0600021D,NationInformation,FMRTE.GameClasses.NationInformation::saveNationInfo,fora,49,,listagens/0501.il
+542,0x0600021E,relation,FM_Editor.UserControls.relation::.ctor,núcleo,5,8,listagens/0501.il
+543,0x0600021F,relation,FM_Editor.UserControls.relation::relation_Leave,núcleo,10,8,listagens/0501.il
+544,0x06000220,relation,FM_Editor.UserControls.relation::relation_Enter,núcleo,21,8,listagens/0501.il
+545,0x06000221,relation,FM_Editor.UserControls.relation::initRelation,núcleo,3,8,listagens/0501.il
+546,0x06000222,relation,FM_Editor.UserControls.relation::fillCombos,núcleo,71,8,listagens/0501.il
+547,0x06000223,relation,FM_Editor.UserControls.relation::relation_Load,núcleo,1,8,listagens/0501.il
+548,0x06000224,relation,FM_Editor.UserControls.relation::cmbType_SelectedIndexChanged,núcleo,106,8,listagens/0501.il
+549,0x06000225,relation,FM_Editor.UserControls.relation::btnSelect_Click,núcleo,30,8,listagens/0501.il
+550,0x06000226,relation,FM_Editor.UserControls.relation::searchPlayer,núcleo,51,8,listagens/0501.il
+551,0x06000227,relation,FM_Editor.UserControls.relation::searchNation,núcleo,34,8,listagens/0551.il
+552,0x06000228,relation,FM_Editor.UserControls.relation::searchClub,núcleo,31,8,listagens/0551.il
+553,0x06000229,relation,FM_Editor.UserControls.relation::load,núcleo,234,8 11,listagens/0551.il
+554,0x0600022A,relation,FM_Editor.UserControls.relation::getType1,núcleo,32,8,listagens/0551.il
+555,0x0600022B,relation,FM_Editor.UserControls.relation::getType3,núcleo,41,8,listagens/0551.il
+556,0x0600022C,relation,FM_Editor.UserControls.relation::getVal,núcleo,21,8,listagens/0551.il
+557,0x0600022D,relation,FM_Editor.UserControls.relation::save,núcleo,19,0 8 11,listagens/0551.il
+558,0x0600022E,relation,FM_Editor.UserControls.relation::txtMAX100_enterEvent,núcleo,13,8,listagens/0551.il
+559,0x0600022F,relation,FM_Editor.UserControls.relation::txtMAX100_validatedEvent,núcleo,32,8,listagens/0551.il
+560,0x06000230,relation,FM_Editor.UserControls.relation::Dispose,núcleo,12,8,listagens/0551.il
+561,0x06000231,relation,FM_Editor.UserControls.relation::InitializeComponent,núcleo,329,8,listagens/0551.il
+562,0x06000232,clubInformation,FM_Editor.UserControls.clubInformation::Dispose,fora,12,,listagens/0551.il
+563,0x06000233,clubInformation,FM_Editor.UserControls.clubInformation::InitializeComponent,fora,2847,,listagens/0551.il
+564,0x06000234,clubInformation,FM_Editor.UserControls.clubInformation::.ctor,fora,5,,listagens/0551.il
+565,0x06000235,clubInformation,FM_Editor.UserControls.clubInformation::loadLang,fora,53,,listagens/0551.il
+566,0x06000236,clubInformation,FM_Editor.UserControls.clubInformation::txtMoney_enterEvent,fora,12,,listagens/0551.il
+567,0x06000237,clubInformation,FM_Editor.UserControls.clubInformation::txtMAX200000_enterEvent,fora,12,,listagens/0551.il
+568,0x06000238,clubInformation,FM_Editor.UserControls.clubInformation::txtMAX20_enterEvent,fora,12,,listagens/0551.il
+569,0x06000239,clubInformation,FM_Editor.UserControls.clubInformation::txtMAX100_enterEvent,fora,12,,listagens/0551.il
+570,0x0600023A,clubInformation,FM_Editor.UserControls.clubInformation::txt_enterEvent,fora,1,,listagens/0551.il
+571,0x0600023B,clubInformation,FM_Editor.UserControls.clubInformation::txt_leaveEvent,fora,12,,listagens/0551.il
+572,0x0600023C,clubInformation,FM_Editor.UserControls.clubInformation::txtMAX200000_validatedEvent,fora,32,,listagens/0551.il
+573,0x0600023D,clubInformation,FM_Editor.UserControls.clubInformation::txtMAX20_validatedEvent,fora,32,,listagens/0551.il
+574,0x0600023E,clubInformation,FM_Editor.UserControls.clubInformation::txtNumericOnly_KeyPressEvent,fora,104,,listagens/0551.il
+575,0x0600023F,clubInformation,FM_Editor.UserControls.clubInformation::txtMAX100_validatedEvent,fora,32,,listagens/0551.il
+576,0x06000240,clubInformation,FM_Editor.UserControls.clubInformation::fillClubsCombos,fora,26,,listagens/0551.il
+577,0x06000241,clubInformation,FM_Editor.UserControls.clubInformation::load,fora,440,,listagens/0551.il
+578,0x06000242,clubInformation,FM_Editor.UserControls.clubInformation::save,fora,152,,listagens/0551.il
+579,0x06000243,ScanFunctions,FM_Editor.ScanFunctions::add_ScanProgressChanged,fora,6,,listagens/0551.il
+580,0x06000244,ScanFunctions,FM_Editor.ScanFunctions::remove_ScanProgressChanged,fora,6,,listagens/0551.il
+581,0x06000245,ScanFunctions,FM_Editor.ScanFunctions::add_ScanProgressCompleted,fora,6,,listagens/0551.il
+582,0x06000246,ScanFunctions,FM_Editor.ScanFunctions::remove_ScanProgressCompleted,fora,6,,listagens/0551.il
+583,0x06000247,ScanFunctions,FM_Editor.ScanFunctions::initVars,fora,7,,listagens/0551.il
+584,0x06000248,ScanFunctions,FM_Editor.ScanFunctions::listProcesses,fora,42,,listagens/0551.il
+585,0x06000249,ScanFunctions,FM_Editor.ScanFunctions::loadFMProcess,referência,69,6 7 9 10 11,listagens/0551.il
+586,0x0600024A,ScanFunctions,FM_Editor.ScanFunctions::startLoadingPersons,referência,45,10,listagens/0551.il
+587,0x0600024B,ScanFunctions,FM_Editor.ScanFunctions::startLoadingPlayers,referência,10,9 10,listagens/0551.il
+588,0x0600024C,ScanFunctions,FM_Editor.ScanFunctions::startLoadingNations,fora,45,,listagens/0551.il
+589,0x0600024D,ScanFunctions,FM_Editor.ScanFunctions::startLoadingClubs,fora,45,,listagens/0551.il
+590,0x0600024E,ScanFunctions,FM_Editor.ScanFunctions::startLoadingTeams,contexto,45,7,listagens/0551.il
+591,0x0600024F,ScanFunctions,FM_Editor.ScanFunctions::startLoadingLeagues,fora,45,,listagens/0551.il
+592,0x06000250,ScanFunctions,FM_Editor.ScanFunctions::scan_ScanCanceled,fora,1,,listagens/0551.il
+593,0x06000251,ScanFunctions,FM_Editor.ScanFunctions::scan_ScanProgressChanged,fora,1,,listagens/0551.il
+594,0x06000252,ScanFunctions,FM_Editor.ScanFunctions::readStringValue,contexto,73,0 7 8 10 11,listagens/0551.il
+595,0x06000253,ScanFunctions,FM_Editor.ScanFunctions::compareStringValueAtPtr,contexto,48,10 11,listagens/0551.il
+596,0x06000254,ScanFunctions,FM_Editor.ScanFunctions::readStringValue2,fora,80,,listagens/0551.il
+597,0x06000255,ScanFunctions,FM_Editor.ScanFunctions::readByteValue,contexto,26,0 1 2 3 4 6 8 9 11 12,listagens/0551.il
+598,0x06000256,ScanFunctions,FM_Editor.ScanFunctions::read16BitsValue,contexto,26,0 1 6 7 11 12,listagens/0551.il
+599,0x06000257,ScanFunctions,FM_Editor.ScanFunctions::read32BitsValue,contexto,26,0 1 4 6 7 8 9 10 11 12,listagens/0551.il
+600,0x06000258,ScanFunctions,FM_Editor.ScanFunctions::readXBytesValue,contexto,24,0 6 11 12,listagens/0551.il
+601,0x06000259,ScanFunctions,FM_Editor.ScanFunctions::read64BitsValue,contexto,26,0 1 5 6 11 12,listagens/0601.il
+602,0x0600025A,ScanFunctions,FM_Editor.ScanFunctions::save64BitsValue,contexto,20,0 1 5 6 11 12,listagens/0601.il
+603,0x0600025B,ScanFunctions,FM_Editor.ScanFunctions::save32BitsValue,contexto,20,0 1 6 7 8 10 11 12,listagens/0601.il
+604,0x0600025C,ScanFunctions,FM_Editor.ScanFunctions::save16BitsValue,contexto,20,0 1 6 7 11 12,listagens/0601.il
+605,0x0600025D,ScanFunctions,FM_Editor.ScanFunctions::saveByteValue,contexto,20,0 1 2 3 4 6 8 9 11 12,listagens/0601.il
+606,0x0600025E,ScanFunctions,FM_Editor.ScanFunctions::startLoadingClubs_ScanCompleted,fora,39,,listagens/0601.il
+607,0x0600025F,ScanFunctions,FM_Editor.ScanFunctions::startLoadingTeams_ScanCompleted,fora,39,,listagens/0601.il
+608,0x06000260,ScanFunctions,FM_Editor.ScanFunctions::startLoadingLeagues_ScanCompleted,fora,39,,listagens/0601.il
+609,0x06000261,ScanFunctions,FM_Editor.ScanFunctions::startLoadingPersons_ScanCompleted,referência,39,13,listagens/0601.il
+610,0x06000262,ScanFunctions,FM_Editor.ScanFunctions::startLoadingNations_ScanCompleted,fora,39,,listagens/0601.il
+611,0x06000263,ScanFunctions,FM_Editor.ScanFunctions::incZonesLoaded,fora,34,,listagens/0601.il
+612,0x06000264,ScanFunctions,FM_Editor.ScanFunctions::ScanFunctions_ScanProgressCompleted,fora,1,,listagens/0601.il
+613,0x06000265,ScanFunctions,FM_Editor.ScanFunctions::decZonesLoaded,fora,11,,listagens/0601.il
+614,0x06000266,ScanFunctions,FM_Editor.ScanFunctions::.cctor,fora,7,,listagens/0601.il
+615,0x06000267,ScanProgressedEventHandler,FM_Editor.ScanFunctions+ScanProgressedEventHandler::.ctor,fora,0,,
+616,0x06000268,ScanProgressedEventHandler,FM_Editor.ScanFunctions+ScanProgressedEventHandler::Invoke,fora,0,,
+617,0x06000269,ScanProgressedEventHandler,FM_Editor.ScanFunctions+ScanProgressedEventHandler::BeginInvoke,fora,0,,
+618,0x0600026A,ScanProgressedEventHandler,FM_Editor.ScanFunctions+ScanProgressedEventHandler::EndInvoke,fora,0,,
+619,0x0600026B,ScanProgressComplete,FM_Editor.ScanFunctions+ScanProgressComplete::.ctor,fora,0,,
+620,0x0600026C,ScanProgressComplete,FM_Editor.ScanFunctions+ScanProgressComplete::Invoke,fora,0,,
+621,0x0600026D,ScanProgressComplete,FM_Editor.ScanFunctions+ScanProgressComplete::BeginInvoke,fora,0,,
+622,0x0600026E,ScanProgressComplete,FM_Editor.ScanFunctions+ScanProgressComplete::EndInvoke,fora,0,,
+623,0x0600026F,Multilang,FM_Editor.Multilang::loadFile,fora,39,,listagens/0601.il
+624,0x06000270,Multilang,FM_Editor.Multilang::saveFile,fora,45,,listagens/0601.il
+625,0x06000271,Multilang,FM_Editor.Multilang::changeLang,fora,7,,listagens/0601.il
+626,0x06000272,Multilang,FM_Editor.Multilang::initLang,fora,3,,listagens/0601.il
+627,0x06000273,Multilang,FM_Editor.Multilang::getString,contexto,18,6 8 9 10,listagens/0601.il
+628,0x06000274,Multilang,FM_Editor.Multilang::setString,fora,26,,listagens/0601.il
+629,0x06000275,Multilang,FM_Editor.Multilang::.cctor,fora,1,,listagens/0601.il
+630,0x06000276,Language,FM_Editor.Language::.ctor,fora,9,,listagens/0601.il
+631,0x06000277,Language,FM_Editor.Language::get_Name,fora,3,,listagens/0601.il
+632,0x06000278,Language,FM_Editor.Language::set_Name,fora,4,,listagens/0601.il
+633,0x06000279,Language,FM_Editor.Language::get_Strings,fora,3,,listagens/0601.il
+634,0x0600027A,Language,FM_Editor.Language::set_Strings,fora,6,,listagens/0601.il
+635,0x0600027B,Language,FM_Editor.Language::GetSchema,fora,2,,listagens/0601.il
+636,0x0600027C,Language,FM_Editor.Language::ReadXml,fora,8,,listagens/0601.il
+637,0x0600027D,Language,FM_Editor.Language::WriteXml,fora,7,,listagens/0601.il
+638,0x0600027E,AppConfig,FM_Editor.AppConfig::loadConfig,fora,37,,listagens/0601.il
+639,0x0600027F,AppConfig,FM_Editor.AppConfig::saveConfig,fora,41,,listagens/0601.il
+640,0x06000280,AppConfig,FM_Editor.AppConfig::.cctor,fora,5,,listagens/0601.il
+641,0x06000281,Config,FM_Editor.Config::.ctor,contexto,15,1 2,listagens/0601.il
+642,0x06000282,Config,FM_Editor.Config::get_LangFile,fora,3,,listagens/0601.il
+643,0x06000283,Config,FM_Editor.Config::set_LangFile,fora,4,,listagens/0601.il
+644,0x06000284,Config,FM_Editor.Config::get_Currency,contexto,3,1 6 7,listagens/0601.il
+645,0x06000285,Config,FM_Editor.Config::set_Currency,contexto,4,1,listagens/0601.il
+646,0x06000286,Config,FM_Editor.Config::get_Debug,fora,3,,listagens/0601.il
+647,0x06000287,Config,FM_Editor.Config::set_Debug,fora,4,,listagens/0601.il
+648,0x06000288,Config,FM_Editor.Config::get_AttributesRangeMultiplier,contexto,3,2,listagens/0601.il
+649,0x06000289,Config,FM_Editor.Config::set_AttributesRangeMultiplier,contexto,4,2,listagens/0601.il
+650,0x0600028A,Config,FM_Editor.Config::GetSchema,fora,2,,listagens/0601.il
+651,0x0600028B,Config,FM_Editor.Config::ReadXml,fora,8,,listagens/0651.il
+652,0x0600028C,Config,FM_Editor.Config::WriteXml,fora,7,,listagens/0651.il
+653,0x0600028D,Personality,FMRTE.GameClasses.Personality::.ctor,núcleo,6,0 4 11 12,listagens/0651.il
+654,0x0600028E,Personality,FMRTE.GameClasses.Personality::get_Pointer,núcleo,3,0 4 12,listagens/0651.il
+655,0x0600028F,Personality,FMRTE.GameClasses.Personality::set_Pointer,núcleo,4,0 4 12,listagens/0651.il
+656,0x06000290,Personality,FMRTE.GameClasses.Personality::get_Adaptability,núcleo,3,0 4,listagens/0651.il
+657,0x06000291,Personality,FMRTE.GameClasses.Personality::set_Adaptability,núcleo,4,0 4,listagens/0651.il
+658,0x06000292,Personality,FMRTE.GameClasses.Personality::get_Ambition,núcleo,3,0 4,listagens/0651.il
+659,0x06000293,Personality,FMRTE.GameClasses.Personality::set_Ambition,núcleo,4,0 4,listagens/0651.il
+660,0x06000294,Personality,FMRTE.GameClasses.Personality::get_Loyalty,núcleo,3,0 4,listagens/0651.il
+661,0x06000295,Personality,FMRTE.GameClasses.Personality::set_Loyalty,núcleo,4,0 4,listagens/0651.il
+662,0x06000296,Personality,FMRTE.GameClasses.Personality::get_Pressure,núcleo,3,0 4,listagens/0651.il
+663,0x06000297,Personality,FMRTE.GameClasses.Personality::set_Pressure,núcleo,4,0 4,listagens/0651.il
+664,0x06000298,Personality,FMRTE.GameClasses.Personality::get_Professional,núcleo,3,0 4,listagens/0651.il
+665,0x06000299,Personality,FMRTE.GameClasses.Personality::set_Professional,núcleo,4,0 4,listagens/0651.il
+666,0x0600029A,Personality,FMRTE.GameClasses.Personality::get_Sportmanship,núcleo,3,0 4,listagens/0651.il
+667,0x0600029B,Personality,FMRTE.GameClasses.Personality::set_Sportmanship,núcleo,4,0 4,listagens/0651.il
+668,0x0600029C,Personality,FMRTE.GameClasses.Personality::get_Temperament,núcleo,3,0 4,listagens/0651.il
+669,0x0600029D,Personality,FMRTE.GameClasses.Personality::set_Temperament,núcleo,4,0 4,listagens/0651.il
+670,0x0600029E,Personality,FMRTE.GameClasses.Personality::get_Controversy,núcleo,3,0 4,listagens/0651.il
+671,0x0600029F,Personality,FMRTE.GameClasses.Personality::set_Controversy,núcleo,4,0 4,listagens/0651.il
+672,0x060002A0,Personality,FMRTE.GameClasses.Personality::loadPersonality,núcleo,52,0 4 11 12,listagens/0651.il
+673,0x060002A1,Personality,FMRTE.GameClasses.Personality::savePersonality,núcleo,65,0 4 11 12,listagens/0651.il
+674,0x060002A2,PlayerInfo,FMRTE.GameClasses.PlayerInfo::get_PrefMoves,núcleo,3,0 1 5 12,listagens/0651.il
+675,0x060002A3,PlayerInfo,FMRTE.GameClasses.PlayerInfo::set_PrefMoves,núcleo,4,0 1 5 12,listagens/0651.il
+676,0x060002A4,PlayerInfo,FMRTE.GameClasses.PlayerInfo::get_Fitness,núcleo,3,0 1 12,listagens/0651.il
+677,0x060002A5,PlayerInfo,FMRTE.GameClasses.PlayerInfo::set_Fitness,núcleo,4,0 1 12,listagens/0651.il
+678,0x060002A6,PlayerInfo,FMRTE.GameClasses.PlayerInfo::get_MatchEx,núcleo,3,0 1 12,listagens/0651.il
+679,0x060002A7,PlayerInfo,FMRTE.GameClasses.PlayerInfo::set_MatchEx,núcleo,4,0 1 12,listagens/0651.il
+680,0x060002A8,PlayerInfo,FMRTE.GameClasses.PlayerInfo::get_Jadeness,núcleo,3,0 1 12,listagens/0651.il
+681,0x060002A9,PlayerInfo,FMRTE.GameClasses.PlayerInfo::set_Jadeness,núcleo,4,0 1 12,listagens/0651.il
+682,0x060002AA,PlayerInfo,FMRTE.GameClasses.PlayerInfo::get_HomeRep,núcleo,3,0 1 12,listagens/0651.il
+683,0x060002AB,PlayerInfo,FMRTE.GameClasses.PlayerInfo::set_HomeRep,núcleo,4,0 1 12,listagens/0651.il
+684,0x060002AC,PlayerInfo,FMRTE.GameClasses.PlayerInfo::get_CurRep,núcleo,3,0 1 12,listagens/0651.il
+685,0x060002AD,PlayerInfo,FMRTE.GameClasses.PlayerInfo::set_CurRep,núcleo,4,0 1 12,listagens/0651.il
+686,0x060002AE,PlayerInfo,FMRTE.GameClasses.PlayerInfo::get_WorldRep,núcleo,3,0 1 12,listagens/0651.il
+687,0x060002AF,PlayerInfo,FMRTE.GameClasses.PlayerInfo::set_WorldRep,núcleo,4,0 1 12,listagens/0651.il
+688,0x060002B0,PlayerInfo,FMRTE.GameClasses.PlayerInfo::get_Ca,núcleo,3,0 1 12,listagens/0651.il
+689,0x060002B1,PlayerInfo,FMRTE.GameClasses.PlayerInfo::set_Ca,núcleo,4,0 1 2 12,listagens/0651.il
+690,0x060002B2,PlayerInfo,FMRTE.GameClasses.PlayerInfo::get_Pa,núcleo,3,0 1 12,listagens/0651.il
+691,0x060002B3,PlayerInfo,FMRTE.GameClasses.PlayerInfo::set_Pa,núcleo,4,0 1 2 12,listagens/0651.il
+692,0x060002B4,PlayerInfo,FMRTE.GameClasses.PlayerInfo::get_Peso,núcleo,3,0 1 12,listagens/0651.il
+693,0x060002B5,PlayerInfo,FMRTE.GameClasses.PlayerInfo::set_Peso,núcleo,4,0 1 12,listagens/0651.il
+694,0x060002B6,PlayerInfo,FMRTE.GameClasses.PlayerInfo::get_Altura,núcleo,3,0 1 12,listagens/0651.il
+695,0x060002B7,PlayerInfo,FMRTE.GameClasses.PlayerInfo::set_Altura,núcleo,4,0 1 12,listagens/0651.il
+696,0x060002B8,PlayerInfo,FMRTE.GameClasses.PlayerInfo::get_Morale,núcleo,3,0 1 12,listagens/0651.il
+697,0x060002B9,PlayerInfo,FMRTE.GameClasses.PlayerInfo::set_Morale,núcleo,4,0 1 12,listagens/0651.il
+698,0x060002BA,PlayerInfo,FMRTE.GameClasses.PlayerInfo::get_Value,núcleo,3,0 1 12,listagens/0651.il
+699,0x060002BB,PlayerInfo,FMRTE.GameClasses.PlayerInfo::set_Value,núcleo,4,0 1 12,listagens/0651.il
+700,0x060002BC,PlayerInfo,FMRTE.GameClasses.PlayerInfo::get_AskValue,núcleo,3,0 1 12,listagens/0651.il
+701,0x060002BD,PlayerInfo,FMRTE.GameClasses.PlayerInfo::set_AskValue,núcleo,4,0 1 12,listagens/0701.il
+702,0x060002BE,PlayerInfo,FMRTE.GameClasses.PlayerInfo::get_DiaMesNasc,núcleo,3,0 1 12,listagens/0701.il
+703,0x060002BF,PlayerInfo,FMRTE.GameClasses.PlayerInfo::set_DiaMesNasc,núcleo,4,0 1 12,listagens/0701.il
+704,0x060002C0,PlayerInfo,FMRTE.GameClasses.PlayerInfo::get_AnoNasc,núcleo,3,0 1 12,listagens/0701.il
+705,0x060002C1,PlayerInfo,FMRTE.GameClasses.PlayerInfo::set_AnoNasc,núcleo,4,0 1 12,listagens/0701.il
+706,0x060002C2,PlayerInfo,FMRTE.GameClasses.PlayerInfo::get_IntCaps,núcleo,3,0 1 12,listagens/0701.il
+707,0x060002C3,PlayerInfo,FMRTE.GameClasses.PlayerInfo::set_IntCaps,núcleo,4,0 1 12,listagens/0701.il
+708,0x060002C4,PlayerInfo,FMRTE.GameClasses.PlayerInfo::get_IntGoals,núcleo,3,0 1 12,listagens/0701.il
+709,0x060002C5,PlayerInfo,FMRTE.GameClasses.PlayerInfo::set_IntGoals,núcleo,4,0 1 12,listagens/0701.il
+710,0x060002C6,PlayerInfo,FMRTE.GameClasses.PlayerInfo::get_SubCaps,núcleo,3,0 1 12,listagens/0701.il
+711,0x060002C7,PlayerInfo,FMRTE.GameClasses.PlayerInfo::set_SubCaps,núcleo,4,0 1 12,listagens/0701.il
+712,0x060002C8,PlayerInfo,FMRTE.GameClasses.PlayerInfo::get_SubGoals,núcleo,3,0 1 12,listagens/0701.il
+713,0x060002C9,PlayerInfo,FMRTE.GameClasses.PlayerInfo::set_SubGoals,núcleo,4,0 1 12,listagens/0701.il
+714,0x060002CA,PlayerInfo,FMRTE.GameClasses.PlayerInfo::.ctor,núcleo,9,0 1 5 11 12,listagens/0701.il
+715,0x060002CB,PlayerInfo,FMRTE.GameClasses.PlayerInfo::loadPlayerInfo,núcleo,249,0 1 5 11 12,listagens/0701.il
+716,0x060002CC,PlayerInfo,FMRTE.GameClasses.PlayerInfo::savePlayerInfo,núcleo,326,0 1 5 11 12,listagens/0701.il
+717,0x060002CD,Player,FMRTE.GameClasses.Player::get_IsInjured,núcleo,7,0 9 11 12,listagens/0701.il
+718,0x060002CE,Player,FMRTE.GameClasses.Player::set_IsInjured,núcleo,9,0 9 11 12,listagens/0701.il
+719,0x060002CF,Player,FMRTE.GameClasses.Player::get_IsBaned,núcleo,7,0 9 11 12,listagens/0701.il
+720,0x060002D0,Player,FMRTE.GameClasses.Player::set_IsBaned,núcleo,9,0 9 11 12,listagens/0701.il
+721,0x060002D1,Player,FMRTE.GameClasses.Player::get_Pointer,núcleo,3,0 10 11 12,listagens/0701.il
+722,0x060002D2,Player,FMRTE.GameClasses.Player::set_Pointer,núcleo,4,0 10 11 12,listagens/0701.il
+723,0x060002D3,Player,FMRTE.GameClasses.Player::get_PlayerID,núcleo,3,0 10 11 12,listagens/0701.il
+724,0x060002D4,Player,FMRTE.GameClasses.Player::set_PlayerID,núcleo,4,0 10 11 12,listagens/0701.il
+725,0x060002D5,Player,FMRTE.GameClasses.Player::get_FirstNamePointer,núcleo,3,0 10 11 12,listagens/0701.il
+726,0x060002D6,Player,FMRTE.GameClasses.Player::set_FirstNamePointer,núcleo,4,0 10 11 12,listagens/0701.il
+727,0x060002D7,Player,FMRTE.GameClasses.Player::get_SecondNamePointer,núcleo,3,0 10 11 12,listagens/0701.il
+728,0x060002D8,Player,FMRTE.GameClasses.Player::set_SecondNamePointer,núcleo,4,0 10 11 12,listagens/0701.il
+729,0x060002D9,Player,FMRTE.GameClasses.Player::get_CommonNamePointer,núcleo,3,0 10 11 12,listagens/0701.il
+730,0x060002DA,Player,FMRTE.GameClasses.Player::set_CommonNamePointer,núcleo,4,0 10 11 12,listagens/0701.il
+731,0x060002DB,Player,FMRTE.GameClasses.Player::get_NationPointer,núcleo,3,0 10 11 12,listagens/0701.il
+732,0x060002DC,Player,FMRTE.GameClasses.Player::set_NationPointer,núcleo,4,0 10 11 12,listagens/0701.il
+733,0x060002DD,Player,FMRTE.GameClasses.Player::get_NationID,núcleo,3,0 10 11 12,listagens/0701.il
+734,0x060002DE,Player,FMRTE.GameClasses.Player::set_NationID,núcleo,4,0 10 11 12,listagens/0701.il
+735,0x060002DF,Player,FMRTE.GameClasses.Player::get_FirsName,núcleo,3,0 10 11 12,listagens/0701.il
+736,0x060002E0,Player,FMRTE.GameClasses.Player::set_FirsName,núcleo,4,0 10 11 12,listagens/0701.il
+737,0x060002E1,Player,FMRTE.GameClasses.Player::get_SecondName,núcleo,3,0 10 11 12,listagens/0701.il
+738,0x060002E2,Player,FMRTE.GameClasses.Player::set_SecondName,núcleo,4,0 10 11 12,listagens/0701.il
+739,0x060002E3,Player,FMRTE.GameClasses.Player::get_CommonName,núcleo,3,0 10 11 12,listagens/0701.il
+740,0x060002E4,Player,FMRTE.GameClasses.Player::set_CommonName,núcleo,4,0 10 11 12,listagens/0701.il
+741,0x060002E5,Player,FMRTE.GameClasses.Player::get_RelationsPtr,núcleo,4,0 8 10 11 12,listagens/0701.il
+742,0x060002E6,Player,FMRTE.GameClasses.Player::get_RelationsTotal,núcleo,4,0 8 10 11 12,listagens/0701.il
+743,0x060002E7,Player,FMRTE.GameClasses.Player::Dispose,núcleo,21,0 4 6 7 8 10 11 12,listagens/0701.il
+744,0x060002E8,Player,FMRTE.GameClasses.Player::.ctor,núcleo,10,0 2 4 5 6 7 8 9 10 11 12,listagens/0701.il
+745,0x060002E9,Player,FMRTE.GameClasses.Player::.ctor,núcleo,10,0 4 7 8 9 10 11 12,listagens/0701.il
+746,0x060002EA,Player,FMRTE.GameClasses.Player::.ctor,núcleo,10,0 2 4 5 6 7 8 9 10 11 12,listagens/0701.il
+747,0x060002EB,Player,FMRTE.GameClasses.Player::loadPlayer,núcleo,239,0 1 2 3 4 5 6 7 8 9 10 11 12,listagens/0701.il
+748,0x060002EC,Player,FMRTE.GameClasses.Player::reloadPlayerNames,núcleo,22,0 10 11 12,listagens/0701.il
+749,0x060002ED,Player,FMRTE.GameClasses.Player::savePlayer,núcleo,105,0 1 2 3 4 5 6 7 8 9 10 11 12,listagens/0701.il
+750,0x060002EE,Players,FMRTE.GameClasses.Players::get_PlayersListSize,núcleo,2,10 11 12,listagens/0701.il
+751,0x060002EF,Players,FMRTE.GameClasses.Players::set_PlayersListSize,núcleo,3,12,listagens/0751.il
+752,0x060002F0,Players,FMRTE.GameClasses.Players::get_PlayersListPtr,núcleo,2,12,listagens/0751.il
+753,0x060002F1,Players,FMRTE.GameClasses.Players::set_PlayersListPtr,núcleo,3,12,listagens/0751.il
+754,0x060002F2,Players,FMRTE.GameClasses.Players::loadplayersOffsets_8_0_2v2,núcleo,247,3 4 5 8 9 10 11 12,listagens/0751.il
+755,0x060002F3,Players,FMRTE.GameClasses.Players::loadplayersOffsets_8_0_1,núcleo,247,3 4 5 8 9 10 11 12,listagens/0751.il
+756,0x060002F4,Players,FMRTE.GameClasses.Players::loadplayersOffsets_8_0_0,núcleo,247,3 4 5 8 9 10 11 12,listagens/0751.il
+757,0x060002F5,Players,FMRTE.GameClasses.Players::initPlayersList,núcleo,13,10 12,listagens/0751.il
+758,0x060002F6,Players,FMRTE.GameClasses.Players::getPlayersListsOffset,núcleo,19,0 3 4 5 8 9 10 11 12,listagens/0751.il
+759,0x060002F7,Players,FMRTE.GameClasses.Players::getPlayersIdAtIndex,núcleo,16,0 10 11 12,listagens/0751.il
+760,0x060002F8,Players,FMRTE.GameClasses.Players::getFirstNameAtIndex,núcleo,27,10 12,listagens/0751.il
+761,0x060002F9,Players,FMRTE.GameClasses.Players::getFirstNamePtr,núcleo,15,0 10 11 12,listagens/0751.il
+762,0x060002FA,Players,FMRTE.GameClasses.Players::getLastNamePtr,núcleo,15,0 10 11 12,listagens/0751.il
+763,0x060002FB,Players,FMRTE.GameClasses.Players::getCommonNamePtr,núcleo,15,0 10 11 12,listagens/0751.il
+764,0x060002FC,Players,FMRTE.GameClasses.Players::checkNamesMatchingAtIndex,núcleo,118,10 12,listagens/0751.il
+765,0x060002FD,Players,FMRTE.GameClasses.Players::checkPlayerFirstNameMatchingAtIndex,núcleo,28,10 12,listagens/0751.il
+766,0x060002FE,Players,FMRTE.GameClasses.Players::checkPlayerLastNameMatchingAtIndex,núcleo,28,10 12,listagens/0751.il
+767,0x060002FF,Players,FMRTE.GameClasses.Players::checkPlayerCommonNameMatchingAtIndex,núcleo,28,10 12,listagens/0751.il
+768,0x06000300,Players,FMRTE.GameClasses.Players::getLastNameAtIndex,núcleo,27,10 12,listagens/0751.il
+769,0x06000301,Players,FMRTE.GameClasses.Players::getCommonNameAtIndex,núcleo,31,10 12,listagens/0751.il
+770,0x06000302,Players,FMRTE.GameClasses.Players::getCompareNameAtPtr,núcleo,19,10 11 12,listagens/0751.il
+771,0x06000303,Players,FMRTE.GameClasses.Players::getNameAtPtr,núcleo,18,0 8 10 11 12,listagens/0751.il
+772,0x06000304,Players,FMRTE.GameClasses.Players::getPlayerIndexByPlayerPtr,núcleo,20,0 10 11 12,listagens/0751.il
+773,0x06000305,Players,FMRTE.GameClasses.Players::getPlayerIndexByPlayerUsedPtr,núcleo,20,0 4 10 11 12,listagens/0751.il
+774,0x06000306,Players,FMRTE.GameClasses.Players::searchPlayerById,núcleo,72,8 10 11 12,listagens/0751.il
+775,0x06000307,Players,FMRTE.GameClasses.Players::searchPlayerByName,núcleo,70,8 10 11 12,listagens/0751.il
+776,0x06000308,Players,FMRTE.GameClasses.Players::searchPlayerByNameReturnPtr,núcleo,73,10 11 12,listagens/0751.il
+777,0x06000309,Players,FMRTE.GameClasses.Players::searchPlayerFirstName,núcleo,40,10 11 12,listagens/0751.il
+778,0x0600030A,Players,FMRTE.GameClasses.Players::searchPlayerLastName,núcleo,40,10 11 12,listagens/0751.il
+779,0x0600030B,Players,FMRTE.GameClasses.Players::searchPlayerCommonName,núcleo,40,10 11 12,listagens/0751.il
+780,0x0600030C,Players,FMRTE.GameClasses.Players::getPlayerPtrAtIndex,núcleo,9,0 2 3 4 5 6 7 8 9 10 11 12,listagens/0751.il
+781,0x0600030D,Players,FMRTE.GameClasses.Players::getPlayerPtrUsedAtIndex,núcleo,11,0 8 10 11 12,listagens/0751.il
+782,0x0600030E,Players,FMRTE.GameClasses.Players::getPlayerPersonalityPtrAtIndex,núcleo,14,4 11 12,listagens/0751.il
+783,0x0600030F,Players,FMRTE.GameClasses.Players::getPlayerAttributesAndPositionsPtrAtIndex,núcleo,14,11 12,listagens/0751.il
+784,0x06000310,Players,FMRTE.GameClasses.Players::getStaffPlayerAttributesAndPositions,núcleo,7,0 2 3 11 12,listagens/0751.il
+785,0x06000311,Players,FMRTE.GameClasses.Players::getPlayerAttributesAndPositions,núcleo,7,0 2 3 11 12,listagens/0751.il
+786,0x06000312,Players,FMRTE.GameClasses.Players::getPlayerPersonalityPtr,núcleo,7,0 4 11 12,listagens/0751.il
+787,0x06000313,Players,FMRTE.GameClasses.Players::checkIfPtrIsPlayer,núcleo,10,0 9 11 12,listagens/0751.il
+788,0x06000314,Players,FMRTE.GameClasses.Players::.ctor,núcleo,3,13,listagens/0751.il
+789,0x06000315,Players,FMRTE.GameClasses.Players::.cctor,núcleo,5,13,listagens/0751.il
+790,0x06000316,Positions,FMRTE.GameClasses.Positions::get_Pointer,núcleo,3,0 3 12,listagens/0751.il
+791,0x06000317,Positions,FMRTE.GameClasses.Positions::set_Pointer,núcleo,4,0 3 12,listagens/0751.il
+792,0x06000318,Positions,FMRTE.GameClasses.Positions::get_NewPosAtcMidRight,núcleo,3,0 3,listagens/0751.il
+793,0x06000319,Positions,FMRTE.GameClasses.Positions::set_NewPosAtcMidRight,núcleo,4,0 3,listagens/0751.il
+794,0x0600031A,Positions,FMRTE.GameClasses.Positions::get_NewPosAtcMidCenter,núcleo,3,0 3,listagens/0751.il
+795,0x0600031B,Positions,FMRTE.GameClasses.Positions::set_NewPosAtcMidCenter,núcleo,4,0 3,listagens/0751.il
+796,0x0600031C,Positions,FMRTE.GameClasses.Positions::get_NewPosAtcCenter,núcleo,3,0 3,listagens/0751.il
+797,0x0600031D,Positions,FMRTE.GameClasses.Positions::set_NewPosAtcCenter,núcleo,4,0 3,listagens/0751.il
+798,0x0600031E,Positions,FMRTE.GameClasses.Positions::get_NewPosWingBL,núcleo,3,0 3,listagens/0751.il
+799,0x0600031F,Positions,FMRTE.GameClasses.Positions::set_NewPosWingBL,núcleo,4,0 3,listagens/0751.il
+800,0x06000320,Positions,FMRTE.GameClasses.Positions::get_NewPosWingBR,núcleo,3,0 3,listagens/0751.il
+801,0x06000321,Positions,FMRTE.GameClasses.Positions::set_NewPosWingBR,núcleo,4,0 3,listagens/0801.il
+802,0x06000322,Positions,FMRTE.GameClasses.Positions::get_NewPosAtcMidLeft,núcleo,3,0 3,listagens/0801.il
+803,0x06000323,Positions,FMRTE.GameClasses.Positions::set_NewPosAtcMidLeft,núcleo,4,0 3,listagens/0801.il
+804,0x06000324,Positions,FMRTE.GameClasses.Positions::get_NewPosMidRight,núcleo,3,0 3,listagens/0801.il
+805,0x06000325,Positions,FMRTE.GameClasses.Positions::set_NewPosMidRight,núcleo,4,0 3,listagens/0801.il
+806,0x06000326,Positions,FMRTE.GameClasses.Positions::get_NewPosMidCenter,núcleo,3,0 3,listagens/0801.il
+807,0x06000327,Positions,FMRTE.GameClasses.Positions::set_NewPosMidCenter,núcleo,4,0 3,listagens/0801.il
+808,0x06000328,Positions,FMRTE.GameClasses.Positions::get_NewPosMidLeft,núcleo,3,0 3,listagens/0801.il
+809,0x06000329,Positions,FMRTE.GameClasses.Positions::set_NewPosMidLeft,núcleo,4,0 3,listagens/0801.il
+810,0x0600032A,Positions,FMRTE.GameClasses.Positions::get_NewPosDefCM,núcleo,3,0 3,listagens/0801.il
+811,0x0600032B,Positions,FMRTE.GameClasses.Positions::set_NewPosDefCM,núcleo,4,0 3,listagens/0801.il
+812,0x0600032C,Positions,FMRTE.GameClasses.Positions::get_NewPosRightDefender,núcleo,3,0 3,listagens/0801.il
+813,0x0600032D,Positions,FMRTE.GameClasses.Positions::set_NewPosRightDefender,núcleo,4,0 3,listagens/0801.il
+814,0x0600032E,Positions,FMRTE.GameClasses.Positions::get_NewPosCenterDefender,núcleo,3,0 3,listagens/0801.il
+815,0x0600032F,Positions,FMRTE.GameClasses.Positions::set_NewPosCenterDefender,núcleo,4,0 3,listagens/0801.il
+816,0x06000330,Positions,FMRTE.GameClasses.Positions::get_NewPosLeftDefender,núcleo,3,0 3,listagens/0801.il
+817,0x06000331,Positions,FMRTE.GameClasses.Positions::set_NewPosLeftDefender,núcleo,4,0 3,listagens/0801.il
+818,0x06000332,Positions,FMRTE.GameClasses.Positions::get_PosCenterSide,núcleo,3,0 3,listagens/0801.il
+819,0x06000333,Positions,FMRTE.GameClasses.Positions::set_PosCenterSide,núcleo,4,0 3,listagens/0801.il
+820,0x06000334,Positions,FMRTE.GameClasses.Positions::get_PosLeftSide,núcleo,3,0 3,listagens/0801.il
+821,0x06000335,Positions,FMRTE.GameClasses.Positions::set_PosLeftSide,núcleo,4,0 3,listagens/0801.il
+822,0x06000336,Positions,FMRTE.GameClasses.Positions::get_PosRightSide,núcleo,3,0 3,listagens/0801.il
+823,0x06000337,Positions,FMRTE.GameClasses.Positions::set_PosRightSide,núcleo,4,0 3,listagens/0801.il
+824,0x06000338,Positions,FMRTE.GameClasses.Positions::get_PosFreeRole,núcleo,3,0 3,listagens/0801.il
+825,0x06000339,Positions,FMRTE.GameClasses.Positions::set_PosFreeRole,núcleo,4,0 3,listagens/0801.il
+826,0x0600033A,Positions,FMRTE.GameClasses.Positions::get_PosWingBack,núcleo,3,0 3,listagens/0801.il
+827,0x0600033B,Positions,FMRTE.GameClasses.Positions::set_PosWingBack,núcleo,4,0 3,listagens/0801.il
+828,0x0600033C,Positions,FMRTE.GameClasses.Positions::get_PosAtacker,núcleo,3,0 3,listagens/0801.il
+829,0x0600033D,Positions,FMRTE.GameClasses.Positions::set_PosAtacker,núcleo,4,0 3,listagens/0801.il
+830,0x0600033E,Positions,FMRTE.GameClasses.Positions::get_PosAtcMid,núcleo,3,0 3,listagens/0801.il
+831,0x0600033F,Positions,FMRTE.GameClasses.Positions::set_PosAtcMid,núcleo,4,0 3,listagens/0801.il
+832,0x06000340,Positions,FMRTE.GameClasses.Positions::get_PosMidfielder,núcleo,3,0 3,listagens/0801.il
+833,0x06000341,Positions,FMRTE.GameClasses.Positions::set_PosMidfielder,núcleo,4,0 3,listagens/0801.il
+834,0x06000342,Positions,FMRTE.GameClasses.Positions::get_PosDefMid,núcleo,3,0 3,listagens/0801.il
+835,0x06000343,Positions,FMRTE.GameClasses.Positions::set_PosDefMid,núcleo,4,0 3,listagens/0801.il
+836,0x06000344,Positions,FMRTE.GameClasses.Positions::get_PosDefender,núcleo,3,0 3,listagens/0801.il
+837,0x06000345,Positions,FMRTE.GameClasses.Positions::set_PosDefender,núcleo,4,0 3,listagens/0801.il
+838,0x06000346,Positions,FMRTE.GameClasses.Positions::get_PosSweeper,núcleo,3,0 3,listagens/0801.il
+839,0x06000347,Positions,FMRTE.GameClasses.Positions::set_PosSweeper,núcleo,4,0 3,listagens/0801.il
+840,0x06000348,Positions,FMRTE.GameClasses.Positions::get_PosGK,núcleo,3,0 3,listagens/0801.il
+841,0x06000349,Positions,FMRTE.GameClasses.Positions::set_PosGK,núcleo,4,0 3,listagens/0801.il
+842,0x0600034A,Positions,FMRTE.GameClasses.Positions::.ctor,núcleo,11,0 3,listagens/0801.il
+843,0x0600034B,Positions,FMRTE.GameClasses.Positions::.ctor,núcleo,19,0 3 11 12,listagens/0801.il
+844,0x0600034C,Positions,FMRTE.GameClasses.Positions::loadPositions,núcleo,176,0 3 11 12,listagens/0801.il
+845,0x0600034D,Positions,FMRTE.GameClasses.Positions::savePositions,núcleo,201,0 3 5 11 12,listagens/0801.il
+846,0x0600034E,PlayerAttributes,FMRTE.GameClasses.PlayerAttributes::get_Concentration,núcleo,7,0 2,listagens/0801.il
+847,0x0600034F,PlayerAttributes,FMRTE.GameClasses.PlayerAttributes::set_Concentration,núcleo,8,0 2,listagens/0801.il
+848,0x06000350,PlayerAttributes,FMRTE.GameClasses.PlayerAttributes::get_Composure,núcleo,7,0 2,listagens/0801.il
+849,0x06000351,PlayerAttributes,FMRTE.GameClasses.PlayerAttributes::set_Composure,núcleo,8,0 2,listagens/0801.il
+850,0x06000352,PlayerAttributes,FMRTE.GameClasses.PlayerAttributes::get_Determination,núcleo,7,0 2,listagens/0801.il
+851,0x06000353,PlayerAttributes,FMRTE.GameClasses.PlayerAttributes::set_Determination,núcleo,8,0 2,listagens/0851.il
+852,0x06000354,PlayerAttributes,FMRTE.GameClasses.PlayerAttributes::get_NaturalFitness,núcleo,7,0 2,listagens/0851.il
+853,0x06000355,PlayerAttributes,FMRTE.GameClasses.PlayerAttributes::set_NaturalFitness,núcleo,8,0 2,listagens/0851.il
+854,0x06000356,PlayerAttributes,FMRTE.GameClasses.PlayerAttributes::get_Versatility,núcleo,7,0 2,listagens/0851.il
+855,0x06000357,PlayerAttributes,FMRTE.GameClasses.PlayerAttributes::set_Versatility,núcleo,8,0 2,listagens/0851.il
+856,0x06000358,PlayerAttributes,FMRTE.GameClasses.PlayerAttributes::get_InjuryProne,núcleo,7,0 2 9,listagens/0851.il
+857,0x06000359,PlayerAttributes,FMRTE.GameClasses.PlayerAttributes::set_InjuryProne,núcleo,8,0 2 9,listagens/0851.il
+858,0x0600035A,PlayerAttributes,FMRTE.GameClasses.PlayerAttributes::get_ImpMatch,núcleo,7,0 2,listagens/0851.il
+859,0x0600035B,PlayerAttributes,FMRTE.GameClasses.PlayerAttributes::set_ImpMatch,núcleo,8,0 2,listagens/0851.il
+860,0x0600035C,PlayerAttributes,FMRTE.GameClasses.PlayerAttributes::get_Agility,núcleo,7,0 2,listagens/0851.il
+861,0x0600035D,PlayerAttributes,FMRTE.GameClasses.PlayerAttributes::set_Agility,núcleo,8,0 2,listagens/0851.il
+862,0x0600035E,PlayerAttributes,FMRTE.GameClasses.PlayerAttributes::get_Aggression,núcleo,7,0 2,listagens/0851.il
+863,0x0600035F,PlayerAttributes,FMRTE.GameClasses.PlayerAttributes::set_Aggression,núcleo,8,0 2,listagens/0851.il
+864,0x06000360,PlayerAttributes,FMRTE.GameClasses.PlayerAttributes::get_Consistency,núcleo,7,0 2,listagens/0851.il
+865,0x06000361,PlayerAttributes,FMRTE.GameClasses.PlayerAttributes::set_Consistency,núcleo,8,0 2,listagens/0851.il
+866,0x06000362,PlayerAttributes,FMRTE.GameClasses.PlayerAttributes::get_Bravery,núcleo,7,0 2,listagens/0851.il
+867,0x06000363,PlayerAttributes,FMRTE.GameClasses.PlayerAttributes::set_Bravery,núcleo,8,0 2,listagens/0851.il
+868,0x06000364,PlayerAttributes,FMRTE.GameClasses.PlayerAttributes::get_Balance,núcleo,7,0 2,listagens/0851.il
+869,0x06000365,PlayerAttributes,FMRTE.GameClasses.PlayerAttributes::set_Balance,núcleo,8,0 2,listagens/0851.il
+870,0x06000366,PlayerAttributes,FMRTE.GameClasses.PlayerAttributes::get_Dirtiness,núcleo,7,0 2,listagens/0851.il
+871,0x06000367,PlayerAttributes,FMRTE.GameClasses.PlayerAttributes::set_Dirtiness,núcleo,8,0 2,listagens/0851.il
+872,0x06000368,PlayerAttributes,FMRTE.GameClasses.PlayerAttributes::get_Influence,núcleo,7,0 2,listagens/0851.il
+873,0x06000369,PlayerAttributes,FMRTE.GameClasses.PlayerAttributes::set_Influence,núcleo,8,0 2,listagens/0851.il
+874,0x0600036A,PlayerAttributes,FMRTE.GameClasses.PlayerAttributes::get_Jumping,núcleo,7,0 2,listagens/0851.il
+875,0x0600036B,PlayerAttributes,FMRTE.GameClasses.PlayerAttributes::set_Jumping,núcleo,8,0 2,listagens/0851.il
+876,0x0600036C,PlayerAttributes,FMRTE.GameClasses.PlayerAttributes::get_Pace,núcleo,7,0 2,listagens/0851.il
+877,0x0600036D,PlayerAttributes,FMRTE.GameClasses.PlayerAttributes::set_Pace,núcleo,8,0 2,listagens/0851.il
+878,0x0600036E,PlayerAttributes,FMRTE.GameClasses.PlayerAttributes::get_Stamia,núcleo,7,0 2,listagens/0851.il
+879,0x0600036F,PlayerAttributes,FMRTE.GameClasses.PlayerAttributes::set_Stamia,núcleo,8,0 2,listagens/0851.il
+880,0x06000370,PlayerAttributes,FMRTE.GameClasses.PlayerAttributes::get_Strength,núcleo,7,0 2,listagens/0851.il
+881,0x06000371,PlayerAttributes,FMRTE.GameClasses.PlayerAttributes::set_Strength,núcleo,8,0 2,listagens/0851.il
+882,0x06000372,PlayerAttributes,FMRTE.GameClasses.PlayerAttributes::get_SetPieces,núcleo,7,0 2,listagens/0851.il
+883,0x06000373,PlayerAttributes,FMRTE.GameClasses.PlayerAttributes::set_SetPieces,núcleo,8,0 2,listagens/0851.il
+884,0x06000374,PlayerAttributes,FMRTE.GameClasses.PlayerAttributes::get_Acceleration,núcleo,7,0 2,listagens/0851.il
+885,0x06000375,PlayerAttributes,FMRTE.GameClasses.PlayerAttributes::set_Acceleration,núcleo,8,0 2,listagens/0851.il
+886,0x06000376,PlayerAttributes,FMRTE.GameClasses.PlayerAttributes::get_LongThrows,núcleo,7,0 2,listagens/0851.il
+887,0x06000377,PlayerAttributes,FMRTE.GameClasses.PlayerAttributes::set_LongThrows,núcleo,8,0 2,listagens/0851.il
+888,0x06000378,PlayerAttributes,FMRTE.GameClasses.PlayerAttributes::get_WorkRate,núcleo,7,0 2,listagens/0851.il
+889,0x06000379,PlayerAttributes,FMRTE.GameClasses.PlayerAttributes::set_WorkRate,núcleo,8,0 2,listagens/0851.il
+890,0x0600037A,PlayerAttributes,FMRTE.GameClasses.PlayerAttributes::get_TeamWork,núcleo,7,0 2,listagens/0851.il
+891,0x0600037B,PlayerAttributes,FMRTE.GameClasses.PlayerAttributes::set_TeamWork,núcleo,8,0 2,listagens/0851.il
+892,0x0600037C,PlayerAttributes,FMRTE.GameClasses.PlayerAttributes::get_Corner,núcleo,7,0 2,listagens/0851.il
+893,0x0600037D,PlayerAttributes,FMRTE.GameClasses.PlayerAttributes::set_Corner,núcleo,8,0 2,listagens/0851.il
+894,0x0600037E,PlayerAttributes,FMRTE.GameClasses.PlayerAttributes::get_Flair,núcleo,7,0 2,listagens/0851.il
+895,0x0600037F,PlayerAttributes,FMRTE.GameClasses.PlayerAttributes::set_Flair,núcleo,8,0 2,listagens/0851.il
+896,0x06000380,PlayerAttributes,FMRTE.GameClasses.PlayerAttributes::get_RightFoot,núcleo,7,0 2,listagens/0851.il
+897,0x06000381,PlayerAttributes,FMRTE.GameClasses.PlayerAttributes::set_RightFoot,núcleo,8,0 2,listagens/0851.il
+898,0x06000382,PlayerAttributes,FMRTE.GameClasses.PlayerAttributes::get_LeftFoot,núcleo,7,0 2,listagens/0851.il
+899,0x06000383,PlayerAttributes,FMRTE.GameClasses.PlayerAttributes::set_LeftFoot,núcleo,8,0 2,listagens/0851.il
+900,0x06000384,PlayerAttributes,FMRTE.GameClasses.PlayerAttributes::get_Technique,núcleo,7,0 2,listagens/0851.il
+901,0x06000385,PlayerAttributes,FMRTE.GameClasses.PlayerAttributes::set_Technique,núcleo,8,0 2,listagens/0901.il
+902,0x06000386,PlayerAttributes,FMRTE.GameClasses.PlayerAttributes::get_FirstTouch,núcleo,7,0 2,listagens/0901.il
+903,0x06000387,PlayerAttributes,FMRTE.GameClasses.PlayerAttributes::set_FirstTouch,núcleo,8,0 2,listagens/0901.il
+904,0x06000388,PlayerAttributes,FMRTE.GameClasses.PlayerAttributes::get_Positioning,núcleo,7,0 2,listagens/0901.il
+905,0x06000389,PlayerAttributes,FMRTE.GameClasses.PlayerAttributes::set_Positioning,núcleo,8,0 2,listagens/0901.il
+906,0x0600038A,PlayerAttributes,FMRTE.GameClasses.PlayerAttributes::get_Decision,núcleo,7,0 2,listagens/0901.il
+907,0x0600038B,PlayerAttributes,FMRTE.GameClasses.PlayerAttributes::set_Decision,núcleo,8,0 2,listagens/0901.il
+908,0x0600038C,PlayerAttributes,FMRTE.GameClasses.PlayerAttributes::get_Anticipation,núcleo,7,0 2,listagens/0901.il
+909,0x0600038D,PlayerAttributes,FMRTE.GameClasses.PlayerAttributes::set_Anticipation,núcleo,8,0 2,listagens/0901.il
+910,0x0600038E,PlayerAttributes,FMRTE.GameClasses.PlayerAttributes::get_Creativity,núcleo,7,0 2,listagens/0901.il
+911,0x0600038F,PlayerAttributes,FMRTE.GameClasses.PlayerAttributes::set_Creativity,núcleo,8,0 2,listagens/0901.il
+912,0x06000390,PlayerAttributes,FMRTE.GameClasses.PlayerAttributes::get_Tackling,núcleo,7,0 2,listagens/0901.il
+913,0x06000391,PlayerAttributes,FMRTE.GameClasses.PlayerAttributes::set_Tackling,núcleo,8,0 2,listagens/0901.il
+914,0x06000392,PlayerAttributes,FMRTE.GameClasses.PlayerAttributes::get_Penalty,núcleo,7,0 2,listagens/0901.il
+915,0x06000393,PlayerAttributes,FMRTE.GameClasses.PlayerAttributes::set_Penalty,núcleo,8,0 2,listagens/0901.il
+916,0x06000394,PlayerAttributes,FMRTE.GameClasses.PlayerAttributes::get_Passing,núcleo,7,0 2,listagens/0901.il
+917,0x06000395,PlayerAttributes,FMRTE.GameClasses.PlayerAttributes::set_Passing,núcleo,8,0 2,listagens/0901.il
+918,0x06000396,PlayerAttributes,FMRTE.GameClasses.PlayerAttributes::get_OffTheBall,núcleo,7,0 2,listagens/0901.il
+919,0x06000397,PlayerAttributes,FMRTE.GameClasses.PlayerAttributes::set_OffTheBall,núcleo,8,0 2,listagens/0901.il
+920,0x06000398,PlayerAttributes,FMRTE.GameClasses.PlayerAttributes::get_Marking,núcleo,7,0 2,listagens/0901.il
+921,0x06000399,PlayerAttributes,FMRTE.GameClasses.PlayerAttributes::set_Marking,núcleo,8,0 2,listagens/0901.il
+922,0x0600039A,PlayerAttributes,FMRTE.GameClasses.PlayerAttributes::get_LongShots,núcleo,7,0 2,listagens/0901.il
+923,0x0600039B,PlayerAttributes,FMRTE.GameClasses.PlayerAttributes::set_LongShots,núcleo,8,0 2,listagens/0901.il
+924,0x0600039C,PlayerAttributes,FMRTE.GameClasses.PlayerAttributes::get_Heading,núcleo,7,0 2,listagens/0901.il
+925,0x0600039D,PlayerAttributes,FMRTE.GameClasses.PlayerAttributes::set_Heading,núcleo,8,0 2,listagens/0901.il
+926,0x0600039E,PlayerAttributes,FMRTE.GameClasses.PlayerAttributes::get_Finishing,núcleo,7,0 2,listagens/0901.il
+927,0x0600039F,PlayerAttributes,FMRTE.GameClasses.PlayerAttributes::set_Finishing,núcleo,8,0 2,listagens/0901.il
+928,0x060003A0,PlayerAttributes,FMRTE.GameClasses.PlayerAttributes::get_Dribling,núcleo,7,0 2,listagens/0901.il
+929,0x060003A1,PlayerAttributes,FMRTE.GameClasses.PlayerAttributes::set_Dribling,núcleo,8,0 2,listagens/0901.il
+930,0x060003A2,PlayerAttributes,FMRTE.GameClasses.PlayerAttributes::get_Crossing,núcleo,7,0 2,listagens/0901.il
+931,0x060003A3,PlayerAttributes,FMRTE.GameClasses.PlayerAttributes::set_Crossing,núcleo,8,0 2,listagens/0901.il
+932,0x060003A4,PlayerAttributes,FMRTE.GameClasses.PlayerAttributes::get_GkOneOnOnes,núcleo,7,0 2,listagens/0901.il
+933,0x060003A5,PlayerAttributes,FMRTE.GameClasses.PlayerAttributes::set_GkOneOnOnes,núcleo,8,0 2,listagens/0901.il
+934,0x060003A6,PlayerAttributes,FMRTE.GameClasses.PlayerAttributes::get_GkReflexes,núcleo,7,0 2,listagens/0901.il
+935,0x060003A7,PlayerAttributes,FMRTE.GameClasses.PlayerAttributes::set_GkReflexes,núcleo,8,0 2,listagens/0901.il
+936,0x060003A8,PlayerAttributes,FMRTE.GameClasses.PlayerAttributes::get_GkTendencyToPunch,núcleo,7,0 2,listagens/0901.il
+937,0x060003A9,PlayerAttributes,FMRTE.GameClasses.PlayerAttributes::set_GkTendencyToPunch,núcleo,8,0 2,listagens/0901.il
+938,0x060003AA,PlayerAttributes,FMRTE.GameClasses.PlayerAttributes::get_GkRushingOut,núcleo,7,0 2,listagens/0901.il
+939,0x060003AB,PlayerAttributes,FMRTE.GameClasses.PlayerAttributes::set_GkRushingOut,núcleo,8,0 2,listagens/0901.il
+940,0x060003AC,PlayerAttributes,FMRTE.GameClasses.PlayerAttributes::get_GkEccentricity,núcleo,7,0 2,listagens/0901.il
+941,0x060003AD,PlayerAttributes,FMRTE.GameClasses.PlayerAttributes::set_GkEccentricity,núcleo,8,0 2,listagens/0901.il
+942,0x060003AE,PlayerAttributes,FMRTE.GameClasses.PlayerAttributes::get_GkThrowing,núcleo,7,0 2,listagens/0901.il
+943,0x060003AF,PlayerAttributes,FMRTE.GameClasses.PlayerAttributes::set_GkThrowing,núcleo,8,0 2,listagens/0901.il
+944,0x060003B0,PlayerAttributes,FMRTE.GameClasses.PlayerAttributes::get_GkKicking,núcleo,7,0 2,listagens/0901.il
+945,0x060003B1,PlayerAttributes,FMRTE.GameClasses.PlayerAttributes::set_GkKicking,núcleo,8,0 2,listagens/0901.il
+946,0x060003B2,PlayerAttributes,FMRTE.GameClasses.PlayerAttributes::get_GkCommunication,núcleo,7,0 2,listagens/0901.il
+947,0x060003B3,PlayerAttributes,FMRTE.GameClasses.PlayerAttributes::set_GkCommunication,núcleo,8,0 2,listagens/0901.il
+948,0x060003B4,PlayerAttributes,FMRTE.GameClasses.PlayerAttributes::get_GkCmdOfArea,núcleo,7,0 2,listagens/0901.il
+949,0x060003B5,PlayerAttributes,FMRTE.GameClasses.PlayerAttributes::set_GkCmdOfArea,núcleo,8,0 2,listagens/0901.il
+950,0x060003B6,PlayerAttributes,FMRTE.GameClasses.PlayerAttributes::get_GkAerialAbility,núcleo,7,0 2,listagens/0901.il
+951,0x060003B7,PlayerAttributes,FMRTE.GameClasses.PlayerAttributes::set_GkAerialAbility,núcleo,8,0 2,listagens/0951.il
+952,0x060003B8,PlayerAttributes,FMRTE.GameClasses.PlayerAttributes::get_GkHandling,núcleo,7,0 2,listagens/0951.il
+953,0x060003B9,PlayerAttributes,FMRTE.GameClasses.PlayerAttributes::set_GkHandling,núcleo,8,0 2,listagens/0951.il
+954,0x060003BA,PlayerAttributes,FMRTE.GameClasses.PlayerAttributes::get_PID,núcleo,3,0 2,listagens/0951.il
+955,0x060003BB,PlayerAttributes,FMRTE.GameClasses.PlayerAttributes::set_PID,núcleo,4,0 2,listagens/0951.il
+956,0x060003BC,PlayerAttributes,FMRTE.GameClasses.PlayerAttributes::.ctor,núcleo,11,0 2 3,listagens/0951.il
+957,0x060003BD,PlayerAttributes,FMRTE.GameClasses.PlayerAttributes::.ctor,núcleo,19,0 2 3 11 12,listagens/0951.il
+958,0x060003BE,PlayerAttributes,FMRTE.GameClasses.PlayerAttributes::loadAttributes,núcleo,379,0 2 3 9 11 12,listagens/0951.il
+959,0x060003BF,PlayerAttributes,FMRTE.GameClasses.PlayerAttributes::saveAttributes,núcleo,433,0 2 3 9 11 12,listagens/0951.il
+960,0x060003C0,GameSetup,FMRTE.GameClasses.GameSetup::SetGameVersion,contexto,101,7 9 10 11,listagens/0951.il
+961,0x060003C1,GameSetup,FMRTE.GameClasses.GameSetup::.ctor,fora,3,,listagens/0951.il
+962,0x060003C2,GameSetup,FMRTE.GameClasses.GameSetup::.cctor,fora,3,,listagens/0951.il
+963,0x060003C3,Clubs,FMRTE.GameClasses.Clubs::get_ClubsListSize,fora,2,,listagens/0951.il
+964,0x060003C4,Clubs,FMRTE.GameClasses.Clubs::set_ClubsListSize,fora,3,,listagens/0951.il
+965,0x060003C5,Clubs,FMRTE.GameClasses.Clubs::get_ClubsListPtr,fora,2,,listagens/0951.il
+966,0x060003C6,Clubs,FMRTE.GameClasses.Clubs::set_ClubsListPtr,fora,3,,listagens/0951.il
+967,0x060003C7,Clubs,FMRTE.GameClasses.Clubs::loadClubsOffsets_8_0_2v2,contexto,61,7 8 10,listagens/0951.il
+968,0x060003C8,Clubs,FMRTE.GameClasses.Clubs::initClubsList,fora,15,,listagens/0951.il
+969,0x060003C9,Clubs,FMRTE.GameClasses.Clubs::getClubsListsOffset,contexto,28,7,listagens/0951.il
+970,0x060003CA,Clubs,FMRTE.GameClasses.Clubs::getClubIndexByPtr,fora,20,,listagens/0951.il
+971,0x060003CB,Clubs,FMRTE.GameClasses.Clubs::getClubIdAtIndex,fora,16,,listagens/0951.il
+972,0x060003CC,Clubs,FMRTE.GameClasses.Clubs::getClubPtrAtIndex,fora,9,,listagens/0951.il
+973,0x060003CD,Clubs,FMRTE.GameClasses.Clubs::getClubLongNameAtPtr,fora,7,,listagens/0951.il
+974,0x060003CE,Clubs,FMRTE.GameClasses.Clubs::getClubShortNameAtPtr,contexto,7,6 7 8 10,listagens/0951.il
+975,0x060003CF,Clubs,FMRTE.GameClasses.Clubs::getClubNationPtrByClubPtr,fora,7,,listagens/0951.il
+976,0x060003D0,Clubs,FMRTE.GameClasses.Clubs::getClubLongNameAtIndex,fora,20,,listagens/0951.il
+977,0x060003D1,Clubs,FMRTE.GameClasses.Clubs::getTeamLongNameAtIndex,fora,21,,listagens/0951.il
+978,0x060003D2,Clubs,FMRTE.GameClasses.Clubs::getTeamShortNameAtIndex,fora,21,,listagens/0951.il
+979,0x060003D3,Clubs,FMRTE.GameClasses.Clubs::getClubShortNameAtIndex,fora,20,,listagens/0951.il
+980,0x060003D4,Clubs,FMRTE.GameClasses.Clubs::getNameAtPtr,contexto,13,7 8 10,listagens/0951.il
+981,0x060003D5,Clubs,FMRTE.GameClasses.Clubs::searchClubByName,fora,57,,listagens/0951.il
+982,0x060003D6,Clubs,FMRTE.GameClasses.Clubs::searchTeamByName,contexto,68,8,listagens/0951.il
+983,0x060003D7,Clubs,FMRTE.GameClasses.Clubs::searchClubByID,fora,42,,listagens/0951.il
+984,0x060003D8,Clubs,FMRTE.GameClasses.Clubs::searchTeamByID,contexto,39,8,listagens/0951.il
+985,0x060003D9,Clubs,FMRTE.GameClasses.Clubs::.ctor,fora,3,,listagens/0951.il
+986,0x060003DA,Clubs,FMRTE.GameClasses.Clubs::.cctor,fora,5,,listagens/0951.il
+987,0x060003DB,Teams,FMRTE.GameClasses.Teams::get_TeamsListSize,contexto,2,10,listagens/0951.il
+988,0x060003DC,Teams,FMRTE.GameClasses.Teams::set_TeamsListSize,fora,3,,listagens/0951.il
+989,0x060003DD,Teams,FMRTE.GameClasses.Teams::get_TeamsListPtr,fora,2,,listagens/0951.il
+990,0x060003DE,Teams,FMRTE.GameClasses.Teams::set_TeamsListPtr,fora,3,,listagens/0951.il
+991,0x060003DF,Teams,FMRTE.GameClasses.Teams::loadTeamsOffsets_8_0_2v2,contexto,45,7 8 9 10 12,listagens/0951.il
+992,0x060003E0,Teams,FMRTE.GameClasses.Teams::loadTeamsOffsets_8_0_2v1,contexto,45,7 8 9 10 12,listagens/0951.il
+993,0x060003E1,Teams,FMRTE.GameClasses.Teams::loadTeamsOffsets_8_0_0,contexto,45,7 8 9 10 12,listagens/0951.il
+994,0x060003E2,Teams,FMRTE.GameClasses.Teams::loadTeamsOffsets_8_0_1,contexto,45,7 8 9 10 12,listagens/0951.il
+995,0x060003E3,Teams,FMRTE.GameClasses.Teams::initTeamsList,fora,15,,listagens/0951.il
+996,0x060003E4,Teams,FMRTE.GameClasses.Teams::getTeamsListsOffset,contexto,27,7 8 9 10,listagens/0951.il
+997,0x060003E5,Teams,FMRTE.GameClasses.Teams::getClubIdAtIndex,fora,16,,listagens/0951.il
+998,0x060003E6,Teams,FMRTE.GameClasses.Teams::getClubIndexByID,fora,20,,listagens/0951.il
+999,0x060003E7,Teams,FMRTE.GameClasses.Teams::getTeamPtrAtIndex,contexto,9,8 9 10,listagens/0951.il
+1000,0x060003E8,Teams,FMRTE.GameClasses.Teams::getClubPtrByTeamPtr,contexto,7,8 10,listagens/0951.il
+1001,0x060003E9,Teams,FMRTE.GameClasses.Teams::getClubNameByTeamPTR,contexto,8,8 10,listagens/1001.il
+1002,0x060003EA,Teams,FMRTE.GameClasses.Teams::getTeamIndexByClubPtr,fora,33,,listagens/1001.il
+1003,0x060003EB,Teams,FMRTE.GameClasses.Teams::getTeamIndexByTeamPtr,contexto,28,8,listagens/1001.il
+1004,0x060003EC,Teams,FMRTE.GameClasses.Teams::isTeamANation,contexto,19,8 10,listagens/1001.il
+1005,0x060003ED,Teams,FMRTE.GameClasses.Teams::getTeamTypeAtIndex,contexto,24,13,listagens/1001.il
+1006,0x060003EE,Teams,FMRTE.GameClasses.Teams::.ctor,fora,3,,listagens/1001.il
+1007,0x060003EF,Teams,FMRTE.GameClasses.Teams::.cctor,fora,5,,listagens/1001.il
+1008,0x060003F0,ClubFinances,FMRTE.GameClasses.ClubFinances::get_WageUsed,fora,3,,listagens/1001.il
+1009,0x060003F1,ClubFinances,FMRTE.GameClasses.ClubFinances::set_WageUsed,fora,4,,listagens/1001.il
+1010,0x060003F2,ClubFinances,FMRTE.GameClasses.ClubFinances::get_WageBudget,fora,3,,listagens/1001.il
+1011,0x060003F3,ClubFinances,FMRTE.GameClasses.ClubFinances::set_WageBudget,fora,4,,listagens/1001.il
+1012,0x060003F4,ClubFinances,FMRTE.GameClasses.ClubFinances::get_AvaiablePercentage,fora,3,,listagens/1001.il
+1013,0x060003F5,ClubFinances,FMRTE.GameClasses.ClubFinances::set_AvaiablePercentage,fora,4,,listagens/1001.il
+1014,0x060003F6,ClubFinances,FMRTE.GameClasses.ClubFinances::get_TransferBudget,fora,3,,listagens/1001.il
+1015,0x060003F7,ClubFinances,FMRTE.GameClasses.ClubFinances::set_TransferBudget,fora,4,,listagens/1001.il
+1016,0x060003F8,ClubFinances,FMRTE.GameClasses.ClubFinances::get_BudgetRemain,fora,3,,listagens/1001.il
+1017,0x060003F9,ClubFinances,FMRTE.GameClasses.ClubFinances::set_BudgetRemain,fora,4,,listagens/1001.il
+1018,0x060003FA,ClubFinances,FMRTE.GameClasses.ClubFinances::get_Cash,fora,3,,listagens/1001.il
+1019,0x060003FB,ClubFinances,FMRTE.GameClasses.ClubFinances::set_Cash,fora,4,,listagens/1001.il
+1020,0x060003FC,ClubFinances,FMRTE.GameClasses.ClubFinances::get_Pointer,fora,3,,listagens/1001.il
+1021,0x060003FD,ClubFinances,FMRTE.GameClasses.ClubFinances::set_Pointer,fora,4,,listagens/1001.il
+1022,0x060003FE,ClubFinances,FMRTE.GameClasses.ClubFinances::checkAndLoadClubFinances,fora,20,,listagens/1001.il
+1023,0x060003FF,ClubFinances,FMRTE.GameClasses.ClubFinances::saveFinances,fora,39,,listagens/1001.il
+1024,0x06000400,ClubFinances,FMRTE.GameClasses.ClubFinances::loadClubFinances,fora,43,,listagens/1001.il
+1025,0x06000401,ClubFinances,FMRTE.GameClasses.ClubFinances::.ctor,fora,3,,listagens/1001.il
+1026,0x06000402,Club,FMRTE.GameClasses.Club::get_ShortName,fora,4,,listagens/1001.il
+1027,0x06000403,Club,FMRTE.GameClasses.Club::get_LongName,fora,4,,listagens/1001.il
+1028,0x06000404,Club,FMRTE.GameClasses.Club::get_LeagueName,fora,9,,listagens/1001.il
+1029,0x06000405,Club,FMRTE.GameClasses.Club::get_NationName,fora,4,,listagens/1001.il
+1030,0x06000406,Club,FMRTE.GameClasses.Club::get_LastPosition,fora,3,,listagens/1001.il
+1031,0x06000407,Club,FMRTE.GameClasses.Club::set_LastPosition,fora,4,,listagens/1001.il
+1032,0x06000408,Club,FMRTE.GameClasses.Club::get_Reputation,fora,3,,listagens/1001.il
+1033,0x06000409,Club,FMRTE.GameClasses.Club::set_Reputation,fora,4,,listagens/1001.il
+1034,0x0600040A,Club,FMRTE.GameClasses.Club::get_ClubID,fora,3,,listagens/1001.il
+1035,0x0600040B,Club,FMRTE.GameClasses.Club::set_ClubID,fora,4,,listagens/1001.il
+1036,0x0600040C,Club,FMRTE.GameClasses.Club::get_MaximumAttend,fora,3,,listagens/1001.il
+1037,0x0600040D,Club,FMRTE.GameClasses.Club::set_MaximumAttend,fora,4,,listagens/1001.il
+1038,0x0600040E,Club,FMRTE.GameClasses.Club::get_MinimumAttend,fora,3,,listagens/1001.il
+1039,0x0600040F,Club,FMRTE.GameClasses.Club::set_MinimumAttend,fora,4,,listagens/1001.il
+1040,0x06000410,Club,FMRTE.GameClasses.Club::get_AverageAttend,fora,3,,listagens/1001.il
+1041,0x06000411,Club,FMRTE.GameClasses.Club::set_AverageAttend,fora,4,,listagens/1001.il
+1042,0x06000412,Club,FMRTE.GameClasses.Club::get_Facilities,fora,3,,listagens/1001.il
+1043,0x06000413,Club,FMRTE.GameClasses.Club::set_Facilities,fora,4,,listagens/1001.il
+1044,0x06000414,Club,FMRTE.GameClasses.Club::get_ProfessionalStatus,fora,3,,listagens/1001.il
+1045,0x06000415,Club,FMRTE.GameClasses.Club::set_ProfessionalStatus,fora,4,,listagens/1001.il
+1046,0x06000416,Club,FMRTE.GameClasses.Club::get_Morale,fora,3,,listagens/1001.il
+1047,0x06000417,Club,FMRTE.GameClasses.Club::set_Morale,fora,4,,listagens/1001.il
+1048,0x06000418,Club,FMRTE.GameClasses.Club::get_YouthSetup,fora,3,,listagens/1001.il
+1049,0x06000419,Club,FMRTE.GameClasses.Club::set_YouthSetup,fora,4,,listagens/1001.il
+1050,0x0600041A,Club,FMRTE.GameClasses.Club::get_YouthAcademy,fora,3,,listagens/1001.il
+1051,0x0600041B,Club,FMRTE.GameClasses.Club::set_YouthAcademy,fora,4,,listagens/1051.il
+1052,0x0600041C,Club,FMRTE.GameClasses.Club::.ctor,contexto,14,9,listagens/1051.il
+1053,0x0600041D,Club,FMRTE.GameClasses.Club::loadClubInfo,referência,169,9 12,listagens/1051.il
+1054,0x0600041E,Club,FMRTE.GameClasses.Club::saveClubInfo,fora,94,,listagens/1051.il
+1055,0x0600041F,Affiliations,FMRTE.GameClasses.Affiliations::.ctor,fora,6,,listagens/1051.il
+1056,0x06000420,Affiliations,FMRTE.GameClasses.Affiliations::loadAffiliations,fora,53,,listagens/1051.il
+1057,0x06000421,Affiliations,FMRTE.GameClasses.Affiliations::saveAffiliations,fora,23,,listagens/1051.il
+1058,0x06000422,Affiliation,FMRTE.GameClasses.Affiliation::.ctor,fora,6,,listagens/1051.il
+1059,0x06000423,Affiliation,FMRTE.GameClasses.Affiliation::loadAffiliation,fora,54,,listagens/1051.il
+1060,0x06000424,Affiliation,FMRTE.GameClasses.Affiliation::saveAffiliation,fora,57,,listagens/1051.il
+1061,0x06000425,Stadium,FMRTE.GameClasses.Stadium::get_PitchLength,fora,3,,listagens/1051.il
+1062,0x06000426,Stadium,FMRTE.GameClasses.Stadium::set_PitchLength,fora,4,,listagens/1051.il
+1063,0x06000427,Stadium,FMRTE.GameClasses.Stadium::get_PitchWidth,fora,3,,listagens/1051.il
+1064,0x06000428,Stadium,FMRTE.GameClasses.Stadium::set_PitchWidth,fora,4,,listagens/1051.il
+1065,0x06000429,Stadium,FMRTE.GameClasses.Stadium::get_Name,fora,4,,listagens/1051.il
+1066,0x0600042A,Stadium,FMRTE.GameClasses.Stadium::get_ExpCap,fora,3,,listagens/1051.il
+1067,0x0600042B,Stadium,FMRTE.GameClasses.Stadium::set_ExpCap,fora,4,,listagens/1051.il
+1068,0x0600042C,Stadium,FMRTE.GameClasses.Stadium::get_UsedCap,fora,3,,listagens/1051.il
+1069,0x0600042D,Stadium,FMRTE.GameClasses.Stadium::set_UsedCap,fora,4,,listagens/1051.il
+1070,0x0600042E,Stadium,FMRTE.GameClasses.Stadium::get_Seating,fora,3,,listagens/1051.il
+1071,0x0600042F,Stadium,FMRTE.GameClasses.Stadium::set_Seating,fora,4,,listagens/1051.il
+1072,0x06000430,Stadium,FMRTE.GameClasses.Stadium::get_Capacity,fora,3,,listagens/1051.il
+1073,0x06000431,Stadium,FMRTE.GameClasses.Stadium::set_Capacity,fora,4,,listagens/1051.il
+1074,0x06000432,Stadium,FMRTE.GameClasses.Stadium::.ctor,fora,6,,listagens/1051.il
+1075,0x06000433,Stadium,FMRTE.GameClasses.Stadium::loadStadium,fora,45,,listagens/1051.il
+1076,0x06000434,Stadium,FMRTE.GameClasses.Stadium::saveStadium,fora,49,,listagens/1051.il
+1077,0x06000435,PlayersList,FMRTE.GameClasses.PlayersList::.ctor,núcleo,6,0 9 12,listagens/1051.il
+1078,0x06000436,PlayersList,FMRTE.GameClasses.PlayersList::loadList,núcleo,53,0 9 11 12,listagens/1051.il
+1079,0x06000437,cloneCenter,FM_Editor.UserControls.cloneCenter::.ctor,núcleo,5,12,listagens/1051.il
+1080,0x06000438,cloneCenter,FM_Editor.UserControls.cloneCenter::cloneCenter_Load,núcleo,57,4 10 12,listagens/1051.il
+1081,0x06000439,cloneCenter,FM_Editor.UserControls.cloneCenter::fillChkSettings,núcleo,131,4 10 11 12,listagens/1051.il
+1082,0x0600043A,cloneCenter,FM_Editor.UserControls.cloneCenter::loadLang,núcleo,8,4 10 12,listagens/1051.il
+1083,0x0600043B,cloneCenter,FM_Editor.UserControls.cloneCenter::load,núcleo,12,0 4 10 11 12,listagens/1051.il
+1084,0x0600043C,cloneCenter,FM_Editor.UserControls.cloneCenter::btnCloneCentAddPlayer_Click,núcleo,58,0 4 10 11 12,listagens/1051.il
+1085,0x0600043D,cloneCenter,FM_Editor.UserControls.cloneCenter::btnClone_Click,núcleo,273,0 1 2 3 4 5 8 9 10 11 12,listagens/1051.il
+1086,0x0600043E,cloneCenter,FM_Editor.UserControls.cloneCenter::btnCloneCentRemPlayer_Click,núcleo,13,10 12,listagens/1051.il
+1087,0x0600043F,cloneCenter,FM_Editor.UserControls.cloneCenter::Dispose,núcleo,12,12,listagens/1051.il
+1088,0x06000440,cloneCenter,FM_Editor.UserControls.cloneCenter::InitializeComponent,núcleo,512,12,listagens/1051.il
+1089,0x06000441,Common,FMRTE.GameClasses.Common::setTopPanelDefault,fora,26,,listagens/1051.il
+1090,0x06000442,Common,FMRTE.GameClasses.Common::setTopPanelClickable,fora,29,,listagens/1051.il
+1091,0x06000443,Common,FMRTE.GameClasses.Common::setNationClickable,fora,35,,listagens/1051.il
+1092,0x06000444,Common,FMRTE.GameClasses.Common::setClubClickable,fora,64,,listagens/1051.il
+1093,0x06000445,Common,FMRTE.GameClasses.Common::poundToEuro,contexto,9,1 6 7,listagens/1051.il
+1094,0x06000446,Common,FMRTE.GameClasses.Common::poundToDollar,contexto,9,1 6 7,listagens/1051.il
+1095,0x06000447,Common,FMRTE.GameClasses.Common::euroToPound,contexto,9,1 6 7,listagens/1051.il
+1096,0x06000448,Common,FMRTE.GameClasses.Common::dollarToPound,contexto,9,1 6 7,listagens/1051.il
+1097,0x06000449,Common,FMRTE.GameClasses.Common::dataCalculation,contexto,19,1 6 7,listagens/1051.il
+1098,0x0600044A,Common,FMRTE.GameClasses.Common::getCurrentScreenID,contexto,28,13,listagens/1051.il
+1099,0x0600044B,Common,FMRTE.GameClasses.Common::getCurrentTimeStamp,contexto,103,1,listagens/1051.il
+1100,0x0600044C,Common,FMRTE.GameClasses.Common::.ctor,fora,3,,listagens/1051.il
+1101,0x0600044D,Common,FMRTE.GameClasses.Common::.cctor,contexto,5,1 6 7,listagens/1101.il
+1102,0x0600044E,SortByKeyComparer`2,FMRTE.GameClasses.Common+SortByKeyComparer`2::Compare,fora,7,,listagens/1101.il
+1103,0x0600044F,SortByKeyComparer`2,FMRTE.GameClasses.Common+SortByKeyComparer`2::.ctor,fora,3,,listagens/1101.il
+1104,0x06000450,SortByValueComparer`2,FMRTE.GameClasses.Common+SortByValueComparer`2::Compare,fora,7,,listagens/1101.il
+1105,0x06000451,SortByValueComparer`2,FMRTE.GameClasses.Common+SortByValueComparer`2::.ctor,fora,3,,listagens/1101.il
+1106,0x06000452,ValuePair,FMRTE.GameClasses.Common+ValuePair::.ctor,contexto,9,6,listagens/1101.il
+1107,0x06000453,ValuePair,FMRTE.GameClasses.Common+ValuePair::get_Val,fora,3,,listagens/1101.il
+1108,0x06000454,ValuePair,FMRTE.GameClasses.Common+ValuePair::set_Val,fora,4,,listagens/1101.il
+1109,0x06000455,ValuePair,FMRTE.GameClasses.Common+ValuePair::get_Key,fora,3,,listagens/1101.il
+1110,0x06000456,ValuePair,FMRTE.GameClasses.Common+ValuePair::set_Key,fora,4,,listagens/1101.il
+1111,0x06000457,playersAttributes,FM_Editor.UserControls.playersAttributes::Dispose,núcleo,12,2,listagens/1101.il
+1112,0x06000458,playersAttributes,FM_Editor.UserControls.playersAttributes::InitializeComponent,núcleo,7084,2,listagens/1101.il
+1113,0x06000459,playersAttributes,FM_Editor.UserControls.playersAttributes::.ctor,núcleo,5,2,listagens/1101.il
+1114,0x0600045A,playersAttributes,FM_Editor.UserControls.playersAttributes::loadLang,núcleo,23,2,listagens/1101.il
+1115,0x0600045B,playersAttributes,FM_Editor.UserControls.playersAttributes::txt_enterEvent,núcleo,26,2,listagens/1101.il
+1116,0x0600045C,playersAttributes,FM_Editor.UserControls.playersAttributes::txt_leaveEvent,núcleo,14,2,listagens/1101.il
+1117,0x0600045D,playersAttributes,FM_Editor.UserControls.playersAttributes::txt_validatedEvent,núcleo,50,2,listagens/1101.il
+1118,0x0600045E,playersAttributes,FM_Editor.UserControls.playersAttributes::colorizeAllTexts,núcleo,32,2,listagens/1101.il
+1119,0x0600045F,playersAttributes,FM_Editor.UserControls.playersAttributes::colorizeTextBox,núcleo,62,2,listagens/1101.il
+1120,0x06000460,playersAttributes,FM_Editor.UserControls.playersAttributes::playersAttributes_Load,núcleo,1,2,listagens/1101.il
+1121,0x06000461,playersAttributes,FM_Editor.UserControls.playersAttributes::changePlayerAttributes,núcleo,45,2,listagens/1101.il
+1122,0x06000462,playersAttributes,FM_Editor.UserControls.playersAttributes::incPlayerAttributes,núcleo,64,2,listagens/1101.il
+1123,0x06000463,playersAttributes,FM_Editor.UserControls.playersAttributes::btnPlayerLegend_Click,núcleo,28,0 1 2,listagens/1101.il
+1124,0x06000464,playersAttributes,FM_Editor.UserControls.playersAttributes::changeCAandPA,núcleo,42,0 1 2 11,listagens/1101.il
+1125,0x06000465,playersAttributes,FM_Editor.UserControls.playersAttributes::btnPlayerWClass_Click,núcleo,28,0 1 2,listagens/1101.il
+1126,0x06000466,playersAttributes,FM_Editor.UserControls.playersAttributes::btnPlayerInter_Click,núcleo,28,0 1 2,listagens/1101.il
+1127,0x06000467,playersAttributes,FM_Editor.UserControls.playersAttributes::btnPlayerPro_Click,núcleo,28,0 1 2,listagens/1101.il
+1128,0x06000468,playersAttributes,FM_Editor.UserControls.playersAttributes::btnPlayerAverage_Click,núcleo,28,0 1 2,listagens/1101.il
+1129,0x06000469,playersAttributes,FM_Editor.UserControls.playersAttributes::btnPlayerPoor_Click,núcleo,18,0 1 2,listagens/1101.il
+1130,0x0600046A,playersAttributes,FM_Editor.UserControls.playersAttributes::btnPlayerVeryPoor_Click,núcleo,18,0 1 2,listagens/1101.il
+1131,0x0600046B,playersAttributes,FM_Editor.UserControls.playersAttributes::btnPlayerIncOne_Click,núcleo,5,2,listagens/1101.il
+1132,0x0600046C,playersAttributes,FM_Editor.UserControls.playersAttributes::btnPlayerDecOne_Click,núcleo,5,2,listagens/1101.il
+1133,0x0600046D,playersAttributes,FM_Editor.UserControls.playersAttributes::load,núcleo,737,0 2 11,listagens/1101.il
+1134,0x0600046E,playersAttributes,FM_Editor.UserControls.playersAttributes::save,núcleo,7,0 2 11,listagens/1101.il
+1135,0x0600046F,clubsPlayers,FMRTE.UserControls.clubsPlayers::Dispose,núcleo,12,12,listagens/1101.il
+1136,0x06000470,clubsPlayers,FMRTE.UserControls.clubsPlayers::InitializeComponent,núcleo,708,9 12,listagens/1101.il
+1137,0x06000471,clubsPlayers,FMRTE.UserControls.clubsPlayers::.ctor,núcleo,5,9 12,listagens/1101.il
+1138,0x06000472,clubsPlayers,FMRTE.UserControls.clubsPlayers::load,núcleo,176,9 12,listagens/1101.il
+1139,0x06000473,clubsPlayers,FMRTE.UserControls.clubsPlayers::dataPlayers_CellContentClick,núcleo,1,9 12,listagens/1101.il
+1140,0x06000474,clubsPlayers,FMRTE.UserControls.clubsPlayers::loadLang,núcleo,100,9 12,listagens/1101.il
+1141,0x06000475,clubsPlayers,FMRTE.UserControls.clubsPlayers::cmbTeams_SelectedIndexChanged,núcleo,266,0 1 9 12,listagens/1101.il
+1142,0x06000476,clubsPlayers,FMRTE.UserControls.clubsPlayers::dataPlayers_CellDoubleClick,núcleo,36,9 12,listagens/1101.il
+1143,0x06000477,clubsPlayers,FMRTE.UserControls.clubsPlayers::btnListAll_Click,núcleo,53,9 12,listagens/1101.il
+1144,0x06000478,clubsPlayers,FMRTE.UserControls.clubsPlayers::btnHealAll_Click,núcleo,63,0 3 4 5 9 10 11 12,listagens/1101.il
+1145,0x06000479,clubsPlayers,FMRTE.UserControls.clubsPlayers::btnUnbanAll_Click,núcleo,63,0 3 4 5 9 10 11 12,listagens/1101.il
+1146,0x0600047A,clubsPlayers,FMRTE.UserControls.clubsPlayers::btnInspireTeam_Click,núcleo,117,0 1 3 4 5 6 7 9 10 11 12,listagens/1101.il
+1147,0x0600047B,relations,FM_Editor.UserControls.relations::Dispose,núcleo,12,8,listagens/1101.il
+1148,0x0600047C,relations,FM_Editor.UserControls.relations::InitializeComponent,núcleo,151,8,listagens/1101.il
+1149,0x0600047D,relations,FM_Editor.UserControls.relations::.ctor,núcleo,5,8,listagens/1101.il
+1150,0x0600047E,relations,FM_Editor.UserControls.relations::relations_Load,núcleo,1,8,listagens/1101.il
+1151,0x0600047F,relations,FM_Editor.UserControls.relations::initRelationsScreen,núcleo,1,8,listagens/1151.il
+1152,0x06000480,relations,FM_Editor.UserControls.relations::saveRelations,núcleo,28,0 6 8 11,listagens/1151.il
+1153,0x06000481,relations,FM_Editor.UserControls.relations::loadLang,núcleo,6,8,listagens/1151.il
+1154,0x06000482,relations,FM_Editor.UserControls.relations::load,núcleo,82,0 8 11,listagens/1151.il
+1155,0x06000483,relations,FM_Editor.UserControls.relations::save,núcleo,3,0 8 11,listagens/1151.il
+1156,0x06000484,nationsInformation,FM_Editor.UserControls.nationsInformation::Dispose,fora,12,,listagens/1151.il
+1157,0x06000485,nationsInformation,FM_Editor.UserControls.nationsInformation::InitializeComponent,fora,1475,,listagens/1151.il
+1158,0x06000486,nationsInformation,FM_Editor.UserControls.nationsInformation::.ctor,fora,5,,listagens/1151.il
+1159,0x06000487,nationsInformation,FM_Editor.UserControls.nationsInformation::fillNationsCombos,fora,76,,listagens/1151.il
+1160,0x06000488,nationsInformation,FM_Editor.UserControls.nationsInformation::loadLang,fora,48,,listagens/1151.il
+1161,0x06000489,nationsInformation,FM_Editor.UserControls.nationsInformation::load,fora,206,,listagens/1151.il
+1162,0x0600048A,nationsInformation,FM_Editor.UserControls.nationsInformation::save,fora,34,,listagens/1151.il
+1163,0x0600048B,Settings,FMRTE.Properties.Settings::get_Default,fora,2,,listagens/1151.il
+1164,0x0600048C,Settings,FMRTE.Properties.Settings::.ctor,fora,3,,listagens/1151.il
+1165,0x0600048D,Settings,FMRTE.Properties.Settings::.cctor,fora,5,,listagens/1151.il
+1166,0x0600048E,Persons,FMRTE.GameClasses.Persons::get_ListSize,núcleo,2,13,listagens/1151.il
+1167,0x0600048F,Persons,FMRTE.GameClasses.Persons::set_ListSize,núcleo,3,13,listagens/1151.il
+1168,0x06000490,Persons,FMRTE.GameClasses.Persons::get_ListPtr,núcleo,2,13,listagens/1151.il
+1169,0x06000491,Persons,FMRTE.GameClasses.Persons::set_ListPtr,núcleo,3,13,listagens/1151.il
+1170,0x06000492,Persons,FMRTE.GameClasses.Persons::loadOffsets_8_0_2v2,núcleo,213,4 5 6 8 10 11,listagens/1151.il
+1171,0x06000493,Persons,FMRTE.GameClasses.Persons::loadOffsets_8_0_2v1,núcleo,213,4 5 6 8 10 11,listagens/1151.il
+1172,0x06000494,Persons,FMRTE.GameClasses.Persons::loadOffsets_8_0_1,núcleo,213,4 5 6 8 10 11,listagens/1151.il
+1173,0x06000495,Persons,FMRTE.GameClasses.Persons::loadOffsets_8_0_0,núcleo,213,4 5 6 8 10 11,listagens/1151.il
+1174,0x06000496,Persons,FMRTE.GameClasses.Persons::initPersonsList,núcleo,16,6 10 11,listagens/1151.il
+1175,0x06000497,Persons,FMRTE.GameClasses.Persons::getPersonsListsOffset,núcleo,19,0 4 5 6 8 10 11,listagens/1151.il
+1176,0x06000498,Persons,FMRTE.GameClasses.Persons::listAllStaffIds,núcleo,51,10 11,listagens/1151.il
+1177,0x06000499,Persons,FMRTE.GameClasses.Persons::getCoachTypeByIndex,núcleo,29,0 2 3 4 6 7 8 10 11,listagens/1151.il
+1178,0x0600049A,Persons,FMRTE.GameClasses.Persons::getCoachPersonalityPtr,núcleo,7,0 4 10 11,listagens/1151.il
+1179,0x0600049B,Persons,FMRTE.GameClasses.Persons::getCoachAttributesPtr,núcleo,7,10 11,listagens/1151.il
+1180,0x0600049C,Persons,FMRTE.GameClasses.Persons::getGamerAttributesPtr,núcleo,7,10 11,listagens/1151.il
+1181,0x0600049D,Persons,FMRTE.GameClasses.Persons::getDirectContractCoachPtr,núcleo,14,0 6 10 11,listagens/1151.il
+1182,0x0600049E,Persons,FMRTE.GameClasses.Persons::getCoachIDbyIndex,núcleo,14,10 11,listagens/1151.il
+1183,0x0600049F,Persons,FMRTE.GameClasses.Persons::getCoachPtrAtIndex,núcleo,9,0 2 3 4 5 6 7 8 9 10 11,listagens/1151.il
+1184,0x060004A0,Persons,FMRTE.GameClasses.Persons::searchCoachById,núcleo,81,8 10 11,listagens/1151.il
+1185,0x060004A1,Persons,FMRTE.GameClasses.Persons::searchStaffByName,núcleo,145,8 10 11,listagens/1151.il
+1186,0x060004A2,Persons,FMRTE.GameClasses.Persons::getCoachFirstNameAtIndex,núcleo,27,10 11,listagens/1151.il
+1187,0x060004A3,Persons,FMRTE.GameClasses.Persons::getCoachFirstNameAtPtr,núcleo,18,8 10 11,listagens/1151.il
+1188,0x060004A4,Persons,FMRTE.GameClasses.Persons::getCoachLastNameAtPtr,núcleo,18,8 10 11,listagens/1151.il
+1189,0x060004A5,Persons,FMRTE.GameClasses.Persons::getCoachCommonNameAtPtr,núcleo,18,8 10 11,listagens/1151.il
+1190,0x060004A6,Persons,FMRTE.GameClasses.Persons::getCoachLastNameAtIndex,núcleo,27,13,listagens/1151.il
+1191,0x060004A7,Persons,FMRTE.GameClasses.Persons::getCoachCommonNameAtIndex,núcleo,27,13,listagens/1151.il
+1192,0x060004A8,Persons,FMRTE.GameClasses.Persons::.ctor,núcleo,3,13,listagens/1151.il
+1193,0x060004A9,Persons,FMRTE.GameClasses.Persons::.cctor,núcleo,7,13,listagens/1151.il
+1194,0x060004AA,Coach,FMRTE.GameClasses.Coach::get_FinancialControl,núcleo,3,11,listagens/1151.il
+1195,0x060004AB,Coach,FMRTE.GameClasses.Coach::set_FinancialControl,núcleo,4,11,listagens/1151.il
+1196,0x060004AC,Coach,FMRTE.GameClasses.Coach::get_SquadDiscipline,núcleo,3,11,listagens/1151.il
+1197,0x060004AD,Coach,FMRTE.GameClasses.Coach::set_SquadDiscipline,núcleo,4,11,listagens/1151.il
+1198,0x060004AE,Coach,FMRTE.GameClasses.Coach::get_Loaylty,núcleo,3,11,listagens/1151.il
+1199,0x060004AF,Coach,FMRTE.GameClasses.Coach::set_Loaylty,núcleo,4,11,listagens/1151.il
+1200,0x060004B0,Coach,FMRTE.GameClasses.Coach::get_TacticalConsitency,núcleo,3,11,listagens/1151.il
+1201,0x060004B1,Coach,FMRTE.GameClasses.Coach::set_TacticalConsitency,núcleo,4,11,listagens/1201.il
+1202,0x060004B2,Coach,FMRTE.GameClasses.Coach::get_DomesticPlayerBias,núcleo,3,11,listagens/1201.il
+1203,0x060004B3,Coach,FMRTE.GameClasses.Coach::set_DomesticPlayerBias,núcleo,4,11,listagens/1201.il
+1204,0x060004B4,Coach,FMRTE.GameClasses.Coach::get_HandsOnAproach,núcleo,3,11,listagens/1201.il
+1205,0x060004B5,Coach,FMRTE.GameClasses.Coach::set_HandsOnAproach,núcleo,4,11,listagens/1201.il
+1206,0x060004B6,Coach,FMRTE.GameClasses.Coach::get_HomeRep,núcleo,3,11,listagens/1201.il
+1207,0x060004B7,Coach,FMRTE.GameClasses.Coach::set_HomeRep,núcleo,4,11,listagens/1201.il
+1208,0x060004B8,Coach,FMRTE.GameClasses.Coach::get_CurRep,núcleo,3,11,listagens/1201.il
+1209,0x060004B9,Coach,FMRTE.GameClasses.Coach::set_CurRep,núcleo,4,11,listagens/1201.il
+1210,0x060004BA,Coach,FMRTE.GameClasses.Coach::get_WorldRep,núcleo,3,11,listagens/1201.il
+1211,0x060004BB,Coach,FMRTE.GameClasses.Coach::set_WorldRep,núcleo,4,11,listagens/1201.il
+1212,0x060004BC,Coach,FMRTE.GameClasses.Coach::get_Ca,núcleo,3,11,listagens/1201.il
+1213,0x060004BD,Coach,FMRTE.GameClasses.Coach::set_Ca,núcleo,4,11,listagens/1201.il
+1214,0x060004BE,Coach,FMRTE.GameClasses.Coach::get_Pa,núcleo,3,11,listagens/1201.il
+1215,0x060004BF,Coach,FMRTE.GameClasses.Coach::set_Pa,núcleo,4,11,listagens/1201.il
+1216,0x060004C0,Coach,FMRTE.GameClasses.Coach::get_DiaMesNasc,núcleo,3,11,listagens/1201.il
+1217,0x060004C1,Coach,FMRTE.GameClasses.Coach::set_DiaMesNasc,núcleo,4,11,listagens/1201.il
+1218,0x060004C2,Coach,FMRTE.GameClasses.Coach::get_AnoNasc,núcleo,3,11,listagens/1201.il
+1219,0x060004C3,Coach,FMRTE.GameClasses.Coach::set_AnoNasc,núcleo,4,11,listagens/1201.il
+1220,0x060004C4,Coach,FMRTE.GameClasses.Coach::get_IntCaps,núcleo,3,11,listagens/1201.il
+1221,0x060004C5,Coach,FMRTE.GameClasses.Coach::set_IntCaps,núcleo,4,11,listagens/1201.il
+1222,0x060004C6,Coach,FMRTE.GameClasses.Coach::get_IntGoals,núcleo,3,11,listagens/1201.il
+1223,0x060004C7,Coach,FMRTE.GameClasses.Coach::set_IntGoals,núcleo,4,11,listagens/1201.il
+1224,0x060004C8,Coach,FMRTE.GameClasses.Coach::get_SubCaps,núcleo,3,11,listagens/1201.il
+1225,0x060004C9,Coach,FMRTE.GameClasses.Coach::set_SubCaps,núcleo,4,11,listagens/1201.il
+1226,0x060004CA,Coach,FMRTE.GameClasses.Coach::get_SubGoals,núcleo,3,11,listagens/1201.il
+1227,0x060004CB,Coach,FMRTE.GameClasses.Coach::set_SubGoals,núcleo,4,11,listagens/1201.il
+1228,0x060004CC,Coach,FMRTE.GameClasses.Coach::get_FirstName,núcleo,6,11,listagens/1201.il
+1229,0x060004CD,Coach,FMRTE.GameClasses.Coach::get_LastName,núcleo,6,11,listagens/1201.il
+1230,0x060004CE,Coach,FMRTE.GameClasses.Coach::get_CommonName,núcleo,6,11,listagens/1201.il
+1231,0x060004CF,Coach,FMRTE.GameClasses.Coach::.ctor,núcleo,7,2 4 6 8 10 11,listagens/1201.il
+1232,0x060004D0,Coach,FMRTE.GameClasses.Coach::loadCoach,núcleo,263,4 6 7 8 10 11,listagens/1201.il
+1233,0x060004D1,Coach,FMRTE.GameClasses.Coach::saveCoach,núcleo,234,4 6 8 10 11,listagens/1201.il
+1234,0x060004D2,CoachAttributes,FMRTE.GameClasses.CoachAttributes::get_CoachAttackTrend,núcleo,3,11,listagens/1201.il
+1235,0x060004D3,CoachAttributes,FMRTE.GameClasses.CoachAttributes::set_CoachAttackTrend,núcleo,4,11,listagens/1201.il
+1236,0x060004D4,CoachAttributes,FMRTE.GameClasses.CoachAttributes::get_CoachBusiness,núcleo,3,11,listagens/1201.il
+1237,0x060004D5,CoachAttributes,FMRTE.GameClasses.CoachAttributes::set_CoachBusiness,núcleo,4,11,listagens/1201.il
+1238,0x060004D6,CoachAttributes,FMRTE.GameClasses.CoachAttributes::get_CoachTechnique,núcleo,3,11,listagens/1201.il
+1239,0x060004D7,CoachAttributes,FMRTE.GameClasses.CoachAttributes::set_CoachTechnique,núcleo,4,11,listagens/1201.il
+1240,0x060004D8,CoachAttributes,FMRTE.GameClasses.CoachAttributes::get_CoachDirectness,núcleo,3,11,listagens/1201.il
+1241,0x060004D9,CoachAttributes,FMRTE.GameClasses.CoachAttributes::set_CoachDirectness,núcleo,4,11,listagens/1201.il
+1242,0x060004DA,CoachAttributes,FMRTE.GameClasses.CoachAttributes::get_CoachDiscipline,núcleo,3,11,listagens/1201.il
+1243,0x060004DB,CoachAttributes,FMRTE.GameClasses.CoachAttributes::set_CoachDiscipline,núcleo,4,11,listagens/1201.il
+1244,0x060004DC,CoachAttributes,FMRTE.GameClasses.CoachAttributes::get_CoachFreeRoles,núcleo,3,11,listagens/1201.il
+1245,0x060004DD,CoachAttributes,FMRTE.GameClasses.CoachAttributes::set_CoachFreeRoles,núcleo,4,11,listagens/1201.il
+1246,0x060004DE,CoachAttributes,FMRTE.GameClasses.CoachAttributes::get_CoachInterference,núcleo,3,11,listagens/1201.il
+1247,0x060004DF,CoachAttributes,FMRTE.GameClasses.CoachAttributes::set_CoachInterference,núcleo,4,11,listagens/1201.il
+1248,0x060004E0,CoachAttributes,FMRTE.GameClasses.CoachAttributes::get_CoachMarking,núcleo,3,11,listagens/1201.il
+1249,0x060004E1,CoachAttributes,FMRTE.GameClasses.CoachAttributes::set_CoachMarking,núcleo,4,11,listagens/1201.il
+1250,0x060004E2,CoachAttributes,FMRTE.GameClasses.CoachAttributes::get_CoachOffside,núcleo,3,11,listagens/1201.il
+1251,0x060004E3,CoachAttributes,FMRTE.GameClasses.CoachAttributes::set_CoachOffside,núcleo,4,11,listagens/1251.il
+1252,0x060004E4,CoachAttributes,FMRTE.GameClasses.CoachAttributes::get_CoachPatience,núcleo,3,11,listagens/1251.il
+1253,0x060004E5,CoachAttributes,FMRTE.GameClasses.CoachAttributes::set_CoachPatience,núcleo,4,11,listagens/1251.il
+1254,0x060004E6,CoachAttributes,FMRTE.GameClasses.CoachAttributes::get_CoachPressing,núcleo,3,11,listagens/1251.il
+1255,0x060004E7,CoachAttributes,FMRTE.GameClasses.CoachAttributes::set_CoachPressing,núcleo,4,11,listagens/1251.il
+1256,0x060004E8,CoachAttributes,FMRTE.GameClasses.CoachAttributes::get_CoachResources,núcleo,3,11,listagens/1251.il
+1257,0x060004E9,CoachAttributes,FMRTE.GameClasses.CoachAttributes::set_CoachResources,núcleo,4,11,listagens/1251.il
+1258,0x060004EA,CoachAttributes,FMRTE.GameClasses.CoachAttributes::get_CoachYoungsters,núcleo,3,11,listagens/1251.il
+1259,0x060004EB,CoachAttributes,FMRTE.GameClasses.CoachAttributes::set_CoachYoungsters,núcleo,4,11,listagens/1251.il
+1260,0x060004EC,CoachAttributes,FMRTE.GameClasses.CoachAttributes::get_CoachDetermination,núcleo,7,11,listagens/1251.il
+1261,0x060004ED,CoachAttributes,FMRTE.GameClasses.CoachAttributes::set_CoachDetermination,núcleo,8,11,listagens/1251.il
+1262,0x060004EE,CoachAttributes,FMRTE.GameClasses.CoachAttributes::get_CoachBuyingPlayer,núcleo,3,11,listagens/1251.il
+1263,0x060004EF,CoachAttributes,FMRTE.GameClasses.CoachAttributes::set_CoachBuyingPlayer,núcleo,4,11,listagens/1251.il
+1264,0x060004F0,CoachAttributes,FMRTE.GameClasses.CoachAttributes::get_CoachMindGames,núcleo,3,11,listagens/1251.il
+1265,0x060004F1,CoachAttributes,FMRTE.GameClasses.CoachAttributes::set_CoachMindGames,núcleo,4,11,listagens/1251.il
+1266,0x060004F2,CoachAttributes,FMRTE.GameClasses.CoachAttributes::get_CoachSittingBack,núcleo,3,11,listagens/1251.il
+1267,0x060004F3,CoachAttributes,FMRTE.GameClasses.CoachAttributes::set_CoachSittingBack,núcleo,4,11,listagens/1251.il
+1268,0x060004F4,CoachAttributes,FMRTE.GameClasses.CoachAttributes::get_CoachPlaymaker,núcleo,3,11,listagens/1251.il
+1269,0x060004F5,CoachAttributes,FMRTE.GameClasses.CoachAttributes::set_CoachPlaymaker,núcleo,4,11,listagens/1251.il
+1270,0x060004F6,CoachAttributes,FMRTE.GameClasses.CoachAttributes::get_CoachUseOfSubs,núcleo,3,11,listagens/1251.il
+1271,0x060004F7,CoachAttributes,FMRTE.GameClasses.CoachAttributes::set_CoachUseOfSubs,núcleo,4,11,listagens/1251.il
+1272,0x060004F8,CoachAttributes,FMRTE.GameClasses.CoachAttributes::get_CoachDepth,núcleo,3,11,listagens/1251.il
+1273,0x060004F9,CoachAttributes,FMRTE.GameClasses.CoachAttributes::set_CoachDepth,núcleo,4,11,listagens/1251.il
+1274,0x060004FA,CoachAttributes,FMRTE.GameClasses.CoachAttributes::get_CoachFlamboyancy,núcleo,3,11,listagens/1251.il
+1275,0x060004FB,CoachAttributes,FMRTE.GameClasses.CoachAttributes::set_CoachFlamboyancy,núcleo,4,11,listagens/1251.il
+1276,0x060004FC,CoachAttributes,FMRTE.GameClasses.CoachAttributes::get_CoachFlexibility,núcleo,3,11,listagens/1251.il
+1277,0x060004FD,CoachAttributes,FMRTE.GameClasses.CoachAttributes::set_CoachFlexibility,núcleo,4,11,listagens/1251.il
+1278,0x060004FE,CoachAttributes,FMRTE.GameClasses.CoachAttributes::get_CoachTrainHard,núcleo,3,11,listagens/1251.il
+1279,0x060004FF,CoachAttributes,FMRTE.GameClasses.CoachAttributes::set_CoachTrainHard,núcleo,4,11,listagens/1251.il
+1280,0x06000500,CoachAttributes,FMRTE.GameClasses.CoachAttributes::get_CoachRotation,núcleo,3,11,listagens/1251.il
+1281,0x06000501,CoachAttributes,FMRTE.GameClasses.CoachAttributes::set_CoachRotation,núcleo,4,11,listagens/1251.il
+1282,0x06000502,CoachAttributes,FMRTE.GameClasses.CoachAttributes::get_CoachTempo,núcleo,3,11,listagens/1251.il
+1283,0x06000503,CoachAttributes,FMRTE.GameClasses.CoachAttributes::set_CoachTempo,núcleo,4,11,listagens/1251.il
+1284,0x06000504,CoachAttributes,FMRTE.GameClasses.CoachAttributes::get_CoachWidth,núcleo,3,11,listagens/1251.il
+1285,0x06000505,CoachAttributes,FMRTE.GameClasses.CoachAttributes::set_CoachWidth,núcleo,4,11,listagens/1251.il
+1286,0x06000506,CoachAttributes,FMRTE.GameClasses.CoachAttributes::get_CoachOutfield,núcleo,7,11,listagens/1251.il
+1287,0x06000507,CoachAttributes,FMRTE.GameClasses.CoachAttributes::set_CoachOutfield,núcleo,8,11,listagens/1251.il
+1288,0x06000508,CoachAttributes,FMRTE.GameClasses.CoachAttributes::get_CoachGoalkeepers,núcleo,7,11,listagens/1251.il
+1289,0x06000509,CoachAttributes,FMRTE.GameClasses.CoachAttributes::set_CoachGoalkeepers,núcleo,8,11,listagens/1251.il
+1290,0x0600050A,CoachAttributes,FMRTE.GameClasses.CoachAttributes::get_CoachJudgingCA,núcleo,7,11,listagens/1251.il
+1291,0x0600050B,CoachAttributes,FMRTE.GameClasses.CoachAttributes::set_CoachJudgingCA,núcleo,8,11,listagens/1251.il
+1292,0x0600050C,CoachAttributes,FMRTE.GameClasses.CoachAttributes::get_CoachJudgingPA,núcleo,7,11,listagens/1251.il
+1293,0x0600050D,CoachAttributes,FMRTE.GameClasses.CoachAttributes::set_CoachJudgingPA,núcleo,8,11,listagens/1251.il
+1294,0x0600050E,CoachAttributes,FMRTE.GameClasses.CoachAttributes::get_CoachManHandle,núcleo,7,11,listagens/1251.il
+1295,0x0600050F,CoachAttributes,FMRTE.GameClasses.CoachAttributes::set_CoachManHandle,núcleo,8,11,listagens/1251.il
+1296,0x06000510,CoachAttributes,FMRTE.GameClasses.CoachAttributes::get_CoachMotivating,núcleo,7,11,listagens/1251.il
+1297,0x06000511,CoachAttributes,FMRTE.GameClasses.CoachAttributes::set_CoachMotivating,núcleo,8,11,listagens/1251.il
+1298,0x06000512,CoachAttributes,FMRTE.GameClasses.CoachAttributes::get_CoachPhysio,núcleo,7,11,listagens/1251.il
+1299,0x06000513,CoachAttributes,FMRTE.GameClasses.CoachAttributes::set_CoachPhysio,núcleo,8,11,listagens/1251.il
+1300,0x06000514,CoachAttributes,FMRTE.GameClasses.CoachAttributes::get_CoachTactics,núcleo,7,11,listagens/1251.il
+1301,0x06000515,CoachAttributes,FMRTE.GameClasses.CoachAttributes::set_CoachTactics,núcleo,8,11,listagens/1301.il
+1302,0x06000516,CoachAttributes,FMRTE.GameClasses.CoachAttributes::get_CoachAttacking,núcleo,7,11,listagens/1301.il
+1303,0x06000517,CoachAttributes,FMRTE.GameClasses.CoachAttributes::set_CoachAttacking,núcleo,8,11,listagens/1301.il
+1304,0x06000518,CoachAttributes,FMRTE.GameClasses.CoachAttributes::get_CoachDefending,núcleo,7,11,listagens/1301.il
+1305,0x06000519,CoachAttributes,FMRTE.GameClasses.CoachAttributes::set_CoachDefending,núcleo,8,11,listagens/1301.il
+1306,0x0600051A,CoachAttributes,FMRTE.GameClasses.CoachAttributes::get_CoachFitness,núcleo,7,11,listagens/1301.il
+1307,0x0600051B,CoachAttributes,FMRTE.GameClasses.CoachAttributes::set_CoachFitness,núcleo,8,11,listagens/1301.il
+1308,0x0600051C,CoachAttributes,FMRTE.GameClasses.CoachAttributes::get_CoachMental,núcleo,7,11,listagens/1301.il
+1309,0x0600051D,CoachAttributes,FMRTE.GameClasses.CoachAttributes::set_CoachMental,núcleo,8,11,listagens/1301.il
+1310,0x0600051E,CoachAttributes,FMRTE.GameClasses.CoachAttributes::get_CoachTechnical,núcleo,7,11,listagens/1301.il
+1311,0x0600051F,CoachAttributes,FMRTE.GameClasses.CoachAttributes::set_CoachTechnical,núcleo,8,11,listagens/1301.il
+1312,0x06000520,CoachAttributes,FMRTE.GameClasses.CoachAttributes::get_CoachTactical,núcleo,7,11,listagens/1301.il
+1313,0x06000521,CoachAttributes,FMRTE.GameClasses.CoachAttributes::set_CoachTactical,núcleo,8,11,listagens/1301.il
+1314,0x06000522,CoachAttributes,FMRTE.GameClasses.CoachAttributes::.ctor,núcleo,6,11,listagens/1301.il
+1315,0x06000523,CoachAttributes,FMRTE.GameClasses.CoachAttributes::loadCoachAttributes,núcleo,244,11,listagens/1301.il
+1316,0x06000524,CoachAttributes,FMRTE.GameClasses.CoachAttributes::saveCoachAttributes,núcleo,321,11,listagens/1301.il
+1317,0x06000525,Relations,FMRTE.GameClasses.Relations::get_TotalRelations,núcleo,3,0 8 11,listagens/1301.il
+1318,0x06000526,Relations,FMRTE.GameClasses.Relations::set_TotalRelations,núcleo,4,0 8 11,listagens/1301.il
+1319,0x06000527,Relations,FMRTE.GameClasses.Relations::.ctor,núcleo,22,0 8 11,listagens/1301.il
+1320,0x06000528,Relations,FMRTE.GameClasses.Relations::loadRelations,núcleo,35,0 8 11,listagens/1301.il
+1321,0x06000529,Relations,FMRTE.GameClasses.Relations::saveRelations,núcleo,29,0 8 11,listagens/1301.il
+1322,0x0600052A,Relation,FMRTE.GameClasses.Relation::get_Type1,núcleo,3,0 8 11,listagens/1301.il
+1323,0x0600052B,Relation,FMRTE.GameClasses.Relation::set_Type1,núcleo,4,0 8 11,listagens/1301.il
+1324,0x0600052C,Relation,FMRTE.GameClasses.Relation::get_Type3,núcleo,3,0 8 11,listagens/1301.il
+1325,0x0600052D,Relation,FMRTE.GameClasses.Relation::set_Type3,núcleo,4,0 8 11,listagens/1301.il
+1326,0x0600052E,Relation,FMRTE.GameClasses.Relation::get_Value,núcleo,3,0 8 11,listagens/1301.il
+1327,0x0600052F,Relation,FMRTE.GameClasses.Relation::set_Value,núcleo,4,0 8 11,listagens/1301.il
+1328,0x06000530,Relation,FMRTE.GameClasses.Relation::get_ReferencePtr,núcleo,3,0 8 11,listagens/1301.il
+1329,0x06000531,Relation,FMRTE.GameClasses.Relation::set_ReferencePtr,núcleo,4,0 8 11,listagens/1301.il
+1330,0x06000532,Relation,FMRTE.GameClasses.Relation::.ctor,núcleo,6,0 8 11,listagens/1301.il
+1331,0x06000533,Relation,FMRTE.GameClasses.Relation::loadRelation,núcleo,26,0 8 11,listagens/1301.il
+1332,0x06000534,Relation,FMRTE.GameClasses.Relation::saveRelation,núcleo,31,0 8 11,listagens/1301.il
+1333,0x06000535,RegularMemoryScan,FM_Editor.MemoryScanner.RegularMemoryScan::add_ScanProgressChanged,fora,8,,listagens/1301.il
+1334,0x06000536,RegularMemoryScan,FM_Editor.MemoryScanner.RegularMemoryScan::remove_ScanProgressChanged,fora,8,,listagens/1301.il
+1335,0x06000537,RegularMemoryScan,FM_Editor.MemoryScanner.RegularMemoryScan::add_ScanCompleted,fora,8,,listagens/1301.il
+1336,0x06000538,RegularMemoryScan,FM_Editor.MemoryScanner.RegularMemoryScan::remove_ScanCompleted,fora,8,,listagens/1301.il
+1337,0x06000539,RegularMemoryScan,FM_Editor.MemoryScanner.RegularMemoryScan::add_ScanCanceled,fora,8,,listagens/1301.il
+1338,0x0600053A,RegularMemoryScan,FM_Editor.MemoryScanner.RegularMemoryScan::remove_ScanCanceled,fora,8,,listagens/1301.il
+1339,0x0600053B,RegularMemoryScan,FM_Editor.MemoryScanner.RegularMemoryScan::.ctor,fora,18,,listagens/1301.il
+1340,0x0600053C,RegularMemoryScan,FM_Editor.MemoryScanner.RegularMemoryScan::StartScanForInt16,fora,29,,listagens/1301.il
+1341,0x0600053D,RegularMemoryScan,FM_Editor.MemoryScanner.RegularMemoryScan::StartScanForInt32,fora,29,,listagens/1301.il
+1342,0x0600053E,RegularMemoryScan,FM_Editor.MemoryScanner.RegularMemoryScan::StartScanForInt64,fora,29,,listagens/1301.il
+1343,0x0600053F,RegularMemoryScan,FM_Editor.MemoryScanner.RegularMemoryScan::CancelScan,fora,11,,listagens/1301.il
+1344,0x06000540,RegularMemoryScan,FM_Editor.MemoryScanner.RegularMemoryScan::Int16Scaner,fora,223,,listagens/1301.il
+1345,0x06000541,RegularMemoryScan,FM_Editor.MemoryScanner.RegularMemoryScan::Int32Scaner,fora,183,,listagens/1301.il
+1346,0x06000542,RegularMemoryScan,FM_Editor.MemoryScanner.RegularMemoryScan::Int32ScanerX,fora,264,,listagens/1301.il
+1347,0x06000543,RegularMemoryScan,FM_Editor.MemoryScanner.RegularMemoryScan::Int64Scaner,fora,227,,listagens/1301.il
+1348,0x06000544,RegularMemoryScan,FM_Editor.MemoryScanner.RegularMemoryScan::Int64ScanerX,fora,264,,listagens/1301.il
+1349,0x06000545,ScanProgressedEventHandler,FM_Editor.MemoryScanner.RegularMemoryScan+ScanProgressedEventHandler::.ctor,fora,0,,
+1350,0x06000546,ScanProgressedEventHandler,FM_Editor.MemoryScanner.RegularMemoryScan+ScanProgressedEventHandler::Invoke,fora,0,,
+1351,0x06000547,ScanProgressedEventHandler,FM_Editor.MemoryScanner.RegularMemoryScan+ScanProgressedEventHandler::BeginInvoke,fora,0,,
+1352,0x06000548,ScanProgressedEventHandler,FM_Editor.MemoryScanner.RegularMemoryScan+ScanProgressedEventHandler::EndInvoke,fora,0,,
+1353,0x06000549,ScanCompletedEventHandler,FM_Editor.MemoryScanner.RegularMemoryScan+ScanCompletedEventHandler::.ctor,fora,0,,
+1354,0x0600054A,ScanCompletedEventHandler,FM_Editor.MemoryScanner.RegularMemoryScan+ScanCompletedEventHandler::Invoke,fora,0,,
+1355,0x0600054B,ScanCompletedEventHandler,FM_Editor.MemoryScanner.RegularMemoryScan+ScanCompletedEventHandler::BeginInvoke,fora,0,,
+1356,0x0600054C,ScanCompletedEventHandler,FM_Editor.MemoryScanner.RegularMemoryScan+ScanCompletedEventHandler::EndInvoke,fora,0,,
+1357,0x0600054D,ScanCanceledEventHandler,FM_Editor.MemoryScanner.RegularMemoryScan+ScanCanceledEventHandler::.ctor,fora,0,,
+1358,0x0600054E,ScanCanceledEventHandler,FM_Editor.MemoryScanner.RegularMemoryScan+ScanCanceledEventHandler::Invoke,fora,0,,
+1359,0x0600054F,ScanCanceledEventHandler,FM_Editor.MemoryScanner.RegularMemoryScan+ScanCanceledEventHandler::BeginInvoke,fora,0,,
+1360,0x06000550,ScanCanceledEventHandler,FM_Editor.MemoryScanner.RegularMemoryScan+ScanCanceledEventHandler::EndInvoke,fora,0,,
+1361,0x06000551,IrregularMemoryScan,FM_Editor.MemoryScanner.IrregularMemoryScan::add_ScanProgressChanged,fora,8,,listagens/1351.il
+1362,0x06000552,IrregularMemoryScan,FM_Editor.MemoryScanner.IrregularMemoryScan::remove_ScanProgressChanged,fora,8,,listagens/1351.il
+1363,0x06000553,IrregularMemoryScan,FM_Editor.MemoryScanner.IrregularMemoryScan::add_ScanCompleted,fora,8,,listagens/1351.il
+1364,0x06000554,IrregularMemoryScan,FM_Editor.MemoryScanner.IrregularMemoryScan::remove_ScanCompleted,fora,8,,listagens/1351.il
+1365,0x06000555,IrregularMemoryScan,FM_Editor.MemoryScanner.IrregularMemoryScan::add_ScanCanceled,fora,8,,listagens/1351.il
+1366,0x06000556,IrregularMemoryScan,FM_Editor.MemoryScanner.IrregularMemoryScan::remove_ScanCanceled,fora,8,,listagens/1351.il
+1367,0x06000557,IrregularMemoryScan,FM_Editor.MemoryScanner.IrregularMemoryScan::.ctor,fora,13,,listagens/1351.il
+1368,0x06000558,IrregularMemoryScan,FM_Editor.MemoryScanner.IrregularMemoryScan::StartScanForInt16,fora,29,,listagens/1351.il
+1369,0x06000559,IrregularMemoryScan,FM_Editor.MemoryScanner.IrregularMemoryScan::StartScanForInt32,fora,29,,listagens/1351.il
+1370,0x0600055A,IrregularMemoryScan,FM_Editor.MemoryScanner.IrregularMemoryScan::StartScanForInt64,fora,29,,listagens/1351.il
+1371,0x0600055B,IrregularMemoryScan,FM_Editor.MemoryScanner.IrregularMemoryScan::CancelScan,fora,11,,listagens/1351.il
+1372,0x0600055C,IrregularMemoryScan,FM_Editor.MemoryScanner.IrregularMemoryScan::Int16Scaner,fora,87,,listagens/1351.il
+1373,0x0600055D,IrregularMemoryScan,FM_Editor.MemoryScanner.IrregularMemoryScan::Int32Scaner,fora,87,,listagens/1351.il
+1374,0x0600055E,IrregularMemoryScan,FM_Editor.MemoryScanner.IrregularMemoryScan::Int64Scaner,fora,87,,listagens/1351.il
+1375,0x0600055F,ScanProgressedEventHandler,FM_Editor.MemoryScanner.IrregularMemoryScan+ScanProgressedEventHandler::.ctor,fora,0,,
+1376,0x06000560,ScanProgressedEventHandler,FM_Editor.MemoryScanner.IrregularMemoryScan+ScanProgressedEventHandler::Invoke,fora,0,,
+1377,0x06000561,ScanProgressedEventHandler,FM_Editor.MemoryScanner.IrregularMemoryScan+ScanProgressedEventHandler::BeginInvoke,fora,0,,
+1378,0x06000562,ScanProgressedEventHandler,FM_Editor.MemoryScanner.IrregularMemoryScan+ScanProgressedEventHandler::EndInvoke,fora,0,,
+1379,0x06000563,ScanCompletedEventHandler,FM_Editor.MemoryScanner.IrregularMemoryScan+ScanCompletedEventHandler::.ctor,fora,0,,
+1380,0x06000564,ScanCompletedEventHandler,FM_Editor.MemoryScanner.IrregularMemoryScan+ScanCompletedEventHandler::Invoke,fora,0,,
+1381,0x06000565,ScanCompletedEventHandler,FM_Editor.MemoryScanner.IrregularMemoryScan+ScanCompletedEventHandler::BeginInvoke,fora,0,,
+1382,0x06000566,ScanCompletedEventHandler,FM_Editor.MemoryScanner.IrregularMemoryScan+ScanCompletedEventHandler::EndInvoke,fora,0,,
+1383,0x06000567,ScanCanceledEventHandler,FM_Editor.MemoryScanner.IrregularMemoryScan+ScanCanceledEventHandler::.ctor,fora,0,,
+1384,0x06000568,ScanCanceledEventHandler,FM_Editor.MemoryScanner.IrregularMemoryScan+ScanCanceledEventHandler::Invoke,fora,0,,
+1385,0x06000569,ScanCanceledEventHandler,FM_Editor.MemoryScanner.IrregularMemoryScan+ScanCanceledEventHandler::BeginInvoke,fora,0,,
+1386,0x0600056A,ScanCanceledEventHandler,FM_Editor.MemoryScanner.IrregularMemoryScan+ScanCanceledEventHandler::EndInvoke,fora,0,,
+1387,0x0600056B,MemoryFreeze,FM_Editor.MemoryScanner.MemoryFreeze::get_FreezedMemoryAddresses,fora,46,,listagens/1351.il
+1388,0x0600056C,MemoryFreeze,FM_Editor.MemoryScanner.MemoryFreeze::.ctor,fora,22,,listagens/1351.il
+1389,0x0600056D,MemoryFreeze,FM_Editor.MemoryScanner.MemoryFreeze::AddMemoryAddress,fora,15,,listagens/1351.il
+1390,0x0600056E,MemoryFreeze,FM_Editor.MemoryScanner.MemoryFreeze::AddMemoryAddress,fora,15,,listagens/1351.il
+1391,0x0600056F,MemoryFreeze,FM_Editor.MemoryScanner.MemoryFreeze::AddMemoryAddress,fora,15,,listagens/1351.il
+1392,0x06000570,MemoryFreeze,FM_Editor.MemoryScanner.MemoryFreeze::StartFreezing,fora,8,,listagens/1351.il
+1393,0x06000571,MemoryFreeze,FM_Editor.MemoryScanner.MemoryFreeze::StopFreezing,fora,4,,listagens/1351.il
+1394,0x06000572,MemoryFreeze,FM_Editor.MemoryScanner.MemoryFreeze::timer_Elapsed,fora,91,,listagens/1351.il
+1395,0x06000573,MemoryRecords,FM_Editor.MemoryScanner.MemoryFreeze+MemoryRecords::get_Address,fora,3,,listagens/1351.il
+1396,0x06000574,MemoryRecords,FM_Editor.MemoryScanner.MemoryFreeze+MemoryRecords::get_Value,fora,3,,listagens/1351.il
+1397,0x06000575,MemoryRecords,FM_Editor.MemoryScanner.MemoryFreeze+MemoryRecords::get_Type,fora,3,,listagens/1351.il
+1398,0x06000576,ScanProgressChangedEventArgs,FM_Editor.MemoryScanner.ScanProgressChangedEventArgs::.ctor,fora,6,,listagens/1351.il
+1399,0x06000577,ScanProgressChangedEventArgs,FM_Editor.MemoryScanner.ScanProgressChangedEventArgs::set_Progress,fora,4,,listagens/1351.il
+1400,0x06000578,ScanProgressChangedEventArgs,FM_Editor.MemoryScanner.ScanProgressChangedEventArgs::get_Progress,fora,3,,listagens/1351.il
+1401,0x06000579,ScanCompletedEventArgs,FM_Editor.MemoryScanner.ScanCompletedEventArgs::.ctor,fora,6,,listagens/1401.il
+1402,0x0600057A,ScanCompletedEventArgs,FM_Editor.MemoryScanner.ScanCompletedEventArgs::set_MemoryAddresses,fora,4,,listagens/1401.il
+1403,0x0600057B,ScanCompletedEventArgs,FM_Editor.MemoryScanner.ScanCompletedEventArgs::get_MemoryAddresses,fora,3,,listagens/1401.il
+1404,0x0600057C,ScanCanceledEventArgs,FM_Editor.MemoryScanner.ScanCanceledEventArgs::.ctor,fora,3,,listagens/1401.il
+1405,0x0600057D,ProcessMemoryReader,FM_Editor.MemoryScanner.ProcessMemoryReader::.ctor,contexto,6,1 6 7 8 9 10 11,listagens/1401.il
+1406,0x0600057E,ProcessMemoryReader,FM_Editor.MemoryScanner.ProcessMemoryReader::get_ReadProcess,contexto,3,1,listagens/1401.il
+1407,0x0600057F,ProcessMemoryReader,FM_Editor.MemoryScanner.ProcessMemoryReader::set_ReadProcess,contexto,4,1 6 7 8 9 10 11,listagens/1401.il
+1408,0x06000580,ProcessMemoryReader,FM_Editor.MemoryScanner.ProcessMemoryReader::getMemRange,contexto,58,1,listagens/1401.il
+1409,0x06000581,ProcessMemoryReader,FM_Editor.MemoryScanner.ProcessMemoryReader::OpenProcess,contexto,11,1 6 7 8 9 10 11,listagens/1401.il
+1410,0x06000582,ProcessMemoryReader,FM_Editor.MemoryScanner.ProcessMemoryReader::CloseHandle,contexto,20,1 6 7 8 9 10 11,listagens/1401.il
+1411,0x06000583,ProcessMemoryReader,FM_Editor.MemoryScanner.ProcessMemoryReader::ReadProcessMemory,contexto,20,1 2 3 4 5 6 7 8 9 10 11,listagens/1401.il
+1412,0x06000584,ProcessMemoryReader,FM_Editor.MemoryScanner.ProcessMemoryReader::WriteProcessMemoryByte,contexto,17,1 2 3 4 9 11,listagens/1401.il
+1413,0x06000585,ProcessMemoryReader,FM_Editor.MemoryScanner.ProcessMemoryReader::WriteProcessMemory,contexto,15,1 2 5 6 7 8 10 11,listagens/1401.il
+1414,0x06000586,ProcessMemoryReader,FM_Editor.MemoryScanner.ProcessMemoryReader::.cctor,fora,7,,listagens/1401.il
+1415,0x06000587,ProcessMemoryReaderApi,FM_Editor.MemoryScanner.ProcessMemoryReader+ProcessMemoryReaderApi::OpenProcess,fora,0,,
+1416,0x06000588,ProcessMemoryReaderApi,FM_Editor.MemoryScanner.ProcessMemoryReader+ProcessMemoryReaderApi::CloseHandle,fora,0,,
+1417,0x06000589,ProcessMemoryReaderApi,FM_Editor.MemoryScanner.ProcessMemoryReader+ProcessMemoryReaderApi::ReadProcessMemory,fora,0,,
+1418,0x0600058A,ProcessMemoryReaderApi,FM_Editor.MemoryScanner.ProcessMemoryReader+ProcessMemoryReaderApi::WriteProcessMemory,fora,0,,
+1419,0x0600058B,ProcessMemoryReaderApi,FM_Editor.MemoryScanner.ProcessMemoryReader+ProcessMemoryReaderApi::VirtualQueryEx,fora,0,,
+1420,0x0600058C,ProcessMemoryReaderApi,FM_Editor.MemoryScanner.ProcessMemoryReader+ProcessMemoryReaderApi::GetSystemInfo,fora,0,,
+1421,0x0600058D,ProcessMemoryReaderApi,FM_Editor.MemoryScanner.ProcessMemoryReader+ProcessMemoryReaderApi::.ctor,fora,3,,listagens/1401.il

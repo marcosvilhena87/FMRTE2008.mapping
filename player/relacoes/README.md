@@ -95,7 +95,7 @@ O [perfil](perfis.csv) diferencia o marcador comparado com o primeiro inteiro da
 | Substituir alvo | 550–552 alteram o objeto após confirmação. O ponteiro é gravado por último. |
 | Criar ou excluir entrada nativa | Não foi encontrado fluxo de alocação, compactação, mudança de B ou atualização de N. |
 | Marcar desconhecido | Escreve códigos zero no mesmo lugar. O ponteiro pode permanecer. Não comprova remoção. |
-| Clonar | 1085/002B–003E constrói dois Player com o mesmo ponteiro do destino. IL_00F2–00F7 atribui a coleção do primeiro ao segundo. Não copia relações da origem. |
+| Clonar | 1085/002B–003E constrói dois Player com o mesmo ponteiro do destino. O local 2 conserva o segundo destino em IL_0040. O local 3 recebe currentP em IL_0042–0047. IL_00F2–00F7 atribui a coleção do destino a currentP, conforme a [revisão de 04.13](../consolidacao/README.md). Não copia relações da origem. |
 
 A gravação gráfica segue 131/003A → 1155 → 1152/0032 → 557 → 1332. As duas chamadas a commonUserControl.save são virtuais. Não há detecção de alteração por linha. Os métodos gerais 749 e 1233 não chamam o salvamento de relações. Isso também explica por que 1085/0304, ao chamar 749, não transfere os vínculos da origem.
 

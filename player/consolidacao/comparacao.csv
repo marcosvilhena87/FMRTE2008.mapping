@@ -1,0 +1,517 @@
+build,grupo,campo,comum_R,hibrido_R,delta_R,comum_W,hibrido_W,delta_W
+44497,lesoes,B+32,B+32,B+32,0,B+32,B+32,0
+44497,lesoes,B+20,B+20,B+20,0,B+20,B+20,0
+44497,Player,primeiro,P+280,P+44,236,P+280,P+280,0
+44497,Player,sobrenome,P+284,P+48,236,P+284,P+284,0
+44497,Player,comum,P+288,P+52,236,P+288,P+288,0
+44497,Player,país,P+316,P+80,236,P+316,P+316,0
+44497,PlayerInfo,PrefMoves,P+208,P-84,292,P+208,P-84,292
+44497,PlayerInfo,Fitness,P+8,P-284,292,P+8,P-284,292
+44497,PlayerInfo,MatchEx,P+10,P-282,292,P+10,P-282,292
+44497,PlayerInfo,Jadeness,P+12,P-280,292,P+12,P-280,292
+44497,PlayerInfo,HomeRep,P+14,P-278,292,P+14,P-278,292
+44497,PlayerInfo,CurRep,P+16,P-276,292,P+16,P-276,292
+44497,PlayerInfo,WorldRep,P+18,P-274,292,P+18,P-274,292
+44497,PlayerInfo,Ca,P+20,P-272,292,P+20,P-272,292
+44497,PlayerInfo,Pa,P+22,P-270,292,P+22,P-270,292
+44497,PlayerInfo,Peso,P+28,P-264,292,P+28,P-264,292
+44497,PlayerInfo,Altura,P+30,P-262,292,P+30,P-262,292
+44497,PlayerInfo,Morale,P+72,P-220,292,P+72,P-220,292
+44497,PlayerInfo,Value,P+36,P-256,292,P+36,P-256,292
+44497,PlayerInfo,AskValue,P+40,P-252,292,P+40,P-252,292
+44497,PlayerInfo,DiaMesNasc,P+308,P+72,236,P+308,P+72,236
+44497,PlayerInfo,AnoNasc,P+310,P+74,236,P+310,P+74,236
+44497,PlayerInfo,IntCaps,P+327,P+91,236,P+327,P+91,236
+44497,PlayerInfo,IntGoals,P+329,P+93,236,P+329,P+93,236
+44497,PlayerInfo,SubCaps,P+328,P+92,236,P+328,P+92,236
+44497,PlayerInfo,SubGoals,P+330,P+94,236,P+330,P+94,236
+44497,Personalidade Player,Adaptability,S+28,S+28,0,S+28,S+28,0
+44497,Personalidade Player,Ambition,S+29,S+29,0,S+29,S+29,0
+44497,Personalidade Player,Loyalty,S+30,S+30,0,S+30,S+30,0
+44497,Personalidade Player,Pressure,S+31,S+31,0,S+31,S+31,0
+44497,Personalidade Player,Professional,S+32,S+32,0,S+32,S+32,0
+44497,Personalidade Player,Sportmanship,S+33,S+33,0,S+33,S+33,0
+44497,Personalidade Player,Temperament,S+34,S+34,0,S+34,S+34,0
+44497,Personalidade Player,Controversy,S+35,S+35,0,S+35,S+35,0
+44497,atributos,GkHandling,A+64,A+64,0,A+64,A+64,0
+44497,atributos,GkAerialAbility,A+65,A+65,0,A+65,A+65,0
+44497,atributos,GkCmdOfArea,A+66,A+66,0,A+66,A+66,0
+44497,atributos,GkCommunication,A+67,A+67,0,A+67,A+67,0
+44497,atributos,GkKicking,A+68,A+68,0,A+68,A+68,0
+44497,atributos,GkThrowing,A+69,A+69,0,A+69,A+69,0
+44497,atributos,GkEccentricity,A+85,A+85,0,A+85,A+85,0
+44497,atributos,GkRushingOut,A+86,A+86,0,A+86,A+86,0
+44497,atributos,GkTendencyToPunch,A+87,A+87,0,A+87,A+87,0
+44497,atributos,GkReflexes,A+75,A+75,0,A+75,A+75,0
+44497,atributos,GkOneOnOnes,A+73,A+73,0,A+73,A+73,0
+44497,atributos,Crossing,A+53,A+53,0,A+53,A+53,0
+44497,atributos,Dribling,A+54,A+54,0,A+54,A+54,0
+44497,atributos,Finishing,A+55,A+55,0,A+55,A+55,0
+44497,atributos,Heading,A+56,A+56,0,A+56,A+56,0
+44497,atributos,LongShots,A+57,A+57,0,A+57,A+57,0
+44497,atributos,Marking,A+58,A+58,0,A+58,A+58,0
+44497,atributos,OffTheBall,A+59,A+59,0,A+59,A+59,0
+44497,atributos,Passing,A+60,A+60,0,A+60,A+60,0
+44497,atributos,Penalty,A+61,A+61,0,A+61,A+61,0
+44497,atributos,Tackling,A+62,A+62,0,A+62,A+62,0
+44497,atributos,Creativity,A+63,A+63,0,A+63,A+63,0
+44497,atributos,Anticipation,A+71,A+71,0,A+71,A+71,0
+44497,atributos,Decision,A+72,A+72,0,A+72,A+72,0
+44497,atributos,Positioning,A+74,A+74,0,A+74,A+74,0
+44497,atributos,FirstTouch,A+76,A+76,0,A+76,A+76,0
+44497,atributos,Technique,A+77,A+77,0,A+77,A+77,0
+44497,atributos,LeftFoot,A+78,A+78,0,A+78,A+78,0
+44497,atributos,RightFoot,A+79,A+79,0,A+79,A+79,0
+44497,atributos,Flair,A+80,A+80,0,A+80,A+80,0
+44497,atributos,Corner,A+81,A+81,0,A+81,A+81,0
+44497,atributos,TeamWork,A+82,A+82,0,A+82,A+82,0
+44497,atributos,WorkRate,A+83,A+83,0,A+83,A+83,0
+44497,atributos,LongThrows,A+84,A+84,0,A+84,A+84,0
+44497,atributos,Acceleration,A+88,A+88,0,A+88,A+88,0
+44497,atributos,SetPieces,A+89,A+89,0,A+89,A+89,0
+44497,atributos,Strength,A+90,A+90,0,A+90,A+90,0
+44497,atributos,Stamia,A+91,A+91,0,A+91,A+91,0
+44497,atributos,Pace,A+92,A+92,0,A+92,A+92,0
+44497,atributos,Jumping,A+93,A+93,0,A+93,A+93,0
+44497,atributos,Influence,A+94,A+94,0,A+94,A+94,0
+44497,atributos,Dirtiness,A+95,A+95,0,A+95,A+95,0
+44497,atributos,Balance,A+96,A+96,0,A+96,A+96,0
+44497,atributos,Bravery,A+97,A+97,0,A+97,A+97,0
+44497,atributos,Consistency,A+98,A+98,0,A+98,A+98,0
+44497,atributos,Aggression,A+99,A+99,0,A+99,A+99,0
+44497,atributos,Agility,A+100,A+100,0,A+100,A+100,0
+44497,atributos,ImpMatch,A+101,A+101,0,A+101,A+101,0
+44497,atributos,InjuryProne,A+102,A+102,0,A+102,A+102,0
+44497,atributos,Versatility,A+103,A+103,0,A+103,A+103,0
+44497,atributos,NaturalFitness,A+104,A+104,0,A+104,A+104,0
+44497,atributos,Determination,A+105,A+105,0,A+105,A+105,0
+44497,atributos,Composure,A+106,A+106,0,A+106,A+106,0
+44497,atributos,Concentration,A+107,A+107,0,A+107,A+107,0
+44497,posicoes,PosGK,A+28,A+28,0,A+28,A+28,0
+44497,posicoes,PosSweeper,A+29,A+29,0,A+29,A+29,0
+44497,posicoes,PosDefender,A+30,A+30,0,A+30,A+30,0
+44497,posicoes,PosDefMid,A+31,A+31,0,A+31,A+31,0
+44497,posicoes,PosMidfielder,A+32,A+32,0,A+32,A+32,0
+44497,posicoes,PosAtcMid,A+33,A+33,0,A+33,A+33,0
+44497,posicoes,PosAtacker,A+34,A+34,0,A+34,A+34,0
+44497,posicoes,PosWingBack,A+35,A+35,0,A+35,A+35,0
+44497,posicoes,PosFreeRole,A+36,A+36,0,A+36,A+36,0
+44497,posicoes,PosRightSide,A+37,A+37,0,A+37,A+37,0
+44497,posicoes,PosLeftSide,A+38,A+38,0,A+38,A+38,0
+44497,posicoes,PosCenterSide,A+39,A+39,0,A+39,A+39,0
+44497,posicoes,NewPosLeftDefender,A+40,A+40,0,A+40,A+40,0
+44497,posicoes,NewPosCenterDefender,A+41,A+41,0,A+41,A+41,0
+44497,posicoes,NewPosRightDefender,A+42,A+42,0,A+42,A+42,0
+44497,posicoes,NewPosDefCM,A+43,A+43,0,A+43,A+43,0
+44497,posicoes,NewPosMidLeft,A+44,A+44,0,A+44,A+44,0
+44497,posicoes,NewPosMidCenter,A+45,A+45,0,A+45,A+45,0
+44497,posicoes,NewPosMidRight,A+46,A+46,0,A+46,A+46,0
+44497,posicoes,NewPosAtcMidLeft,A+47,A+47,0,A+47,A+47,0
+44497,posicoes,NewPosAtcMidRight,A+49,A+49,0,A+48,A+48,0
+44497,posicoes,NewPosAtcMidCenter,A+48,A+48,0,A+49,A+49,0
+44497,posicoes,NewPosAtcCenter,A+50,A+50,0,A+50,A+50,0
+44497,posicoes,NewPosWingBL,A+51,A+51,0,A+51,A+51,0
+44497,posicoes,NewPosWingBR,A+52,A+52,0,A+52,A+52,0
+44497,Contrato Player,apearsBonus,C+72,C+72,0,C+72,C+72,0
+44497,Contrato Player,cleanSheetBonus,C+80,C+80,0,C+80,C+80,0
+44497,Contrato Player,salario,C+16,C+16,0,C+16,C+16,0
+44497,Contrato Player,squadNumber,C+49,C+49,0,C+49,C+49,0
+44497,Contrato Player,squadStatus,C+37,C+37,0,C+37,C+37,0
+44497,Contrato Player,transfLoanStatus,C+39,C+39,0,C+39,C+39,0
+44497,Contrato Player,unhappy,C+40,C+40,0,C+40,C+40,0
+44497,Contrato Player,happiness,C+48,C+48,0,C+48,C+48,0
+44497,Contrato Player,dataFimAno,C+34,C+34,0,C+34,C+34,0
+44497,Contrato Player,dataFimDM,C+32,C+32,0,C+32,C+32,0
+44497,Contrato Player,dataInicioAno,C+26,C+26,0,C+26,C+26,0
+44497,Contrato Player,dataInicioDM,C+24,C+24,0,C+24,C+24,0
+44497,relacoes,type1,E+4,E+4,0,E+4,E+4,0
+44497,relacoes,type3,E+6,E+6,0,E+6,E+6,0
+44497,relacoes,value,E+7,E+7,0,E+7,E+7,0
+44497,relacoes,referencePtr,E+0,E+0,0,E+0,E+0,0
+48774,lesoes,B+32,B+32,B+32,0,B+32,B+32,0
+48774,lesoes,B+20,B+20,B+20,0,B+20,B+20,0
+48774,Player,primeiro,P+280,P+44,236,P+280,P+280,0
+48774,Player,sobrenome,P+284,P+48,236,P+284,P+284,0
+48774,Player,comum,P+288,P+52,236,P+288,P+288,0
+48774,Player,país,P+316,P+80,236,P+316,P+316,0
+48774,PlayerInfo,PrefMoves,P+208,P-84,292,P+208,P-84,292
+48774,PlayerInfo,Fitness,P+8,P-284,292,P+8,P-284,292
+48774,PlayerInfo,MatchEx,P+10,P-282,292,P+10,P-282,292
+48774,PlayerInfo,Jadeness,P+12,P-280,292,P+12,P-280,292
+48774,PlayerInfo,HomeRep,P+14,P-278,292,P+14,P-278,292
+48774,PlayerInfo,CurRep,P+16,P-276,292,P+16,P-276,292
+48774,PlayerInfo,WorldRep,P+18,P-274,292,P+18,P-274,292
+48774,PlayerInfo,Ca,P+20,P-272,292,P+20,P-272,292
+48774,PlayerInfo,Pa,P+22,P-270,292,P+22,P-270,292
+48774,PlayerInfo,Peso,P+28,P-264,292,P+28,P-264,292
+48774,PlayerInfo,Altura,P+30,P-262,292,P+30,P-262,292
+48774,PlayerInfo,Morale,P+72,P-220,292,P+72,P-220,292
+48774,PlayerInfo,Value,P+36,P-256,292,P+36,P-256,292
+48774,PlayerInfo,AskValue,P+40,P-252,292,P+40,P-252,292
+48774,PlayerInfo,DiaMesNasc,P+308,P+72,236,P+308,P+72,236
+48774,PlayerInfo,AnoNasc,P+310,P+74,236,P+310,P+74,236
+48774,PlayerInfo,IntCaps,P+327,P+91,236,P+327,P+91,236
+48774,PlayerInfo,IntGoals,P+329,P+93,236,P+329,P+93,236
+48774,PlayerInfo,SubCaps,P+328,P+92,236,P+328,P+92,236
+48774,PlayerInfo,SubGoals,P+330,P+94,236,P+330,P+94,236
+48774,Personalidade Player,Adaptability,S+28,S+28,0,S+28,S+28,0
+48774,Personalidade Player,Ambition,S+29,S+29,0,S+29,S+29,0
+48774,Personalidade Player,Loyalty,S+30,S+30,0,S+30,S+30,0
+48774,Personalidade Player,Pressure,S+31,S+31,0,S+31,S+31,0
+48774,Personalidade Player,Professional,S+32,S+32,0,S+32,S+32,0
+48774,Personalidade Player,Sportmanship,S+33,S+33,0,S+33,S+33,0
+48774,Personalidade Player,Temperament,S+34,S+34,0,S+34,S+34,0
+48774,Personalidade Player,Controversy,S+35,S+35,0,S+35,S+35,0
+48774,atributos,GkHandling,A+64,A+64,0,A+64,A+64,0
+48774,atributos,GkAerialAbility,A+65,A+65,0,A+65,A+65,0
+48774,atributos,GkCmdOfArea,A+66,A+66,0,A+66,A+66,0
+48774,atributos,GkCommunication,A+67,A+67,0,A+67,A+67,0
+48774,atributos,GkKicking,A+68,A+68,0,A+68,A+68,0
+48774,atributos,GkThrowing,A+69,A+69,0,A+69,A+69,0
+48774,atributos,GkEccentricity,A+85,A+85,0,A+85,A+85,0
+48774,atributos,GkRushingOut,A+86,A+86,0,A+86,A+86,0
+48774,atributos,GkTendencyToPunch,A+87,A+87,0,A+87,A+87,0
+48774,atributos,GkReflexes,A+75,A+75,0,A+75,A+75,0
+48774,atributos,GkOneOnOnes,A+73,A+73,0,A+73,A+73,0
+48774,atributos,Crossing,A+53,A+53,0,A+53,A+53,0
+48774,atributos,Dribling,A+54,A+54,0,A+54,A+54,0
+48774,atributos,Finishing,A+55,A+55,0,A+55,A+55,0
+48774,atributos,Heading,A+56,A+56,0,A+56,A+56,0
+48774,atributos,LongShots,A+57,A+57,0,A+57,A+57,0
+48774,atributos,Marking,A+58,A+58,0,A+58,A+58,0
+48774,atributos,OffTheBall,A+59,A+59,0,A+59,A+59,0
+48774,atributos,Passing,A+60,A+60,0,A+60,A+60,0
+48774,atributos,Penalty,A+61,A+61,0,A+61,A+61,0
+48774,atributos,Tackling,A+62,A+62,0,A+62,A+62,0
+48774,atributos,Creativity,A+63,A+63,0,A+63,A+63,0
+48774,atributos,Anticipation,A+71,A+71,0,A+71,A+71,0
+48774,atributos,Decision,A+72,A+72,0,A+72,A+72,0
+48774,atributos,Positioning,A+74,A+74,0,A+74,A+74,0
+48774,atributos,FirstTouch,A+76,A+76,0,A+76,A+76,0
+48774,atributos,Technique,A+77,A+77,0,A+77,A+77,0
+48774,atributos,LeftFoot,A+78,A+78,0,A+78,A+78,0
+48774,atributos,RightFoot,A+79,A+79,0,A+79,A+79,0
+48774,atributos,Flair,A+80,A+80,0,A+80,A+80,0
+48774,atributos,Corner,A+81,A+81,0,A+81,A+81,0
+48774,atributos,TeamWork,A+82,A+82,0,A+82,A+82,0
+48774,atributos,WorkRate,A+83,A+83,0,A+83,A+83,0
+48774,atributos,LongThrows,A+84,A+84,0,A+84,A+84,0
+48774,atributos,Acceleration,A+88,A+88,0,A+88,A+88,0
+48774,atributos,SetPieces,A+89,A+89,0,A+89,A+89,0
+48774,atributos,Strength,A+90,A+90,0,A+90,A+90,0
+48774,atributos,Stamia,A+91,A+91,0,A+91,A+91,0
+48774,atributos,Pace,A+92,A+92,0,A+92,A+92,0
+48774,atributos,Jumping,A+93,A+93,0,A+93,A+93,0
+48774,atributos,Influence,A+94,A+94,0,A+94,A+94,0
+48774,atributos,Dirtiness,A+95,A+95,0,A+95,A+95,0
+48774,atributos,Balance,A+96,A+96,0,A+96,A+96,0
+48774,atributos,Bravery,A+97,A+97,0,A+97,A+97,0
+48774,atributos,Consistency,A+98,A+98,0,A+98,A+98,0
+48774,atributos,Aggression,A+99,A+99,0,A+99,A+99,0
+48774,atributos,Agility,A+100,A+100,0,A+100,A+100,0
+48774,atributos,ImpMatch,A+101,A+101,0,A+101,A+101,0
+48774,atributos,InjuryProne,A+102,A+102,0,A+102,A+102,0
+48774,atributos,Versatility,A+103,A+103,0,A+103,A+103,0
+48774,atributos,NaturalFitness,A+104,A+104,0,A+104,A+104,0
+48774,atributos,Determination,A+105,A+105,0,A+105,A+105,0
+48774,atributos,Composure,A+106,A+106,0,A+106,A+106,0
+48774,atributos,Concentration,A+107,A+107,0,A+107,A+107,0
+48774,posicoes,PosGK,A+28,A+28,0,A+28,A+28,0
+48774,posicoes,PosSweeper,A+29,A+29,0,A+29,A+29,0
+48774,posicoes,PosDefender,A+30,A+30,0,A+30,A+30,0
+48774,posicoes,PosDefMid,A+31,A+31,0,A+31,A+31,0
+48774,posicoes,PosMidfielder,A+32,A+32,0,A+32,A+32,0
+48774,posicoes,PosAtcMid,A+33,A+33,0,A+33,A+33,0
+48774,posicoes,PosAtacker,A+34,A+34,0,A+34,A+34,0
+48774,posicoes,PosWingBack,A+35,A+35,0,A+35,A+35,0
+48774,posicoes,PosFreeRole,A+36,A+36,0,A+36,A+36,0
+48774,posicoes,PosRightSide,A+37,A+37,0,A+37,A+37,0
+48774,posicoes,PosLeftSide,A+38,A+38,0,A+38,A+38,0
+48774,posicoes,PosCenterSide,A+39,A+39,0,A+39,A+39,0
+48774,posicoes,NewPosLeftDefender,A+40,A+40,0,A+40,A+40,0
+48774,posicoes,NewPosCenterDefender,A+41,A+41,0,A+41,A+41,0
+48774,posicoes,NewPosRightDefender,A+42,A+42,0,A+42,A+42,0
+48774,posicoes,NewPosDefCM,A+43,A+43,0,A+43,A+43,0
+48774,posicoes,NewPosMidLeft,A+44,A+44,0,A+44,A+44,0
+48774,posicoes,NewPosMidCenter,A+45,A+45,0,A+45,A+45,0
+48774,posicoes,NewPosMidRight,A+46,A+46,0,A+46,A+46,0
+48774,posicoes,NewPosAtcMidLeft,A+47,A+47,0,A+47,A+47,0
+48774,posicoes,NewPosAtcMidRight,A+49,A+49,0,A+48,A+48,0
+48774,posicoes,NewPosAtcMidCenter,A+48,A+48,0,A+49,A+49,0
+48774,posicoes,NewPosAtcCenter,A+50,A+50,0,A+50,A+50,0
+48774,posicoes,NewPosWingBL,A+51,A+51,0,A+51,A+51,0
+48774,posicoes,NewPosWingBR,A+52,A+52,0,A+52,A+52,0
+48774,Contrato Player,apearsBonus,C+72,C+72,0,C+72,C+72,0
+48774,Contrato Player,cleanSheetBonus,C+80,C+80,0,C+80,C+80,0
+48774,Contrato Player,salario,C+16,C+16,0,C+16,C+16,0
+48774,Contrato Player,squadNumber,C+49,C+49,0,C+49,C+49,0
+48774,Contrato Player,squadStatus,C+37,C+37,0,C+37,C+37,0
+48774,Contrato Player,transfLoanStatus,C+39,C+39,0,C+39,C+39,0
+48774,Contrato Player,unhappy,C+40,C+40,0,C+40,C+40,0
+48774,Contrato Player,happiness,C+48,C+48,0,C+48,C+48,0
+48774,Contrato Player,dataFimAno,C+34,C+34,0,C+34,C+34,0
+48774,Contrato Player,dataFimDM,C+32,C+32,0,C+32,C+32,0
+48774,Contrato Player,dataInicioAno,C+26,C+26,0,C+26,C+26,0
+48774,Contrato Player,dataInicioDM,C+24,C+24,0,C+24,C+24,0
+48774,relacoes,type1,E+4,E+4,0,E+4,E+4,0
+48774,relacoes,type3,E+6,E+6,0,E+6,E+6,0
+48774,relacoes,value,E+7,E+7,0,E+7,E+7,0
+48774,relacoes,referencePtr,E+0,E+0,0,E+0,E+0,0
+52395,lesoes,B+32,B+32,B+32,0,B+32,B+32,0
+52395,lesoes,B+20,B+20,B+20,0,B+20,B+20,0
+52395,Player,primeiro,P+280,P+44,236,P+280,P+280,0
+52395,Player,sobrenome,P+284,P+48,236,P+284,P+284,0
+52395,Player,comum,P+288,P+52,236,P+288,P+288,0
+52395,Player,país,P+316,P+80,236,P+316,P+316,0
+52395,PlayerInfo,PrefMoves,P+208,P-84,292,P+208,P-84,292
+52395,PlayerInfo,Fitness,P+8,P-284,292,P+8,P-284,292
+52395,PlayerInfo,MatchEx,P+10,P-282,292,P+10,P-282,292
+52395,PlayerInfo,Jadeness,P+12,P-280,292,P+12,P-280,292
+52395,PlayerInfo,HomeRep,P+14,P-278,292,P+14,P-278,292
+52395,PlayerInfo,CurRep,P+16,P-276,292,P+16,P-276,292
+52395,PlayerInfo,WorldRep,P+18,P-274,292,P+18,P-274,292
+52395,PlayerInfo,Ca,P+20,P-272,292,P+20,P-272,292
+52395,PlayerInfo,Pa,P+22,P-270,292,P+22,P-270,292
+52395,PlayerInfo,Peso,P+28,P-264,292,P+28,P-264,292
+52395,PlayerInfo,Altura,P+30,P-262,292,P+30,P-262,292
+52395,PlayerInfo,Morale,P+72,P-220,292,P+72,P-220,292
+52395,PlayerInfo,Value,P+36,P-256,292,P+36,P-256,292
+52395,PlayerInfo,AskValue,P+40,P-252,292,P+40,P-252,292
+52395,PlayerInfo,DiaMesNasc,P+308,P+72,236,P+308,P+72,236
+52395,PlayerInfo,AnoNasc,P+310,P+74,236,P+310,P+74,236
+52395,PlayerInfo,IntCaps,P+327,P+91,236,P+327,P+91,236
+52395,PlayerInfo,IntGoals,P+329,P+93,236,P+329,P+93,236
+52395,PlayerInfo,SubCaps,P+328,P+92,236,P+328,P+92,236
+52395,PlayerInfo,SubGoals,P+330,P+94,236,P+330,P+94,236
+52395,Personalidade Player,Adaptability,S+28,S+28,0,S+28,S+28,0
+52395,Personalidade Player,Ambition,S+29,S+29,0,S+29,S+29,0
+52395,Personalidade Player,Loyalty,S+30,S+30,0,S+30,S+30,0
+52395,Personalidade Player,Pressure,S+31,S+31,0,S+31,S+31,0
+52395,Personalidade Player,Professional,S+32,S+32,0,S+32,S+32,0
+52395,Personalidade Player,Sportmanship,S+33,S+33,0,S+33,S+33,0
+52395,Personalidade Player,Temperament,S+34,S+34,0,S+34,S+34,0
+52395,Personalidade Player,Controversy,S+35,S+35,0,S+35,S+35,0
+52395,atributos,GkHandling,A+64,A+64,0,A+64,A+64,0
+52395,atributos,GkAerialAbility,A+65,A+65,0,A+65,A+65,0
+52395,atributos,GkCmdOfArea,A+66,A+66,0,A+66,A+66,0
+52395,atributos,GkCommunication,A+67,A+67,0,A+67,A+67,0
+52395,atributos,GkKicking,A+68,A+68,0,A+68,A+68,0
+52395,atributos,GkThrowing,A+69,A+69,0,A+69,A+69,0
+52395,atributos,GkEccentricity,A+85,A+85,0,A+85,A+85,0
+52395,atributos,GkRushingOut,A+86,A+86,0,A+86,A+86,0
+52395,atributos,GkTendencyToPunch,A+87,A+87,0,A+87,A+87,0
+52395,atributos,GkReflexes,A+75,A+75,0,A+75,A+75,0
+52395,atributos,GkOneOnOnes,A+73,A+73,0,A+73,A+73,0
+52395,atributos,Crossing,A+53,A+53,0,A+53,A+53,0
+52395,atributos,Dribling,A+54,A+54,0,A+54,A+54,0
+52395,atributos,Finishing,A+55,A+55,0,A+55,A+55,0
+52395,atributos,Heading,A+56,A+56,0,A+56,A+56,0
+52395,atributos,LongShots,A+57,A+57,0,A+57,A+57,0
+52395,atributos,Marking,A+58,A+58,0,A+58,A+58,0
+52395,atributos,OffTheBall,A+59,A+59,0,A+59,A+59,0
+52395,atributos,Passing,A+60,A+60,0,A+60,A+60,0
+52395,atributos,Penalty,A+61,A+61,0,A+61,A+61,0
+52395,atributos,Tackling,A+62,A+62,0,A+62,A+62,0
+52395,atributos,Creativity,A+63,A+63,0,A+63,A+63,0
+52395,atributos,Anticipation,A+71,A+71,0,A+71,A+71,0
+52395,atributos,Decision,A+72,A+72,0,A+72,A+72,0
+52395,atributos,Positioning,A+74,A+74,0,A+74,A+74,0
+52395,atributos,FirstTouch,A+76,A+76,0,A+76,A+76,0
+52395,atributos,Technique,A+77,A+77,0,A+77,A+77,0
+52395,atributos,LeftFoot,A+78,A+78,0,A+78,A+78,0
+52395,atributos,RightFoot,A+79,A+79,0,A+79,A+79,0
+52395,atributos,Flair,A+80,A+80,0,A+80,A+80,0
+52395,atributos,Corner,A+81,A+81,0,A+81,A+81,0
+52395,atributos,TeamWork,A+82,A+82,0,A+82,A+82,0
+52395,atributos,WorkRate,A+83,A+83,0,A+83,A+83,0
+52395,atributos,LongThrows,A+84,A+84,0,A+84,A+84,0
+52395,atributos,Acceleration,A+88,A+88,0,A+88,A+88,0
+52395,atributos,SetPieces,A+89,A+89,0,A+89,A+89,0
+52395,atributos,Strength,A+90,A+90,0,A+90,A+90,0
+52395,atributos,Stamia,A+91,A+91,0,A+91,A+91,0
+52395,atributos,Pace,A+92,A+92,0,A+92,A+92,0
+52395,atributos,Jumping,A+93,A+93,0,A+93,A+93,0
+52395,atributos,Influence,A+94,A+94,0,A+94,A+94,0
+52395,atributos,Dirtiness,A+95,A+95,0,A+95,A+95,0
+52395,atributos,Balance,A+96,A+96,0,A+96,A+96,0
+52395,atributos,Bravery,A+97,A+97,0,A+97,A+97,0
+52395,atributos,Consistency,A+98,A+98,0,A+98,A+98,0
+52395,atributos,Aggression,A+99,A+99,0,A+99,A+99,0
+52395,atributos,Agility,A+100,A+100,0,A+100,A+100,0
+52395,atributos,ImpMatch,A+101,A+101,0,A+101,A+101,0
+52395,atributos,InjuryProne,A+102,A+102,0,A+102,A+102,0
+52395,atributos,Versatility,A+103,A+103,0,A+103,A+103,0
+52395,atributos,NaturalFitness,A+104,A+104,0,A+104,A+104,0
+52395,atributos,Determination,A+105,A+105,0,A+105,A+105,0
+52395,atributos,Composure,A+106,A+106,0,A+106,A+106,0
+52395,atributos,Concentration,A+107,A+107,0,A+107,A+107,0
+52395,posicoes,PosGK,A+28,A+28,0,A+28,A+28,0
+52395,posicoes,PosSweeper,A+29,A+29,0,A+29,A+29,0
+52395,posicoes,PosDefender,A+30,A+30,0,A+30,A+30,0
+52395,posicoes,PosDefMid,A+31,A+31,0,A+31,A+31,0
+52395,posicoes,PosMidfielder,A+32,A+32,0,A+32,A+32,0
+52395,posicoes,PosAtcMid,A+33,A+33,0,A+33,A+33,0
+52395,posicoes,PosAtacker,A+34,A+34,0,A+34,A+34,0
+52395,posicoes,PosWingBack,A+35,A+35,0,A+35,A+35,0
+52395,posicoes,PosFreeRole,A+36,A+36,0,A+36,A+36,0
+52395,posicoes,PosRightSide,A+37,A+37,0,A+37,A+37,0
+52395,posicoes,PosLeftSide,A+38,A+38,0,A+38,A+38,0
+52395,posicoes,PosCenterSide,A+39,A+39,0,A+39,A+39,0
+52395,posicoes,NewPosLeftDefender,A+40,A+40,0,A+40,A+40,0
+52395,posicoes,NewPosCenterDefender,A+41,A+41,0,A+41,A+41,0
+52395,posicoes,NewPosRightDefender,A+42,A+42,0,A+42,A+42,0
+52395,posicoes,NewPosDefCM,A+43,A+43,0,A+43,A+43,0
+52395,posicoes,NewPosMidLeft,A+44,A+44,0,A+44,A+44,0
+52395,posicoes,NewPosMidCenter,A+45,A+45,0,A+45,A+45,0
+52395,posicoes,NewPosMidRight,A+46,A+46,0,A+46,A+46,0
+52395,posicoes,NewPosAtcMidLeft,A+47,A+47,0,A+47,A+47,0
+52395,posicoes,NewPosAtcMidRight,A+49,A+49,0,A+48,A+48,0
+52395,posicoes,NewPosAtcMidCenter,A+48,A+48,0,A+49,A+49,0
+52395,posicoes,NewPosAtcCenter,A+50,A+50,0,A+50,A+50,0
+52395,posicoes,NewPosWingBL,A+51,A+51,0,A+51,A+51,0
+52395,posicoes,NewPosWingBR,A+52,A+52,0,A+52,A+52,0
+52395,Contrato Player,apearsBonus,C+72,C+72,0,C+72,C+72,0
+52395,Contrato Player,cleanSheetBonus,C+80,C+80,0,C+80,C+80,0
+52395,Contrato Player,salario,C+16,C+16,0,C+16,C+16,0
+52395,Contrato Player,squadNumber,C+49,C+49,0,C+49,C+49,0
+52395,Contrato Player,squadStatus,C+37,C+37,0,C+37,C+37,0
+52395,Contrato Player,transfLoanStatus,C+39,C+39,0,C+39,C+39,0
+52395,Contrato Player,unhappy,C+40,C+40,0,C+40,C+40,0
+52395,Contrato Player,happiness,C+48,C+48,0,C+48,C+48,0
+52395,Contrato Player,dataFimAno,C+34,C+34,0,C+34,C+34,0
+52395,Contrato Player,dataFimDM,C+32,C+32,0,C+32,C+32,0
+52395,Contrato Player,dataInicioAno,C+26,C+26,0,C+26,C+26,0
+52395,Contrato Player,dataInicioDM,C+24,C+24,0,C+24,C+24,0
+52395,relacoes,type1,E+4,E+4,0,E+4,E+4,0
+52395,relacoes,type3,E+6,E+6,0,E+6,E+6,0
+52395,relacoes,value,E+7,E+7,0,E+7,E+7,0
+52395,relacoes,referencePtr,E+0,E+0,0,E+0,E+0,0
+52512,lesoes,B+32,B+32,B+32,0,B+32,B+32,0
+52512,lesoes,B+20,B+20,B+20,0,B+20,B+20,0
+52512,Player,primeiro,P+280,P+44,236,P+280,P+280,0
+52512,Player,sobrenome,P+284,P+48,236,P+284,P+284,0
+52512,Player,comum,P+288,P+52,236,P+288,P+288,0
+52512,Player,país,P+316,P+80,236,P+316,P+316,0
+52512,PlayerInfo,PrefMoves,P+208,P-84,292,P+208,P-84,292
+52512,PlayerInfo,Fitness,P+8,P-284,292,P+8,P-284,292
+52512,PlayerInfo,MatchEx,P+10,P-282,292,P+10,P-282,292
+52512,PlayerInfo,Jadeness,P+12,P-280,292,P+12,P-280,292
+52512,PlayerInfo,HomeRep,P+14,P-278,292,P+14,P-278,292
+52512,PlayerInfo,CurRep,P+16,P-276,292,P+16,P-276,292
+52512,PlayerInfo,WorldRep,P+18,P-274,292,P+18,P-274,292
+52512,PlayerInfo,Ca,P+20,P-272,292,P+20,P-272,292
+52512,PlayerInfo,Pa,P+22,P-270,292,P+22,P-270,292
+52512,PlayerInfo,Peso,P+28,P-264,292,P+28,P-264,292
+52512,PlayerInfo,Altura,P+30,P-262,292,P+30,P-262,292
+52512,PlayerInfo,Morale,P+72,P-220,292,P+72,P-220,292
+52512,PlayerInfo,Value,P+36,P-256,292,P+36,P-256,292
+52512,PlayerInfo,AskValue,P+40,P-252,292,P+40,P-252,292
+52512,PlayerInfo,DiaMesNasc,P+308,P+72,236,P+308,P+72,236
+52512,PlayerInfo,AnoNasc,P+310,P+74,236,P+310,P+74,236
+52512,PlayerInfo,IntCaps,P+327,P+91,236,P+327,P+91,236
+52512,PlayerInfo,IntGoals,P+329,P+93,236,P+329,P+93,236
+52512,PlayerInfo,SubCaps,P+328,P+92,236,P+328,P+92,236
+52512,PlayerInfo,SubGoals,P+330,P+94,236,P+330,P+94,236
+52512,Personalidade Player,Adaptability,S+28,S+28,0,S+28,S+28,0
+52512,Personalidade Player,Ambition,S+29,S+29,0,S+29,S+29,0
+52512,Personalidade Player,Loyalty,S+30,S+30,0,S+30,S+30,0
+52512,Personalidade Player,Pressure,S+31,S+31,0,S+31,S+31,0
+52512,Personalidade Player,Professional,S+32,S+32,0,S+32,S+32,0
+52512,Personalidade Player,Sportmanship,S+33,S+33,0,S+33,S+33,0
+52512,Personalidade Player,Temperament,S+34,S+34,0,S+34,S+34,0
+52512,Personalidade Player,Controversy,S+35,S+35,0,S+35,S+35,0
+52512,atributos,GkHandling,A+64,A+64,0,A+64,A+64,0
+52512,atributos,GkAerialAbility,A+65,A+65,0,A+65,A+65,0
+52512,atributos,GkCmdOfArea,A+66,A+66,0,A+66,A+66,0
+52512,atributos,GkCommunication,A+67,A+67,0,A+67,A+67,0
+52512,atributos,GkKicking,A+68,A+68,0,A+68,A+68,0
+52512,atributos,GkThrowing,A+69,A+69,0,A+69,A+69,0
+52512,atributos,GkEccentricity,A+85,A+85,0,A+85,A+85,0
+52512,atributos,GkRushingOut,A+86,A+86,0,A+86,A+86,0
+52512,atributos,GkTendencyToPunch,A+87,A+87,0,A+87,A+87,0
+52512,atributos,GkReflexes,A+75,A+75,0,A+75,A+75,0
+52512,atributos,GkOneOnOnes,A+73,A+73,0,A+73,A+73,0
+52512,atributos,Crossing,A+53,A+53,0,A+53,A+53,0
+52512,atributos,Dribling,A+54,A+54,0,A+54,A+54,0
+52512,atributos,Finishing,A+55,A+55,0,A+55,A+55,0
+52512,atributos,Heading,A+56,A+56,0,A+56,A+56,0
+52512,atributos,LongShots,A+57,A+57,0,A+57,A+57,0
+52512,atributos,Marking,A+58,A+58,0,A+58,A+58,0
+52512,atributos,OffTheBall,A+59,A+59,0,A+59,A+59,0
+52512,atributos,Passing,A+60,A+60,0,A+60,A+60,0
+52512,atributos,Penalty,A+61,A+61,0,A+61,A+61,0
+52512,atributos,Tackling,A+62,A+62,0,A+62,A+62,0
+52512,atributos,Creativity,A+63,A+63,0,A+63,A+63,0
+52512,atributos,Anticipation,A+71,A+71,0,A+71,A+71,0
+52512,atributos,Decision,A+72,A+72,0,A+72,A+72,0
+52512,atributos,Positioning,A+74,A+74,0,A+74,A+74,0
+52512,atributos,FirstTouch,A+76,A+76,0,A+76,A+76,0
+52512,atributos,Technique,A+77,A+77,0,A+77,A+77,0
+52512,atributos,LeftFoot,A+78,A+78,0,A+78,A+78,0
+52512,atributos,RightFoot,A+79,A+79,0,A+79,A+79,0
+52512,atributos,Flair,A+80,A+80,0,A+80,A+80,0
+52512,atributos,Corner,A+81,A+81,0,A+81,A+81,0
+52512,atributos,TeamWork,A+82,A+82,0,A+82,A+82,0
+52512,atributos,WorkRate,A+83,A+83,0,A+83,A+83,0
+52512,atributos,LongThrows,A+84,A+84,0,A+84,A+84,0
+52512,atributos,Acceleration,A+88,A+88,0,A+88,A+88,0
+52512,atributos,SetPieces,A+89,A+89,0,A+89,A+89,0
+52512,atributos,Strength,A+90,A+90,0,A+90,A+90,0
+52512,atributos,Stamia,A+91,A+91,0,A+91,A+91,0
+52512,atributos,Pace,A+92,A+92,0,A+92,A+92,0
+52512,atributos,Jumping,A+93,A+93,0,A+93,A+93,0
+52512,atributos,Influence,A+94,A+94,0,A+94,A+94,0
+52512,atributos,Dirtiness,A+95,A+95,0,A+95,A+95,0
+52512,atributos,Balance,A+96,A+96,0,A+96,A+96,0
+52512,atributos,Bravery,A+97,A+97,0,A+97,A+97,0
+52512,atributos,Consistency,A+98,A+98,0,A+98,A+98,0
+52512,atributos,Aggression,A+99,A+99,0,A+99,A+99,0
+52512,atributos,Agility,A+100,A+100,0,A+100,A+100,0
+52512,atributos,ImpMatch,A+101,A+101,0,A+101,A+101,0
+52512,atributos,InjuryProne,A+102,A+102,0,A+102,A+102,0
+52512,atributos,Versatility,A+103,A+103,0,A+103,A+103,0
+52512,atributos,NaturalFitness,A+104,A+104,0,A+104,A+104,0
+52512,atributos,Determination,A+105,A+105,0,A+105,A+105,0
+52512,atributos,Composure,A+106,A+106,0,A+106,A+106,0
+52512,atributos,Concentration,A+107,A+107,0,A+107,A+107,0
+52512,posicoes,PosGK,A+28,A+28,0,A+28,A+28,0
+52512,posicoes,PosSweeper,A+29,A+29,0,A+29,A+29,0
+52512,posicoes,PosDefender,A+30,A+30,0,A+30,A+30,0
+52512,posicoes,PosDefMid,A+31,A+31,0,A+31,A+31,0
+52512,posicoes,PosMidfielder,A+32,A+32,0,A+32,A+32,0
+52512,posicoes,PosAtcMid,A+33,A+33,0,A+33,A+33,0
+52512,posicoes,PosAtacker,A+34,A+34,0,A+34,A+34,0
+52512,posicoes,PosWingBack,A+35,A+35,0,A+35,A+35,0
+52512,posicoes,PosFreeRole,A+36,A+36,0,A+36,A+36,0
+52512,posicoes,PosRightSide,A+37,A+37,0,A+37,A+37,0
+52512,posicoes,PosLeftSide,A+38,A+38,0,A+38,A+38,0
+52512,posicoes,PosCenterSide,A+39,A+39,0,A+39,A+39,0
+52512,posicoes,NewPosLeftDefender,A+40,A+40,0,A+40,A+40,0
+52512,posicoes,NewPosCenterDefender,A+41,A+41,0,A+41,A+41,0
+52512,posicoes,NewPosRightDefender,A+42,A+42,0,A+42,A+42,0
+52512,posicoes,NewPosDefCM,A+43,A+43,0,A+43,A+43,0
+52512,posicoes,NewPosMidLeft,A+44,A+44,0,A+44,A+44,0
+52512,posicoes,NewPosMidCenter,A+45,A+45,0,A+45,A+45,0
+52512,posicoes,NewPosMidRight,A+46,A+46,0,A+46,A+46,0
+52512,posicoes,NewPosAtcMidLeft,A+47,A+47,0,A+47,A+47,0
+52512,posicoes,NewPosAtcMidRight,A+49,A+49,0,A+48,A+48,0
+52512,posicoes,NewPosAtcMidCenter,A+48,A+48,0,A+49,A+49,0
+52512,posicoes,NewPosAtcCenter,A+50,A+50,0,A+50,A+50,0
+52512,posicoes,NewPosWingBL,A+51,A+51,0,A+51,A+51,0
+52512,posicoes,NewPosWingBR,A+52,A+52,0,A+52,A+52,0
+52512,Contrato Player,apearsBonus,C+72,C+72,0,C+72,C+72,0
+52512,Contrato Player,cleanSheetBonus,C+80,C+80,0,C+80,C+80,0
+52512,Contrato Player,salario,C+16,C+16,0,C+16,C+16,0
+52512,Contrato Player,squadNumber,C+49,C+49,0,C+49,C+49,0
+52512,Contrato Player,squadStatus,C+37,C+37,0,C+37,C+37,0
+52512,Contrato Player,transfLoanStatus,C+39,C+39,0,C+39,C+39,0
+52512,Contrato Player,unhappy,C+40,C+40,0,C+40,C+40,0
+52512,Contrato Player,happiness,C+48,C+48,0,C+48,C+48,0
+52512,Contrato Player,dataFimAno,C+34,C+34,0,C+34,C+34,0
+52512,Contrato Player,dataFimDM,C+32,C+32,0,C+32,C+32,0
+52512,Contrato Player,dataInicioAno,C+26,C+26,0,C+26,C+26,0
+52512,Contrato Player,dataInicioDM,C+24,C+24,0,C+24,C+24,0
+52512,relacoes,type1,E+4,E+4,0,E+4,E+4,0
+52512,relacoes,type3,E+6,E+6,0,E+6,E+6,0
+52512,relacoes,value,E+7,E+7,0,E+7,E+7,0
+52512,relacoes,referencePtr,E+0,E+0,0,E+0,E+0,0

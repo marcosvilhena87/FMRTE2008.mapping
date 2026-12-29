@@ -2,6 +2,10 @@
 
 Este repositório documenta como o editor [FMRTE2008](https://github.com/marcosvilhena87/FMRTE2008) se organiza internamente e como suas rotinas se relacionam. O executável original é a fonte primária. A reconstrução modernizada e os testes em partidas pertencem a projetos separados.
 
+## [Fase 07.1 — Consolidação de Nation e Nations](nation/consolidacao/README.md)
+
+A [matriz consolidada](nation/consolidacao/funcional.csv) reúne 448 acessos únicos. Os [descritores das tabelas](nation/consolidacao/rtti.csv) confirmam a referência ao continente em N+200 na 52395.
+
 ## [Fase 07 — Nation e Nations](nation/README.md)
 
 A [matriz funcional](nation/funcional.csv) relaciona os campos nacionais à interface e ao CIL das quatro builds. A análise separa país, seleção e continente e documenta a [segunda carga da aba de elenco](nation/elenco.csv).

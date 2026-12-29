@@ -1,5 +1,7 @@
 # Fase 07 — Nation, Nations e seleções nacionais
 
+A [fase 07.1](consolidacao/README.md) confirma o tipo de N+200 na 52395, delimita a evidência de N+248 e consolida as duas matrizes de acesso.
+
 O editor chega ao país pela equipe selecionada. O RID 518 recebe T, mantém teamPointer e chama 1000 para obter N = D(T+56). D significa leitura de 32 bits. O nome, o ID e os seis valores nacionais pertencem a N. O estádio vem de T. Seleções diferentes do mesmo país podem, portanto, editar o mesmo registro nacional e carregar estádios distintos.
 
 ## Como consultar a evidência

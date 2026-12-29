@@ -1,0 +1,35 @@
+VA,bytes,interpretacao
+0xc57f69,e8a28bffff,chama 0xc50b10
+0xc57f6e,eb0233c08b8e04010000,sucesso salta sobre a atribuição de zero
+0xc57f80,894618,tabela no gerenciador +24
+0xc50b29,c70658715901,DATABASE_TABLE CONTINENT
+0xc50b3c,c7461084365901,STEP_ARRAY CONTINENT
+0xc50b68,c70080735901,DEL_STEP_ARRAY CONTINENT
+0xc50b6e,894604,vetor indireto em +4
+0xc5810d,e85e8dffff,chama 0xc50e70
+0xc58112,eb0233c08b8e04010000,sucesso salta sobre a atribuição de zero
+0xc58124,894630,tabela no gerenciador +48
+0xc50e89,c70688715901,DATABASE_TABLE NATION
+0xc50e9c,c74610d4375901,STEP_ARRAY NATION
+0xc50ec8,c700e8745901,DEL_STEP_ARRAY NATION
+0xc50ece,894604,vetor indireto em +4
+0xca68ca,8d86c8000000508bcf,passa endereço N+200
+0xc20b98,83f8ff750cc70600000000,índice -1 vira nulo
+0xc20ba9,8b49188b49043b41087d0e8b1150ff522c8906,"gerenciador +24, tabela +4, tamanho +8 e resolução"
+0xcaa6aa,8b86c800000085c074058b4018eb0383c8ff508bcf,serializa D(continente+24) ou -1
+0x1096c90,8b4114c3,ID em +20
+0xca98bb,8d96f8000000528bcf,endereço do byte N+248
+0xf44ce6,6a0152ff5008,tamanho de entrada 1
+0xcaa662,33c08a86f80000008bcf50,carrega N+248 com extensão por zero
+0xf451a2,6a018d54240852ff5004,tamanho de saída 1
+0xca68d3,e888a2f7ff,chama 0xc20b60
+0xcaa6bf,e82cab2900,chama 0xf451f0
+0xca98c4,e817b42900,chama 0xf44ce0
+0xcaa66d,e82eab2900,chama 0xf451a0
+0xca90ef,8d8e1c010000518bcf,endereço N+284
+0xca90f8,e833bc2900,chama 0xf44d30
+0xca8ec2,8d8e34010000518bcf,endereço N+308
+0xca8ecb,e860be2900,chama 0xf44d30
+0xca8ed8,8d9638010000528bcf,endereço N+312
+0xca8ee1,e84abe2900,chama 0xf44d30
+0xf44d3b,6a0457ff5008,tamanho de entrada 4

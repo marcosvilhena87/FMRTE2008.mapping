@@ -1,0 +1,449 @@
+build,rid,IL,funcao,modo,auxiliar,bytes,principal,via_Club,campo
+44497,506,IL_0009,lista alternativa,R,599,4,HN+4,,
+44497,506,IL_0014,lista alternativa,R,599,4,HN+8,,
+44497,507,IL_000B,ID por índice,R,599,4,LN+4i,,
+44497,507,IL_0018,ID por índice,R,599,4,N+20,,
+44497,508,IL_000B,ponteiro por índice,R,599,4,LN+4i,,
+44497,510,IL_0007,ID por ponteiro,R,599,4,N+20,,
+44497,511,IL_000B,nome por índice,R,599,4,LN+4i,,
+44497,512,IL_0001,texto nacional,R,599,4,X,,
+44497,512,IL_000C,texto nacional,R,599,4,D(X)+8,,
+44497,512,IL_0013,texto nacional,R,594,texto,D(D(X)+8),,
+44497,519,IL_001D,carga nacional,R,599,4,T+108,,
+44497,519,IL_003E,carga nacional,R,597,1,N+108,,
+44497,519,IL_0054,carga nacional,R,599,4,N+104,,
+44497,519,IL_006F,carga nacional,R,599,4,D(N+104)+4j,,
+44497,540,IL_000F,dados nacionais,R,597,1,N+244,,FMRTE.GameClasses.Nations::OffsetNationDevelopment
+44497,540,IL_0021,dados nacionais,R,597,1,N+249,,FMRTE.GameClasses.Nations::OffsetNationEconomicFactor
+44497,540,IL_0033,dados nacionais,R,597,1,N+245,,FMRTE.GameClasses.Nations::OffsetNationEUMember
+44497,540,IL_0045,dados nacionais,R,599,4,N+20,,FMRTE.GameClasses.Nations::OffsetNationID
+44497,540,IL_0057,dados nacionais,R,597,1,N+246,,FMRTE.GameClasses.Nations::OffsetNationImportance
+44497,540,IL_0069,dados nacionais,R,597,1,N+247,,FMRTE.GameClasses.Nations::OffsetNationLeagueStandard
+44497,540,IL_008D,dados nacionais,R,598,2,N+268,,FMRTE.GameClasses.Nations::OffsetNationRep
+44497,541,IL_0012,salvar país,W,605,1,N+244,,FMRTE.GameClasses.Nations::OffsetNationDevelopment
+44497,541,IL_002A,salvar país,W,605,1,N+249,,FMRTE.GameClasses.Nations::OffsetNationEconomicFactor
+44497,541,IL_0042,salvar país,W,605,1,N+245,,FMRTE.GameClasses.Nations::OffsetNationEUMember
+44497,541,IL_005A,salvar país,W,605,1,N+246,,FMRTE.GameClasses.Nations::OffsetNationImportance
+44497,541,IL_0072,salvar país,W,605,1,N+247,,FMRTE.GameClasses.Nations::OffsetNationLeagueStandard
+44497,541,IL_008A,salvar país,W,604,2,N+268,,FMRTE.GameClasses.Nations::OffsetNationRep
+44497,607,IL_0019,varredura Teams,R,599,4,hit+4,,
+44497,607,IL_0022,varredura Teams,R,599,4,D(hit+4),,
+44497,610,IL_0019,varredura alternativa,R,599,4,hitN+4,,
+44497,610,IL_0022,varredura alternativa,R,599,4,D(hitN+4),,
+44497,747,IL_0206,Player,R,599,4,P híbrido+80,,
+44497,747,IL_0250,Player,R,599,4,P comum+316,,
+44497,749,IL_012E,Player,W,603,4,P comum ou híbrido+316,,
+44497,787,IL_0001,filtro do elenco,R,599,4,P,,
+44497,975,IL_0007,país do clube,R,599,4,C+220,,FMRTE.GameClasses.Clubs::OffsetClubNationPtr
+44497,977,IL_000B,nome longo,R,599,4,LT+4i,,
+44497,977,IL_0018,nome longo,R,599,4,T+56,,FMRTE.GameClasses.Teams::OffsetClubPtr
+44497,978,IL_000B,nome curto,R,599,4,LT+4i,,
+44497,978,IL_0018,nome curto,R,599,4,T+56,,FMRTE.GameClasses.Teams::OffsetClubPtr
+44497,980,IL_0001,texto compartilhado,R,599,4,X,,
+44497,980,IL_000C,texto compartilhado,R,599,4,D(X)+8,,
+44497,980,IL_0013,texto compartilhado,R,594,texto,D(D(X)+8),,
+44497,995,IL_0009,lista Teams,R,599,4,H+4,,
+44497,995,IL_0014,lista Teams,R,599,4,H+8,,
+44497,997,IL_000B,ID de equipe,R,599,4,LT+4i,,
+44497,997,IL_0018,ID de equipe,R,599,4,T+20,,FMRTE.GameClasses.Clubs::OffsetClubID
+44497,999,IL_000B,ponteiro de equipe,R,599,4,LT+4i,,
+44497,1000,IL_000A,entidade de equipe,R,599,4,T+56,,FMRTE.GameClasses.Teams::OffsetClubPtr
+44497,1001,IL_0007,nome da entidade,R,599,4,T+56,,FMRTE.GameClasses.Teams::OffsetClubPtr
+44497,1002,IL_000F,índice por entidade,R,599,4,LT+4i,,
+44497,1002,IL_001C,índice por entidade,R,599,4,T+56,,FMRTE.GameClasses.Teams::OffsetClubPtr
+44497,1003,IL_000F,índice por equipe,R,599,4,LT+4i,,
+44497,1004,IL_000B,seleção,R,599,4,LT+4i,,
+44497,1004,IL_0012,seleção,R,599,4,T,,
+44497,1005,IL_000B,classificação,R,599,4,LT+4i,,
+44497,1005,IL_0012,classificação,R,599,4,T,,
+44497,1022,IL_0007,teste financeiro,R,599,4,,N+284,FMRTE.GameClasses.Clubs::OffsetClubInformation
+44497,1022,IL_000E,teste financeiro,R,599,4,,F,
+44497,1024,IL_000D,dados financeiros,R,599,4,,F+4,FMRTE.GameClasses.Clubs::OffsetCash
+44497,1024,IL_0024,dados financeiros,R,599,4,,F+68,FMRTE.GameClasses.Clubs::OffsetTransferBudget
+44497,1024,IL_003B,dados financeiros,R,599,4,,F+184,FMRTE.GameClasses.Clubs::OffsetWageBudget
+44497,1024,IL_0052,dados financeiros,R,599,4,,F+64,FMRTE.GameClasses.Clubs::OffsetBudgetRemain
+44497,1024,IL_0069,dados financeiros,R,599,4,,F+192,FMRTE.GameClasses.Clubs::OffsetWageUsed
+44497,1024,IL_0080,dados financeiros,R,597,1,,F+72,FMRTE.GameClasses.Clubs::OffsetAvaiablePercentage
+44497,1053,IL_0034,dados de Club,R,599,4,,N+56,FMRTE.GameClasses.Clubs::OffsetShortName
+44497,1053,IL_0046,dados de Club,R,599,4,,N+40,FMRTE.GameClasses.Clubs::OffsetLongName
+44497,1053,IL_0058,dados de Club,R,599,4,,N+244,FMRTE.GameClasses.Clubs::OffsetAverageAttend
+44497,1053,IL_006A,dados de Club,R,599,4,,N+20,FMRTE.GameClasses.Clubs::OffsetClubID
+44497,1053,IL_007C,dados de Club,R,597,1,,N+235,FMRTE.GameClasses.Clubs::OffsetFacilities
+44497,1053,IL_008E,dados de Club,R,599,4,,N+252,FMRTE.GameClasses.Clubs::OffsetMaximumAttend
+44497,1053,IL_00A0,dados de Club,R,599,4,,N+248,FMRTE.GameClasses.Clubs::OffsetMinimumAttend
+44497,1053,IL_00B2,dados de Club,R,598,2,,N+232,FMRTE.GameClasses.Clubs::OffsetMorale
+44497,1053,IL_00C4,dados de Club,R,597,1,,N+234,FMRTE.GameClasses.Clubs::OffsetProfessionalStatus
+44497,1053,IL_00D6,dados de Club,R,597,1,,N+224,FMRTE.GameClasses.Clubs::OffsetYouthAcademy
+44497,1053,IL_00E8,dados de Club,R,597,1,,N+225,FMRTE.GameClasses.Clubs::OffsetYouthSetup
+44497,1053,IL_00FA,dados de Club,R,599,4,C+220,N+220,FMRTE.GameClasses.Clubs::OffsetClubNationPtr
+44497,1053,IL_0118,dados de Club,R,599,4,,T+108,FMRTE.GameClasses.Teams::OffsetTeamStadiumPtr
+44497,1053,IL_0140,dados de Club,R,599,4,,T+84,FMRTE.GameClasses.Teams::OffsetTeamLeaguePtr
+44497,1053,IL_0157,dados de Club,R,598,2,,T+112,FMRTE.GameClasses.Teams::OffsetTeamReputation
+44497,1053,IL_016E,dados de Club,R,597,1,,T+96,FMRTE.GameClasses.Teams::OffsetTeamLastPosition
+44497,1053,IL_0184,dados de Club,R,597,1,,N+108,FMRTE.GameClasses.Teams::OffsetTeamsTotalTeams
+44497,1053,IL_01A2,dados de Club,R,599,4,,N+104,FMRTE.GameClasses.Teams::OffsetTeamsTeamsListPtr
+44497,1053,IL_01BD,dados de Club,R,599,4,,D(N+104)+4i,
+44497,1056,IL_0011,vetor de filiações,R,597,1,,N+308+4,FMRTE.GameClasses.Clubs::OffsetClubTotalAffs
+44497,1056,IL_001C,vetor de filiações,R,599,4,,N+308,
+44497,1059,IL_0002,filiação,R,599,4,,D(N+308)+4i,
+44497,1059,IL_0019,filiação,R,599,4,,A+0,FMRTE.GameClasses.Clubs::OffsetClubAffMainClubPtr
+44497,1059,IL_0030,filiação,R,599,4,,A+4,FMRTE.GameClasses.Clubs::OffsetClubAffOtherClubPtr
+44497,1059,IL_0047,filiação,R,599,4,,A+12,FMRTE.GameClasses.Clubs::OffsetClubAffFrindshipType
+44497,1059,IL_005E,filiação,R,599,4,,A+44,FMRTE.GameClasses.Clubs::OffsetClubAffAnualPayment
+44497,1059,IL_0075,filiação,R,598,2,,A+16,FMRTE.GameClasses.Clubs::OffsetClubAffBenefitType
+44497,1059,IL_008C,filiação,R,598,2,,A+24,FMRTE.GameClasses.Clubs::OffsetClubAffDataDay
+44497,1059,IL_00A3,filiação,R,598,2,,A+26,FMRTE.GameClasses.Clubs::OffsetClubAffDataYear
+44497,1075,IL_000F,estádio,R,599,4,S+56,,FMRTE.GameClasses.Teams::OffsetStadiumCapacity
+44497,1075,IL_0021,estádio,R,599,4,S+68,,FMRTE.GameClasses.Teams::OffsetStadiumExpCap
+44497,1075,IL_0040,estádio,R,599,4,S+60,,FMRTE.GameClasses.Teams::OffsetStadiumSeating
+44497,1075,IL_0052,estádio,R,599,4,S+64,,FMRTE.GameClasses.Teams::OffsetStadiumUsedCap
+44497,1075,IL_0064,estádio,R,597,1,S+80,,FMRTE.GameClasses.Teams::OffsetStadiumPtichW
+44497,1075,IL_0076,estádio,R,597,1,S+78,,FMRTE.GameClasses.Teams::OffsetStadiumPitchLen
+44497,1076,IL_0012,salvar estádio,W,603,4,S+56,,FMRTE.GameClasses.Teams::OffsetStadiumCapacity
+44497,1076,IL_002A,salvar estádio,W,603,4,S+68,,FMRTE.GameClasses.Teams::OffsetStadiumExpCap
+44497,1076,IL_0042,salvar estádio,W,603,4,S+60,,FMRTE.GameClasses.Teams::OffsetStadiumSeating
+44497,1076,IL_005A,salvar estádio,W,603,4,S+64,,FMRTE.GameClasses.Teams::OffsetStadiumUsedCap
+44497,1076,IL_0072,salvar estádio,W,605,1,S+80,,FMRTE.GameClasses.Teams::OffsetStadiumPtichW
+44497,1076,IL_008A,salvar estádio,W,605,1,S+78,,FMRTE.GameClasses.Teams::OffsetStadiumPitchLen
+44497,1078,IL_0008,jogadores,R,597,1,T+60,,FMRTE.GameClasses.Teams::OffsetTeamsTeamType
+44497,1078,IL_0019,jogadores,R,597,1,T+184,,FMRTE.GameClasses.Teams::OffsetTeamsTeamTotalPlayers
+44497,1078,IL_0036,jogadores,R,599,4,T+180,,FMRTE.GameClasses.Teams::OffsetTeamsPlayerListPtr
+44497,1078,IL_004E,jogadores,R,599,4,D(T+180)+4i,,
+44497,1232,IL_029A,Coach,R,599,4,Q+80,,
+44497,1233,IL_0093,Coach,W,603,4,Q+80,,
+48774,506,IL_0009,lista alternativa,R,599,4,HN+4,,
+48774,506,IL_0014,lista alternativa,R,599,4,HN+8,,
+48774,507,IL_000B,ID por índice,R,599,4,LN+4i,,
+48774,507,IL_0018,ID por índice,R,599,4,N+20,,
+48774,508,IL_000B,ponteiro por índice,R,599,4,LN+4i,,
+48774,510,IL_0007,ID por ponteiro,R,599,4,N+20,,
+48774,511,IL_000B,nome por índice,R,599,4,LN+4i,,
+48774,512,IL_0001,texto nacional,R,599,4,X,,
+48774,512,IL_000C,texto nacional,R,599,4,D(X)+8,,
+48774,512,IL_0013,texto nacional,R,594,texto,D(D(X)+8),,
+48774,519,IL_001D,carga nacional,R,599,4,T+108,,
+48774,519,IL_003E,carga nacional,R,597,1,N+108,,
+48774,519,IL_0054,carga nacional,R,599,4,N+104,,
+48774,519,IL_006F,carga nacional,R,599,4,D(N+104)+4j,,
+48774,540,IL_000F,dados nacionais,R,597,1,N+244,,FMRTE.GameClasses.Nations::OffsetNationDevelopment
+48774,540,IL_0021,dados nacionais,R,597,1,N+249,,FMRTE.GameClasses.Nations::OffsetNationEconomicFactor
+48774,540,IL_0033,dados nacionais,R,597,1,N+245,,FMRTE.GameClasses.Nations::OffsetNationEUMember
+48774,540,IL_0045,dados nacionais,R,599,4,N+20,,FMRTE.GameClasses.Nations::OffsetNationID
+48774,540,IL_0057,dados nacionais,R,597,1,N+246,,FMRTE.GameClasses.Nations::OffsetNationImportance
+48774,540,IL_0069,dados nacionais,R,597,1,N+247,,FMRTE.GameClasses.Nations::OffsetNationLeagueStandard
+48774,540,IL_008D,dados nacionais,R,598,2,N+268,,FMRTE.GameClasses.Nations::OffsetNationRep
+48774,541,IL_0012,salvar país,W,605,1,N+244,,FMRTE.GameClasses.Nations::OffsetNationDevelopment
+48774,541,IL_002A,salvar país,W,605,1,N+249,,FMRTE.GameClasses.Nations::OffsetNationEconomicFactor
+48774,541,IL_0042,salvar país,W,605,1,N+245,,FMRTE.GameClasses.Nations::OffsetNationEUMember
+48774,541,IL_005A,salvar país,W,605,1,N+246,,FMRTE.GameClasses.Nations::OffsetNationImportance
+48774,541,IL_0072,salvar país,W,605,1,N+247,,FMRTE.GameClasses.Nations::OffsetNationLeagueStandard
+48774,541,IL_008A,salvar país,W,604,2,N+268,,FMRTE.GameClasses.Nations::OffsetNationRep
+48774,607,IL_0019,varredura Teams,R,599,4,hit+4,,
+48774,607,IL_0022,varredura Teams,R,599,4,D(hit+4),,
+48774,610,IL_0019,varredura alternativa,R,599,4,hitN+4,,
+48774,610,IL_0022,varredura alternativa,R,599,4,D(hitN+4),,
+48774,747,IL_0206,Player,R,599,4,P híbrido+80,,
+48774,747,IL_0250,Player,R,599,4,P comum+316,,
+48774,749,IL_012E,Player,W,603,4,P comum ou híbrido+316,,
+48774,787,IL_0001,filtro do elenco,R,599,4,P,,
+48774,975,IL_0007,país do clube,R,599,4,C+220,,FMRTE.GameClasses.Clubs::OffsetClubNationPtr
+48774,977,IL_000B,nome longo,R,599,4,LT+4i,,
+48774,977,IL_0018,nome longo,R,599,4,T+56,,FMRTE.GameClasses.Teams::OffsetClubPtr
+48774,978,IL_000B,nome curto,R,599,4,LT+4i,,
+48774,978,IL_0018,nome curto,R,599,4,T+56,,FMRTE.GameClasses.Teams::OffsetClubPtr
+48774,980,IL_0001,texto compartilhado,R,599,4,X,,
+48774,980,IL_000C,texto compartilhado,R,599,4,D(X)+8,,
+48774,980,IL_0013,texto compartilhado,R,594,texto,D(D(X)+8),,
+48774,995,IL_0009,lista Teams,R,599,4,H+4,,
+48774,995,IL_0014,lista Teams,R,599,4,H+8,,
+48774,997,IL_000B,ID de equipe,R,599,4,LT+4i,,
+48774,997,IL_0018,ID de equipe,R,599,4,T+20,,FMRTE.GameClasses.Clubs::OffsetClubID
+48774,999,IL_000B,ponteiro de equipe,R,599,4,LT+4i,,
+48774,1000,IL_000A,entidade de equipe,R,599,4,T+56,,FMRTE.GameClasses.Teams::OffsetClubPtr
+48774,1001,IL_0007,nome da entidade,R,599,4,T+56,,FMRTE.GameClasses.Teams::OffsetClubPtr
+48774,1002,IL_000F,índice por entidade,R,599,4,LT+4i,,
+48774,1002,IL_001C,índice por entidade,R,599,4,T+56,,FMRTE.GameClasses.Teams::OffsetClubPtr
+48774,1003,IL_000F,índice por equipe,R,599,4,LT+4i,,
+48774,1004,IL_000B,seleção,R,599,4,LT+4i,,
+48774,1004,IL_0012,seleção,R,599,4,T,,
+48774,1005,IL_000B,classificação,R,599,4,LT+4i,,
+48774,1005,IL_0012,classificação,R,599,4,T,,
+48774,1022,IL_0007,teste financeiro,R,599,4,,N+284,FMRTE.GameClasses.Clubs::OffsetClubInformation
+48774,1022,IL_000E,teste financeiro,R,599,4,,F,
+48774,1024,IL_000D,dados financeiros,R,599,4,,F+4,FMRTE.GameClasses.Clubs::OffsetCash
+48774,1024,IL_0024,dados financeiros,R,599,4,,F+68,FMRTE.GameClasses.Clubs::OffsetTransferBudget
+48774,1024,IL_003B,dados financeiros,R,599,4,,F+184,FMRTE.GameClasses.Clubs::OffsetWageBudget
+48774,1024,IL_0052,dados financeiros,R,599,4,,F+64,FMRTE.GameClasses.Clubs::OffsetBudgetRemain
+48774,1024,IL_0069,dados financeiros,R,599,4,,F+192,FMRTE.GameClasses.Clubs::OffsetWageUsed
+48774,1024,IL_0080,dados financeiros,R,597,1,,F+72,FMRTE.GameClasses.Clubs::OffsetAvaiablePercentage
+48774,1053,IL_0034,dados de Club,R,599,4,,N+56,FMRTE.GameClasses.Clubs::OffsetShortName
+48774,1053,IL_0046,dados de Club,R,599,4,,N+40,FMRTE.GameClasses.Clubs::OffsetLongName
+48774,1053,IL_0058,dados de Club,R,599,4,,N+244,FMRTE.GameClasses.Clubs::OffsetAverageAttend
+48774,1053,IL_006A,dados de Club,R,599,4,,N+20,FMRTE.GameClasses.Clubs::OffsetClubID
+48774,1053,IL_007C,dados de Club,R,597,1,,N+235,FMRTE.GameClasses.Clubs::OffsetFacilities
+48774,1053,IL_008E,dados de Club,R,599,4,,N+252,FMRTE.GameClasses.Clubs::OffsetMaximumAttend
+48774,1053,IL_00A0,dados de Club,R,599,4,,N+248,FMRTE.GameClasses.Clubs::OffsetMinimumAttend
+48774,1053,IL_00B2,dados de Club,R,598,2,,N+232,FMRTE.GameClasses.Clubs::OffsetMorale
+48774,1053,IL_00C4,dados de Club,R,597,1,,N+234,FMRTE.GameClasses.Clubs::OffsetProfessionalStatus
+48774,1053,IL_00D6,dados de Club,R,597,1,,N+224,FMRTE.GameClasses.Clubs::OffsetYouthAcademy
+48774,1053,IL_00E8,dados de Club,R,597,1,,N+225,FMRTE.GameClasses.Clubs::OffsetYouthSetup
+48774,1053,IL_00FA,dados de Club,R,599,4,C+220,N+220,FMRTE.GameClasses.Clubs::OffsetClubNationPtr
+48774,1053,IL_0118,dados de Club,R,599,4,,T+108,FMRTE.GameClasses.Teams::OffsetTeamStadiumPtr
+48774,1053,IL_0140,dados de Club,R,599,4,,T+84,FMRTE.GameClasses.Teams::OffsetTeamLeaguePtr
+48774,1053,IL_0157,dados de Club,R,598,2,,T+112,FMRTE.GameClasses.Teams::OffsetTeamReputation
+48774,1053,IL_016E,dados de Club,R,597,1,,T+96,FMRTE.GameClasses.Teams::OffsetTeamLastPosition
+48774,1053,IL_0184,dados de Club,R,597,1,,N+108,FMRTE.GameClasses.Teams::OffsetTeamsTotalTeams
+48774,1053,IL_01A2,dados de Club,R,599,4,,N+104,FMRTE.GameClasses.Teams::OffsetTeamsTeamsListPtr
+48774,1053,IL_01BD,dados de Club,R,599,4,,D(N+104)+4i,
+48774,1056,IL_0011,vetor de filiações,R,597,1,,N+308+4,FMRTE.GameClasses.Clubs::OffsetClubTotalAffs
+48774,1056,IL_001C,vetor de filiações,R,599,4,,N+308,
+48774,1059,IL_0002,filiação,R,599,4,,D(N+308)+4i,
+48774,1059,IL_0019,filiação,R,599,4,,A+0,FMRTE.GameClasses.Clubs::OffsetClubAffMainClubPtr
+48774,1059,IL_0030,filiação,R,599,4,,A+4,FMRTE.GameClasses.Clubs::OffsetClubAffOtherClubPtr
+48774,1059,IL_0047,filiação,R,599,4,,A+12,FMRTE.GameClasses.Clubs::OffsetClubAffFrindshipType
+48774,1059,IL_005E,filiação,R,599,4,,A+44,FMRTE.GameClasses.Clubs::OffsetClubAffAnualPayment
+48774,1059,IL_0075,filiação,R,598,2,,A+16,FMRTE.GameClasses.Clubs::OffsetClubAffBenefitType
+48774,1059,IL_008C,filiação,R,598,2,,A+24,FMRTE.GameClasses.Clubs::OffsetClubAffDataDay
+48774,1059,IL_00A3,filiação,R,598,2,,A+26,FMRTE.GameClasses.Clubs::OffsetClubAffDataYear
+48774,1075,IL_000F,estádio,R,599,4,S+56,,FMRTE.GameClasses.Teams::OffsetStadiumCapacity
+48774,1075,IL_0021,estádio,R,599,4,S+68,,FMRTE.GameClasses.Teams::OffsetStadiumExpCap
+48774,1075,IL_0040,estádio,R,599,4,S+60,,FMRTE.GameClasses.Teams::OffsetStadiumSeating
+48774,1075,IL_0052,estádio,R,599,4,S+64,,FMRTE.GameClasses.Teams::OffsetStadiumUsedCap
+48774,1075,IL_0064,estádio,R,597,1,S+80,,FMRTE.GameClasses.Teams::OffsetStadiumPtichW
+48774,1075,IL_0076,estádio,R,597,1,S+78,,FMRTE.GameClasses.Teams::OffsetStadiumPitchLen
+48774,1076,IL_0012,salvar estádio,W,603,4,S+56,,FMRTE.GameClasses.Teams::OffsetStadiumCapacity
+48774,1076,IL_002A,salvar estádio,W,603,4,S+68,,FMRTE.GameClasses.Teams::OffsetStadiumExpCap
+48774,1076,IL_0042,salvar estádio,W,603,4,S+60,,FMRTE.GameClasses.Teams::OffsetStadiumSeating
+48774,1076,IL_005A,salvar estádio,W,603,4,S+64,,FMRTE.GameClasses.Teams::OffsetStadiumUsedCap
+48774,1076,IL_0072,salvar estádio,W,605,1,S+80,,FMRTE.GameClasses.Teams::OffsetStadiumPtichW
+48774,1076,IL_008A,salvar estádio,W,605,1,S+78,,FMRTE.GameClasses.Teams::OffsetStadiumPitchLen
+48774,1078,IL_0008,jogadores,R,597,1,T+60,,FMRTE.GameClasses.Teams::OffsetTeamsTeamType
+48774,1078,IL_0019,jogadores,R,597,1,T+184,,FMRTE.GameClasses.Teams::OffsetTeamsTeamTotalPlayers
+48774,1078,IL_0036,jogadores,R,599,4,T+180,,FMRTE.GameClasses.Teams::OffsetTeamsPlayerListPtr
+48774,1078,IL_004E,jogadores,R,599,4,D(T+180)+4i,,
+48774,1232,IL_029A,Coach,R,599,4,Q+80,,
+48774,1233,IL_0093,Coach,W,603,4,Q+80,,
+52395,506,IL_0009,lista alternativa,R,599,4,HN+4,,
+52395,506,IL_0014,lista alternativa,R,599,4,HN+8,,
+52395,507,IL_000B,ID por índice,R,599,4,LN+4i,,
+52395,507,IL_0018,ID por índice,R,599,4,N+20,,
+52395,508,IL_000B,ponteiro por índice,R,599,4,LN+4i,,
+52395,510,IL_0007,ID por ponteiro,R,599,4,N+20,,
+52395,511,IL_000B,nome por índice,R,599,4,LN+4i,,
+52395,512,IL_0001,texto nacional,R,599,4,X,,
+52395,512,IL_000C,texto nacional,R,599,4,D(X)+8,,
+52395,512,IL_0013,texto nacional,R,594,texto,D(D(X)+8),,
+52395,519,IL_001D,carga nacional,R,599,4,T+108,,
+52395,519,IL_003E,carga nacional,R,597,1,N+108,,
+52395,519,IL_0054,carga nacional,R,599,4,N+104,,
+52395,519,IL_006F,carga nacional,R,599,4,D(N+104)+4j,,
+52395,540,IL_000F,dados nacionais,R,597,1,N+244,,FMRTE.GameClasses.Nations::OffsetNationDevelopment
+52395,540,IL_0021,dados nacionais,R,597,1,N+249,,FMRTE.GameClasses.Nations::OffsetNationEconomicFactor
+52395,540,IL_0033,dados nacionais,R,597,1,N+245,,FMRTE.GameClasses.Nations::OffsetNationEUMember
+52395,540,IL_0045,dados nacionais,R,599,4,N+20,,FMRTE.GameClasses.Nations::OffsetNationID
+52395,540,IL_0057,dados nacionais,R,597,1,N+246,,FMRTE.GameClasses.Nations::OffsetNationImportance
+52395,540,IL_0069,dados nacionais,R,597,1,N+247,,FMRTE.GameClasses.Nations::OffsetNationLeagueStandard
+52395,540,IL_008D,dados nacionais,R,598,2,N+268,,FMRTE.GameClasses.Nations::OffsetNationRep
+52395,541,IL_0012,salvar país,W,605,1,N+244,,FMRTE.GameClasses.Nations::OffsetNationDevelopment
+52395,541,IL_002A,salvar país,W,605,1,N+249,,FMRTE.GameClasses.Nations::OffsetNationEconomicFactor
+52395,541,IL_0042,salvar país,W,605,1,N+245,,FMRTE.GameClasses.Nations::OffsetNationEUMember
+52395,541,IL_005A,salvar país,W,605,1,N+246,,FMRTE.GameClasses.Nations::OffsetNationImportance
+52395,541,IL_0072,salvar país,W,605,1,N+247,,FMRTE.GameClasses.Nations::OffsetNationLeagueStandard
+52395,541,IL_008A,salvar país,W,604,2,N+268,,FMRTE.GameClasses.Nations::OffsetNationRep
+52395,607,IL_0019,varredura Teams,R,599,4,hit+4,,
+52395,607,IL_0022,varredura Teams,R,599,4,D(hit+4),,
+52395,610,IL_0019,varredura alternativa,R,599,4,hitN+4,,
+52395,610,IL_0022,varredura alternativa,R,599,4,D(hitN+4),,
+52395,747,IL_0206,Player,R,599,4,P híbrido+80,,
+52395,747,IL_0250,Player,R,599,4,P comum+316,,
+52395,749,IL_012E,Player,W,603,4,P comum ou híbrido+316,,
+52395,787,IL_0001,filtro do elenco,R,599,4,P,,
+52395,975,IL_0007,país do clube,R,599,4,C+220,,FMRTE.GameClasses.Clubs::OffsetClubNationPtr
+52395,977,IL_000B,nome longo,R,599,4,LT+4i,,
+52395,977,IL_0018,nome longo,R,599,4,T+56,,FMRTE.GameClasses.Teams::OffsetClubPtr
+52395,978,IL_000B,nome curto,R,599,4,LT+4i,,
+52395,978,IL_0018,nome curto,R,599,4,T+56,,FMRTE.GameClasses.Teams::OffsetClubPtr
+52395,980,IL_0001,texto compartilhado,R,599,4,X,,
+52395,980,IL_000C,texto compartilhado,R,599,4,D(X)+8,,
+52395,980,IL_0013,texto compartilhado,R,594,texto,D(D(X)+8),,
+52395,995,IL_0009,lista Teams,R,599,4,H+4,,
+52395,995,IL_0014,lista Teams,R,599,4,H+8,,
+52395,997,IL_000B,ID de equipe,R,599,4,LT+4i,,
+52395,997,IL_0018,ID de equipe,R,599,4,T+20,,FMRTE.GameClasses.Clubs::OffsetClubID
+52395,999,IL_000B,ponteiro de equipe,R,599,4,LT+4i,,
+52395,1000,IL_000A,entidade de equipe,R,599,4,T+56,,FMRTE.GameClasses.Teams::OffsetClubPtr
+52395,1001,IL_0007,nome da entidade,R,599,4,T+56,,FMRTE.GameClasses.Teams::OffsetClubPtr
+52395,1002,IL_000F,índice por entidade,R,599,4,LT+4i,,
+52395,1002,IL_001C,índice por entidade,R,599,4,T+56,,FMRTE.GameClasses.Teams::OffsetClubPtr
+52395,1003,IL_000F,índice por equipe,R,599,4,LT+4i,,
+52395,1004,IL_000B,seleção,R,599,4,LT+4i,,
+52395,1004,IL_0012,seleção,R,599,4,T,,
+52395,1005,IL_000B,classificação,R,599,4,LT+4i,,
+52395,1005,IL_0012,classificação,R,599,4,T,,
+52395,1022,IL_0007,teste financeiro,R,599,4,,N+284,FMRTE.GameClasses.Clubs::OffsetClubInformation
+52395,1022,IL_000E,teste financeiro,R,599,4,,F,
+52395,1024,IL_000D,dados financeiros,R,599,4,,F+4,FMRTE.GameClasses.Clubs::OffsetCash
+52395,1024,IL_0024,dados financeiros,R,599,4,,F+68,FMRTE.GameClasses.Clubs::OffsetTransferBudget
+52395,1024,IL_003B,dados financeiros,R,599,4,,F+184,FMRTE.GameClasses.Clubs::OffsetWageBudget
+52395,1024,IL_0052,dados financeiros,R,599,4,,F+64,FMRTE.GameClasses.Clubs::OffsetBudgetRemain
+52395,1024,IL_0069,dados financeiros,R,599,4,,F+192,FMRTE.GameClasses.Clubs::OffsetWageUsed
+52395,1024,IL_0080,dados financeiros,R,597,1,,F+72,FMRTE.GameClasses.Clubs::OffsetAvaiablePercentage
+52395,1053,IL_0034,dados de Club,R,599,4,,N+56,FMRTE.GameClasses.Clubs::OffsetShortName
+52395,1053,IL_0046,dados de Club,R,599,4,,N+40,FMRTE.GameClasses.Clubs::OffsetLongName
+52395,1053,IL_0058,dados de Club,R,599,4,,N+244,FMRTE.GameClasses.Clubs::OffsetAverageAttend
+52395,1053,IL_006A,dados de Club,R,599,4,,N+20,FMRTE.GameClasses.Clubs::OffsetClubID
+52395,1053,IL_007C,dados de Club,R,597,1,,N+235,FMRTE.GameClasses.Clubs::OffsetFacilities
+52395,1053,IL_008E,dados de Club,R,599,4,,N+252,FMRTE.GameClasses.Clubs::OffsetMaximumAttend
+52395,1053,IL_00A0,dados de Club,R,599,4,,N+248,FMRTE.GameClasses.Clubs::OffsetMinimumAttend
+52395,1053,IL_00B2,dados de Club,R,598,2,,N+232,FMRTE.GameClasses.Clubs::OffsetMorale
+52395,1053,IL_00C4,dados de Club,R,597,1,,N+234,FMRTE.GameClasses.Clubs::OffsetProfessionalStatus
+52395,1053,IL_00D6,dados de Club,R,597,1,,N+224,FMRTE.GameClasses.Clubs::OffsetYouthAcademy
+52395,1053,IL_00E8,dados de Club,R,597,1,,N+225,FMRTE.GameClasses.Clubs::OffsetYouthSetup
+52395,1053,IL_00FA,dados de Club,R,599,4,C+220,N+220,FMRTE.GameClasses.Clubs::OffsetClubNationPtr
+52395,1053,IL_0118,dados de Club,R,599,4,,T+108,FMRTE.GameClasses.Teams::OffsetTeamStadiumPtr
+52395,1053,IL_0140,dados de Club,R,599,4,,T+84,FMRTE.GameClasses.Teams::OffsetTeamLeaguePtr
+52395,1053,IL_0157,dados de Club,R,598,2,,T+112,FMRTE.GameClasses.Teams::OffsetTeamReputation
+52395,1053,IL_016E,dados de Club,R,597,1,,T+96,FMRTE.GameClasses.Teams::OffsetTeamLastPosition
+52395,1053,IL_0184,dados de Club,R,597,1,,N+108,FMRTE.GameClasses.Teams::OffsetTeamsTotalTeams
+52395,1053,IL_01A2,dados de Club,R,599,4,,N+104,FMRTE.GameClasses.Teams::OffsetTeamsTeamsListPtr
+52395,1053,IL_01BD,dados de Club,R,599,4,,D(N+104)+4i,
+52395,1056,IL_0011,vetor de filiações,R,597,1,,N+308+4,FMRTE.GameClasses.Clubs::OffsetClubTotalAffs
+52395,1056,IL_001C,vetor de filiações,R,599,4,,N+308,
+52395,1059,IL_0002,filiação,R,599,4,,D(N+308)+4i,
+52395,1059,IL_0019,filiação,R,599,4,,A+0,FMRTE.GameClasses.Clubs::OffsetClubAffMainClubPtr
+52395,1059,IL_0030,filiação,R,599,4,,A+4,FMRTE.GameClasses.Clubs::OffsetClubAffOtherClubPtr
+52395,1059,IL_0047,filiação,R,599,4,,A+12,FMRTE.GameClasses.Clubs::OffsetClubAffFrindshipType
+52395,1059,IL_005E,filiação,R,599,4,,A+44,FMRTE.GameClasses.Clubs::OffsetClubAffAnualPayment
+52395,1059,IL_0075,filiação,R,598,2,,A+16,FMRTE.GameClasses.Clubs::OffsetClubAffBenefitType
+52395,1059,IL_008C,filiação,R,598,2,,A+24,FMRTE.GameClasses.Clubs::OffsetClubAffDataDay
+52395,1059,IL_00A3,filiação,R,598,2,,A+26,FMRTE.GameClasses.Clubs::OffsetClubAffDataYear
+52395,1075,IL_000F,estádio,R,599,4,S+56,,FMRTE.GameClasses.Teams::OffsetStadiumCapacity
+52395,1075,IL_0021,estádio,R,599,4,S+68,,FMRTE.GameClasses.Teams::OffsetStadiumExpCap
+52395,1075,IL_0040,estádio,R,599,4,S+60,,FMRTE.GameClasses.Teams::OffsetStadiumSeating
+52395,1075,IL_0052,estádio,R,599,4,S+64,,FMRTE.GameClasses.Teams::OffsetStadiumUsedCap
+52395,1075,IL_0064,estádio,R,597,1,S+80,,FMRTE.GameClasses.Teams::OffsetStadiumPtichW
+52395,1075,IL_0076,estádio,R,597,1,S+78,,FMRTE.GameClasses.Teams::OffsetStadiumPitchLen
+52395,1076,IL_0012,salvar estádio,W,603,4,S+56,,FMRTE.GameClasses.Teams::OffsetStadiumCapacity
+52395,1076,IL_002A,salvar estádio,W,603,4,S+68,,FMRTE.GameClasses.Teams::OffsetStadiumExpCap
+52395,1076,IL_0042,salvar estádio,W,603,4,S+60,,FMRTE.GameClasses.Teams::OffsetStadiumSeating
+52395,1076,IL_005A,salvar estádio,W,603,4,S+64,,FMRTE.GameClasses.Teams::OffsetStadiumUsedCap
+52395,1076,IL_0072,salvar estádio,W,605,1,S+80,,FMRTE.GameClasses.Teams::OffsetStadiumPtichW
+52395,1076,IL_008A,salvar estádio,W,605,1,S+78,,FMRTE.GameClasses.Teams::OffsetStadiumPitchLen
+52395,1078,IL_0008,jogadores,R,597,1,T+60,,FMRTE.GameClasses.Teams::OffsetTeamsTeamType
+52395,1078,IL_0019,jogadores,R,597,1,T+184,,FMRTE.GameClasses.Teams::OffsetTeamsTeamTotalPlayers
+52395,1078,IL_0036,jogadores,R,599,4,T+180,,FMRTE.GameClasses.Teams::OffsetTeamsPlayerListPtr
+52395,1078,IL_004E,jogadores,R,599,4,D(T+180)+4i,,
+52395,1232,IL_029A,Coach,R,599,4,Q+80,,
+52395,1233,IL_0093,Coach,W,603,4,Q+80,,
+52512,506,IL_0009,lista alternativa,R,599,4,HN+4,,
+52512,506,IL_0014,lista alternativa,R,599,4,HN+8,,
+52512,507,IL_000B,ID por índice,R,599,4,LN+4i,,
+52512,507,IL_0018,ID por índice,R,599,4,N+20,,
+52512,508,IL_000B,ponteiro por índice,R,599,4,LN+4i,,
+52512,510,IL_0007,ID por ponteiro,R,599,4,N+20,,
+52512,511,IL_000B,nome por índice,R,599,4,LN+4i,,
+52512,512,IL_0001,texto nacional,R,599,4,X,,
+52512,512,IL_000C,texto nacional,R,599,4,D(X)+8,,
+52512,512,IL_0013,texto nacional,R,594,texto,D(D(X)+8),,
+52512,519,IL_001D,carga nacional,R,599,4,T+108,,
+52512,519,IL_003E,carga nacional,R,597,1,N+108,,
+52512,519,IL_0054,carga nacional,R,599,4,N+104,,
+52512,519,IL_006F,carga nacional,R,599,4,D(N+104)+4j,,
+52512,540,IL_000F,dados nacionais,R,597,1,N+244,,FMRTE.GameClasses.Nations::OffsetNationDevelopment
+52512,540,IL_0021,dados nacionais,R,597,1,N+249,,FMRTE.GameClasses.Nations::OffsetNationEconomicFactor
+52512,540,IL_0033,dados nacionais,R,597,1,N+245,,FMRTE.GameClasses.Nations::OffsetNationEUMember
+52512,540,IL_0045,dados nacionais,R,599,4,N+20,,FMRTE.GameClasses.Nations::OffsetNationID
+52512,540,IL_0057,dados nacionais,R,597,1,N+246,,FMRTE.GameClasses.Nations::OffsetNationImportance
+52512,540,IL_0069,dados nacionais,R,597,1,N+247,,FMRTE.GameClasses.Nations::OffsetNationLeagueStandard
+52512,540,IL_008D,dados nacionais,R,598,2,N+268,,FMRTE.GameClasses.Nations::OffsetNationRep
+52512,541,IL_0012,salvar país,W,605,1,N+244,,FMRTE.GameClasses.Nations::OffsetNationDevelopment
+52512,541,IL_002A,salvar país,W,605,1,N+249,,FMRTE.GameClasses.Nations::OffsetNationEconomicFactor
+52512,541,IL_0042,salvar país,W,605,1,N+245,,FMRTE.GameClasses.Nations::OffsetNationEUMember
+52512,541,IL_005A,salvar país,W,605,1,N+246,,FMRTE.GameClasses.Nations::OffsetNationImportance
+52512,541,IL_0072,salvar país,W,605,1,N+247,,FMRTE.GameClasses.Nations::OffsetNationLeagueStandard
+52512,541,IL_008A,salvar país,W,604,2,N+268,,FMRTE.GameClasses.Nations::OffsetNationRep
+52512,607,IL_0019,varredura Teams,R,599,4,hit+4,,
+52512,607,IL_0022,varredura Teams,R,599,4,D(hit+4),,
+52512,610,IL_0019,varredura alternativa,R,599,4,hitN+4,,
+52512,610,IL_0022,varredura alternativa,R,599,4,D(hitN+4),,
+52512,747,IL_0206,Player,R,599,4,P híbrido+80,,
+52512,747,IL_0250,Player,R,599,4,P comum+316,,
+52512,749,IL_012E,Player,W,603,4,P comum ou híbrido+316,,
+52512,787,IL_0001,filtro do elenco,R,599,4,P,,
+52512,975,IL_0007,país do clube,R,599,4,C+220,,FMRTE.GameClasses.Clubs::OffsetClubNationPtr
+52512,977,IL_000B,nome longo,R,599,4,LT+4i,,
+52512,977,IL_0018,nome longo,R,599,4,T+56,,FMRTE.GameClasses.Teams::OffsetClubPtr
+52512,978,IL_000B,nome curto,R,599,4,LT+4i,,
+52512,978,IL_0018,nome curto,R,599,4,T+56,,FMRTE.GameClasses.Teams::OffsetClubPtr
+52512,980,IL_0001,texto compartilhado,R,599,4,X,,
+52512,980,IL_000C,texto compartilhado,R,599,4,D(X)+8,,
+52512,980,IL_0013,texto compartilhado,R,594,texto,D(D(X)+8),,
+52512,995,IL_0009,lista Teams,R,599,4,H+4,,
+52512,995,IL_0014,lista Teams,R,599,4,H+8,,
+52512,997,IL_000B,ID de equipe,R,599,4,LT+4i,,
+52512,997,IL_0018,ID de equipe,R,599,4,T+20,,FMRTE.GameClasses.Clubs::OffsetClubID
+52512,999,IL_000B,ponteiro de equipe,R,599,4,LT+4i,,
+52512,1000,IL_000A,entidade de equipe,R,599,4,T+56,,FMRTE.GameClasses.Teams::OffsetClubPtr
+52512,1001,IL_0007,nome da entidade,R,599,4,T+56,,FMRTE.GameClasses.Teams::OffsetClubPtr
+52512,1002,IL_000F,índice por entidade,R,599,4,LT+4i,,
+52512,1002,IL_001C,índice por entidade,R,599,4,T+56,,FMRTE.GameClasses.Teams::OffsetClubPtr
+52512,1003,IL_000F,índice por equipe,R,599,4,LT+4i,,
+52512,1004,IL_000B,seleção,R,599,4,LT+4i,,
+52512,1004,IL_0012,seleção,R,599,4,T,,
+52512,1005,IL_000B,classificação,R,599,4,LT+4i,,
+52512,1005,IL_0012,classificação,R,599,4,T,,
+52512,1022,IL_0007,teste financeiro,R,599,4,,N+284,FMRTE.GameClasses.Clubs::OffsetClubInformation
+52512,1022,IL_000E,teste financeiro,R,599,4,,F,
+52512,1024,IL_000D,dados financeiros,R,599,4,,F+4,FMRTE.GameClasses.Clubs::OffsetCash
+52512,1024,IL_0024,dados financeiros,R,599,4,,F+68,FMRTE.GameClasses.Clubs::OffsetTransferBudget
+52512,1024,IL_003B,dados financeiros,R,599,4,,F+184,FMRTE.GameClasses.Clubs::OffsetWageBudget
+52512,1024,IL_0052,dados financeiros,R,599,4,,F+64,FMRTE.GameClasses.Clubs::OffsetBudgetRemain
+52512,1024,IL_0069,dados financeiros,R,599,4,,F+192,FMRTE.GameClasses.Clubs::OffsetWageUsed
+52512,1024,IL_0080,dados financeiros,R,597,1,,F+72,FMRTE.GameClasses.Clubs::OffsetAvaiablePercentage
+52512,1053,IL_0034,dados de Club,R,599,4,,N+56,FMRTE.GameClasses.Clubs::OffsetShortName
+52512,1053,IL_0046,dados de Club,R,599,4,,N+40,FMRTE.GameClasses.Clubs::OffsetLongName
+52512,1053,IL_0058,dados de Club,R,599,4,,N+244,FMRTE.GameClasses.Clubs::OffsetAverageAttend
+52512,1053,IL_006A,dados de Club,R,599,4,,N+20,FMRTE.GameClasses.Clubs::OffsetClubID
+52512,1053,IL_007C,dados de Club,R,597,1,,N+235,FMRTE.GameClasses.Clubs::OffsetFacilities
+52512,1053,IL_008E,dados de Club,R,599,4,,N+252,FMRTE.GameClasses.Clubs::OffsetMaximumAttend
+52512,1053,IL_00A0,dados de Club,R,599,4,,N+248,FMRTE.GameClasses.Clubs::OffsetMinimumAttend
+52512,1053,IL_00B2,dados de Club,R,598,2,,N+232,FMRTE.GameClasses.Clubs::OffsetMorale
+52512,1053,IL_00C4,dados de Club,R,597,1,,N+234,FMRTE.GameClasses.Clubs::OffsetProfessionalStatus
+52512,1053,IL_00D6,dados de Club,R,597,1,,N+224,FMRTE.GameClasses.Clubs::OffsetYouthAcademy
+52512,1053,IL_00E8,dados de Club,R,597,1,,N+225,FMRTE.GameClasses.Clubs::OffsetYouthSetup
+52512,1053,IL_00FA,dados de Club,R,599,4,C+220,N+220,FMRTE.GameClasses.Clubs::OffsetClubNationPtr
+52512,1053,IL_0118,dados de Club,R,599,4,,T+108,FMRTE.GameClasses.Teams::OffsetTeamStadiumPtr
+52512,1053,IL_0140,dados de Club,R,599,4,,T+84,FMRTE.GameClasses.Teams::OffsetTeamLeaguePtr
+52512,1053,IL_0157,dados de Club,R,598,2,,T+112,FMRTE.GameClasses.Teams::OffsetTeamReputation
+52512,1053,IL_016E,dados de Club,R,597,1,,T+96,FMRTE.GameClasses.Teams::OffsetTeamLastPosition
+52512,1053,IL_0184,dados de Club,R,597,1,,N+108,FMRTE.GameClasses.Teams::OffsetTeamsTotalTeams
+52512,1053,IL_01A2,dados de Club,R,599,4,,N+104,FMRTE.GameClasses.Teams::OffsetTeamsTeamsListPtr
+52512,1053,IL_01BD,dados de Club,R,599,4,,D(N+104)+4i,
+52512,1056,IL_0011,vetor de filiações,R,597,1,,N+308+4,FMRTE.GameClasses.Clubs::OffsetClubTotalAffs
+52512,1056,IL_001C,vetor de filiações,R,599,4,,N+308,
+52512,1059,IL_0002,filiação,R,599,4,,D(N+308)+4i,
+52512,1059,IL_0019,filiação,R,599,4,,A+0,FMRTE.GameClasses.Clubs::OffsetClubAffMainClubPtr
+52512,1059,IL_0030,filiação,R,599,4,,A+4,FMRTE.GameClasses.Clubs::OffsetClubAffOtherClubPtr
+52512,1059,IL_0047,filiação,R,599,4,,A+12,FMRTE.GameClasses.Clubs::OffsetClubAffFrindshipType
+52512,1059,IL_005E,filiação,R,599,4,,A+44,FMRTE.GameClasses.Clubs::OffsetClubAffAnualPayment
+52512,1059,IL_0075,filiação,R,598,2,,A+16,FMRTE.GameClasses.Clubs::OffsetClubAffBenefitType
+52512,1059,IL_008C,filiação,R,598,2,,A+24,FMRTE.GameClasses.Clubs::OffsetClubAffDataDay
+52512,1059,IL_00A3,filiação,R,598,2,,A+26,FMRTE.GameClasses.Clubs::OffsetClubAffDataYear
+52512,1075,IL_000F,estádio,R,599,4,S+56,,FMRTE.GameClasses.Teams::OffsetStadiumCapacity
+52512,1075,IL_0021,estádio,R,599,4,S+68,,FMRTE.GameClasses.Teams::OffsetStadiumExpCap
+52512,1075,IL_0040,estádio,R,599,4,S+60,,FMRTE.GameClasses.Teams::OffsetStadiumSeating
+52512,1075,IL_0052,estádio,R,599,4,S+64,,FMRTE.GameClasses.Teams::OffsetStadiumUsedCap
+52512,1075,IL_0064,estádio,R,597,1,S+80,,FMRTE.GameClasses.Teams::OffsetStadiumPtichW
+52512,1075,IL_0076,estádio,R,597,1,S+78,,FMRTE.GameClasses.Teams::OffsetStadiumPitchLen
+52512,1076,IL_0012,salvar estádio,W,603,4,S+56,,FMRTE.GameClasses.Teams::OffsetStadiumCapacity
+52512,1076,IL_002A,salvar estádio,W,603,4,S+68,,FMRTE.GameClasses.Teams::OffsetStadiumExpCap
+52512,1076,IL_0042,salvar estádio,W,603,4,S+60,,FMRTE.GameClasses.Teams::OffsetStadiumSeating
+52512,1076,IL_005A,salvar estádio,W,603,4,S+64,,FMRTE.GameClasses.Teams::OffsetStadiumUsedCap
+52512,1076,IL_0072,salvar estádio,W,605,1,S+80,,FMRTE.GameClasses.Teams::OffsetStadiumPtichW
+52512,1076,IL_008A,salvar estádio,W,605,1,S+78,,FMRTE.GameClasses.Teams::OffsetStadiumPitchLen
+52512,1078,IL_0008,jogadores,R,597,1,T+60,,FMRTE.GameClasses.Teams::OffsetTeamsTeamType
+52512,1078,IL_0019,jogadores,R,597,1,T+184,,FMRTE.GameClasses.Teams::OffsetTeamsTeamTotalPlayers
+52512,1078,IL_0036,jogadores,R,599,4,T+180,,FMRTE.GameClasses.Teams::OffsetTeamsPlayerListPtr
+52512,1078,IL_004E,jogadores,R,599,4,D(T+180)+4i,,
+52512,1232,IL_029A,Coach,R,599,4,Q+80,,
+52512,1233,IL_0093,Coach,W,603,4,Q+80,,

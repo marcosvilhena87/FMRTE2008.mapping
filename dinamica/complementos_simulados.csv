@@ -1,0 +1,13 @@
+id,rid,caso,medida,previsto,obtido
+C02,1233,tipo 0,gravações diretas,15,15
+C02,1233,tipo 1,gravações diretas,10,10
+C02,1233,tipo 2,gravações diretas,21,21
+H01,749,marcadores do editor True,gravações diretas,6,6
+H01,749,marcadores do editor False,gravações diretas,4,4
+B04,1023,"inicial 356, enviado 17",inteiro após escrita em +72,273,273
+L03,327,"inicial 356, enviado 17",inteiro após escrita em +26,273,273
+L04,327,"inicial 356, enviado 17",inteiro após escrita em +28,273,273
+P02,749,comum,desvio relativo à leitura estática,236,236
+P02,749,país,desvio relativo à leitura estática,236,236
+P02,749,primeiro,desvio relativo à leitura estática,236,236
+P02,749,sobrenome,desvio relativo à leitura estática,236,236

@@ -6,6 +6,8 @@ Este repositório documenta como o editor [FMRTE2008](https://github.com/marcosv
 
 [Conferência independente dos métodos](encerramento/metodos.csv), [integridade da base](encerramento/base.csv) e [pendências por build](encerramento/pendencias.csv).
 
+**Continuação — [Fase 12.1, ensaios isolados e piloto assistido na build 52395](dinamica/README.md)**
+
 ## [Fase 11.8 — Matriz funcional do editor original](funcionalidades/README.md)
 
 [311 pontos funcionais](funcionalidades/matriz.csv), [29 rotas de página](funcionalidades/paginas.csv) e [compatibilidade nas quatro builds](funcionalidades/builds.csv).

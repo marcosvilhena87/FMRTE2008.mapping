@@ -1,0 +1,83 @@
+id,gravidade,entidade,fonte_estatica,ensaio_isolado,teste_proposto,homologacao_em_partida
+M01,alta,Leitor,CIL,,Simular abertura negada,não executado
+M02,alta,Leituras,CIL,,Comparar transferência curta com zero válido,não executado
+M03,alta,Gravações,CIL,falhas_simuladas.csv,Simular retorno curto nos quatro serviços,não executado
+M04,alta,Recursos,CIL,,Interromper antes da liberação em modelo isolado,não executado
+M05,alta,Player e Coach,CIL,,Interromper entre dois campos e comparar objetos,não executado
+M06,média,Salvar,CIL,,Comparar página vazia e falha por retorno normal,não executado
+S01,média,Processo,CIL,,Enumerar processos sem correspondência,não executado
+S02,média,Carregamento,CIL,,Contar callbacks após duas tentativas,não executado
+S03,alta,Sessão,CIL,,Intercalar duas gerações sintéticas,não executado
+S04,média,Progresso,CIL,,Comparar primeira carga e repetição,não executado
+S05,alta,WinForms,CIL,,Fechar com callback pendente,não executado
+S06,alta,Navegação,CIL,,Trocar ordem das entidades entre sessões,não executado
+S07,baixa,Bandeja,CIL,,Minimizar e ativar pela bandeja,não executado
+S08,média,Sessão,CIL,,Observar estados em tentativa interrompida,não executado
+Q01,média,Índices,CIL,,Usar vetores com última entrada válida e com sentinela,não executado
+Q02,média,Pessoa atual,CIL,,Comparar atalho e busca explícita,não executado
+Q03,média,Nomes,CIL,,Usar caracteres com byte baixo zero,não executado
+Q04,média,Pesquisa,CIL,,Pesquisar colchete e ponto literais,não executado
+Q05,média,Persons,CIL,,Repetir consulta com espaços e acentos,não executado
+Q06,média,Coach,CIL,,Verificar alcance pela interface,não executado
+Q07,baixa,Coach,CIL,,Conferir dois idiomas,não executado
+Q08,média,Histórico,CIL,,Escolher jogador ausente e repetir seleção,não executado
+P01,média,Player,CIL,,Comparar ambos os valores do argumento,não executado
+P02,crítica,Identidade híbrida,CIL + recorte nativo,complementos_simulados.csv,Comparar os quatro destinos com origem e rota Coach,não executado
+P03,média,ID híbrido,CIL + recorte nativo,,Distinguir acesso inicial e valor final,não executado
+P04,média,Moral,CIL,,Comparar reabertura dos dois caminhos,não executado
+P05,média,Predefinições,CIL,,Comparar predefinição e salvamento explícito,não executado
+P06,alta,Atributos Player e Coach,CIL,,Testar os 69 campos com e sem reatribuição,não executado
+P07,alta,Posições,CIL,posicoes_simuladas.csv,Usar dois bytes distintos e salvar duas vezes,não executado
+P08,alta,Personalidade,CIL,,Alternar páginas com cópias divergentes,não executado
+P09,alta,Movimentos,CIL,,Preservar padrão alto em ida e volta gráfica e direta,não executado
+P10,baixa,Movimentos,CIL,,Confrontar texto e máscara,não executado
+P11,média,Idade,CIL,,Testar ano bissexto e data indisponível,não executado
+C01,alta,Habilidades e reputações híbridas,CIL + recorte nativo,,Reconciliar cinco valores com os slots nativos,não executado
+C02,média,Coach híbrido,CIL,complementos_simulados.csv,Separar CA e PA técnicas das de jogador,não executado
+K01,alta,Contrato e empréstimo,CIL,,Comparar GBP EUR USD com valor inicial 10000,não executado
+K02,média,Bônus por gol,CIL,,Comparar campo após recarga,não executado
+K03,média,Empréstimo,CIL,,Identificar o marcador por imagem,não executado
+K04,média,Empréstimo híbrido,CIL,,Comparar empréstimos nos dois perfis,não executado
+K05,alta,Contrato,CIL,,Usar campo oculto vazio,não executado
+R01,média,Relações,CIL,,Comparar 199 e 200 entradas,não executado
+R02,alta,Relações,CIL,,Cancelar após alternar pessoa e clube,não executado
+R03,alta,Relações,CIL,,Ocultar intensidade originalmente positiva,não executado
+H01,alta,Lesões e suspensões,CIL + recorte nativo,complementos_simulados.csv,Conferir marcadores por subtipo,não executado
+H02,crítica,Híbrido clínico,CIL + recorte nativo,,Identificar objeto antes de interpretar +20 e +32,não executado
+H03,alta,Estado clínico,CIL,,Alternar duas vezes com contagem maior que um,não executado
+A01,média,Elencos,CIL,,Testar elenco unitário,não executado
+A02,alta,Elencos,CIL,,Intercalar entrada nula e contrato ausente,não executado
+A03,alta,Clonagem,CIL,,Selecionar técnico e repetir origem,não executado
+A04,alta,Clonagem,CIL,,Alternar exclusões em duas operações,não executado
+A05,crítica,Clonagem,CIL,,Distinguir origem e destino em contrato e empréstimo,não executado
+A06,alta,Clonagem,CIL,,Comparar 15 exclusões e destino original,não executado
+B01,média,Club e Team,CIL,,Inverter ordem da lista,não executado
+B02,baixa,Categorias,CIL + recorte nativo,,"Comparar 1, 3 e 12",não executado
+B03,média,Elenco híbrido,CIL + recorte nativo,,Comparar referências de objeto e de PERSON,não executado
+B04,alta,Finanças,CIL + recorte nativo,complementos_simulados.csv,Comparar 356 e escrita baixa de 50,não executado
+B05,média,Finanças,CIL,,Recarregar gasto salarial,não executado
+B06,alta,Filiações,CIL,,Variar bits não editáveis individualmente,não executado
+N01,alta,Seleção nacional,CIL + recorte nativo,,Confrontar campos +244 e +248 sem atribuir função ao byte desconhecido,não executado
+N02,alta,Seleção nacional,CIL + recorte nativo,,Separar leitura especulativa de escrita efetiva,não executado
+N03,alta,Seleção nacional,CIL + recorte nativo,,Validar tipo e largura no caminho nacional,não executado
+L01,alta,Competições,CIL + recorte nativo,,"Comparar liga, grupo e copa multifásica",não executado
+L02,alta,Classificação,CIL + recorte nativo,,Comparar limites distintos e contador acima de 255,não executado
+L03,alta,Gols marcados,CIL + recorte nativo,complementos_simulados.csv,Comparar 255 e 256,não executado
+L04,alta,Gols sofridos,CIL + recorte nativo,complementos_simulados.csv,Comparar 255 e 256,não executado
+L05,média,Vitórias,CIL + recorte nativo,,Testar 127 e 128 sem presumir ocorrência,não executado
+L06,baixa,Tabela,CIL,,Incluir seleção na classificação,não executado
+F01,alta,Configuração,CIL,,Comparar estado após falha e reinício,não executado
+F02,alta,Configuração,CIL,,Simular falha em cópia temporária,não executado
+F03,média,Opções,CIL,,Confirmar com índice −1 e cancelar,não executado
+F04,média,Idiomas,CIL,,Mover idioma ativo ao fim,não executado
+F05,baixa,Relações,CIL,,Comparar textos com nome em branco,não executado
+F06,baixa,Traduções,CIL,,Verificar chave 1002,não executado
+F07,baixa,Traduções,CIL,,Inspecionar label1 e chave 2063,não executado
+Q09,alta,Pesquisa paralela,CIL,,Trocar texto entre dois workers,não executado
+Q10,média,Pesquisa paralela,CIL,,Simular um worker com erro,não executado
+Q11,média,Pesquisa paralela,CIL,,Interromper atualização mantendo outra conclusão pendente,não executado
+S09,alta,Conclusão de carga,CIL,,Finalizar zona quatro antes de retomar zona três,não executado
+S10,média,Lista independente de clubes,CIL,,Distinguir seletor isolado de carga por Teams,não executado
+M07,média,Texto,CIL,,Distinguir leitor ativo de 596 sem consumidor,não executado
+M08,baixa,MemoryFreeze,CIL,,Revalidar ausência de caminho desde Main,não executado
+L07,baixa,Classificação,CIL,,Verificar cabeçalho e vínculo das duas colunas,não executado

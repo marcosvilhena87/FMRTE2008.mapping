@@ -1,0 +1,3 @@
+build,estado,instrucao,delta_tabela,delta_vetor,delta_contagem,RTTI,tabela,editor,diferenca,laco,ocorrencias_literais_editor
+52395,lesão,0xd2130a,12,16,20,.?AV?$DEL_ARRAY@PAVPLAYER_INJURY@@D@@,0x15e9848,0x15e9858,16,0xd21060,0
+52395,suspensão,0xd21317,24,28,32,.?AV?$DEL_ARRAY@PAVPLAYER_BAN@@D@@,0x15e9884,0x15e9894,16,0xd21100,0

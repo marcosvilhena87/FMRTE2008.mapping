@@ -2,6 +2,10 @@
 
 Este repositório documenta como o editor [FMRTE2008](https://github.com/marcosvilhena87/FMRTE2008) se organiza internamente e como suas rotinas se relacionam. O executável original é a fonte primária. A reconstrução modernizada e os testes em partidas pertencem a projetos separados.
 
+## [Fase 04.9 — Lesões e suspensões](player/lesoes/README.md)
+
+A [comparação nativa da build 52395](player/lesoes/nativo.csv) documenta a diferença de 16 bytes nos dois marcadores. A [auditoria dos quatro perfis](player/lesoes/auditoria.csv) acompanha a leitura e a gravação individual e coletiva.
+
 ## [Fase 04.8 — Relations e Relation](player/relacoes/README.md)
 
 O [catálogo de tipos](player/relacoes/tipos.csv) e a [matriz de conversões](player/relacoes/conversoes.csv) mostram quais códigos mudam ao salvar. A [auditoria das quatro builds](player/relacoes/auditoria.csv) cobre cabeçalhos, registros e gravações.

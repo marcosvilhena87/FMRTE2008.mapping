@@ -1,0 +1,5 @@
+rid,IL,controle,handler,inscricao
+397,IL_2E2F,FM_Editor.UserControls.personInformation::chk_Ban,424,IL_2E3A
+397,IL_2EE5,FM_Editor.UserControls.personInformation::chk_Injury,425,IL_2EF0
+1136,IL_0763,FMRTE.UserControls.clubsPlayers::btnHealAll,1144,IL_076E
+1136,IL_07DC,FMRTE.UserControls.clubsPlayers::btnUnbanAll,1145,IL_07E7

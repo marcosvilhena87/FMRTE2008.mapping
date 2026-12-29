@@ -1,0 +1,31 @@
+chave,PT,EN
+5000,Centro de Clonagem,Clone Center
+5001,Jogador a clonar:,Player to clone:
+5002,Adicionar um novo jogador á lista,Add new player to list
+5003,Remover o jogadore selecionado da lista,Remove selected player from list
+5004,Iniciar clonagem,Start Cloning
+5005,Primeiro e Ultimo nome,First and Last name
+5006,Alcunha,Common Name
+5007,Nacionalidade,Nationality
+5008,Data de Nascimento,Date of Birth
+5009,Personalidade,Personality
+5010,Atributos,Attributes
+5011,Introduza o nome do jogador que pretende subtituir,Enter the name of the player to be replaced
+5012,Centro de Clonagem - Adicionar jogador a ser substituido,Clone Center - Add player to be replaced
+5013,Todos os jogadores da lista foram clonados com sucesso,All the players on the list were successfully cloned
+5014,Clonagem concluída,Cloning completed
+5015,Jogadores a Substituir,Players to Replace
+5016,Atributos a não clonar,Attributes not to clone
+5017,Posições,Positions
+5018,Valor,Value
+5019,Preço exigido,Ask Value
+5020,Internacionalizâções,Int Caps
+5021,Golos na Seleção Principal,Int Goals
+5022,Inter. nos Sub21,U21 Caps
+5023,Golos nos Sub21,U21 Goals
+5024,Altura,Height
+5025,Peso,Weight
+btnHealAll,Curar Equipa,Heal Team
+btnUnbanAll,Rem. Suspensões,Unban Team
+btnInspireTeam,Inspirar Equipa,Inspire Team
+btnListAll,Listar todos,List All

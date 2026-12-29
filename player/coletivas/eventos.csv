@@ -1,0 +1,11 @@
+rid,IL,handler,metodo,IL_vinculo,evento
+1088,IL_039F,1085,FM_Editor.UserControls.cloneCenter::btnClone_Click,IL_03AA,add_Click
+1088,IL_044D,1086,FM_Editor.UserControls.cloneCenter::btnCloneCentRemPlayer_Click,IL_0458,add_Click
+1088,IL_0507,1084,FM_Editor.UserControls.cloneCenter::btnCloneCentAddPlayer_Click,IL_0512,add_Click
+1088,IL_06C0,1080,FM_Editor.UserControls.cloneCenter::cloneCenter_Load,IL_06CB,add_Load
+1136,IL_037B,1142,FMRTE.UserControls.clubsPlayers::dataPlayers_CellDoubleClick,IL_0386,add_CellDoubleClick
+1136,IL_0671,1141,FMRTE.UserControls.clubsPlayers::cmbTeams_SelectedIndexChanged,IL_067C,add_SelectedIndexChanged
+1136,IL_06EA,1143,FMRTE.UserControls.clubsPlayers::btnListAll_Click,IL_06F5,add_Click
+1136,IL_0763,1144,FMRTE.UserControls.clubsPlayers::btnHealAll_Click,IL_076E,add_Click
+1136,IL_07DC,1145,FMRTE.UserControls.clubsPlayers::btnUnbanAll_Click,IL_07E7,add_Click
+1136,IL_0855,1146,FMRTE.UserControls.clubsPlayers::btnInspireTeam_Click,IL_0860,add_Click

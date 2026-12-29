@@ -1,0 +1,165 @@
+build,dominio,rid,IL,modo,endereco,tipo,funcao,seguinte
+44497,competição,292,IL_0009,R,H+4,Int32,599,stsfld
+44497,competição,292,IL_0014,R,H+8,Int32,599,stsfld
+44497,competição,294,IL_000B,R,LL+4i,Int32,599,ret
+44497,competição,295,IL_000B,R,LL+4i,Int32,599,stloc.1
+44497,competição,295,IL_0018,R,L+20,Int32,599,stloc.2
+44497,competição,296,IL_000B,R,LL+4i,Int32,599,stloc.1
+44497,competição,297,IL_000D,R,LL+4i,Int32,599,stloc.1
+44497,competição,299,IL_0001,R,X,Int32,599,stloc.0
+44497,competição,299,IL_000C,R,D(X)+8,Int32,599,stloc.1
+44497,competição,299,IL_0013,R,D(D(X)+8),Unicode,594,ret
+44497,competição,305,IL_000F,R,L+60,Int32,599,stfld
+44497,competição,305,IL_0021,R,L+20,Int32,599,stfld
+44497,competição,305,IL_0032,R,L+208,Int32,599,stloc.0
+44497,competição,305,IL_0039,R,A,Int32,599,stloc.0
+44497,competição,305,IL_0043,R,B+52,Int32,599,stloc.0
+44497,competição,305,IL_0059,R,S-4,Byte,597,stfld
+44497,competição,326,IL_000F,R,R+0,Int32,599,stfld
+44497,competição,326,IL_0021,R,R+21,Byte,597,stfld
+44497,competição,326,IL_0033,R,R+22,Byte,597,stfld
+44497,competição,326,IL_0045,R,R+24,Byte,597,stfld
+44497,competição,326,IL_0057,R,R+23,Byte,597,stfld
+44497,competição,326,IL_0069,R,R+28,Byte,597,stfld
+44497,competição,326,IL_007B,R,R+26,Byte,597,stfld
+44497,competição,326,IL_008D,R,R+30,Int16,598,stfld
+44497,competição,326,IL_009F,R,R+4,Byte,597,ldc.i4.1
+44497,competição,327,IL_0012,W,R+21,Byte,605,pop
+44497,competição,327,IL_002A,W,R+22,Byte,605,pop
+44497,competição,327,IL_0042,W,R+24,Byte,605,pop
+44497,competição,327,IL_005A,W,R+23,Byte,605,pop
+44497,competição,327,IL_0072,W,R+28,Byte,605,pop
+44497,competição,327,IL_008A,W,R+26,Byte,605,pop
+44497,competição,327,IL_00A2,W,R+30,Int16,604,pop
+44497,interface externa,540,IL_0069,R,N+247,Byte,597,stfld
+44497,interface externa,541,IL_0072,W,N+247,Byte,605,pop
+44497,competição,608,IL_0019,R,hit+4,Int32,599,stloc.2
+44497,competição,608,IL_0022,R,H,Int32,599,stloc.2
+44497,interface externa,980,IL_0001,R,Y,Int32,599,stloc.0
+44497,interface externa,980,IL_000C,R,D(Y)+8,Int32,599,stloc.1
+44497,interface externa,980,IL_0013,R,D(D(Y)+8),Unicode,594,ret
+44497,interface externa,1001,IL_0007,R,T+56,Int32,599,stloc.0
+44497,interface externa,1053,IL_0140,R,T+84,Int32,599,stfld
+48774,competição,292,IL_0009,R,H+4,Int32,599,stsfld
+48774,competição,292,IL_0014,R,H+8,Int32,599,stsfld
+48774,competição,294,IL_000B,R,LL+4i,Int32,599,ret
+48774,competição,295,IL_000B,R,LL+4i,Int32,599,stloc.1
+48774,competição,295,IL_0018,R,L+20,Int32,599,stloc.2
+48774,competição,296,IL_000B,R,LL+4i,Int32,599,stloc.1
+48774,competição,297,IL_000D,R,LL+4i,Int32,599,stloc.1
+48774,competição,299,IL_0001,R,X,Int32,599,stloc.0
+48774,competição,299,IL_000C,R,D(X)+8,Int32,599,stloc.1
+48774,competição,299,IL_0013,R,D(D(X)+8),Unicode,594,ret
+48774,competição,305,IL_000F,R,L+60,Int32,599,stfld
+48774,competição,305,IL_0021,R,L+20,Int32,599,stfld
+48774,competição,305,IL_0032,R,L+208,Int32,599,stloc.0
+48774,competição,305,IL_0039,R,A,Int32,599,stloc.0
+48774,competição,305,IL_0043,R,B+52,Int32,599,stloc.0
+48774,competição,305,IL_0059,R,S-4,Byte,597,stfld
+48774,competição,326,IL_000F,R,R+0,Int32,599,stfld
+48774,competição,326,IL_0021,R,R+21,Byte,597,stfld
+48774,competição,326,IL_0033,R,R+22,Byte,597,stfld
+48774,competição,326,IL_0045,R,R+24,Byte,597,stfld
+48774,competição,326,IL_0057,R,R+23,Byte,597,stfld
+48774,competição,326,IL_0069,R,R+28,Byte,597,stfld
+48774,competição,326,IL_007B,R,R+26,Byte,597,stfld
+48774,competição,326,IL_008D,R,R+30,Int16,598,stfld
+48774,competição,326,IL_009F,R,R+4,Byte,597,ldc.i4.1
+48774,competição,327,IL_0012,W,R+21,Byte,605,pop
+48774,competição,327,IL_002A,W,R+22,Byte,605,pop
+48774,competição,327,IL_0042,W,R+24,Byte,605,pop
+48774,competição,327,IL_005A,W,R+23,Byte,605,pop
+48774,competição,327,IL_0072,W,R+28,Byte,605,pop
+48774,competição,327,IL_008A,W,R+26,Byte,605,pop
+48774,competição,327,IL_00A2,W,R+30,Int16,604,pop
+48774,interface externa,540,IL_0069,R,N+247,Byte,597,stfld
+48774,interface externa,541,IL_0072,W,N+247,Byte,605,pop
+48774,competição,608,IL_0019,R,hit+4,Int32,599,stloc.2
+48774,competição,608,IL_0022,R,H,Int32,599,stloc.2
+48774,interface externa,980,IL_0001,R,Y,Int32,599,stloc.0
+48774,interface externa,980,IL_000C,R,D(Y)+8,Int32,599,stloc.1
+48774,interface externa,980,IL_0013,R,D(D(Y)+8),Unicode,594,ret
+48774,interface externa,1001,IL_0007,R,T+56,Int32,599,stloc.0
+48774,interface externa,1053,IL_0140,R,T+84,Int32,599,stfld
+52395,competição,292,IL_0009,R,H+4,Int32,599,stsfld
+52395,competição,292,IL_0014,R,H+8,Int32,599,stsfld
+52395,competição,294,IL_000B,R,LL+4i,Int32,599,ret
+52395,competição,295,IL_000B,R,LL+4i,Int32,599,stloc.1
+52395,competição,295,IL_0018,R,L+20,Int32,599,stloc.2
+52395,competição,296,IL_000B,R,LL+4i,Int32,599,stloc.1
+52395,competição,297,IL_000D,R,LL+4i,Int32,599,stloc.1
+52395,competição,299,IL_0001,R,X,Int32,599,stloc.0
+52395,competição,299,IL_000C,R,D(X)+8,Int32,599,stloc.1
+52395,competição,299,IL_0013,R,D(D(X)+8),Unicode,594,ret
+52395,competição,305,IL_000F,R,L+60,Int32,599,stfld
+52395,competição,305,IL_0021,R,L+20,Int32,599,stfld
+52395,competição,305,IL_0032,R,L+208,Int32,599,stloc.0
+52395,competição,305,IL_0039,R,A,Int32,599,stloc.0
+52395,competição,305,IL_0043,R,B+52,Int32,599,stloc.0
+52395,competição,305,IL_0059,R,S-4,Byte,597,stfld
+52395,competição,326,IL_000F,R,R+0,Int32,599,stfld
+52395,competição,326,IL_0021,R,R+21,Byte,597,stfld
+52395,competição,326,IL_0033,R,R+22,Byte,597,stfld
+52395,competição,326,IL_0045,R,R+24,Byte,597,stfld
+52395,competição,326,IL_0057,R,R+23,Byte,597,stfld
+52395,competição,326,IL_0069,R,R+28,Byte,597,stfld
+52395,competição,326,IL_007B,R,R+26,Byte,597,stfld
+52395,competição,326,IL_008D,R,R+30,Int16,598,stfld
+52395,competição,326,IL_009F,R,R+4,Byte,597,ldc.i4.1
+52395,competição,327,IL_0012,W,R+21,Byte,605,pop
+52395,competição,327,IL_002A,W,R+22,Byte,605,pop
+52395,competição,327,IL_0042,W,R+24,Byte,605,pop
+52395,competição,327,IL_005A,W,R+23,Byte,605,pop
+52395,competição,327,IL_0072,W,R+28,Byte,605,pop
+52395,competição,327,IL_008A,W,R+26,Byte,605,pop
+52395,competição,327,IL_00A2,W,R+30,Int16,604,pop
+52395,interface externa,540,IL_0069,R,N+247,Byte,597,stfld
+52395,interface externa,541,IL_0072,W,N+247,Byte,605,pop
+52395,competição,608,IL_0019,R,hit+4,Int32,599,stloc.2
+52395,competição,608,IL_0022,R,H,Int32,599,stloc.2
+52395,interface externa,980,IL_0001,R,Y,Int32,599,stloc.0
+52395,interface externa,980,IL_000C,R,D(Y)+8,Int32,599,stloc.1
+52395,interface externa,980,IL_0013,R,D(D(Y)+8),Unicode,594,ret
+52395,interface externa,1001,IL_0007,R,T+56,Int32,599,stloc.0
+52395,interface externa,1053,IL_0140,R,T+84,Int32,599,stfld
+52512,competição,292,IL_0009,R,H+4,Int32,599,stsfld
+52512,competição,292,IL_0014,R,H+8,Int32,599,stsfld
+52512,competição,294,IL_000B,R,LL+4i,Int32,599,ret
+52512,competição,295,IL_000B,R,LL+4i,Int32,599,stloc.1
+52512,competição,295,IL_0018,R,L+20,Int32,599,stloc.2
+52512,competição,296,IL_000B,R,LL+4i,Int32,599,stloc.1
+52512,competição,297,IL_000D,R,LL+4i,Int32,599,stloc.1
+52512,competição,299,IL_0001,R,X,Int32,599,stloc.0
+52512,competição,299,IL_000C,R,D(X)+8,Int32,599,stloc.1
+52512,competição,299,IL_0013,R,D(D(X)+8),Unicode,594,ret
+52512,competição,305,IL_000F,R,L+60,Int32,599,stfld
+52512,competição,305,IL_0021,R,L+20,Int32,599,stfld
+52512,competição,305,IL_0032,R,L+208,Int32,599,stloc.0
+52512,competição,305,IL_0039,R,A,Int32,599,stloc.0
+52512,competição,305,IL_0043,R,B+52,Int32,599,stloc.0
+52512,competição,305,IL_0059,R,S-4,Byte,597,stfld
+52512,competição,326,IL_000F,R,R+0,Int32,599,stfld
+52512,competição,326,IL_0021,R,R+21,Byte,597,stfld
+52512,competição,326,IL_0033,R,R+22,Byte,597,stfld
+52512,competição,326,IL_0045,R,R+24,Byte,597,stfld
+52512,competição,326,IL_0057,R,R+23,Byte,597,stfld
+52512,competição,326,IL_0069,R,R+28,Byte,597,stfld
+52512,competição,326,IL_007B,R,R+26,Byte,597,stfld
+52512,competição,326,IL_008D,R,R+30,Int16,598,stfld
+52512,competição,326,IL_009F,R,R+4,Byte,597,ldc.i4.1
+52512,competição,327,IL_0012,W,R+21,Byte,605,pop
+52512,competição,327,IL_002A,W,R+22,Byte,605,pop
+52512,competição,327,IL_0042,W,R+24,Byte,605,pop
+52512,competição,327,IL_005A,W,R+23,Byte,605,pop
+52512,competição,327,IL_0072,W,R+28,Byte,605,pop
+52512,competição,327,IL_008A,W,R+26,Byte,605,pop
+52512,competição,327,IL_00A2,W,R+30,Int16,604,pop
+52512,interface externa,540,IL_0069,R,N+247,Byte,597,stfld
+52512,interface externa,541,IL_0072,W,N+247,Byte,605,pop
+52512,competição,608,IL_0019,R,hit+4,Int32,599,stloc.2
+52512,competição,608,IL_0022,R,H,Int32,599,stloc.2
+52512,interface externa,980,IL_0001,R,Y,Int32,599,stloc.0
+52512,interface externa,980,IL_000C,R,D(Y)+8,Int32,599,stloc.1
+52512,interface externa,980,IL_0013,R,D(D(Y)+8),Unicode,594,ret
+52512,interface externa,1001,IL_0007,R,T+56,Int32,599,stloc.0
+52512,interface externa,1053,IL_0140,R,T+84,Int32,599,stfld

@@ -1,0 +1,13 @@
+rid,IL,opcode,token,simbolo
+110,IL_0A69,call,0x06000129,FMRTE.GameClasses.Leagues::getLeagueIndexByPtr
+110,IL_0BBE,call,0x06000126,FMRTE.GameClasses.Leagues::getLeaguePtrAtIndex
+110,IL_0BC3,newobj,0x06000130,FMRTE.GameClasses.League::.ctor
+110,IL_0BD2,callvirt,0x0600012F,FMRTE.GameClasses.League::get_Name
+110,IL_0BEA,callvirt,0x0600012F,FMRTE.GameClasses.League::get_Name
+110,IL_0C00,ldfld,0x04000163,FMRTE.GameClasses.League::Standings
+128,IL_004D,newobj,0x060000E8,FMRTE.UserControls.leagueStandings::.ctor
+169,IL_005A,call,0x06000129,FMRTE.GameClasses.Leagues::getLeagueIndexByPtr
+591,IL_0068,call,0x06000125,FMRTE.GameClasses.Leagues::getLeaguesListsOffset
+608,IL_0029,ldsfld,0x04000154,FMRTE.GameClasses.Leagues::OffsetLeaguesList
+608,IL_0031,call,0x06000124,FMRTE.GameClasses.Leagues::initLeaguesList
+1028,IL_000E,call,0x0600012A,FMRTE.GameClasses.Leagues::getLeagueNameAtPtr

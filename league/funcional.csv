@@ -1,0 +1,41 @@
+build,propriedade,delta,leitura,escrita,coluna,conversao
+44497,TeamPtr,0,326/IL_000F,,,direto
+44497,Position,4,326/IL_009F,,colPosition,Byte + 1 mod 256
+44497,GamesPlayed,21,326/IL_0021,327/IL_0012,colGames,direto
+44497,Wins,22,326/IL_0033,327/IL_002A,colWons,direto
+44497,Draws,23,326/IL_0057,327/IL_005A,colDraws,direto
+44497,Losts,24,326/IL_0045,327/IL_0042,colLosts,direto
+44497,GoalsScored,26,326/IL_007B,327/IL_008A,colGoalsScored,direto
+44497,GoalsAllowed,28,326/IL_0069,327/IL_0072,colGoalsAllowed,direto
+44497,TotalPts,30,326/IL_008D,327/IL_00A2,colPoints,direto
+44497,TeamName,0,310/IL_0006 → 1001 → 974 → 980,,colTeamName,derivado
+48774,TeamPtr,0,326/IL_000F,,,direto
+48774,Position,4,326/IL_009F,,colPosition,Byte + 1 mod 256
+48774,GamesPlayed,21,326/IL_0021,327/IL_0012,colGames,direto
+48774,Wins,22,326/IL_0033,327/IL_002A,colWons,direto
+48774,Draws,23,326/IL_0057,327/IL_005A,colDraws,direto
+48774,Losts,24,326/IL_0045,327/IL_0042,colLosts,direto
+48774,GoalsScored,26,326/IL_007B,327/IL_008A,colGoalsScored,direto
+48774,GoalsAllowed,28,326/IL_0069,327/IL_0072,colGoalsAllowed,direto
+48774,TotalPts,30,326/IL_008D,327/IL_00A2,colPoints,direto
+48774,TeamName,0,310/IL_0006 → 1001 → 974 → 980,,colTeamName,derivado
+52395,TeamPtr,0,326/IL_000F,,,direto
+52395,Position,4,326/IL_009F,,colPosition,Byte + 1 mod 256
+52395,GamesPlayed,21,326/IL_0021,327/IL_0012,colGames,direto
+52395,Wins,22,326/IL_0033,327/IL_002A,colWons,direto
+52395,Draws,23,326/IL_0057,327/IL_005A,colDraws,direto
+52395,Losts,24,326/IL_0045,327/IL_0042,colLosts,direto
+52395,GoalsScored,26,326/IL_007B,327/IL_008A,colGoalsScored,direto
+52395,GoalsAllowed,28,326/IL_0069,327/IL_0072,colGoalsAllowed,direto
+52395,TotalPts,30,326/IL_008D,327/IL_00A2,colPoints,direto
+52395,TeamName,0,310/IL_0006 → 1001 → 974 → 980,,colTeamName,derivado
+52512,TeamPtr,0,326/IL_000F,,,direto
+52512,Position,4,326/IL_009F,,colPosition,Byte + 1 mod 256
+52512,GamesPlayed,21,326/IL_0021,327/IL_0012,colGames,direto
+52512,Wins,22,326/IL_0033,327/IL_002A,colWons,direto
+52512,Draws,23,326/IL_0057,327/IL_005A,colDraws,direto
+52512,Losts,24,326/IL_0045,327/IL_0042,colLosts,direto
+52512,GoalsScored,26,326/IL_007B,327/IL_008A,colGoalsScored,direto
+52512,GoalsAllowed,28,326/IL_0069,327/IL_0072,colGoalsAllowed,direto
+52512,TotalPts,30,326/IL_008D,327/IL_00A2,colPoints,direto
+52512,TeamName,0,310/IL_0006 → 1001 → 974 → 980,,colTeamName,derivado

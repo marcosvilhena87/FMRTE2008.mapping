@@ -1,0 +1,109 @@
+build,fluxo,campo,rid,IL,rotina,IL_rotina,auxiliar,origem
+44497,carga,primeiro,747,IL_0267,771,IL_000F,599,N+36
+44497,carga,primeiro,747,IL_0267,771,IL_001A,599,D(N+36)+8
+44497,carga,primeiro,747,IL_0267,771,IL_0021,594,texto UTF-16LE
+44497,carga,sobrenome,747,IL_027E,771,IL_000F,599,N+36
+44497,carga,sobrenome,747,IL_027E,771,IL_001A,599,D(N+36)+8
+44497,carga,sobrenome,747,IL_027E,771,IL_0021,594,texto UTF-16LE
+44497,carga,comum,747,IL_0295,771,IL_000F,599,N+36
+44497,carga,comum,747,IL_0295,771,IL_001A,599,D(N+36)+8
+44497,carga,comum,747,IL_0295,771,IL_0021,594,texto UTF-16LE
+44497,recarga,primeiro,748,IL_000D,771,IL_000F,599,N+36
+44497,recarga,primeiro,748,IL_000D,771,IL_001A,599,D(N+36)+8
+44497,recarga,primeiro,748,IL_000D,771,IL_0021,594,texto UTF-16LE
+44497,recarga,sobrenome,748,IL_0024,771,IL_000F,599,N+36
+44497,recarga,sobrenome,748,IL_0024,771,IL_001A,599,D(N+36)+8
+44497,recarga,sobrenome,748,IL_0024,771,IL_0021,594,texto UTF-16LE
+44497,recarga,comum,748,IL_003B,771,IL_000F,599,N+36
+44497,recarga,comum,748,IL_003B,771,IL_001A,599,D(N+36)+8
+44497,recarga,comum,748,IL_003B,771,IL_0021,594,texto UTF-16LE
+44497,busca específica,primeiro,765,IL_002A,770,IL_000B,599,N+36
+44497,busca específica,primeiro,765,IL_002A,770,IL_0016,599,D(N+36)+8
+44497,busca específica,primeiro,765,IL_002A,770,IL_001E,595,prefixo UTF-16LE
+44497,busca específica,sobrenome,766,IL_002A,770,IL_000B,599,N+36
+44497,busca específica,sobrenome,766,IL_002A,770,IL_0016,599,D(N+36)+8
+44497,busca específica,sobrenome,766,IL_002A,770,IL_001E,595,prefixo UTF-16LE
+44497,busca específica,comum,767,IL_002A,770,IL_000B,599,N+36
+44497,busca específica,comum,767,IL_002A,770,IL_0016,599,D(N+36)+8
+44497,busca específica,comum,767,IL_002A,770,IL_001E,595,prefixo UTF-16LE
+48774,carga,primeiro,747,IL_0267,771,IL_000F,599,N+36
+48774,carga,primeiro,747,IL_0267,771,IL_001A,599,D(N+36)+8
+48774,carga,primeiro,747,IL_0267,771,IL_0021,594,texto UTF-16LE
+48774,carga,sobrenome,747,IL_027E,771,IL_000F,599,N+36
+48774,carga,sobrenome,747,IL_027E,771,IL_001A,599,D(N+36)+8
+48774,carga,sobrenome,747,IL_027E,771,IL_0021,594,texto UTF-16LE
+48774,carga,comum,747,IL_0295,771,IL_000F,599,N+36
+48774,carga,comum,747,IL_0295,771,IL_001A,599,D(N+36)+8
+48774,carga,comum,747,IL_0295,771,IL_0021,594,texto UTF-16LE
+48774,recarga,primeiro,748,IL_000D,771,IL_000F,599,N+36
+48774,recarga,primeiro,748,IL_000D,771,IL_001A,599,D(N+36)+8
+48774,recarga,primeiro,748,IL_000D,771,IL_0021,594,texto UTF-16LE
+48774,recarga,sobrenome,748,IL_0024,771,IL_000F,599,N+36
+48774,recarga,sobrenome,748,IL_0024,771,IL_001A,599,D(N+36)+8
+48774,recarga,sobrenome,748,IL_0024,771,IL_0021,594,texto UTF-16LE
+48774,recarga,comum,748,IL_003B,771,IL_000F,599,N+36
+48774,recarga,comum,748,IL_003B,771,IL_001A,599,D(N+36)+8
+48774,recarga,comum,748,IL_003B,771,IL_0021,594,texto UTF-16LE
+48774,busca específica,primeiro,765,IL_002A,770,IL_000B,599,N+36
+48774,busca específica,primeiro,765,IL_002A,770,IL_0016,599,D(N+36)+8
+48774,busca específica,primeiro,765,IL_002A,770,IL_001E,595,prefixo UTF-16LE
+48774,busca específica,sobrenome,766,IL_002A,770,IL_000B,599,N+36
+48774,busca específica,sobrenome,766,IL_002A,770,IL_0016,599,D(N+36)+8
+48774,busca específica,sobrenome,766,IL_002A,770,IL_001E,595,prefixo UTF-16LE
+48774,busca específica,comum,767,IL_002A,770,IL_000B,599,N+36
+48774,busca específica,comum,767,IL_002A,770,IL_0016,599,D(N+36)+8
+48774,busca específica,comum,767,IL_002A,770,IL_001E,595,prefixo UTF-16LE
+52395,carga,primeiro,747,IL_0267,771,IL_000F,599,N+36
+52395,carga,primeiro,747,IL_0267,771,IL_001A,599,D(N+36)+8
+52395,carga,primeiro,747,IL_0267,771,IL_0021,594,texto UTF-16LE
+52395,carga,sobrenome,747,IL_027E,771,IL_000F,599,N+36
+52395,carga,sobrenome,747,IL_027E,771,IL_001A,599,D(N+36)+8
+52395,carga,sobrenome,747,IL_027E,771,IL_0021,594,texto UTF-16LE
+52395,carga,comum,747,IL_0295,771,IL_000F,599,N+36
+52395,carga,comum,747,IL_0295,771,IL_001A,599,D(N+36)+8
+52395,carga,comum,747,IL_0295,771,IL_0021,594,texto UTF-16LE
+52395,recarga,primeiro,748,IL_000D,771,IL_000F,599,N+36
+52395,recarga,primeiro,748,IL_000D,771,IL_001A,599,D(N+36)+8
+52395,recarga,primeiro,748,IL_000D,771,IL_0021,594,texto UTF-16LE
+52395,recarga,sobrenome,748,IL_0024,771,IL_000F,599,N+36
+52395,recarga,sobrenome,748,IL_0024,771,IL_001A,599,D(N+36)+8
+52395,recarga,sobrenome,748,IL_0024,771,IL_0021,594,texto UTF-16LE
+52395,recarga,comum,748,IL_003B,771,IL_000F,599,N+36
+52395,recarga,comum,748,IL_003B,771,IL_001A,599,D(N+36)+8
+52395,recarga,comum,748,IL_003B,771,IL_0021,594,texto UTF-16LE
+52395,busca específica,primeiro,765,IL_002A,770,IL_000B,599,N+36
+52395,busca específica,primeiro,765,IL_002A,770,IL_0016,599,D(N+36)+8
+52395,busca específica,primeiro,765,IL_002A,770,IL_001E,595,prefixo UTF-16LE
+52395,busca específica,sobrenome,766,IL_002A,770,IL_000B,599,N+36
+52395,busca específica,sobrenome,766,IL_002A,770,IL_0016,599,D(N+36)+8
+52395,busca específica,sobrenome,766,IL_002A,770,IL_001E,595,prefixo UTF-16LE
+52395,busca específica,comum,767,IL_002A,770,IL_000B,599,N+36
+52395,busca específica,comum,767,IL_002A,770,IL_0016,599,D(N+36)+8
+52395,busca específica,comum,767,IL_002A,770,IL_001E,595,prefixo UTF-16LE
+52512,carga,primeiro,747,IL_0267,771,IL_000F,599,N+36
+52512,carga,primeiro,747,IL_0267,771,IL_001A,599,D(N+36)+8
+52512,carga,primeiro,747,IL_0267,771,IL_0021,594,texto UTF-16LE
+52512,carga,sobrenome,747,IL_027E,771,IL_000F,599,N+36
+52512,carga,sobrenome,747,IL_027E,771,IL_001A,599,D(N+36)+8
+52512,carga,sobrenome,747,IL_027E,771,IL_0021,594,texto UTF-16LE
+52512,carga,comum,747,IL_0295,771,IL_000F,599,N+36
+52512,carga,comum,747,IL_0295,771,IL_001A,599,D(N+36)+8
+52512,carga,comum,747,IL_0295,771,IL_0021,594,texto UTF-16LE
+52512,recarga,primeiro,748,IL_000D,771,IL_000F,599,N+36
+52512,recarga,primeiro,748,IL_000D,771,IL_001A,599,D(N+36)+8
+52512,recarga,primeiro,748,IL_000D,771,IL_0021,594,texto UTF-16LE
+52512,recarga,sobrenome,748,IL_0024,771,IL_000F,599,N+36
+52512,recarga,sobrenome,748,IL_0024,771,IL_001A,599,D(N+36)+8
+52512,recarga,sobrenome,748,IL_0024,771,IL_0021,594,texto UTF-16LE
+52512,recarga,comum,748,IL_003B,771,IL_000F,599,N+36
+52512,recarga,comum,748,IL_003B,771,IL_001A,599,D(N+36)+8
+52512,recarga,comum,748,IL_003B,771,IL_0021,594,texto UTF-16LE
+52512,busca específica,primeiro,765,IL_002A,770,IL_000B,599,N+36
+52512,busca específica,primeiro,765,IL_002A,770,IL_0016,599,D(N+36)+8
+52512,busca específica,primeiro,765,IL_002A,770,IL_001E,595,prefixo UTF-16LE
+52512,busca específica,sobrenome,766,IL_002A,770,IL_000B,599,N+36
+52512,busca específica,sobrenome,766,IL_002A,770,IL_0016,599,D(N+36)+8
+52512,busca específica,sobrenome,766,IL_002A,770,IL_001E,595,prefixo UTF-16LE
+52512,busca específica,comum,767,IL_002A,770,IL_000B,599,N+36
+52512,busca específica,comum,767,IL_002A,770,IL_0016,599,D(N+36)+8
+52512,busca específica,comum,767,IL_002A,770,IL_001E,595,prefixo UTF-16LE

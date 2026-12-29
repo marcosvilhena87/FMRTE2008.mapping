@@ -1,0 +1,10 @@
+chave,pt,en
+l120,Primeiro Nome:,First Name:
+l121,Segundo Nome:,Last Name:
+l122,Alcunha:,Nickname:
+l123,ID do País:,Nation ID:
+searchFirstName,Introduza o nome a procurar,Enter the name to search
+searchNames,Alterar nome de jogador,Change name of player
+5005,Primeiro e Ultimo nome,First and Last name
+5006,Alcunha,Common Name
+5007,Nacionalidade,Nationality

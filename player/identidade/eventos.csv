@@ -1,0 +1,4 @@
+IL,controle,handler,inscricao
+IL_2A8C,FM_Editor.UserControls.personInformation::btnPlayerFirstName,416,IL_2A97
+IL_2BC1,FM_Editor.UserControls.personInformation::btnPlayerLastName,417,IL_2BCC
+IL_2CF6,FM_Editor.UserControls.personInformation::btnPlayerCommonName,418,IL_2D01

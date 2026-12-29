@@ -2,6 +2,10 @@
 
 Este repositório documenta como o editor [FMRTE2008](https://github.com/marcosvilhena87/FMRTE2008) se organiza internamente e como suas rotinas se relacionam. O executável original é a fonte primária. A reconstrução modernizada e os testes em partidas pertencem a projetos separados.
 
+## [Fase 04.10 — Identidade e nomes](player/identidade/README.md)
+
+A [auditoria dos quatro perfis](player/identidade/auditoria.csv) compara os destinos de Player e Coach. A [evidência nativa de 52395](player/identidade/nativo.csv) identifica as bases de pessoa e as classes de nomes.
+
 ## [Fase 04.9 — Lesões e suspensões](player/lesoes/README.md)
 
 A [comparação nativa da build 52395](player/lesoes/nativo.csv) documenta a diferença de 16 bytes nos dois marcadores. A [auditoria dos quatro perfis](player/lesoes/auditoria.csv) acompanha a leitura e a gravação individual e coletiva.

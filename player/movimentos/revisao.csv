@@ -1,0 +1,49 @@
+bit,chave,avaliacao,observacao
+0,4000,equivalente,Condução pela esquerda
+1,4001,equivalente,Condução pela direita
+2,4002,equivalente,Condução central
+3,4003,equivalente,Entrada na área adversária
+4,4004,divergência,Deslocar-se pelos canais entre defensores difere de trocar de flanco
+5,4005,equivalente,Avanço sempre que possível
+6,4006,equivalente,Jogo curto e simples
+7,4007,divergência,O inglês descreve passes decisivos e o português sugere desmarcações do jogador
+8,4008,equivalente,Finalização de longe
+9,4009,equivalente,Finalização potente
+10,4010,equivalente,Finalização colocada
+11,4011,equivalente,Efeito na bola
+12,4012,equivalente,Contornar o goleiro
+13,4013,equivalente,Atacar o limite da linha de impedimento
+14,4014,equivalente,Uso da parte externa do pé
+15,4015,equivalente,Marcação próxima
+16,4016,equivalente,Provocação dos adversários
+17,4017,grafia,Árbitros aparece como áribitros no XML português
+18,4018,equivalente,Jogo de costas para o gol
+19,4019,equivalente,Recuo para receber a bola
+20,4020,equivalente,Tabelas
+21,4021,equivalente,Cobertura do goleiro
+22,4022,equivalente,Controle do ritmo
+23,4023,equivalente,Bicicleta
+24,4024,equivalente,Preferência por passar em vez de finalizar
+25,4025,equivalente,Evita passes em profundidade
+26,4026,equivalente,Interrupção do ritmo
+27,4027,divergência,O inglês descreve passar a bola pelo oponente no drible e o português descreve desarmar
+28,4028,equivalente,Preparação do drible com o pé direito
+29,4029,equivalente,Preparação do drible com o pé esquerdo
+30,4030,nuance,A demora em soltar a bola virou preferência por ter a posse
+31,4031,grafia,A preposição antes de área tem acento agudo em vez de grave
+32,4032,nuance,O inglês sugere sair de pressão jogando e o português sugere evitar a zona congestionada
+33,4033,equivalente,Permanência atrás
+34,4034,equivalente,Evita o pé mais fraco
+35,4035,equivalente,Truques
+36,4036,nuance,O português omite a longa distância da cobrança de falta
+37,4037,divergência,O inglês descreve a entrada no desarme e o português descreve cair ao contato
+38,4038,divergência,A negação conserva a mesma troca de ação do bit 37
+39,4039,equivalente,Corte para dentro
+40,4040,nuance,O inglês indica manter-se aberto junto à lateral e o português permite interpretar ida à linha de fundo
+41,4041,equivalente,Incentivo à torcida
+42,4042,equivalente,Finalização de primeira
+43,4043,equivalente,Passes longos
+44,4044,equivalente,Preferência por receber no pé
+45,4045,equivalente,Cobrança de falta com força
+46,4046,nuance,A frequência de tentar superar o marcador foi traduzida como uso excessivo da finta
+47,4047,equivalente,Inversão de jogo por passe

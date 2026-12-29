@@ -1,0 +1,61 @@
+rid,token,nome,assinatura,acesso,instrucoes,listagem
+4,0x06000004,FMRTE.UserControls.commonUserControl::load,instance void load(int32 index),public,1,listagens/0001.il
+5,0x06000005,FMRTE.UserControls.commonUserControl::save,instance void save(),public,1,listagens/0001.il
+7,0x06000007,FMRTE.UserControls.commonUserControl::loadLang,instance void loadLang(),public,3,listagens/0001.il
+8,0x06000008,FM_Editor.UserControls.playersPrefMoves::Dispose,instance void Dispose(bool disposing),protected,12,listagens/0001.il
+9,0x06000009,FM_Editor.UserControls.playersPrefMoves::InitializeComponent,instance void InitializeComponent(),private,865,listagens/0001.il
+10,0x0600000A,FM_Editor.UserControls.playersPrefMoves::.ctor,instance void .ctor(),public,5,listagens/0001.il
+11,0x0600000B,FM_Editor.UserControls.playersPrefMoves::btnSelectAllPrefMoves_Click,"instance void btnSelectAllPrefMoves_Click(object sender, class System.EventArgs e)",private,3,listagens/0001.il
+12,0x0600000C,FM_Editor.UserControls.playersPrefMoves::btnDeselectAllPrefMoves_Click,"instance void btnDeselectAllPrefMoves_Click(object sender, class System.EventArgs e)",private,3,listagens/0001.il
+13,0x0600000D,FM_Editor.UserControls.playersPrefMoves::selectAll,instance void selectAll(),private,19,listagens/0001.il
+14,0x0600000E,FM_Editor.UserControls.playersPrefMoves::deselectAll,instance void deselectAll(),private,19,listagens/0001.il
+15,0x0600000F,FM_Editor.UserControls.playersPrefMoves::getPrefMovesValue,instance int64 getPrefMovesValue(),public,58,listagens/0001.il
+16,0x06000010,FM_Editor.UserControls.playersPrefMoves::setPrefMovesValue,instance void setPrefMovesValue(int64 val),public,27,listagens/0001.il
+17,0x06000011,FM_Editor.UserControls.playersPrefMoves::fillPrefMoves,instance void fillPrefMoves(),private,347,listagens/0001.il
+18,0x06000012,FM_Editor.UserControls.playersPrefMoves::initPlayersPrefMoves,instance void initPlayersPrefMoves(),public,23,listagens/0001.il
+19,0x06000013,FM_Editor.UserControls.playersPrefMoves::load,instance void load(int32 index),public,33,listagens/0001.il
+20,0x06000014,FM_Editor.UserControls.playersPrefMoves::save,instance void save(),public,10,listagens/0001.il
+21,0x06000015,FM_Editor.UserControls.playersPrefMoves::BitArrayToByteArray,instance uint8[] BitArrayToByteArray(class System.Collections.BitArray bits),private,68,listagens/0001.il
+22,0x06000016,FM_Editor.UserControls.playersPrefMoves::btnPresetIker_Click,"instance void btnPresetIker_Click(object sender, class System.EventArgs e)",private,4,listagens/0001.il
+23,0x06000017,FM_Editor.UserControls.playersPrefMoves::btnPresetDaniAlves_Click,"instance void btnPresetDaniAlves_Click(object sender, class System.EventArgs e)",private,4,listagens/0001.il
+24,0x06000018,FM_Editor.UserControls.playersPrefMoves::btnPresetCarvalho_Click,"instance void btnPresetCarvalho_Click(object sender, class System.EventArgs e)",private,5,listagens/0001.il
+25,0x06000019,FM_Editor.UserControls.playersPrefMoves::btnPresetTerry_Click,"instance void btnPresetTerry_Click(object sender, class System.EventArgs e)",private,4,listagens/0001.il
+26,0x0600001A,FM_Editor.UserControls.playersPrefMoves::btnPresetFabregas_Click,"instance void btnPresetFabregas_Click(object sender, class System.EventArgs e)",private,5,listagens/0001.il
+27,0x0600001B,FM_Editor.UserControls.playersPrefMoves::btnPresetKaka_Click,"instance void btnPresetKaka_Click(object sender, class System.EventArgs e)",private,5,listagens/0001.il
+28,0x0600001C,FM_Editor.UserControls.playersPrefMoves::btnPresetRonaldo_Click,"instance void btnPresetRonaldo_Click(object sender, class System.EventArgs e)",private,4,listagens/0001.il
+29,0x0600001D,FM_Editor.UserControls.playersPrefMoves::btnPresetMessi_Click,"instance void btnPresetMessi_Click(object sender, class System.EventArgs e)",private,4,listagens/0001.il
+30,0x0600001E,FM_Editor.UserControls.playersPrefMoves::btnPresetRooney_Click,"instance void btnPresetRooney_Click(object sender, class System.EventArgs e)",private,5,listagens/0001.il
+110,0x0600006E,FMRTE.frmMain::fillTreeView,"instance void fillTreeView(int32 ind, char type)",public,961,listagens/0101.il
+116,0x06000074,FMRTE.frmMain::treeView_AfterSelect,"instance void treeView_AfterSelect(object sender, class System.Windows.Forms.TreeViewEventArgs e)",private,386,listagens/0101.il
+125,0x0600007D,FMRTE.frmMain::addPlayerPrefMoves,"instance void addPlayerPrefMoves(string ind, valuetype FM_Editor.UserControls.Type t)",private,51,listagens/0101.il
+131,0x06000083,FMRTE.frmMain::btnSave_Click,"instance void btnSave_Click(object sender, class System.EventArgs e)",private,36,listagens/0101.il
+423,0x060001A7,FM_Editor.UserControls.personInformation::save,instance void save(),public,105,listagens/0401.il
+601,0x06000259,FM_Editor.ScanFunctions::read64BitsValue,static int64 read64BitsValue(int32 ptr),public,26,listagens/0601.il
+602,0x0600025A,FM_Editor.ScanFunctions::save64BitsValue,"static int32 save64BitsValue(int32 ptr, int64 value)",public,20,listagens/0601.il
+674,0x060002A2,FMRTE.GameClasses.PlayerInfo::get_PrefMoves,instance int64 get_PrefMoves(),public,3,listagens/0651.il
+675,0x060002A3,FMRTE.GameClasses.PlayerInfo::set_PrefMoves,instance void set_PrefMoves(int64 value),public,4,listagens/0651.il
+714,0x060002CA,FMRTE.GameClasses.PlayerInfo::.ctor,"instance void .ctor(int32 ptr, int8 t)",public,9,listagens/0701.il
+715,0x060002CB,FMRTE.GameClasses.PlayerInfo::loadPlayerInfo,instance void loadPlayerInfo(int32 ptr),public,249,listagens/0701.il
+716,0x060002CC,FMRTE.GameClasses.PlayerInfo::savePlayerInfo,instance void savePlayerInfo(),public,326,listagens/0701.il
+744,0x060002E8,FMRTE.GameClasses.Player::.ctor,instance void .ctor(int32 ptr),public,10,listagens/0701.il
+746,0x060002EA,FMRTE.GameClasses.Player::.ctor,"instance void .ctor(int32 ptr, int8 type)",public,10,listagens/0701.il
+747,0x060002EB,FMRTE.GameClasses.Player::loadPlayer,"instance void loadPlayer(int32 ptr, bool infoOnly)",public,239,listagens/0701.il
+749,0x060002ED,FMRTE.GameClasses.Player::savePlayer,instance void savePlayer(),public,105,listagens/0701.il
+754,0x060002F2,FMRTE.GameClasses.Players::loadplayersOffsets_8_0_2v2,static void loadplayersOffsets_8_0_2v2(),public,247,listagens/0751.il
+755,0x060002F3,FMRTE.GameClasses.Players::loadplayersOffsets_8_0_1,static void loadplayersOffsets_8_0_1(),public,247,listagens/0751.il
+756,0x060002F4,FMRTE.GameClasses.Players::loadplayersOffsets_8_0_0,static void loadplayersOffsets_8_0_0(),public,247,listagens/0751.il
+758,0x060002F6,FMRTE.GameClasses.Players::getPlayersListsOffset,static int32 getPlayersListsOffset(valuetype FMRTE.GameClasses.GameVersions version),public,19,listagens/0751.il
+780,0x0600030C,FMRTE.GameClasses.Players::getPlayerPtrAtIndex,static int32 getPlayerPtrAtIndex(int32 index),public,9,listagens/0751.il
+845,0x0600034D,FMRTE.GameClasses.Positions::savePositions,instance void savePositions(),public,201,listagens/0801.il
+1085,0x0600043D,FM_Editor.UserControls.cloneCenter::btnClone_Click,"instance void btnClone_Click(object sender, class System.EventArgs e)",private,273,listagens/1051.il
+1144,0x06000478,FMRTE.UserControls.clubsPlayers::btnHealAll_Click,"instance void btnHealAll_Click(object sender, class System.EventArgs e)",private,63,listagens/1101.il
+1145,0x06000479,FMRTE.UserControls.clubsPlayers::btnUnbanAll_Click,"instance void btnUnbanAll_Click(object sender, class System.EventArgs e)",private,63,listagens/1101.il
+1146,0x0600047A,FMRTE.UserControls.clubsPlayers::btnInspireTeam_Click,"instance void btnInspireTeam_Click(object sender, class System.EventArgs e)",private,117,listagens/1101.il
+1170,0x06000492,FMRTE.GameClasses.Persons::loadOffsets_8_0_2v2,static void loadOffsets_8_0_2v2(),public,213,listagens/1151.il
+1171,0x06000493,FMRTE.GameClasses.Persons::loadOffsets_8_0_2v1,static void loadOffsets_8_0_2v1(),public,213,listagens/1151.il
+1172,0x06000494,FMRTE.GameClasses.Persons::loadOffsets_8_0_1,static void loadOffsets_8_0_1(),public,213,listagens/1151.il
+1173,0x06000495,FMRTE.GameClasses.Persons::loadOffsets_8_0_0,static void loadOffsets_8_0_0(),public,213,listagens/1151.il
+1175,0x06000497,FMRTE.GameClasses.Persons::getPersonsListsOffset,static int32 getPersonsListsOffset(valuetype FMRTE.GameClasses.GameVersions version),public,19,listagens/1151.il
+1183,0x0600049F,FMRTE.GameClasses.Persons::getCoachPtrAtIndex,static int32 getCoachPtrAtIndex(int32 index),public,9,listagens/1151.il
+1411,0x06000583,FM_Editor.MemoryScanner.ProcessMemoryReader::ReadProcessMemory,"instance uint8[] ReadProcessMemory(native int MemoryAddress, uint32 bytesToRead, int32& bytesRead)",public,20,listagens/1401.il
+1413,0x06000585,FM_Editor.MemoryScanner.ProcessMemoryReader::WriteProcessMemory,"instance void WriteProcessMemory(native int MemoryAddress, uint8[] bytesToWrite, int32& bytesWritten)",public,15,listagens/1401.il

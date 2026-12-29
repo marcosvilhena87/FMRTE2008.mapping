@@ -2,6 +2,10 @@
 
 Este repositório documenta como o editor [FMRTE2008](https://github.com/marcosvilhena87/FMRTE2008) se organiza internamente e como suas rotinas se relacionam. O executável original é a fonte primária. A reconstrução modernizada e os testes em partidas pertencem a projetos separados.
 
+## [Fase 04.5 — Preferred Moves](player/movimentos/README.md)
+
+O [catálogo dos 64 bits](player/movimentos/bits.csv) distingue os 48 movimentos visíveis dos 16 bits superiores. A [auditoria das quatro builds](player/movimentos/auditoria.csv) acompanha as conversões, a seleção coletiva e as [nove predefinições](player/movimentos/presets.csv).
+
 ## [Fase 04.4 — Personality](player/personalidade/README.md)
 
 O [mapa dos oito atributos](player/personalidade/mapa.csv) e a [auditoria das cinco rotas nas quatro builds](player/personalidade/auditoria.csv) acompanham a análise de Player, Coach e da reutilização da origem na clonagem.

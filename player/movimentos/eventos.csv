@@ -1,0 +1,12 @@
+rid,IL_ldftn,controle,texto_inicial,metodo,IL_add_Click
+11,IL_02ED,btnSelectAllPrefMoves,&Selecionar Todas,FM_Editor.UserControls.playersPrefMoves::btnSelectAllPrefMoves_Click,IL_02F8
+12,IL_0264,btnDeselectAllPrefMoves,&Limpar,FM_Editor.UserControls.playersPrefMoves::btnDeselectAllPrefMoves_Click,IL_026F
+22,IL_0BD7,btnPresetIker,Iker Casillas,FM_Editor.UserControls.playersPrefMoves::btnPresetIker_Click,IL_0BE2
+23,IL_0B02,btnPresetDaniAlves,Daniel Alves,FM_Editor.UserControls.playersPrefMoves::btnPresetDaniAlves_Click,IL_0B0D
+24,IL_0A2D,btnPresetCarvalho,Ricardo Carvalho,FM_Editor.UserControls.playersPrefMoves::btnPresetCarvalho_Click,IL_0A38
+25,IL_0958,btnPresetTerry,John Terry,FM_Editor.UserControls.playersPrefMoves::btnPresetTerry_Click,IL_0963
+26,IL_0880,btnPresetFabregas,Fàbregas,FM_Editor.UserControls.playersPrefMoves::btnPresetFabregas_Click,IL_088B
+27,IL_07A8,btnPresetKaka,Kaká,FM_Editor.UserControls.playersPrefMoves::btnPresetKaka_Click,IL_07B3
+28,IL_06D0,btnPresetRonaldo,Cristiano Ronaldo,FM_Editor.UserControls.playersPrefMoves::btnPresetRonaldo_Click,IL_06DB
+29,IL_05F8,btnPresetMessi,Messi,FM_Editor.UserControls.playersPrefMoves::btnPresetMessi_Click,IL_0603
+30,IL_0520,btnPresetRooney,Wayne Rooney,FM_Editor.UserControls.playersPrefMoves::btnPresetRooney_Click,IL_052B

@@ -1,0 +1,43 @@
+chave,pt,en
+9005,Nova Posição,New Positions
+9006,Posição,Positions
+btnPositionAC,AC,FC
+btnPositionAlaD,Ala D,WBR
+btnPositionAlaE,Ala E,WBL
+btnPositionDC,DC,DC
+btnPositionDD,DD,DR
+btnPositionDE,DE,DL
+btnPositionGK,G. Redes,Goal Keeper
+btnPositionMAC,MAC,AMC
+btnPositionMAD,MAD,AMR
+btnPositionMAE,MAE,AML
+btnPositionMC,MC,MC
+btnPositionMD,MD,MR
+btnPositionMDC,MDC,DMC
+btnPositionME,ME,ML
+btnPositionSw,Libero,SW
+label50,Wing Back Left:,Wing Back Left:
+label51,Wing Back Right:,Wing Back Right:
+label54,Left Defender:,Left Defender:
+label55,Midfielder Cen.:,Midfielder Cen.:
+label56,Midfielder Right:,Midfielder Right:
+label57,Attack. Mid Cent:,Attack. Mid Cent:
+label62,Attack. Mid Right:,Attack. Mid Right:
+label67,Attack. Mid Left:,Attack. Mid Left:
+label68,Midfielder Left:,Midfielder Left:
+label69,Attack. Mid Cent.:,Attack. Mid Cent.:
+label70,Center Defender:,Center Defender:
+label71,Right Defender:,Right Defender:
+label72,Def. Midfielder:,Def. Midfielder:
+label73,GoalKeeper:,GoalKeeper:
+label74,Attcking Mid.:,Attcking Mid.:
+label75,Attacker:,Attacker:
+label80,Right Side:,Right Side:
+label81,Free Role:,Free Role:
+label82,Wing Back:,Wing Back:
+label83,Midfielder:,Midfielder:
+label84,Center Side:,Center Side:
+label85,Left Side:,Left Side:
+label86,Sweeper:,Sweeper:
+label87,Defender:,Defender:
+label88,Defender Mid.:,Defender Mid.:

@@ -1,0 +1,112 @@
+rid,token,nome,assinatura,acesso,instrucoes,listagem
+20,0x06000014,FM_Editor.UserControls.playersPrefMoves::save,instance void save(),public,10,listagens/0001.il
+114,0x06000072,FMRTE.frmMain::loadControlsStrings,static void loadControlsStrings(class System.Windows.Forms.Control c),public,47,listagens/0101.il
+116,0x06000074,FMRTE.frmMain::treeView_AfterSelect,"instance void treeView_AfterSelect(object sender, class System.Windows.Forms.TreeViewEventArgs e)",private,386,listagens/0101.il
+124,0x0600007C,FMRTE.frmMain::addPlayerPositions,"instance void addPlayerPositions(string ind, valuetype FM_Editor.UserControls.Type t)",private,48,listagens/0101.il
+131,0x06000083,FMRTE.frmMain::btnSave_Click,"instance void btnSave_Click(object sender, class System.EventArgs e)",private,36,listagens/0101.il
+370,0x06000172,FM_Editor.UserControls.playersPositions::Dispose,instance void Dispose(bool disposing),protected,12,listagens/0351.il
+371,0x06000173,FM_Editor.UserControls.playersPositions::InitializeComponent,instance void InitializeComponent(),private,3911,listagens/0351.il
+372,0x06000174,FM_Editor.UserControls.playersPositions::.ctor,instance void .ctor(),public,5,listagens/0351.il
+373,0x06000175,FM_Editor.UserControls.playersPositions::loadLang,instance void loadLang(),public,13,listagens/0351.il
+374,0x06000176,FM_Editor.UserControls.playersPositions::txt_enterEvent,"instance void txt_enterEvent(object sender, class System.EventArgs e)",private,21,listagens/0351.il
+375,0x06000177,FM_Editor.UserControls.playersPositions::txt_leaveEvent,"instance void txt_leaveEvent(object sender, class System.EventArgs e)",private,14,listagens/0351.il
+376,0x06000178,FM_Editor.UserControls.playersPositions::txt_validatedEvent,"instance void txt_validatedEvent(object sender, class System.EventArgs e)",private,35,listagens/0351.il
+377,0x06000179,FM_Editor.UserControls.playersPositions::colorizeTextBox,instance void colorizeTextBox(object sender),private,45,listagens/0351.il
+378,0x0600017A,FM_Editor.UserControls.playersPositions::colorizeAllTexts,instance void colorizeAllTexts(class System.Windows.Forms.Control obj),public,32,listagens/0351.il
+379,0x0600017B,FM_Editor.UserControls.playersPositions::btnPositionAC_Click,"instance void btnPositionAC_Click(object sender, class System.EventArgs e)",private,24,listagens/0351.il
+380,0x0600017C,FM_Editor.UserControls.playersPositions::btnPositionMAE_Click,"instance void btnPositionMAE_Click(object sender, class System.EventArgs e)",private,24,listagens/0351.il
+381,0x0600017D,FM_Editor.UserControls.playersPositions::btnPositionMAC_Click,"instance void btnPositionMAC_Click(object sender, class System.EventArgs e)",private,24,listagens/0351.il
+382,0x0600017E,FM_Editor.UserControls.playersPositions::btnPositionMAD_Click,"instance void btnPositionMAD_Click(object sender, class System.EventArgs e)",private,24,listagens/0351.il
+383,0x0600017F,FM_Editor.UserControls.playersPositions::btnPositionME_Click,"instance void btnPositionME_Click(object sender, class System.EventArgs e)",private,24,listagens/0351.il
+384,0x06000180,FM_Editor.UserControls.playersPositions::btnPositionMC_Click,"instance void btnPositionMC_Click(object sender, class System.EventArgs e)",private,24,listagens/0351.il
+385,0x06000181,FM_Editor.UserControls.playersPositions::btnPositionMD_Click,"instance void btnPositionMD_Click(object sender, class System.EventArgs e)",private,24,listagens/0351.il
+386,0x06000182,FM_Editor.UserControls.playersPositions::btnPositionAlaE_Click,"instance void btnPositionAlaE_Click(object sender, class System.EventArgs e)",private,24,listagens/0351.il
+387,0x06000183,FM_Editor.UserControls.playersPositions::btnPositionAlaD_Click,"instance void btnPositionAlaD_Click(object sender, class System.EventArgs e)",private,24,listagens/0351.il
+388,0x06000184,FM_Editor.UserControls.playersPositions::btnPositionMDC_Click,"instance void btnPositionMDC_Click(object sender, class System.EventArgs e)",private,24,listagens/0351.il
+389,0x06000185,FM_Editor.UserControls.playersPositions::btnPositionDE_Click,"instance void btnPositionDE_Click(object sender, class System.EventArgs e)",private,24,listagens/0351.il
+390,0x06000186,FM_Editor.UserControls.playersPositions::btnPositionDD_Click,"instance void btnPositionDD_Click(object sender, class System.EventArgs e)",private,24,listagens/0351.il
+391,0x06000187,FM_Editor.UserControls.playersPositions::btnPositionDC_Click,"instance void btnPositionDC_Click(object sender, class System.EventArgs e)",private,24,listagens/0351.il
+392,0x06000188,FM_Editor.UserControls.playersPositions::btnPositionSw_Click,"instance void btnPositionSw_Click(object sender, class System.EventArgs e)",private,14,listagens/0351.il
+393,0x06000189,FM_Editor.UserControls.playersPositions::btnPositionGK_Click,"instance void btnPositionGK_Click(object sender, class System.EventArgs e)",private,14,listagens/0351.il
+394,0x0600018A,FM_Editor.UserControls.playersPositions::load,instance void load(int32 ind),public,360,listagens/0351.il
+395,0x0600018B,FM_Editor.UserControls.playersPositions::save,instance void save(),public,7,listagens/0351.il
+423,0x060001A7,FM_Editor.UserControls.personInformation::save,instance void save(),public,105,listagens/0401.il
+597,0x06000255,FM_Editor.ScanFunctions::readByteValue,static uint8 readByteValue(int32 ptr),public,26,listagens/0551.il
+605,0x0600025D,FM_Editor.ScanFunctions::saveByteValue,"static int32 saveByteValue(int32 ptr, uint8 value)",public,20,listagens/0601.il
+747,0x060002EB,FMRTE.GameClasses.Player::loadPlayer,"instance void loadPlayer(int32 ptr, bool infoOnly)",public,239,listagens/0701.il
+749,0x060002ED,FMRTE.GameClasses.Player::savePlayer,instance void savePlayer(),public,105,listagens/0701.il
+754,0x060002F2,FMRTE.GameClasses.Players::loadplayersOffsets_8_0_2v2,static void loadplayersOffsets_8_0_2v2(),public,247,listagens/0751.il
+755,0x060002F3,FMRTE.GameClasses.Players::loadplayersOffsets_8_0_1,static void loadplayersOffsets_8_0_1(),public,247,listagens/0751.il
+756,0x060002F4,FMRTE.GameClasses.Players::loadplayersOffsets_8_0_0,static void loadplayersOffsets_8_0_0(),public,247,listagens/0751.il
+758,0x060002F6,FMRTE.GameClasses.Players::getPlayersListsOffset,static int32 getPlayersListsOffset(valuetype FMRTE.GameClasses.GameVersions version),public,19,listagens/0751.il
+780,0x0600030C,FMRTE.GameClasses.Players::getPlayerPtrAtIndex,static int32 getPlayerPtrAtIndex(int32 index),public,9,listagens/0751.il
+784,0x06000310,FMRTE.GameClasses.Players::getStaffPlayerAttributesAndPositions,static int32 getStaffPlayerAttributesAndPositions(int32 ptr),public,7,listagens/0751.il
+785,0x06000311,FMRTE.GameClasses.Players::getPlayerAttributesAndPositions,static int32 getPlayerAttributesAndPositions(int32 ptr),public,7,listagens/0751.il
+790,0x06000316,FMRTE.GameClasses.Positions::get_Pointer,instance int32 get_Pointer(),public,3,listagens/0751.il
+791,0x06000317,FMRTE.GameClasses.Positions::set_Pointer,instance void set_Pointer(int32 value),public,4,listagens/0751.il
+792,0x06000318,FMRTE.GameClasses.Positions::get_NewPosAtcMidRight,instance uint8 get_NewPosAtcMidRight(),public,3,listagens/0751.il
+793,0x06000319,FMRTE.GameClasses.Positions::set_NewPosAtcMidRight,instance void set_NewPosAtcMidRight(uint8 value),public,4,listagens/0751.il
+794,0x0600031A,FMRTE.GameClasses.Positions::get_NewPosAtcMidCenter,instance uint8 get_NewPosAtcMidCenter(),public,3,listagens/0751.il
+795,0x0600031B,FMRTE.GameClasses.Positions::set_NewPosAtcMidCenter,instance void set_NewPosAtcMidCenter(uint8 value),public,4,listagens/0751.il
+796,0x0600031C,FMRTE.GameClasses.Positions::get_NewPosAtcCenter,instance uint8 get_NewPosAtcCenter(),public,3,listagens/0751.il
+797,0x0600031D,FMRTE.GameClasses.Positions::set_NewPosAtcCenter,instance void set_NewPosAtcCenter(uint8 value),public,4,listagens/0751.il
+798,0x0600031E,FMRTE.GameClasses.Positions::get_NewPosWingBL,instance uint8 get_NewPosWingBL(),public,3,listagens/0751.il
+799,0x0600031F,FMRTE.GameClasses.Positions::set_NewPosWingBL,instance void set_NewPosWingBL(uint8 value),public,4,listagens/0751.il
+800,0x06000320,FMRTE.GameClasses.Positions::get_NewPosWingBR,instance uint8 get_NewPosWingBR(),public,3,listagens/0751.il
+801,0x06000321,FMRTE.GameClasses.Positions::set_NewPosWingBR,instance void set_NewPosWingBR(uint8 value),public,4,listagens/0801.il
+802,0x06000322,FMRTE.GameClasses.Positions::get_NewPosAtcMidLeft,instance uint8 get_NewPosAtcMidLeft(),public,3,listagens/0801.il
+803,0x06000323,FMRTE.GameClasses.Positions::set_NewPosAtcMidLeft,instance void set_NewPosAtcMidLeft(uint8 value),public,4,listagens/0801.il
+804,0x06000324,FMRTE.GameClasses.Positions::get_NewPosMidRight,instance uint8 get_NewPosMidRight(),public,3,listagens/0801.il
+805,0x06000325,FMRTE.GameClasses.Positions::set_NewPosMidRight,instance void set_NewPosMidRight(uint8 value),public,4,listagens/0801.il
+806,0x06000326,FMRTE.GameClasses.Positions::get_NewPosMidCenter,instance uint8 get_NewPosMidCenter(),public,3,listagens/0801.il
+807,0x06000327,FMRTE.GameClasses.Positions::set_NewPosMidCenter,instance void set_NewPosMidCenter(uint8 value),public,4,listagens/0801.il
+808,0x06000328,FMRTE.GameClasses.Positions::get_NewPosMidLeft,instance uint8 get_NewPosMidLeft(),public,3,listagens/0801.il
+809,0x06000329,FMRTE.GameClasses.Positions::set_NewPosMidLeft,instance void set_NewPosMidLeft(uint8 value),public,4,listagens/0801.il
+810,0x0600032A,FMRTE.GameClasses.Positions::get_NewPosDefCM,instance uint8 get_NewPosDefCM(),public,3,listagens/0801.il
+811,0x0600032B,FMRTE.GameClasses.Positions::set_NewPosDefCM,instance void set_NewPosDefCM(uint8 value),public,4,listagens/0801.il
+812,0x0600032C,FMRTE.GameClasses.Positions::get_NewPosRightDefender,instance uint8 get_NewPosRightDefender(),public,3,listagens/0801.il
+813,0x0600032D,FMRTE.GameClasses.Positions::set_NewPosRightDefender,instance void set_NewPosRightDefender(uint8 value),public,4,listagens/0801.il
+814,0x0600032E,FMRTE.GameClasses.Positions::get_NewPosCenterDefender,instance uint8 get_NewPosCenterDefender(),public,3,listagens/0801.il
+815,0x0600032F,FMRTE.GameClasses.Positions::set_NewPosCenterDefender,instance void set_NewPosCenterDefender(uint8 value),public,4,listagens/0801.il
+816,0x06000330,FMRTE.GameClasses.Positions::get_NewPosLeftDefender,instance uint8 get_NewPosLeftDefender(),public,3,listagens/0801.il
+817,0x06000331,FMRTE.GameClasses.Positions::set_NewPosLeftDefender,instance void set_NewPosLeftDefender(uint8 value),public,4,listagens/0801.il
+818,0x06000332,FMRTE.GameClasses.Positions::get_PosCenterSide,instance uint8 get_PosCenterSide(),public,3,listagens/0801.il
+819,0x06000333,FMRTE.GameClasses.Positions::set_PosCenterSide,instance void set_PosCenterSide(uint8 value),public,4,listagens/0801.il
+820,0x06000334,FMRTE.GameClasses.Positions::get_PosLeftSide,instance uint8 get_PosLeftSide(),public,3,listagens/0801.il
+821,0x06000335,FMRTE.GameClasses.Positions::set_PosLeftSide,instance void set_PosLeftSide(uint8 value),public,4,listagens/0801.il
+822,0x06000336,FMRTE.GameClasses.Positions::get_PosRightSide,instance uint8 get_PosRightSide(),public,3,listagens/0801.il
+823,0x06000337,FMRTE.GameClasses.Positions::set_PosRightSide,instance void set_PosRightSide(uint8 value),public,4,listagens/0801.il
+824,0x06000338,FMRTE.GameClasses.Positions::get_PosFreeRole,instance uint8 get_PosFreeRole(),public,3,listagens/0801.il
+825,0x06000339,FMRTE.GameClasses.Positions::set_PosFreeRole,instance void set_PosFreeRole(uint8 value),public,4,listagens/0801.il
+826,0x0600033A,FMRTE.GameClasses.Positions::get_PosWingBack,instance uint8 get_PosWingBack(),public,3,listagens/0801.il
+827,0x0600033B,FMRTE.GameClasses.Positions::set_PosWingBack,instance void set_PosWingBack(uint8 value),public,4,listagens/0801.il
+828,0x0600033C,FMRTE.GameClasses.Positions::get_PosAtacker,instance uint8 get_PosAtacker(),public,3,listagens/0801.il
+829,0x0600033D,FMRTE.GameClasses.Positions::set_PosAtacker,instance void set_PosAtacker(uint8 value),public,4,listagens/0801.il
+830,0x0600033E,FMRTE.GameClasses.Positions::get_PosAtcMid,instance uint8 get_PosAtcMid(),public,3,listagens/0801.il
+831,0x0600033F,FMRTE.GameClasses.Positions::set_PosAtcMid,instance void set_PosAtcMid(uint8 value),public,4,listagens/0801.il
+832,0x06000340,FMRTE.GameClasses.Positions::get_PosMidfielder,instance uint8 get_PosMidfielder(),public,3,listagens/0801.il
+833,0x06000341,FMRTE.GameClasses.Positions::set_PosMidfielder,instance void set_PosMidfielder(uint8 value),public,4,listagens/0801.il
+834,0x06000342,FMRTE.GameClasses.Positions::get_PosDefMid,instance uint8 get_PosDefMid(),public,3,listagens/0801.il
+835,0x06000343,FMRTE.GameClasses.Positions::set_PosDefMid,instance void set_PosDefMid(uint8 value),public,4,listagens/0801.il
+836,0x06000344,FMRTE.GameClasses.Positions::get_PosDefender,instance uint8 get_PosDefender(),public,3,listagens/0801.il
+837,0x06000345,FMRTE.GameClasses.Positions::set_PosDefender,instance void set_PosDefender(uint8 value),public,4,listagens/0801.il
+838,0x06000346,FMRTE.GameClasses.Positions::get_PosSweeper,instance uint8 get_PosSweeper(),public,3,listagens/0801.il
+839,0x06000347,FMRTE.GameClasses.Positions::set_PosSweeper,instance void set_PosSweeper(uint8 value),public,4,listagens/0801.il
+840,0x06000348,FMRTE.GameClasses.Positions::get_PosGK,instance uint8 get_PosGK(),public,3,listagens/0801.il
+841,0x06000349,FMRTE.GameClasses.Positions::set_PosGK,instance void set_PosGK(uint8 value),public,4,listagens/0801.il
+842,0x0600034A,FMRTE.GameClasses.Positions::.ctor,instance void .ctor(int32 ptr),public,11,listagens/0801.il
+843,0x0600034B,FMRTE.GameClasses.Positions::.ctor,"instance void .ctor(int32 ptr, int8 type)",public,19,listagens/0801.il
+844,0x0600034C,FMRTE.GameClasses.Positions::loadPositions,instance void loadPositions(int32 ptr),public,176,listagens/0801.il
+845,0x0600034D,FMRTE.GameClasses.Positions::savePositions,instance void savePositions(),public,201,listagens/0801.il
+956,0x060003BC,FMRTE.GameClasses.PlayerAttributes::.ctor,instance void .ctor(int32 ptr),public,11,listagens/0951.il
+957,0x060003BD,FMRTE.GameClasses.PlayerAttributes::.ctor,"instance void .ctor(int32 ptr, int8 type)",public,19,listagens/0951.il
+958,0x060003BE,FMRTE.GameClasses.PlayerAttributes::loadAttributes,instance void loadAttributes(int32 ptr),public,379,listagens/0951.il
+959,0x060003BF,FMRTE.GameClasses.PlayerAttributes::saveAttributes,instance void saveAttributes(),public,433,listagens/0951.il
+1085,0x0600043D,FM_Editor.UserControls.cloneCenter::btnClone_Click,"instance void btnClone_Click(object sender, class System.EventArgs e)",private,273,listagens/1051.il
+1144,0x06000478,FMRTE.UserControls.clubsPlayers::btnHealAll_Click,"instance void btnHealAll_Click(object sender, class System.EventArgs e)",private,63,listagens/1101.il
+1145,0x06000479,FMRTE.UserControls.clubsPlayers::btnUnbanAll_Click,"instance void btnUnbanAll_Click(object sender, class System.EventArgs e)",private,63,listagens/1101.il
+1146,0x0600047A,FMRTE.UserControls.clubsPlayers::btnInspireTeam_Click,"instance void btnInspireTeam_Click(object sender, class System.EventArgs e)",private,117,listagens/1101.il
+1177,0x06000499,FMRTE.GameClasses.Persons::getCoachTypeByIndex,static int8 getCoachTypeByIndex(int32 index),public,29,listagens/1151.il
+1183,0x0600049F,FMRTE.GameClasses.Persons::getCoachPtrAtIndex,static int32 getCoachPtrAtIndex(int32 index),public,9,listagens/1151.il
+1411,0x06000583,FM_Editor.MemoryScanner.ProcessMemoryReader::ReadProcessMemory,"instance uint8[] ReadProcessMemory(native int MemoryAddress, uint32 bytesToRead, int32& bytesRead)",public,20,listagens/1401.il
+1412,0x06000584,FM_Editor.MemoryScanner.ProcessMemoryReader::WriteProcessMemoryByte,"instance void WriteProcessMemoryByte(native int MemoryAddress, uint8[] bytesToWrite, int32& bytesWritten)",public,17,listagens/1401.il

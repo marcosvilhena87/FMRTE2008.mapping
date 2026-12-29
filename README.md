@@ -2,6 +2,10 @@
 
 Este repositório documenta como o editor [FMRTE2008](https://github.com/marcosvilhena87/FMRTE2008) se organiza internamente e como suas rotinas se relacionam. O executável original é a fonte primária. A reconstrução modernizada e os testes em partidas pertencem a projetos separados.
 
+## [Fase 04.3 — Positions](player/posicoes/README.md)
+
+O [mapa dos 25 campos](player/posicoes/mapa.csv) e a [auditoria das quatro builds](player/posicoes/auditoria.csv) localizam a inversão de MAC e MAD em savePositions. A análise cobre os [15 atalhos](player/posicoes/botoes.csv) e os efeitos de salvar com e sem recarga.
+
 ## [Fase 04.2 — PlayerAttributes](player/atributos/README.md)
 
 O [mapa dos 54 atributos](player/atributos/mapa.csv) relaciona controles, propriedades e operações de memória. A [auditoria dos dois layouts nas quatro builds](player/atributos/auditoria.csv) acompanha a análise das escalas, predefinições e alterações de CA e PA.

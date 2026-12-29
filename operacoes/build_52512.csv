@@ -1,0 +1,726 @@
+rid,IL,sentido,auxiliar,bytes,estado,enderecos,evidencias,contrapartes,simetria_W
+292,IL_0009,R,599,4,potencial,H+4,league,,
+292,IL_0014,R,599,4,potencial,H+8,league,,
+294,IL_000B,R,599,4,potencial,LL+4i,league,,
+295,IL_000B,R,599,4,sem caminho,LL+4i,league,,
+295,IL_0018,R,599,4,sem caminho,L+20,league,,
+296,IL_000B,R,599,4,sem caminho,LL+4i,league,,
+297,IL_000D,R,599,4,potencial,LL+4i,league,,
+299,IL_0001,R,599,4,potencial,X,club | league,,
+299,IL_000C,R,599,4,potencial,D(X)+8,club | league,,
+299,IL_0013,R,594,texto,potencial,D(D(X)+8),club | league,,
+305,IL_000F,R,599,4,potencial,L+60,league,,
+305,IL_0021,R,599,4,potencial,L+20,league,,
+305,IL_0032,R,599,4,potencial,L+208,league,,
+305,IL_0039,R,599,4,potencial,A,league,,
+305,IL_0043,R,599,4,potencial,B+52,league,,
+305,IL_0059,R,597,1,potencial,S-4,league,,
+326,IL_000F,R,599,4,potencial,R+0,league,,
+326,IL_0021,R,597,1,potencial,R+21,league,327/IL_0012,
+326,IL_0033,R,597,1,potencial,R+22,league,327/IL_002A,
+326,IL_0045,R,597,1,potencial,R+24,league,327/IL_0042,
+326,IL_0057,R,597,1,potencial,R+23,league,327/IL_005A,
+326,IL_0069,R,597,1,potencial,R+28,league,327/IL_0072,
+326,IL_007B,R,597,1,potencial,R+26,league,327/IL_008A,
+326,IL_008D,R,598,2,potencial,R+30,league,327/IL_00A2,
+326,IL_009F,R,597,1,potencial,R+4,league,,
+327,IL_0012,W,605,1,potencial,R+21,league,326/IL_0021,igual
+327,IL_002A,W,605,1,potencial,R+22,league,326/IL_0033,igual
+327,IL_0042,W,605,1,potencial,R+24,league,326/IL_0045,igual
+327,IL_005A,W,605,1,potencial,R+23,league,326/IL_0057,igual
+327,IL_0072,W,605,1,potencial,R+28,league,326/IL_0069,igual
+327,IL_008A,W,605,1,potencial,R+26,league,326/IL_007B,igual
+327,IL_00A2,W,604,2,potencial,R+30,league,326/IL_008D,igual
+356,IL_0015,R,599,4,potencial,C+72,Coach0:apearsBonus | Coach1:apearsBonus | Coach2:apearsBonus | Player:apearsBonus,357/IL_0012,
+356,IL_0027,R,599,4,potencial,C+80,Coach0:cleanSheetBonus | Coach1:cleanSheetBonus | Coach2:cleanSheetBonus | Player:cleanSheetBonus,357/IL_002A,
+356,IL_0039,R,599,4,potencial,C+8,Coach0:cPointer | Coach1:cPointer | Coach2:cPointer | Player:cPointer,,
+356,IL_004B,R,599,4,potencial,C+4,Coach0:pPointer | Coach1:pPointer | Coach2:pPointer | Player:pPointer,,
+356,IL_005D,R,599,4,potencial,C+16,Coach0:salario | Coach1:salario | Coach2:salario | Player:salario,357/IL_0042,
+356,IL_006F,R,597,1,potencial,C+49,Coach0:squadNumber | Coach1:squadNumber | Coach2:squadNumber | Player:squadNumber,357/IL_005A,
+356,IL_0081,R,597,1,potencial,C+37,Coach0:squadStatus | Coach1:squadStatus | Coach2:squadStatus | Player:squadStatus,357/IL_0072,
+356,IL_0093,R,597,1,potencial,C+39,Coach0:transfLoanStatus | Coach1:transfLoanStatus | Coach2:transfLoanStatus | Player:transfLoanStatus,357/IL_008A,
+356,IL_00A5,R,601,8,potencial,C+40,Coach0:unhappy | Coach1:unhappy | Coach2:unhappy | Player:unhappy,357/IL_00A2,
+356,IL_00B7,R,597,1,potencial,C+48,Coach0:happiness | Coach1:happiness | Coach2:happiness | Player:happiness,357/IL_00BA,
+356,IL_00C9,R,598,2,potencial,C+34,Coach0:dataFimAno | Coach1:dataFimAno | Coach2:dataFimAno | Player:dataFimAno,357/IL_00D2,
+356,IL_00DB,R,598,2,potencial,C+32,Coach0:dataFimDM | Coach1:dataFimDM | Coach2:dataFimDM | Player:dataFimDM,357/IL_00EA,
+356,IL_00ED,R,598,2,potencial,C+26,Coach0:dataInicioAno | Coach1:dataInicioAno | Coach2:dataInicioAno | Player:dataInicioAno,357/IL_0102,
+356,IL_00FF,R,598,2,potencial,C+24,Coach0:dataInicioDM | Coach1:dataInicioDM | Coach2:dataInicioDM | Player:dataInicioDM,357/IL_011A,
+357,IL_0012,W,603,4,potencial,C+72,Coach0:apearsBonus | Coach1:apearsBonus | Coach2:apearsBonus | Player:apearsBonus,356/IL_0015,igual
+357,IL_002A,W,603,4,potencial,C+80,Coach0:cleanSheetBonus | Coach1:cleanSheetBonus | Coach2:cleanSheetBonus | Player:cleanSheetBonus,356/IL_0027,igual
+357,IL_0042,W,603,4,potencial,C+16,Coach0:salario | Coach1:salario | Coach2:salario | Player:salario,356/IL_005D,igual
+357,IL_005A,W,605,1,potencial,C+49,Coach0:squadNumber | Coach1:squadNumber | Coach2:squadNumber | Player:squadNumber,356/IL_006F,igual
+357,IL_0072,W,605,1,potencial,C+37,Coach0:squadStatus | Coach1:squadStatus | Coach2:squadStatus | Player:squadStatus,356/IL_0081,igual
+357,IL_008A,W,605,1,potencial,C+39,Coach0:transfLoanStatus | Coach1:transfLoanStatus | Coach2:transfLoanStatus | Player:transfLoanStatus,356/IL_0093,igual
+357,IL_00A2,W,602,8,potencial,C+40,Coach0:unhappy | Coach1:unhappy | Coach2:unhappy | Player:unhappy,356/IL_00A5,igual
+357,IL_00BA,W,605,1,potencial,C+48,Coach0:happiness | Coach1:happiness | Coach2:happiness | Player:happiness,356/IL_00B7,igual
+357,IL_00D2,W,604,2,potencial,C+34,Coach0:dataFimAno | Coach1:dataFimAno | Coach2:dataFimAno | Player:dataFimAno,356/IL_00C9,igual
+357,IL_00EA,W,604,2,potencial,C+32,Coach0:dataFimDM | Coach1:dataFimDM | Coach2:dataFimDM | Player:dataFimDM,356/IL_00DB,igual
+357,IL_0102,W,604,2,potencial,C+26,Coach0:dataInicioAno | Coach1:dataInicioAno | Coach2:dataInicioAno | Player:dataInicioAno,356/IL_00ED,igual
+357,IL_011A,W,604,2,potencial,C+24,Coach0:dataInicioDM | Coach1:dataInicioDM | Coach2:dataInicioDM | Player:dataInicioDM,356/IL_00FF,igual
+363,IL_0022,R,599,4,potencial,L+8,Player:cPointer | emprestimo:cPointer,,
+363,IL_0034,R,599,4,potencial,L+4,Player:pPointer | emprestimo:pPointer,,
+363,IL_0046,R,599,4,potencial,L+16,Player:salario | emprestimo:salario,364/IL_0012,
+363,IL_0058,R,599,4,potencial,L+56,Player:agreedPrice | emprestimo:agreedPrice,364/IL_008A,
+363,IL_006A,R,598,2,potencial,L+34,Player:dataFimAno | emprestimo:dataFimAno,364/IL_002A,
+363,IL_007C,R,598,2,potencial,L+32,Player:dataFimDM | emprestimo:dataFimDM,364/IL_0042,
+363,IL_008E,R,598,2,potencial,L+26,Player:dataInicioAno | emprestimo:dataInicioAno,364/IL_005A,
+363,IL_00A0,R,598,2,potencial,L+24,Player:dataInicioDM | emprestimo:dataInicioDM,364/IL_0072,
+364,IL_0012,W,603,4,potencial,L+16,Player:salario | emprestimo:salario,363/IL_0046,igual
+364,IL_002A,W,604,2,potencial,L+34,Player:dataFimAno | emprestimo:dataFimAno,363/IL_006A,igual
+364,IL_0042,W,604,2,potencial,L+32,Player:dataFimDM | emprestimo:dataFimDM,363/IL_007C,igual
+364,IL_005A,W,604,2,potencial,L+26,Player:dataInicioAno | emprestimo:dataInicioAno,363/IL_008E,igual
+364,IL_0072,W,604,2,potencial,L+24,Player:dataInicioDM | emprestimo:dataInicioDM,363/IL_00A0,igual
+364,IL_008A,W,603,4,potencial,L+56,Player:agreedPrice | emprestimo:agreedPrice,363/IL_0058,igual
+367,IL_000A,R,599,4,potencial,P+396,CIL:getDirectContractPlayerPtr,,
+367,IL_0015,R,599,4,potencial,D(P+396),CIL:getDirectContractPlayerPtr,,
+368,IL_000A,R,599,4,potencial,P+396,emprestimo:resolução,,
+368,IL_0014,R,599,4,potencial,raiz+4,emprestimo:resolução,,
+368,IL_001E,R,599,4,potencial,L+0,emprestimo:resolução,,
+506,IL_0009,R,599,4,sem caminho,HN+4,nation,,
+506,IL_0014,R,599,4,sem caminho,HN+8,nation,,
+507,IL_000B,R,599,4,sem caminho,LN+4i,nation,,
+507,IL_0018,R,599,4,sem caminho,N+20,nation,,
+508,IL_000B,R,599,4,potencial,LN+4i,nation,,
+510,IL_0007,R,599,4,sem caminho,N+20,nation,,
+511,IL_000B,R,599,4,sem caminho,LN+4i,nation,,
+512,IL_0001,R,599,4,potencial,X,club | nation,,
+512,IL_000C,R,599,4,potencial,D(X)+8,club | nation,,
+512,IL_0013,R,594,texto,potencial,D(D(X)+8),club | nation,,
+519,IL_001D,R,599,4,potencial,T+108,nation,,
+519,IL_003E,R,597,1,potencial,N+108,nation,,
+519,IL_0054,R,599,4,potencial,N+104,nation,,
+519,IL_006F,R,599,4,potencial,D(N+104)+4j,nation,,
+540,IL_000F,R,597,1,potencial,N+244,nation:OffsetNationDevelopment,541/IL_0012,
+540,IL_0021,R,597,1,potencial,N+249,nation:OffsetNationEconomicFactor,541/IL_002A,
+540,IL_0033,R,597,1,potencial,N+245,nation:OffsetNationEUMember,541/IL_0042,
+540,IL_0045,R,599,4,potencial,N+20,nation:OffsetNationID,,
+540,IL_0057,R,597,1,potencial,N+246,nation:OffsetNationImportance,541/IL_005A,
+540,IL_0069,R,597,1,potencial,N+247,league | nation:OffsetNationLeagueStandard,541/IL_0072,
+540,IL_008D,R,598,2,potencial,N+268,nation:OffsetNationRep,541/IL_008A,
+541,IL_0012,W,605,1,potencial,N+244,nation:OffsetNationDevelopment,540/IL_000F,igual
+541,IL_002A,W,605,1,potencial,N+249,nation:OffsetNationEconomicFactor,540/IL_0021,igual
+541,IL_0042,W,605,1,potencial,N+245,nation:OffsetNationEUMember,540/IL_0033,igual
+541,IL_005A,W,605,1,potencial,N+246,nation:OffsetNationImportance,540/IL_0057,igual
+541,IL_0072,W,605,1,potencial,N+247,league | nation:OffsetNationLeagueStandard,540/IL_0069,igual
+541,IL_008A,W,604,2,potencial,N+268,nation:OffsetNationRep,540/IL_008D,igual
+587,IL_0012,R,599,4,potencial,28437836,CIL:startLoadingPlayers,,
+606,IL_0019,R,599,4,sem caminho,hit+4,club,,
+606,IL_0022,R,599,4,sem caminho,D(hit+4),club,,
+607,IL_0019,R,599,4,potencial,hit+4,club | nation,,
+607,IL_0022,R,599,4,potencial,D(hit+4),club | nation,,
+608,IL_0019,R,599,4,potencial,hit+4,league,,
+608,IL_0022,R,599,4,potencial,H,league,,
+609,IL_0019,R,599,4,potencial,candidato+4,Persons,,
+609,IL_0022,R,599,4,potencial,lista,Persons,,
+610,IL_0019,R,599,4,sem caminho,hitN+4,nation,,
+610,IL_0022,R,599,4,sem caminho,D(hitN+4),nation,,
+672,IL_000F,R,597,1,potencial,S+28,Coach0:Adaptability | Coach1:Adaptability | Coach2:Adaptability | Player:Adaptability,673/IL_0012,
+672,IL_0021,R,597,1,potencial,S+29,Coach0:Ambition | Coach1:Ambition | Coach2:Ambition | Player:Ambition,673/IL_002A,
+672,IL_0033,R,597,1,potencial,S+35,Coach0:Controversy | Coach1:Controversy | Coach2:Controversy | Player:Controversy,673/IL_0042,
+672,IL_0045,R,597,1,potencial,S+30,Coach0:Loyalty | Coach1:Loyalty | Coach2:Loyalty | Player:Loyalty,673/IL_005A,
+672,IL_0057,R,597,1,potencial,S+31,Coach0:Pressure | Coach1:Pressure | Coach2:Pressure | Player:Pressure,673/IL_0072,
+672,IL_0069,R,597,1,potencial,S+32,Coach0:Professional | Coach1:Professional | Coach2:Professional | Player:Professional,673/IL_008A,
+672,IL_007B,R,597,1,potencial,S+33,Coach0:Sportmanship | Coach1:Sportmanship | Coach2:Sportmanship | Player:Sportmanship,673/IL_00A2,
+672,IL_008D,R,597,1,potencial,S+34,Coach0:Temperament | Coach1:Temperament | Coach2:Temperament | Player:Temperament,673/IL_00BA,
+673,IL_0012,W,605,1,potencial,S+28,Coach0:Adaptability | Coach1:Adaptability | Coach2:Adaptability | Player:Adaptability,672/IL_000F,igual
+673,IL_002A,W,605,1,potencial,S+29,Coach0:Ambition | Coach1:Ambition | Coach2:Ambition | Player:Ambition,672/IL_0021,igual
+673,IL_0042,W,605,1,potencial,S+35,Coach0:Controversy | Coach1:Controversy | Coach2:Controversy | Player:Controversy,672/IL_0033,igual
+673,IL_005A,W,605,1,potencial,S+30,Coach0:Loyalty | Coach1:Loyalty | Coach2:Loyalty | Player:Loyalty,672/IL_0045,igual
+673,IL_0072,W,605,1,potencial,S+31,Coach0:Pressure | Coach1:Pressure | Coach2:Pressure | Player:Pressure,672/IL_0057,igual
+673,IL_008A,W,605,1,potencial,S+32,Coach0:Professional | Coach1:Professional | Coach2:Professional | Player:Professional,672/IL_0069,igual
+673,IL_00A2,W,605,1,potencial,S+33,Coach0:Sportmanship | Coach1:Sportmanship | Coach2:Sportmanship | Player:Sportmanship,672/IL_007B,igual
+673,IL_00BA,W,605,1,potencial,S+34,Coach0:Temperament | Coach1:Temperament | Coach2:Temperament | Player:Temperament,672/IL_008D,igual
+715,IL_001B,R,598,2,potencial,P-272,Player:Ca,716/IL_001E,
+715,IL_002D,R,598,2,potencial,P-270,Player:Pa,716/IL_0036,
+715,IL_003F,R,598,2,potencial,P-262,Player:Altura,716/IL_004E,
+715,IL_0051,R,598,2,potencial,P-264,Player:Peso,716/IL_0066,
+715,IL_0063,R,598,2,potencial,P-278,Player:HomeRep,716/IL_007E,
+715,IL_0075,R,598,2,potencial,P-276,Player:CurRep,716/IL_0096,
+715,IL_0087,R,598,2,potencial,P-274,Player:WorldRep,716/IL_00AE,
+715,IL_0099,R,598,2,potencial,P-280,Player:Jadeness,716/IL_00C6,
+715,IL_00AB,R,598,2,potencial,P-282,Player:MatchEx,716/IL_00DE,
+715,IL_00BD,R,598,2,potencial,P-284,Player:Fitness,716/IL_00F6,
+715,IL_00CF,R,598,2,potencial,P+72,Player:DiaMesNasc,716/IL_010E,
+715,IL_00E1,R,598,2,potencial,P+74,Player:AnoNasc,716/IL_0126,
+715,IL_00F3,R,599,4,potencial,P-252,Player:AskValue,716/IL_013E,
+715,IL_0105,R,599,4,potencial,P-256,Player:Value,716/IL_0156,
+715,IL_0117,R,601,8,potencial,P-84,Player:PrefMoves,716/IL_016E,
+715,IL_0129,R,597,1,potencial,P+91,Player:IntCaps,716/IL_0186,
+715,IL_013B,R,597,1,potencial,P+93,Player:IntGoals,716/IL_019E,
+715,IL_014D,R,597,1,potencial,P+92,Player:SubCaps,716/IL_01B6,
+715,IL_015F,R,597,1,potencial,P+94,Player:SubGoals,716/IL_01CE,
+715,IL_0171,R,597,1,potencial,P-220,Player:Morale,716/IL_01E6,
+715,IL_0184,R,597,1,potencial,P+327,Player:IntCaps,716/IL_01FF,
+715,IL_0196,R,597,1,potencial,P+329,Player:IntGoals,716/IL_0217,
+715,IL_01A8,R,597,1,potencial,P+328,Player:SubCaps,716/IL_022F,
+715,IL_01BA,R,597,1,potencial,P+330,Player:SubGoals,716/IL_0247,
+715,IL_01CC,R,597,1,potencial,P+72,Player:Morale,716/IL_025F,
+715,IL_01DE,R,598,2,potencial,P+20,Player:Ca,716/IL_0277,
+715,IL_01F0,R,598,2,potencial,P+22,Player:Pa,716/IL_028F,
+715,IL_0202,R,598,2,potencial,P+30,Player:Altura,716/IL_02A7,
+715,IL_0214,R,598,2,potencial,P+28,Player:Peso,716/IL_02BF,
+715,IL_0226,R,598,2,potencial,P+18,Player:WorldRep,716/IL_02D7,
+715,IL_0238,R,598,2,potencial,P+16,Player:CurRep,716/IL_02EF,
+715,IL_024A,R,598,2,potencial,P+14,Player:HomeRep,716/IL_0307,
+715,IL_025C,R,598,2,potencial,P+12,Player:Jadeness,716/IL_031F,
+715,IL_026E,R,598,2,potencial,P+10,Player:MatchEx,716/IL_0337,
+715,IL_0280,R,598,2,potencial,P+8,Player:Fitness,716/IL_034F,
+715,IL_0292,R,598,2,potencial,P+308,Player:DiaMesNasc,716/IL_0367,
+715,IL_02A4,R,598,2,potencial,P+310,Player:AnoNasc,716/IL_037F,
+715,IL_02B6,R,599,4,potencial,P+40,Player:AskValue,716/IL_0397,
+715,IL_02C8,R,599,4,potencial,P+36,Player:Value,716/IL_03AF,
+715,IL_02DA,R,601,8,potencial,P+208,Player:PrefMoves,716/IL_03C7,
+716,IL_001E,W,604,2,potencial,P-272,Player:Ca,715/IL_001B,igual
+716,IL_0036,W,604,2,potencial,P-270,Player:Pa,715/IL_002D,igual
+716,IL_004E,W,604,2,potencial,P-262,Player:Altura,715/IL_003F,igual
+716,IL_0066,W,604,2,potencial,P-264,Player:Peso,715/IL_0051,igual
+716,IL_007E,W,604,2,potencial,P-278,Player:HomeRep,715/IL_0063,igual
+716,IL_0096,W,604,2,potencial,P-276,Player:CurRep,715/IL_0075,igual
+716,IL_00AE,W,604,2,potencial,P-274,Player:WorldRep,715/IL_0087,igual
+716,IL_00C6,W,604,2,potencial,P-280,Player:Jadeness,715/IL_0099,igual
+716,IL_00DE,W,604,2,potencial,P-282,Player:MatchEx,715/IL_00AB,igual
+716,IL_00F6,W,604,2,potencial,P-284,Player:Fitness,715/IL_00BD,igual
+716,IL_010E,W,604,2,potencial,P+72,Player:DiaMesNasc,715/IL_00CF,igual
+716,IL_0126,W,604,2,potencial,P+74,Player:AnoNasc,715/IL_00E1,igual
+716,IL_013E,W,603,4,potencial,P-252,Player:AskValue,715/IL_00F3,igual
+716,IL_0156,W,603,4,potencial,P-256,Player:Value,715/IL_0105,igual
+716,IL_016E,W,602,8,potencial,P-84,Player:PrefMoves,715/IL_0117,igual
+716,IL_0186,W,605,1,potencial,P+91,Player:IntCaps,715/IL_0129,igual
+716,IL_019E,W,605,1,potencial,P+93,Player:IntGoals,715/IL_013B,igual
+716,IL_01B6,W,605,1,potencial,P+92,Player:SubCaps,715/IL_014D,igual
+716,IL_01CE,W,605,1,potencial,P+94,Player:SubGoals,715/IL_015F,igual
+716,IL_01E6,W,605,1,potencial,P-220,Player:Morale,715/IL_0171,igual
+716,IL_01FF,W,605,1,potencial,P+327,Player:IntCaps,715/IL_0184,igual
+716,IL_0217,W,605,1,potencial,P+329,Player:IntGoals,715/IL_0196,igual
+716,IL_022F,W,605,1,potencial,P+328,Player:SubCaps,715/IL_01A8,igual
+716,IL_0247,W,605,1,potencial,P+330,Player:SubGoals,715/IL_01BA,igual
+716,IL_025F,W,605,1,potencial,P+72,Player:Morale,715/IL_01CC,igual
+716,IL_0277,W,604,2,potencial,P+20,Player:Ca,715/IL_01DE,igual
+716,IL_028F,W,604,2,potencial,P+22,Player:Pa,715/IL_01F0,igual
+716,IL_02A7,W,604,2,potencial,P+30,Player:Altura,715/IL_0202,igual
+716,IL_02BF,W,604,2,potencial,P+28,Player:Peso,715/IL_0214,igual
+716,IL_02D7,W,604,2,potencial,P+18,Player:WorldRep,715/IL_0226,igual
+716,IL_02EF,W,604,2,potencial,P+16,Player:CurRep,715/IL_0238,igual
+716,IL_0307,W,604,2,potencial,P+14,Player:HomeRep,715/IL_024A,igual
+716,IL_031F,W,604,2,potencial,P+12,Player:Jadeness,715/IL_025C,igual
+716,IL_0337,W,604,2,potencial,P+10,Player:MatchEx,715/IL_026E,igual
+716,IL_034F,W,604,2,potencial,P+8,Player:Fitness,715/IL_0280,igual
+716,IL_0367,W,604,2,potencial,P+308,Player:DiaMesNasc,715/IL_0292,igual
+716,IL_037F,W,604,2,potencial,P+310,Player:AnoNasc,715/IL_02A4,igual
+716,IL_0397,W,603,4,potencial,P+40,Player:AskValue,715/IL_02B6,igual
+716,IL_03AF,W,603,4,potencial,P+36,Player:Value,715/IL_02C8,igual
+716,IL_03C7,W,602,8,potencial,P+208,Player:PrefMoves,715/IL_02DA,igual
+747,IL_000E,R,599,4,potencial,P+48,lesoes,,
+747,IL_001D,R,599,4,potencial,B+24,lesoes,,
+747,IL_0031,R,597,1,potencial,B+32,Player:B+32 | lesoes,749/IL_0034,
+747,IL_0044,R,599,4,potencial,B+12,lesoes,,
+747,IL_0058,R,597,1,potencial,B+20,Player:B+20 | lesoes,749/IL_005C,
+747,IL_007C,R,599,4,potencial,P+256,Player:ID | Player:ID preliminar | identidade:ID preliminar,,
+747,IL_0124,R,599,4,potencial,P+208,Coach1:P+208 | Player:P+208,,
+747,IL_012D,R,599,4,potencial,H+8,Coach1:H+8 | Player:H+8,,
+747,IL_0136,R,599,4,potencial,H+4,Coach1:H+4 | Player:H+4,,
+747,IL_0186,R,599,4,potencial,P+444,Player:P+444,,
+747,IL_018F,R,599,4,potencial,H+8,Player:H+8,,
+747,IL_0199,R,599,4,potencial,H+4,Player:H+4,,
+747,IL_01BE,R,599,4,potencial,P+20,Player:ID | identidade:ID,,
+747,IL_01D0,R,599,4,potencial,P+44,Player:primeiro | identidade:primeiro,749/IL_00E6,
+747,IL_01E2,R,599,4,potencial,P+48,Player:sobrenome | identidade:sobrenome,749/IL_00FE,
+747,IL_01F4,R,599,4,potencial,P+52,Player:comum | identidade:comum,749/IL_0116,
+747,IL_0206,R,599,4,potencial,P híbrido+80 | P+80,Player:país | identidade:país | nation,749/IL_012E,
+747,IL_023E,R,599,4,potencial,P+256,identidade:ID temporário em nationPointer,,
+747,IL_0250,R,599,4,potencial,P comum+316 | P+316,Player:país | identidade:país | nation,749/IL_012E,
+749,IL_000C,R,599,4,potencial,P+48,lesoes,,
+749,IL_001B,R,599,4,potencial,B+24,lesoes,,
+749,IL_0034,W,605,1,potencial,B+32,Player:B+32 | lesoes,747/IL_0031,igual
+749,IL_0043,R,599,4,potencial,B+12,lesoes,,
+749,IL_005C,W,605,1,potencial,B+20,Player:B+20 | lesoes,747/IL_0058,igual
+749,IL_00E6,W,603,4,potencial,P+280,Player:primeiro | identidade:primeiro,747/IL_01D0 | 761/IL_0012,divergente | igual
+749,IL_00FE,W,603,4,potencial,P+284,Player:sobrenome | identidade:sobrenome,747/IL_01E2 | 762/IL_0012,divergente | igual
+749,IL_0116,W,603,4,potencial,P+288,Player:comum | identidade:comum,747/IL_01F4 | 763/IL_0012,divergente | igual
+749,IL_012E,W,603,4,potencial,P comum ou híbrido+316 | P+316,Player:país | identidade:país | nation,747/IL_0206 | 747/IL_0250,divergente | igual
+757,IL_0007,R,599,4,potencial,28437836,CIL:initPlayersList,,
+757,IL_0012,R,599,4,potencial,28437840,CIL:initPlayersList,,
+759,IL_000B,R,599,4,potencial,V+4i,CIL:getPlayersIdAtIndex,,
+759,IL_0018,R,599,4,potencial,P+256,CIL:getPlayersIdAtIndex,,
+760,IL_0012,R,599,4,potencial,V+4i,CIL:getFirstNameAtIndex,,
+760,IL_0021,R,599,4,potencial,P+280,CIL:getFirstNameAtIndex,,
+761,IL_0012,R,599,4,potencial,P+280,Player:primeiro | identidade:primeiro,749/IL_00E6,
+762,IL_0012,R,599,4,potencial,P+284,Player:sobrenome | identidade:sobrenome,749/IL_00FE,
+763,IL_0012,R,599,4,potencial,P+288,Player:comum | identidade:comum,749/IL_0116,
+764,IL_000B,R,599,4,potencial,V+4i,CIL:checkNamesMatchingAtIndex,,
+764,IL_001A,R,599,4,potencial,P+280,CIL:checkNamesMatchingAtIndex,,
+764,IL_0031,R,599,4,potencial,P+284,CIL:checkNamesMatchingAtIndex,,
+764,IL_004A,R,599,4,potencial,P+288,CIL:checkNamesMatchingAtIndex,,
+765,IL_000B,R,599,4,potencial,V+4i,CIL:checkPlayerFirstNameMatchingAtIndex,,
+765,IL_001A,R,599,4,potencial,P+280,CIL:checkPlayerFirstNameMatchingAtIndex,,
+766,IL_000B,R,599,4,potencial,V+4i,CIL:checkPlayerLastNameMatchingAtIndex,,
+766,IL_001A,R,599,4,potencial,P+284,CIL:checkPlayerLastNameMatchingAtIndex,,
+767,IL_000B,R,599,4,potencial,V+4i,CIL:checkPlayerCommonNameMatchingAtIndex,,
+767,IL_001A,R,599,4,potencial,P+288,CIL:checkPlayerCommonNameMatchingAtIndex,,
+768,IL_0012,R,599,4,potencial,V+4i,CIL:getLastNameAtIndex,,
+768,IL_0021,R,599,4,potencial,P+284,CIL:getLastNameAtIndex,,
+769,IL_0012,R,599,4,potencial,V+4i,CIL:getCommonNameAtIndex,,
+769,IL_0021,R,599,4,potencial,P+288,CIL:getCommonNameAtIndex,,
+770,IL_000B,R,599,4,potencial,N+36,CIL:getCompareNameAtPtr,,
+770,IL_0016,R,599,4,potencial,D(N+36)+8,CIL:getCompareNameAtPtr,,
+770,IL_001E,R,595,2×Length,potencial,D(D(N+36)+8),CIL:getCompareNameAtPtr,,
+771,IL_000F,R,599,4,potencial,N+36,CIL:getNameAtPtr | Persons,,
+771,IL_001A,R,599,4,potencial,D(N+36)+8,CIL:getNameAtPtr | Persons,,
+771,IL_0021,R,594,texto,potencial,D(D(N+36)+8),CIL:getNameAtPtr,,
+780,IL_000B,R,599,4,potencial,V+4i,CIL:getPlayerPtrAtIndex,,
+781,IL_000B,R,599,4,potencial,V+4i,CIL:getPlayerPtrUsedAtIndex,,
+782,IL_000B,R,599,4,sem caminho,V+4i,CIL:getPlayerPersonalityPtrAtIndex,,
+782,IL_0018,R,599,4,sem caminho,P+440,CIL:getPlayerPersonalityPtrAtIndex,,
+783,IL_000B,R,599,4,sem caminho,V+4i,CIL:getPlayerAttributesAndPositionsPtrAtIndex,,
+783,IL_0018,R,599,4,sem caminho,P+204,CIL:getPlayerAttributesAndPositionsPtrAtIndex,,
+784,IL_0009,R,599,4,potencial,P-88,CIL:getStaffPlayerAttributesAndPositions,,
+785,IL_0009,R,599,4,potencial,P+204,CIL:getPlayerAttributesAndPositions,,
+786,IL_0009,R,599,4,potencial,P+440,CIL:getPlayerPersonalityPtr,,
+787,IL_0001,R,599,4,potencial,P,club | nation,,
+844,IL_000D,R,597,1,potencial,A+28,Player:PosGK,845/IL_0012,
+844,IL_0024,R,597,1,potencial,A+29,Player:PosSweeper,845/IL_002A,
+844,IL_003B,R,597,1,potencial,A+30,Player:PosDefender,845/IL_0042,
+844,IL_0052,R,597,1,potencial,A+31,Player:PosDefMid,845/IL_005A,
+844,IL_0069,R,597,1,potencial,A+32,Player:PosMidfielder,845/IL_0072,
+844,IL_0080,R,597,1,potencial,A+33,Player:PosAtcMid,845/IL_008A,
+844,IL_0097,R,597,1,potencial,A+34,Player:PosAtacker,845/IL_00A2,
+844,IL_00AE,R,597,1,potencial,A+35,Player:PosWingBack,845/IL_00BA,
+844,IL_00C5,R,597,1,potencial,A+36,Player:PosFreeRole,845/IL_00D2,
+844,IL_00DC,R,597,1,potencial,A+37,Player:PosRightSide,845/IL_00EA,
+844,IL_00F3,R,597,1,potencial,A+38,Player:PosLeftSide,845/IL_0102,
+844,IL_010A,R,597,1,potencial,A+39,Player:PosCenterSide,845/IL_011A,
+844,IL_0121,R,597,1,potencial,A+40,Player:NewPosLeftDefender,845/IL_0132,
+844,IL_0138,R,597,1,potencial,A+41,Player:NewPosCenterDefender,845/IL_014A,
+844,IL_014F,R,597,1,potencial,A+42,Player:NewPosRightDefender,845/IL_0162,
+844,IL_0166,R,597,1,potencial,A+43,Player:NewPosDefCM,845/IL_017A,
+844,IL_017D,R,597,1,potencial,A+44,Player:NewPosMidLeft,845/IL_0192,
+844,IL_0194,R,597,1,potencial,A+45,Player:NewPosMidCenter,845/IL_01AA,
+844,IL_01AB,R,597,1,potencial,A+46,Player:NewPosMidRight,845/IL_01C2,
+844,IL_01C2,R,597,1,potencial,A+47,Player:NewPosAtcMidLeft,845/IL_01DA,
+844,IL_01D9,R,597,1,potencial,A+49,Player:NewPosAtcMidRight,845/IL_01F2,
+844,IL_01F0,R,597,1,potencial,A+48,Player:NewPosAtcMidCenter,845/IL_020A,
+844,IL_0207,R,597,1,potencial,A+50,Player:NewPosAtcCenter,845/IL_0222,
+844,IL_021E,R,597,1,potencial,A+51,Player:NewPosWingBL,845/IL_023A,
+844,IL_0235,R,597,1,potencial,A+52,Player:NewPosWingBR,845/IL_0252,
+845,IL_0012,W,605,1,potencial,A+28,Player:PosGK,844/IL_000D,igual
+845,IL_002A,W,605,1,potencial,A+29,Player:PosSweeper,844/IL_0024,igual
+845,IL_0042,W,605,1,potencial,A+30,Player:PosDefender,844/IL_003B,igual
+845,IL_005A,W,605,1,potencial,A+31,Player:PosDefMid,844/IL_0052,igual
+845,IL_0072,W,605,1,potencial,A+32,Player:PosMidfielder,844/IL_0069,igual
+845,IL_008A,W,605,1,potencial,A+33,Player:PosAtcMid,844/IL_0080,igual
+845,IL_00A2,W,605,1,potencial,A+34,Player:PosAtacker,844/IL_0097,igual
+845,IL_00BA,W,605,1,potencial,A+35,Player:PosWingBack,844/IL_00AE,igual
+845,IL_00D2,W,605,1,potencial,A+36,Player:PosFreeRole,844/IL_00C5,igual
+845,IL_00EA,W,605,1,potencial,A+37,Player:PosRightSide,844/IL_00DC,igual
+845,IL_0102,W,605,1,potencial,A+38,Player:PosLeftSide,844/IL_00F3,igual
+845,IL_011A,W,605,1,potencial,A+39,Player:PosCenterSide,844/IL_010A,igual
+845,IL_0132,W,605,1,potencial,A+40,Player:NewPosLeftDefender,844/IL_0121,igual
+845,IL_014A,W,605,1,potencial,A+41,Player:NewPosCenterDefender,844/IL_0138,igual
+845,IL_0162,W,605,1,potencial,A+42,Player:NewPosRightDefender,844/IL_014F,igual
+845,IL_017A,W,605,1,potencial,A+43,Player:NewPosDefCM,844/IL_0166,igual
+845,IL_0192,W,605,1,potencial,A+44,Player:NewPosMidLeft,844/IL_017D,igual
+845,IL_01AA,W,605,1,potencial,A+45,Player:NewPosMidCenter,844/IL_0194,igual
+845,IL_01C2,W,605,1,potencial,A+46,Player:NewPosMidRight,844/IL_01AB,igual
+845,IL_01DA,W,605,1,potencial,A+47,Player:NewPosAtcMidLeft,844/IL_01C2,igual
+845,IL_01F2,W,605,1,potencial,A+48,Player:NewPosAtcMidRight,844/IL_01D9,divergente
+845,IL_020A,W,605,1,potencial,A+49,Player:NewPosAtcMidCenter,844/IL_01F0,divergente
+845,IL_0222,W,605,1,potencial,A+50,Player:NewPosAtcCenter,844/IL_0207,igual
+845,IL_023A,W,605,1,potencial,A+51,Player:NewPosWingBL,844/IL_021E,igual
+845,IL_0252,W,605,1,potencial,A+52,Player:NewPosWingBR,844/IL_0235,igual
+958,IL_000D,R,597,1,potencial,A+64,Player:GkHandling,959/IL_0012,
+958,IL_0024,R,597,1,potencial,A+65,Player:GkAerialAbility,959/IL_002A,
+958,IL_003B,R,597,1,potencial,A+66,Player:GkCmdOfArea,959/IL_0042,
+958,IL_0052,R,597,1,potencial,A+67,Player:GkCommunication,959/IL_005A,
+958,IL_0069,R,597,1,potencial,A+68,Player:GkKicking,959/IL_0072,
+958,IL_0080,R,597,1,potencial,A+69,Player:GkThrowing,959/IL_008A,
+958,IL_0097,R,597,1,potencial,A+85,Player:GkEccentricity,959/IL_00A2,
+958,IL_00AE,R,597,1,potencial,A+86,Player:GkRushingOut,959/IL_00BA,
+958,IL_00C5,R,597,1,potencial,A+87,Player:GkTendencyToPunch,959/IL_00D2,
+958,IL_00DC,R,597,1,potencial,A+75,Player:GkReflexes,959/IL_00EA,
+958,IL_00F3,R,597,1,potencial,A+73,Player:GkOneOnOnes,959/IL_0102,
+958,IL_010A,R,597,1,potencial,A+53,Player:Crossing,959/IL_011A,
+958,IL_0121,R,597,1,potencial,A+54,Player:Dribling,959/IL_0132,
+958,IL_0138,R,597,1,potencial,A+55,Player:Finishing,959/IL_014A,
+958,IL_014F,R,597,1,potencial,A+56,Player:Heading,959/IL_0162,
+958,IL_0166,R,597,1,potencial,A+57,Player:LongShots,959/IL_017A,
+958,IL_017D,R,597,1,potencial,A+58,Player:Marking,959/IL_0192,
+958,IL_0194,R,597,1,potencial,A+59,Player:OffTheBall,959/IL_01AA,
+958,IL_01AB,R,597,1,potencial,A+60,Player:Passing,959/IL_01C2,
+958,IL_01C2,R,597,1,potencial,A+61,Player:Penalty,959/IL_01DA,
+958,IL_01D9,R,597,1,potencial,A+62,Player:Tackling,959/IL_01F2,
+958,IL_01F0,R,597,1,potencial,A+63,Player:Creativity,959/IL_020A,
+958,IL_0207,R,597,1,potencial,A+71,Player:Anticipation,959/IL_0222,
+958,IL_021E,R,597,1,potencial,A+72,Player:Decision,959/IL_023A,
+958,IL_0235,R,597,1,potencial,A+74,Player:Positioning,959/IL_0252,
+958,IL_024C,R,597,1,potencial,A+76,Player:FirstTouch,959/IL_026A,
+958,IL_0263,R,597,1,potencial,A+77,Player:Technique,959/IL_0282,
+958,IL_027A,R,597,1,potencial,A+78,Player:LeftFoot,959/IL_029A,
+958,IL_0291,R,597,1,potencial,A+79,Player:RightFoot,959/IL_02B2,
+958,IL_02A8,R,597,1,potencial,A+80,Player:Flair,959/IL_02CA,
+958,IL_02BF,R,597,1,potencial,A+81,Player:Corner,959/IL_02E2,
+958,IL_02D6,R,597,1,potencial,A+82,Player:TeamWork,959/IL_02FA,
+958,IL_02ED,R,597,1,potencial,A+83,Player:WorkRate,959/IL_0312,
+958,IL_0304,R,597,1,potencial,A+84,Player:LongThrows,959/IL_032A,
+958,IL_031B,R,597,1,potencial,A+88,Player:Acceleration,959/IL_0342,
+958,IL_0332,R,597,1,potencial,A+89,Player:SetPieces,959/IL_035A,
+958,IL_0349,R,597,1,potencial,A+90,Player:Strength,959/IL_0372,
+958,IL_0360,R,597,1,potencial,A+91,Player:Stamia,959/IL_038A,
+958,IL_0377,R,597,1,potencial,A+92,Player:Pace,959/IL_03A2,
+958,IL_038E,R,597,1,potencial,A+93,Player:Jumping,959/IL_03BA,
+958,IL_03A5,R,597,1,potencial,A+94,Player:Influence,959/IL_03D2,
+958,IL_03BC,R,597,1,potencial,A+95,Player:Dirtiness,959/IL_03EA,
+958,IL_03D3,R,597,1,potencial,A+96,Player:Balance,959/IL_0402,
+958,IL_03EA,R,597,1,potencial,A+97,Player:Bravery,959/IL_041A,
+958,IL_0401,R,597,1,potencial,A+98,Player:Consistency,959/IL_0432,
+958,IL_0418,R,597,1,potencial,A+99,Player:Aggression,959/IL_044A,
+958,IL_042F,R,597,1,potencial,A+100,Player:Agility,959/IL_0462,
+958,IL_0446,R,597,1,potencial,A+101,Player:ImpMatch,959/IL_047A,
+958,IL_045D,R,597,1,potencial,A+102,Player:InjuryProne,959/IL_0492,
+958,IL_0474,R,597,1,potencial,A+103,Player:Versatility,959/IL_04AA,
+958,IL_048B,R,597,1,potencial,A+104,Player:NaturalFitness,959/IL_04C2,
+958,IL_04A2,R,597,1,potencial,A+105,Player:Determination,959/IL_04DA,
+958,IL_04B9,R,597,1,potencial,A+106,Player:Composure,959/IL_04F2,
+958,IL_04D0,R,597,1,potencial,A+107,Player:Concentration,959/IL_050A,
+959,IL_0012,W,605,1,potencial,A+64,Player:GkHandling,958/IL_000D,igual
+959,IL_002A,W,605,1,potencial,A+65,Player:GkAerialAbility,958/IL_0024,igual
+959,IL_0042,W,605,1,potencial,A+66,Player:GkCmdOfArea,958/IL_003B,igual
+959,IL_005A,W,605,1,potencial,A+67,Player:GkCommunication,958/IL_0052,igual
+959,IL_0072,W,605,1,potencial,A+68,Player:GkKicking,958/IL_0069,igual
+959,IL_008A,W,605,1,potencial,A+69,Player:GkThrowing,958/IL_0080,igual
+959,IL_00A2,W,605,1,potencial,A+85,Player:GkEccentricity,958/IL_0097,igual
+959,IL_00BA,W,605,1,potencial,A+86,Player:GkRushingOut,958/IL_00AE,igual
+959,IL_00D2,W,605,1,potencial,A+87,Player:GkTendencyToPunch,958/IL_00C5,igual
+959,IL_00EA,W,605,1,potencial,A+75,Player:GkReflexes,958/IL_00DC,igual
+959,IL_0102,W,605,1,potencial,A+73,Player:GkOneOnOnes,958/IL_00F3,igual
+959,IL_011A,W,605,1,potencial,A+53,Player:Crossing,958/IL_010A,igual
+959,IL_0132,W,605,1,potencial,A+54,Player:Dribling,958/IL_0121,igual
+959,IL_014A,W,605,1,potencial,A+55,Player:Finishing,958/IL_0138,igual
+959,IL_0162,W,605,1,potencial,A+56,Player:Heading,958/IL_014F,igual
+959,IL_017A,W,605,1,potencial,A+57,Player:LongShots,958/IL_0166,igual
+959,IL_0192,W,605,1,potencial,A+58,Player:Marking,958/IL_017D,igual
+959,IL_01AA,W,605,1,potencial,A+59,Player:OffTheBall,958/IL_0194,igual
+959,IL_01C2,W,605,1,potencial,A+60,Player:Passing,958/IL_01AB,igual
+959,IL_01DA,W,605,1,potencial,A+61,Player:Penalty,958/IL_01C2,igual
+959,IL_01F2,W,605,1,potencial,A+62,Player:Tackling,958/IL_01D9,igual
+959,IL_020A,W,605,1,potencial,A+63,Player:Creativity,958/IL_01F0,igual
+959,IL_0222,W,605,1,potencial,A+71,Player:Anticipation,958/IL_0207,igual
+959,IL_023A,W,605,1,potencial,A+72,Player:Decision,958/IL_021E,igual
+959,IL_0252,W,605,1,potencial,A+74,Player:Positioning,958/IL_0235,igual
+959,IL_026A,W,605,1,potencial,A+76,Player:FirstTouch,958/IL_024C,igual
+959,IL_0282,W,605,1,potencial,A+77,Player:Technique,958/IL_0263,igual
+959,IL_029A,W,605,1,potencial,A+78,Player:LeftFoot,958/IL_027A,igual
+959,IL_02B2,W,605,1,potencial,A+79,Player:RightFoot,958/IL_0291,igual
+959,IL_02CA,W,605,1,potencial,A+80,Player:Flair,958/IL_02A8,igual
+959,IL_02E2,W,605,1,potencial,A+81,Player:Corner,958/IL_02BF,igual
+959,IL_02FA,W,605,1,potencial,A+82,Player:TeamWork,958/IL_02D6,igual
+959,IL_0312,W,605,1,potencial,A+83,Player:WorkRate,958/IL_02ED,igual
+959,IL_032A,W,605,1,potencial,A+84,Player:LongThrows,958/IL_0304,igual
+959,IL_0342,W,605,1,potencial,A+88,Player:Acceleration,958/IL_031B,igual
+959,IL_035A,W,605,1,potencial,A+89,Player:SetPieces,958/IL_0332,igual
+959,IL_0372,W,605,1,potencial,A+90,Player:Strength,958/IL_0349,igual
+959,IL_038A,W,605,1,potencial,A+91,Player:Stamia,958/IL_0360,igual
+959,IL_03A2,W,605,1,potencial,A+92,Player:Pace,958/IL_0377,igual
+959,IL_03BA,W,605,1,potencial,A+93,Player:Jumping,958/IL_038E,igual
+959,IL_03D2,W,605,1,potencial,A+94,Player:Influence,958/IL_03A5,igual
+959,IL_03EA,W,605,1,potencial,A+95,Player:Dirtiness,958/IL_03BC,igual
+959,IL_0402,W,605,1,potencial,A+96,Player:Balance,958/IL_03D3,igual
+959,IL_041A,W,605,1,potencial,A+97,Player:Bravery,958/IL_03EA,igual
+959,IL_0432,W,605,1,potencial,A+98,Player:Consistency,958/IL_0401,igual
+959,IL_044A,W,605,1,potencial,A+99,Player:Aggression,958/IL_0418,igual
+959,IL_0462,W,605,1,potencial,A+100,Player:Agility,958/IL_042F,igual
+959,IL_047A,W,605,1,potencial,A+101,Player:ImpMatch,958/IL_0446,igual
+959,IL_0492,W,605,1,potencial,A+102,Player:InjuryProne,958/IL_045D,igual
+959,IL_04AA,W,605,1,potencial,A+103,Player:Versatility,958/IL_0474,igual
+959,IL_04C2,W,605,1,potencial,A+104,Player:NaturalFitness,958/IL_048B,igual
+959,IL_04DA,W,605,1,potencial,A+105,Player:Determination,958/IL_04A2,igual
+959,IL_04F2,W,605,1,potencial,A+106,Player:Composure,958/IL_04B9,igual
+959,IL_050A,W,605,1,potencial,A+107,Player:Concentration,958/IL_04D0,igual
+968,IL_0009,R,599,4,sem caminho,H+4,club,,
+968,IL_0014,R,599,4,sem caminho,H+8,club,,
+971,IL_000B,R,599,4,sem caminho,LC+4i,club,,
+971,IL_0018,R,599,4,sem caminho,C+20,club:OffsetClubID,,
+972,IL_000B,R,599,4,sem caminho,LC+4i,club,,
+975,IL_0007,R,599,4,sem caminho,C+220,club:OffsetClubNationPtr | nation:OffsetClubNationPtr,,
+976,IL_0012,R,599,4,sem caminho,LC+4i,club,,
+977,IL_000B,R,599,4,potencial,LT+4i,club | nation,,
+977,IL_0018,R,599,4,potencial,T+56,club:OffsetClubPtr | nation:OffsetClubPtr,,
+978,IL_000B,R,599,4,potencial,LT+4i,club | nation,,
+978,IL_0018,R,599,4,potencial,T+56,club:OffsetClubPtr | nation:OffsetClubPtr,,
+979,IL_0012,R,599,4,sem caminho,LC+4i,club,,
+980,IL_0001,R,599,4,potencial,X | Y,club | league | nation,,
+980,IL_000C,R,599,4,potencial,D(X)+8 | D(Y)+8,club | league | nation,,
+980,IL_0013,R,594,texto,potencial,D(D(X)+8) | D(D(Y)+8),club | league | nation,,
+995,IL_0009,R,599,4,potencial,H+4,club | nation,,
+995,IL_0014,R,599,4,potencial,H+8,club | nation,,
+997,IL_000B,R,599,4,potencial,LT+4i,club | nation,,
+997,IL_0018,R,599,4,potencial,T+20,club:OffsetClubID | nation:OffsetClubID,,
+999,IL_000B,R,599,4,potencial,LT+4i,club | nation,,
+1000,IL_000A,R,599,4,potencial,T+56,club:OffsetClubPtr | nation:OffsetClubPtr,,
+1001,IL_0007,R,599,4,potencial,T+56,club:OffsetClubPtr | league | nation:OffsetClubPtr,,
+1002,IL_000F,R,599,4,potencial,LT+4i,club | nation,,
+1002,IL_001C,R,599,4,potencial,T+56,club:OffsetClubPtr | nation:OffsetClubPtr,,
+1003,IL_000F,R,599,4,potencial,LT+4i,club | nation,,
+1004,IL_000B,R,599,4,potencial,LT+4i,club | nation,,
+1004,IL_0012,R,599,4,potencial,T,club | nation,,
+1005,IL_000B,R,599,4,potencial,LT+4i,club | nation,,
+1005,IL_0012,R,599,4,potencial,T,club | nation,,
+1022,IL_0007,R,599,4,potencial,C+284,club:OffsetClubInformation,,
+1022,IL_000E,R,599,4,potencial,F,club,,
+1023,IL_0014,W,603,4,potencial,F+4,club:OffsetCash,1024/IL_000D,igual
+1023,IL_0027,W,603,4,potencial,F+68,club:OffsetTransferBudget,1024/IL_0024,igual
+1023,IL_003A,W,603,4,potencial,F+184,club:OffsetWageBudget,1024/IL_003B,igual
+1023,IL_004D,W,603,4,potencial,F+64,club:OffsetBudgetRemain,1024/IL_0052,igual
+1023,IL_0060,W,605,1,potencial,F+72,club:OffsetAvaiablePercentage,1024/IL_0080,igual
+1024,IL_000D,R,599,4,potencial,F+4,club:OffsetCash,1023/IL_0014,
+1024,IL_0024,R,599,4,potencial,F+68,club:OffsetTransferBudget,1023/IL_0027,
+1024,IL_003B,R,599,4,potencial,F+184,club:OffsetWageBudget,1023/IL_003A,
+1024,IL_0052,R,599,4,potencial,F+64,club:OffsetBudgetRemain,1023/IL_004D,
+1024,IL_0069,R,599,4,potencial,F+192,club:OffsetWageUsed,,
+1024,IL_0080,R,597,1,potencial,F+72,club:OffsetAvaiablePercentage,1023/IL_0060,
+1053,IL_0034,R,599,4,potencial,C+56,club:OffsetShortName,,
+1053,IL_0046,R,599,4,potencial,C+40,club:OffsetLongName,,
+1053,IL_0058,R,599,4,potencial,C+244,club:OffsetAverageAttend,1054/IL_003D,
+1053,IL_006A,R,599,4,potencial,C+20,club:OffsetClubID,,
+1053,IL_007C,R,597,1,potencial,C+235,club:OffsetFacilities,1054/IL_009B,
+1053,IL_008E,R,599,4,potencial,C+252,club:OffsetMaximumAttend,1054/IL_0050,
+1053,IL_00A0,R,599,4,potencial,C+248,club:OffsetMinimumAttend,1054/IL_0063,
+1053,IL_00B2,R,598,2,potencial,C+232,club:OffsetMorale,1054/IL_0088,
+1053,IL_00C4,R,597,1,potencial,C+234,club:OffsetProfessionalStatus,1054/IL_00AE,
+1053,IL_00D6,R,597,1,potencial,C+224,club:OffsetYouthAcademy,1054/IL_00C1,
+1053,IL_00E8,R,597,1,potencial,C+225,club:OffsetYouthSetup,1054/IL_00D4,
+1053,IL_00FA,R,599,4,potencial,C+220,club:OffsetClubNationPtr | nation,,
+1053,IL_0118,R,599,4,potencial,T+108,club:OffsetTeamStadiumPtr,,
+1053,IL_0140,R,599,4,potencial,T+84,club:OffsetTeamLeaguePtr | league,,
+1053,IL_0157,R,598,2,potencial,T+112,club:OffsetTeamReputation,1054/IL_00EC,
+1053,IL_016E,R,597,1,potencial,T+96,club:OffsetTeamLastPosition,1054/IL_0104,
+1053,IL_0184,R,597,1,potencial,C+108,club:OffsetTeamsTotalTeams,,
+1053,IL_01A2,R,599,4,potencial,C+104,club:OffsetTeamsTeamsListPtr,,
+1053,IL_01BD,R,599,4,potencial,D(C+104)+4i,club,,
+1054,IL_003D,W,603,4,potencial,C+244,club:OffsetAverageAttend,1053/IL_0058,igual
+1054,IL_0050,W,603,4,potencial,C+252,club:OffsetMaximumAttend,1053/IL_008E,igual
+1054,IL_0063,W,603,4,potencial,C+248,club:OffsetMinimumAttend,1053/IL_00A0,igual
+1054,IL_0071,R,598,2,potencial,C+232,club:OffsetMorale,1054/IL_0088,
+1054,IL_0088,W,604,2,potencial,C+232,club:OffsetMorale,1053/IL_00B2 | 1054/IL_0071,igual
+1054,IL_009B,W,605,1,potencial,C+235,club:OffsetFacilities,1053/IL_007C,igual
+1054,IL_00AE,W,605,1,potencial,C+234,club:OffsetProfessionalStatus,1053/IL_00C4,igual
+1054,IL_00C1,W,605,1,potencial,C+224,club:OffsetYouthAcademy,1053/IL_00D6,igual
+1054,IL_00D4,W,605,1,potencial,C+225,club:OffsetYouthSetup,1053/IL_00E8,igual
+1054,IL_00EC,W,604,2,potencial,T+112,club:OffsetTeamReputation,1053/IL_0157,igual
+1054,IL_0104,W,605,1,potencial,T+96,club:OffsetTeamLastPosition,1053/IL_016E,igual
+1056,IL_0011,R,597,1,potencial,C+308+4,club:OffsetClubTotalAffs,,
+1056,IL_001C,R,599,4,potencial,C+308,club,,
+1059,IL_0002,R,599,4,potencial,D(C+308)+4i,club,,
+1059,IL_0019,R,599,4,potencial,A+0,club:OffsetClubAffMainClubPtr,1060/IL_0012,
+1059,IL_0030,R,599,4,potencial,A+4,club:OffsetClubAffOtherClubPtr,1060/IL_002A,
+1059,IL_0047,R,599,4,potencial,A+12,club:OffsetClubAffFrindshipType,1060/IL_0042,
+1059,IL_005E,R,599,4,potencial,A+44,club:OffsetClubAffAnualPayment,1060/IL_005A,
+1059,IL_0075,R,598,2,potencial,A+16,club:OffsetClubAffBenefitType,1060/IL_0072,
+1059,IL_008C,R,598,2,potencial,A+24,club:OffsetClubAffDataDay,1060/IL_008A,
+1059,IL_00A3,R,598,2,potencial,A+26,club:OffsetClubAffDataYear,1060/IL_00A2,
+1060,IL_0012,W,603,4,potencial,A+0,club:OffsetClubAffMainClubPtr,1059/IL_0019,igual
+1060,IL_002A,W,603,4,potencial,A+4,club:OffsetClubAffOtherClubPtr,1059/IL_0030,igual
+1060,IL_0042,W,603,4,potencial,A+12,club:OffsetClubAffFrindshipType,1059/IL_0047,igual
+1060,IL_005A,W,603,4,potencial,A+44,club:OffsetClubAffAnualPayment,1059/IL_005E,igual
+1060,IL_0072,W,604,2,potencial,A+16,club:OffsetClubAffBenefitType,1059/IL_0075,igual
+1060,IL_008A,W,604,2,potencial,A+24,club:OffsetClubAffDataDay,1059/IL_008C,igual
+1060,IL_00A2,W,604,2,potencial,A+26,club:OffsetClubAffDataYear,1059/IL_00A3,igual
+1075,IL_000F,R,599,4,potencial,S+56,club:OffsetStadiumCapacity | nation:OffsetStadiumCapacity,1076/IL_0012,
+1075,IL_0021,R,599,4,potencial,S+68,club:OffsetStadiumExpCap | nation:OffsetStadiumExpCap,1076/IL_002A,
+1075,IL_0040,R,599,4,potencial,S+60,club:OffsetStadiumSeating | nation:OffsetStadiumSeating,1076/IL_0042,
+1075,IL_0052,R,599,4,potencial,S+64,club:OffsetStadiumUsedCap | nation:OffsetStadiumUsedCap,1076/IL_005A,
+1075,IL_0064,R,597,1,potencial,S+80,club:OffsetStadiumPtichW | nation:OffsetStadiumPtichW,1076/IL_0072,
+1075,IL_0076,R,597,1,potencial,S+78,club:OffsetStadiumPitchLen | nation:OffsetStadiumPitchLen,1076/IL_008A,
+1076,IL_0012,W,603,4,potencial,S+56,club:OffsetStadiumCapacity | nation:OffsetStadiumCapacity,1075/IL_000F,igual
+1076,IL_002A,W,603,4,potencial,S+68,club:OffsetStadiumExpCap | nation:OffsetStadiumExpCap,1075/IL_0021,igual
+1076,IL_0042,W,603,4,potencial,S+60,club:OffsetStadiumSeating | nation:OffsetStadiumSeating,1075/IL_0040,igual
+1076,IL_005A,W,603,4,potencial,S+64,club:OffsetStadiumUsedCap | nation:OffsetStadiumUsedCap,1075/IL_0052,igual
+1076,IL_0072,W,605,1,potencial,S+80,club:OffsetStadiumPtichW | nation:OffsetStadiumPtichW,1075/IL_0064,igual
+1076,IL_008A,W,605,1,potencial,S+78,club:OffsetStadiumPitchLen | nation:OffsetStadiumPitchLen,1075/IL_0076,igual
+1078,IL_0008,R,597,1,potencial,T+60,club:OffsetTeamsTeamType | nation:OffsetTeamsTeamType,,
+1078,IL_0019,R,597,1,potencial,T+184,club:OffsetTeamsTeamTotalPlayers | nation:OffsetTeamsTeamTotalPlayers,,
+1078,IL_0036,R,599,4,potencial,T+180,club:OffsetTeamsPlayerListPtr | nation:OffsetTeamsPlayerListPtr,,
+1078,IL_004E,R,599,4,potencial,D(T+180)+4i,club | nation,,
+1098,IL_002C,R,599,4,potencial,0x0191C57C,tela,,
+1098,IL_0040,R,599,4,fora do ramo,,,,
+1098,IL_0054,R,599,4,fora do ramo,,,,
+1099,IL_0031,R,598,2,potencial,0x191530c,club,,
+1099,IL_003A,R,598,2,potencial,0x191530e,club,,
+1099,IL_0069,R,598,2,fora do ramo,,,,
+1099,IL_0074,R,598,2,fora do ramo,,,,
+1099,IL_00A8,R,598,2,fora do ramo,,,,
+1099,IL_00B3,R,598,2,fora do ramo,,,,
+1099,IL_00E7,R,598,2,fora do ramo,,,,
+1099,IL_00F2,R,598,2,fora do ramo,,,,
+1174,IL_0009,R,599,4,potencial,lista+4,Persons,,
+1174,IL_0014,R,599,4,potencial,lista+8,Persons,,
+1176,IL_002F,R,599,4,potencial,V+4i,Persons,,
+1176,IL_0036,R,599,4,potencial,P,Persons,,
+1177,IL_000B,R,599,4,potencial,V+4i,Persons,,
+1177,IL_0012,R,599,4,potencial,P,Persons,,
+1178,IL_0009,R,599,4,potencial,P+204,Coach0:S | Coach1:S | Coach2:S | Persons,,
+1179,IL_0009,R,599,4,potencial,P-8,Coach0:T | Persons,,
+1180,IL_0009,R,599,4,potencial,P-624,Coach2:T | Persons,,
+1181,IL_000A,R,599,4,potencial,P+160,Coach0:R | Coach1:R | Coach2:R | Persons,,
+1181,IL_0015,R,599,4,potencial,R | R+0,Coach0:C | Coach1:C | Coach2:C | Persons | Player:contrato,,
+1182,IL_000B,R,599,4,potencial,V+4i,Persons,,
+1182,IL_0018,R,599,4,potencial,P+20,Persons,,
+1183,IL_000B,R,599,4,potencial,V+4i,Persons,,
+1186,IL_0012,R,599,4,potencial,V+4i,Persons,,
+1186,IL_0021,R,599,4,potencial,P+44,Persons,,
+1187,IL_0009,R,599,4,potencial,P+44,Persons,,
+1188,IL_0009,R,599,4,potencial,P+48,Persons,,
+1189,IL_0009,R,599,4,potencial,P+52,Persons,,
+1190,IL_0012,R,599,4,potencial,V+4i,Persons,,
+1190,IL_0021,R,599,4,potencial,P+48,Persons,,
+1191,IL_0012,R,599,4,potencial,V+4i,Persons,,
+1191,IL_0021,R,599,4,potencial,P+52,Persons,,
+1232,IL_002C,R,599,4,potencial,P-16,Coach1:T,,
+1232,IL_0043,R,598,2,potencial,P-38,Coach1:CoachCA | Player:ca,,
+1232,IL_0055,R,598,2,potencial,P-36,Coach1:CoachPA | Player:pa,,
+1232,IL_0067,R,598,2,potencial,P-44,Coach1:CoachHomeRep | Player:homeRep,,
+1232,IL_0079,R,598,2,potencial,P-42,Coach1:CoachCurRep | Player:curRep,,
+1232,IL_008B,R,598,2,potencial,P-40,Coach1:CoachWorldRep | Player:worldRep,,
+1232,IL_00B3,R,598,2,potencial,P-38,Coach0:CoachCA,1233/IL_0155,
+1232,IL_00C5,R,598,2,potencial,P-36,Coach0:CoachPA,1233/IL_016D,
+1232,IL_00D7,R,598,2,potencial,P-44,Coach0:CoachHomeRep,1233/IL_0185,
+1232,IL_00E9,R,598,2,potencial,P-42,Coach0:CoachCurRep,1233/IL_019D,
+1232,IL_00FB,R,598,2,potencial,P-40,Coach0:CoachWorldRep,1233/IL_01B5,
+1232,IL_010C,R,599,4,potencial,P+208,Coach0:P+208,,
+1232,IL_0115,R,599,4,potencial,H+8,Coach0:H+8,,
+1232,IL_011E,R,599,4,potencial,H+4,Coach0:H+4,,
+1232,IL_014F,R,598,2,potencial,P-654,Coach2:GamerCA,1233/IL_01CE,
+1232,IL_0161,R,598,2,potencial,P-652,Coach2:GamerPA,1233/IL_01E6,
+1232,IL_0173,R,598,2,potencial,P-660,Coach2:GamerHomeRep,1233/IL_01FE,
+1232,IL_0185,R,598,2,potencial,P-658,Coach2:GamerCurRep,1233/IL_0216,
+1232,IL_0197,R,598,2,potencial,P-656,Coach2:GamerWorldRep,1233/IL_022E,
+1232,IL_01A9,R,597,1,potencial,P-32,Coach2:GamerFinancialControl,1233/IL_0246,
+1232,IL_01BB,R,597,1,potencial,P-31,Coach2:GamerSquadDiscipline,1233/IL_025E,
+1232,IL_01CD,R,597,1,potencial,P-30,Coach2:GamerLoaylty,1233/IL_0276,
+1232,IL_01DF,R,597,1,potencial,P-29,Coach2:GamerTacticalConsitency,1233/IL_028E,
+1232,IL_01F1,R,597,1,potencial,P-28,Coach2:GamerDomesticPlayerBias,1233/IL_02A6,
+1232,IL_0203,R,597,1,potencial,P-27,Coach2:GamerHandsOnAproach,1233/IL_02BE,
+1232,IL_0252,R,599,4,potencial,P+20,Coach0:CoachID | Coach1:CoachID | Coach2:CoachID | Player:ID | identidade:ID,,
+1232,IL_0264,R,599,4,potencial,P+44,Coach0:CoachFirstNamePTR | Coach1:CoachFirstNamePTR | Coach2:CoachFirstNamePTR | Player:primeiro | identidade:primeiro,1233/IL_004B,
+1232,IL_0276,R,599,4,potencial,P+48,Coach0:CoachLastNamePTR | Coach1:CoachLastNamePTR | Coach2:CoachLastNamePTR | Player:sobrenome | identidade:sobrenome,1233/IL_0063,
+1232,IL_0288,R,599,4,potencial,P+52,Coach0:CoachCommonNamePTR | Coach1:CoachCommonNamePTR | Coach2:CoachCommonNamePTR | Player:comum | identidade:comum,1233/IL_007B,
+1232,IL_029A,R,599,4,potencial,P+80 | Q+80,Coach0:CoachNationPTR | Coach1:CoachNationPTR | Coach2:CoachNationPTR | Player:país | identidade:país | nation,1233/IL_0093,
+1232,IL_02AC,R,598,2,potencial,P+74,Coach0:CoachAnoNasc | Coach1:CoachAnoNasc | Coach2:CoachAnoNasc | Player:anoNasc,1233/IL_00AB,
+1232,IL_02BE,R,598,2,potencial,P+72,Coach0:CoachDiaNasc | Coach1:CoachDiaNasc | Coach2:CoachDiaNasc | Player:diaMesNasc,1233/IL_00C3,
+1232,IL_02D0,R,597,1,potencial,P+91,Coach0:CoachIntCaps | Coach1:CoachIntCaps | Coach2:CoachIntCaps | Player:intCaps,1233/IL_00DB,
+1232,IL_02E2,R,597,1,potencial,P+93,Coach0:CoachIntGoals | Coach1:CoachIntGoals | Coach2:CoachIntGoals | Player:intGoals,1233/IL_00F3,
+1232,IL_02F4,R,597,1,potencial,P+92,Coach0:CoachSubCaps | Coach1:CoachSubCaps | Coach2:CoachSubCaps | Player:subCaps,1233/IL_0123,
+1232,IL_0306,R,597,1,potencial,P+94,Coach0:CoachSubGoals | Coach1:CoachSubGoals | Coach2:CoachSubGoals | Player:subGoals,1233/IL_010B,
+1233,IL_004B,W,603,4,potencial,P+44,Coach0:CoachFirstNamePTR | Coach1:CoachFirstNamePTR | Coach2:CoachFirstNamePTR | Player:primeiro | identidade:primeiro,1232/IL_0264,igual
+1233,IL_0063,W,603,4,potencial,P+48,Coach0:CoachLastNamePTR | Coach1:CoachLastNamePTR | Coach2:CoachLastNamePTR | Player:sobrenome | identidade:sobrenome,1232/IL_0276,igual
+1233,IL_007B,W,603,4,potencial,P+52,Coach0:CoachCommonNamePTR | Coach1:CoachCommonNamePTR | Coach2:CoachCommonNamePTR | Player:comum | identidade:comum,1232/IL_0288,igual
+1233,IL_0093,W,603,4,potencial,P+80 | Q+80,Coach0:CoachNationPTR | Coach1:CoachNationPTR | Coach2:CoachNationPTR | Player:país | identidade:país | nation,1232/IL_029A,igual
+1233,IL_00AB,W,604,2,potencial,P+74,Coach0:CoachAnoNasc | Coach1:CoachAnoNasc | Coach2:CoachAnoNasc | Player:anoNasc,1232/IL_02AC,igual
+1233,IL_00C3,W,604,2,potencial,P+72,Coach0:CoachDiaNasc | Coach1:CoachDiaNasc | Coach2:CoachDiaNasc | Player:diaMesNasc,1232/IL_02BE,igual
+1233,IL_00DB,W,605,1,potencial,P+91,Coach0:CoachIntCaps | Coach1:CoachIntCaps | Coach2:CoachIntCaps | Player:intCaps,1232/IL_02D0,igual
+1233,IL_00F3,W,605,1,potencial,P+93,Coach0:CoachIntGoals | Coach1:CoachIntGoals | Coach2:CoachIntGoals | Player:intGoals,1232/IL_02E2,igual
+1233,IL_010B,W,605,1,potencial,P+94,Coach0:CoachSubGoals | Coach1:CoachSubGoals | Coach2:CoachSubGoals | Player:subGoals,1232/IL_0306,igual
+1233,IL_0123,W,605,1,potencial,P+92,Coach0:CoachSubCaps | Coach1:CoachSubCaps | Coach2:CoachSubCaps | Player:subCaps,1232/IL_02F4,igual
+1233,IL_0155,W,604,2,potencial,P-38,Coach0:CoachCA,1232/IL_00B3,igual
+1233,IL_016D,W,604,2,potencial,P-36,Coach0:CoachPA,1232/IL_00C5,igual
+1233,IL_0185,W,604,2,potencial,P-44,Coach0:CoachHomeRep,1232/IL_00D7,igual
+1233,IL_019D,W,604,2,potencial,P-42,Coach0:CoachCurRep,1232/IL_00E9,igual
+1233,IL_01B5,W,604,2,potencial,P-40,Coach0:CoachWorldRep,1232/IL_00FB,igual
+1233,IL_01CE,W,604,2,potencial,P-654,Coach2:GamerCA,1232/IL_014F,igual
+1233,IL_01E6,W,604,2,potencial,P-652,Coach2:GamerPA,1232/IL_0161,igual
+1233,IL_01FE,W,604,2,potencial,P-660,Coach2:GamerHomeRep,1232/IL_0173,igual
+1233,IL_0216,W,604,2,potencial,P-658,Coach2:GamerCurRep,1232/IL_0185,igual
+1233,IL_022E,W,604,2,potencial,P-656,Coach2:GamerWorldRep,1232/IL_0197,igual
+1233,IL_0246,W,605,1,potencial,P-32,Coach2:GamerFinancialControl,1232/IL_01A9,igual
+1233,IL_025E,W,605,1,potencial,P-31,Coach2:GamerSquadDiscipline,1232/IL_01BB,igual
+1233,IL_0276,W,605,1,potencial,P-30,Coach2:GamerLoaylty,1232/IL_01CD,igual
+1233,IL_028E,W,605,1,potencial,P-29,Coach2:GamerTacticalConsitency,1232/IL_01DF,igual
+1233,IL_02A6,W,605,1,potencial,P-28,Coach2:GamerDomesticPlayerBias,1232/IL_01F1,igual
+1233,IL_02BE,W,605,1,potencial,P-27,Coach2:GamerHandsOnAproach,1232/IL_0203,igual
+1315,IL_000F,R,597,1,potencial,T+28,Coach0:CoachAttackTrend | Coach1:CoachAttackTrend | Coach2:CoachAttackTrend | Player:coachAttackTrend,1316/IL_0012,
+1315,IL_0021,R,597,1,potencial,T+29,Coach0:CoachBusiness | Coach1:CoachBusiness | Coach2:CoachBusiness | Player:coachBusiness,1316/IL_002A,
+1315,IL_0033,R,597,1,potencial,T+30,Coach0:CoachTechnique | Coach1:CoachTechnique | Coach2:CoachTechnique | Player:coachTechnique,1316/IL_0042,
+1315,IL_0045,R,597,1,potencial,T+31,Coach0:CoachDirectness | Coach1:CoachDirectness | Coach2:CoachDirectness | Player:coachDirectness,1316/IL_005A,
+1315,IL_0057,R,597,1,potencial,T+32,Coach0:CoachDiscipline | Coach1:CoachDiscipline | Coach2:CoachDiscipline | Player:coachDiscipline,1316/IL_0072,
+1315,IL_0069,R,597,1,potencial,T+33,Coach0:CoachFreeRoles | Coach1:CoachFreeRoles | Coach2:CoachFreeRoles | Player:coachFreeRoles,1316/IL_008A,
+1315,IL_007B,R,597,1,potencial,T+34,Coach0:CoachInterference | Coach1:CoachInterference | Coach2:CoachInterference | Player:coachInterference,1316/IL_00A2,
+1315,IL_008D,R,597,1,potencial,T+35,Coach0:CoachMarking | Coach1:CoachMarking | Coach2:CoachMarking | Player:coachMarking,1316/IL_00BA,
+1315,IL_009F,R,597,1,potencial,T+36,Coach0:CoachOffside | Coach1:CoachOffside | Coach2:CoachOffside | Player:coachOffside,1316/IL_00D2,
+1315,IL_00B1,R,597,1,potencial,T+37,Coach0:CoachPatience | Coach1:CoachPatience | Coach2:CoachPatience | Player:coachPatience,1316/IL_00EA,
+1315,IL_00C3,R,597,1,potencial,T+38,Coach0:CoachPressing | Coach1:CoachPressing | Coach2:CoachPressing | Player:coachPressing,1316/IL_0102,
+1315,IL_00D5,R,597,1,potencial,T+39,Coach0:CoachResources | Coach1:CoachResources | Coach2:CoachResources | Player:coachResources,1316/IL_011A,
+1315,IL_00E7,R,597,1,potencial,T+40,Coach0:CoachYoungsters | Coach1:CoachYoungsters | Coach2:CoachYoungsters | Player:coachYoungsters,1316/IL_0132,
+1315,IL_00F9,R,597,1,potencial,T+41,Coach0:CoachDetermination | Coach1:CoachDetermination | Coach2:CoachDetermination | Player:coachDetermination,1316/IL_014A,
+1315,IL_010B,R,597,1,potencial,T+42,Coach0:CoachBuyingPlayer | Coach1:CoachBuyingPlayer | Coach2:CoachBuyingPlayer | Player:coachBuyingPlayer,1316/IL_0162,
+1315,IL_011D,R,597,1,potencial,T+43,Coach0:CoachMindGames | Coach1:CoachMindGames | Coach2:CoachMindGames | Player:coachMindGames,1316/IL_017A,
+1315,IL_012F,R,597,1,potencial,T+44,Coach0:CoachSittingBack | Coach1:CoachSittingBack | Coach2:CoachSittingBack | Player:coachSittingBack,1316/IL_0192,
+1315,IL_0141,R,597,1,potencial,T+45,Coach0:CoachPlaymaker | Coach1:CoachPlaymaker | Coach2:CoachPlaymaker | Player:coachPlaymaker,1316/IL_01AA,
+1315,IL_0153,R,597,1,potencial,T+46,Coach0:CoachUseOfSubs | Coach1:CoachUseOfSubs | Coach2:CoachUseOfSubs | Player:coachUseOfSubs,1316/IL_01C2,
+1315,IL_0165,R,597,1,potencial,T+47,Coach0:CoachDepth | Coach1:CoachDepth | Coach2:CoachDepth | Player:coachDepth,1316/IL_01DA,
+1315,IL_0177,R,597,1,potencial,T+48,Coach0:CoachFlamboyancy | Coach1:CoachFlamboyancy | Coach2:CoachFlamboyancy | Player:coachFlamboyancy,1316/IL_01F2,
+1315,IL_0189,R,597,1,potencial,T+49,Coach0:CoachFlexibility | Coach1:CoachFlexibility | Coach2:CoachFlexibility | Player:coachFlexibility,1316/IL_020A,
+1315,IL_019B,R,597,1,potencial,T+50,Coach0:CoachTrainHard | Coach1:CoachTrainHard | Coach2:CoachTrainHard | Player:coachTrainHard,1316/IL_0222,
+1315,IL_01AD,R,597,1,potencial,T+51,Coach0:CoachRotation | Coach1:CoachRotation | Coach2:CoachRotation | Player:coachRotation,1316/IL_023A,
+1315,IL_01BF,R,597,1,potencial,T+52,Coach0:CoachTempo | Coach1:CoachTempo | Coach2:CoachTempo | Player:coachTempo,1316/IL_0252,
+1315,IL_01D1,R,597,1,potencial,T+53,Coach0:CoachWidth | Coach1:CoachWidth | Coach2:CoachWidth | Player:coachWidth,1316/IL_026A,
+1315,IL_01E3,R,597,1,potencial,T+54,Coach0:CoachOutfield | Coach1:CoachOutfield | Coach2:CoachOutfield | Player:coachOutfield,1316/IL_0282,
+1315,IL_01F5,R,597,1,potencial,T+55,Coach0:CoachGoalkeepers | Coach1:CoachGoalkeepers | Coach2:CoachGoalkeepers | Player:coachGoalkeepers,1316/IL_029A,
+1315,IL_0207,R,597,1,potencial,T+56,Coach0:CoachJudgingCA | Coach1:CoachJudgingCA | Coach2:CoachJudgingCA | Player:coachJudgingCA,1316/IL_02B2,
+1315,IL_0219,R,597,1,potencial,T+57,Coach0:CoachJudgingPA | Coach1:CoachJudgingPA | Coach2:CoachJudgingPA | Player:coachJudgingPA,1316/IL_02CA,
+1315,IL_022B,R,597,1,potencial,T+58,Coach0:CoachManHandle | Coach1:CoachManHandle | Coach2:CoachManHandle | Player:coachManHandle,1316/IL_02E2,
+1315,IL_023D,R,597,1,potencial,T+59,Coach0:CoachMotivating | Coach1:CoachMotivating | Coach2:CoachMotivating | Player:coachMotivating,1316/IL_02FA,
+1315,IL_024F,R,597,1,potencial,T+60,Coach0:CoachPhysio | Coach1:CoachPhysio | Coach2:CoachPhysio | Player:coachPhysio,1316/IL_0312,
+1315,IL_0261,R,597,1,potencial,T+61,Coach0:CoachTactics | Coach1:CoachTactics | Coach2:CoachTactics | Player:coachTactics,1316/IL_032A,
+1315,IL_0273,R,597,1,potencial,T+62,Coach0:CoachAttacking | Coach1:CoachAttacking | Coach2:CoachAttacking | Player:coachAttacking,1316/IL_0342,
+1315,IL_0285,R,597,1,potencial,T+63,Coach0:CoachDefending | Coach1:CoachDefending | Coach2:CoachDefending | Player:coachDefending,1316/IL_035A,
+1315,IL_0297,R,597,1,potencial,T+64,Coach0:CoachFitness | Coach1:CoachFitness | Coach2:CoachFitness | Player:coachFitness,1316/IL_0372,
+1315,IL_02A9,R,597,1,potencial,T+65,Coach0:CoachMental | Coach1:CoachMental | Coach2:CoachMental | Player:coachMental,1316/IL_038A,
+1315,IL_02BB,R,597,1,potencial,T+66,Coach0:CoachTechnical | Coach1:CoachTechnical | Coach2:CoachTechnical | Player:coachTechnical,1316/IL_03A2,
+1315,IL_02CD,R,597,1,potencial,T+67,Coach0:CoachTactical | Coach1:CoachTactical | Coach2:CoachTactical | Player:coachTactical,1316/IL_03BA,
+1316,IL_0012,W,605,1,potencial,T+28,Coach0:CoachAttackTrend | Coach1:CoachAttackTrend | Coach2:CoachAttackTrend | Player:coachAttackTrend,1315/IL_000F,igual
+1316,IL_002A,W,605,1,potencial,T+29,Coach0:CoachBusiness | Coach1:CoachBusiness | Coach2:CoachBusiness | Player:coachBusiness,1315/IL_0021,igual
+1316,IL_0042,W,605,1,potencial,T+30,Coach0:CoachTechnique | Coach1:CoachTechnique | Coach2:CoachTechnique | Player:coachTechnique,1315/IL_0033,igual
+1316,IL_005A,W,605,1,potencial,T+31,Coach0:CoachDirectness | Coach1:CoachDirectness | Coach2:CoachDirectness | Player:coachDirectness,1315/IL_0045,igual
+1316,IL_0072,W,605,1,potencial,T+32,Coach0:CoachDiscipline | Coach1:CoachDiscipline | Coach2:CoachDiscipline | Player:coachDiscipline,1315/IL_0057,igual
+1316,IL_008A,W,605,1,potencial,T+33,Coach0:CoachFreeRoles | Coach1:CoachFreeRoles | Coach2:CoachFreeRoles | Player:coachFreeRoles,1315/IL_0069,igual
+1316,IL_00A2,W,605,1,potencial,T+34,Coach0:CoachInterference | Coach1:CoachInterference | Coach2:CoachInterference | Player:coachInterference,1315/IL_007B,igual
+1316,IL_00BA,W,605,1,potencial,T+35,Coach0:CoachMarking | Coach1:CoachMarking | Coach2:CoachMarking | Player:coachMarking,1315/IL_008D,igual
+1316,IL_00D2,W,605,1,potencial,T+36,Coach0:CoachOffside | Coach1:CoachOffside | Coach2:CoachOffside | Player:coachOffside,1315/IL_009F,igual
+1316,IL_00EA,W,605,1,potencial,T+37,Coach0:CoachPatience | Coach1:CoachPatience | Coach2:CoachPatience | Player:coachPatience,1315/IL_00B1,igual
+1316,IL_0102,W,605,1,potencial,T+38,Coach0:CoachPressing | Coach1:CoachPressing | Coach2:CoachPressing | Player:coachPressing,1315/IL_00C3,igual
+1316,IL_011A,W,605,1,potencial,T+39,Coach0:CoachResources | Coach1:CoachResources | Coach2:CoachResources | Player:coachResources,1315/IL_00D5,igual
+1316,IL_0132,W,605,1,potencial,T+40,Coach0:CoachYoungsters | Coach1:CoachYoungsters | Coach2:CoachYoungsters | Player:coachYoungsters,1315/IL_00E7,igual
+1316,IL_014A,W,605,1,potencial,T+41,Coach0:CoachDetermination | Coach1:CoachDetermination | Coach2:CoachDetermination | Player:coachDetermination,1315/IL_00F9,igual
+1316,IL_0162,W,605,1,potencial,T+42,Coach0:CoachBuyingPlayer | Coach1:CoachBuyingPlayer | Coach2:CoachBuyingPlayer | Player:coachBuyingPlayer,1315/IL_010B,igual
+1316,IL_017A,W,605,1,potencial,T+43,Coach0:CoachMindGames | Coach1:CoachMindGames | Coach2:CoachMindGames | Player:coachMindGames,1315/IL_011D,igual
+1316,IL_0192,W,605,1,potencial,T+44,Coach0:CoachSittingBack | Coach1:CoachSittingBack | Coach2:CoachSittingBack | Player:coachSittingBack,1315/IL_012F,igual
+1316,IL_01AA,W,605,1,potencial,T+45,Coach0:CoachPlaymaker | Coach1:CoachPlaymaker | Coach2:CoachPlaymaker | Player:coachPlaymaker,1315/IL_0141,igual
+1316,IL_01C2,W,605,1,potencial,T+46,Coach0:CoachUseOfSubs | Coach1:CoachUseOfSubs | Coach2:CoachUseOfSubs | Player:coachUseOfSubs,1315/IL_0153,igual
+1316,IL_01DA,W,605,1,potencial,T+47,Coach0:CoachDepth | Coach1:CoachDepth | Coach2:CoachDepth | Player:coachDepth,1315/IL_0165,igual
+1316,IL_01F2,W,605,1,potencial,T+48,Coach0:CoachFlamboyancy | Coach1:CoachFlamboyancy | Coach2:CoachFlamboyancy | Player:coachFlamboyancy,1315/IL_0177,igual
+1316,IL_020A,W,605,1,potencial,T+49,Coach0:CoachFlexibility | Coach1:CoachFlexibility | Coach2:CoachFlexibility | Player:coachFlexibility,1315/IL_0189,igual
+1316,IL_0222,W,605,1,potencial,T+50,Coach0:CoachTrainHard | Coach1:CoachTrainHard | Coach2:CoachTrainHard | Player:coachTrainHard,1315/IL_019B,igual
+1316,IL_023A,W,605,1,potencial,T+51,Coach0:CoachRotation | Coach1:CoachRotation | Coach2:CoachRotation | Player:coachRotation,1315/IL_01AD,igual
+1316,IL_0252,W,605,1,potencial,T+52,Coach0:CoachTempo | Coach1:CoachTempo | Coach2:CoachTempo | Player:coachTempo,1315/IL_01BF,igual
+1316,IL_026A,W,605,1,potencial,T+53,Coach0:CoachWidth | Coach1:CoachWidth | Coach2:CoachWidth | Player:coachWidth,1315/IL_01D1,igual
+1316,IL_0282,W,605,1,potencial,T+54,Coach0:CoachOutfield | Coach1:CoachOutfield | Coach2:CoachOutfield | Player:coachOutfield,1315/IL_01E3,igual
+1316,IL_029A,W,605,1,potencial,T+55,Coach0:CoachGoalkeepers | Coach1:CoachGoalkeepers | Coach2:CoachGoalkeepers | Player:coachGoalkeepers,1315/IL_01F5,igual
+1316,IL_02B2,W,605,1,potencial,T+56,Coach0:CoachJudgingCA | Coach1:CoachJudgingCA | Coach2:CoachJudgingCA | Player:coachJudgingCA,1315/IL_0207,igual
+1316,IL_02CA,W,605,1,potencial,T+57,Coach0:CoachJudgingPA | Coach1:CoachJudgingPA | Coach2:CoachJudgingPA | Player:coachJudgingPA,1315/IL_0219,igual
+1316,IL_02E2,W,605,1,potencial,T+58,Coach0:CoachManHandle | Coach1:CoachManHandle | Coach2:CoachManHandle | Player:coachManHandle,1315/IL_022B,igual
+1316,IL_02FA,W,605,1,potencial,T+59,Coach0:CoachMotivating | Coach1:CoachMotivating | Coach2:CoachMotivating | Player:coachMotivating,1315/IL_023D,igual
+1316,IL_0312,W,605,1,potencial,T+60,Coach0:CoachPhysio | Coach1:CoachPhysio | Coach2:CoachPhysio | Player:coachPhysio,1315/IL_024F,igual
+1316,IL_032A,W,605,1,potencial,T+61,Coach0:CoachTactics | Coach1:CoachTactics | Coach2:CoachTactics | Player:coachTactics,1315/IL_0261,igual
+1316,IL_0342,W,605,1,potencial,T+62,Coach0:CoachAttacking | Coach1:CoachAttacking | Coach2:CoachAttacking | Player:coachAttacking,1315/IL_0273,igual
+1316,IL_035A,W,605,1,potencial,T+63,Coach0:CoachDefending | Coach1:CoachDefending | Coach2:CoachDefending | Player:coachDefending,1315/IL_0285,igual
+1316,IL_0372,W,605,1,potencial,T+64,Coach0:CoachFitness | Coach1:CoachFitness | Coach2:CoachFitness | Player:coachFitness,1315/IL_0297,igual
+1316,IL_038A,W,605,1,potencial,T+65,Coach0:CoachMental | Coach1:CoachMental | Coach2:CoachMental | Player:coachMental,1315/IL_02A9,igual
+1316,IL_03A2,W,605,1,potencial,T+66,Coach0:CoachTechnical | Coach1:CoachTechnical | Coach2:CoachTechnical | Player:coachTechnical,1315/IL_02BB,igual
+1316,IL_03BA,W,605,1,potencial,T+67,Coach0:CoachTactical | Coach1:CoachTactical | Coach2:CoachTactical | Player:coachTactical,1315/IL_02CD,igual
+1331,IL_000B,R,597,1,potencial,E+4,Coach0:type1 | Coach1:type1 | Player:type1,1332/IL_000E,
+1331,IL_0019,R,597,1,potencial,E+6,Coach0:type3 | Coach1:type3 | Player:type3,1332/IL_0022,
+1331,IL_0027,R,597,1,potencial,E+7,Coach0:value | Coach1:value | Player:value,1332/IL_0036,
+1331,IL_0033,R,599,4,potencial,E+0,Coach0:referencePtr | Coach1:referencePtr | Player:referencePtr,1332/IL_0048,
+1332,IL_000E,W,605,1,potencial,E+4,Coach0:type1 | Coach1:type1 | Player:type1,1331/IL_000B,igual
+1332,IL_0022,W,605,1,potencial,E+6,Coach0:type3 | Coach1:type3 | Player:type3,1331/IL_0019,igual
+1332,IL_0036,W,605,1,potencial,E+7,Coach0:value | Coach1:value | Player:value,1331/IL_0027,igual
+1332,IL_0048,W,603,4,potencial,E+0,Coach0:referencePtr | Coach1:referencePtr | Player:referencePtr,1331/IL_0033,igual

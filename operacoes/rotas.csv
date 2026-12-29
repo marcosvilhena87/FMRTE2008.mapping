@@ -1,0 +1,45 @@
+acao,evento,gravador,metodo,locais,caminho
+131,btnSave_Click,327,saveStandings,7,131/IL_003A → 235/IL_0006 → 306/IL_0015 → 327
+131,btnSave_Click,357,saveContract,12,131/IL_003A → 281/IL_0283 → 357
+131,btnSave_Click,364,saveContract,6,131/IL_003A → 281/IL_03F3 → 364
+131,btnSave_Click,541,saveNationInfo,6,131/IL_003A → 1162/IL_0060 → 520/IL_0006 → 541
+131,btnSave_Click,673,savePersonality,8,131/IL_003A → 20/IL_001C → 749/IL_0070 → 673
+131,btnSave_Click,716,savePlayerInfo,40,131/IL_003A → 20/IL_001C → 749/IL_0083 → 716
+131,btnSave_Click,749,savePlayer,6,131/IL_003A → 20/IL_001C → 749
+131,btnSave_Click,845,savePositions,25,131/IL_003A → 395/IL_000E → 845
+131,btnSave_Click,959,saveAttributes,54,131/IL_003A → 1134/IL_000E → 959
+131,btnSave_Click,1023,saveFinances,5,131/IL_003A → 578/IL_025A → 1054/IL_002B → 1023
+131,btnSave_Click,1054,saveClubInfo,10,131/IL_003A → 578/IL_025A → 1054
+131,btnSave_Click,1060,saveAffiliation,7,131/IL_003A → 217/IL_0163 → 1057/IL_0015 → 1060
+131,btnSave_Click,1076,saveStadium,6,131/IL_003A → 578/IL_025A → 1054/IL_000D → 1076
+131,btnSave_Click,1233,saveCoach,26,131/IL_003A → 206/IL_000E → 1233
+131,btnSave_Click,1316,saveCoachAttributes,40,131/IL_003A → 206/IL_000E → 1233/IL_000E → 1316
+131,btnSave_Click,1332,saveRelation,4,131/IL_003A → 1155/IL_0001 → 1152/IL_0032 → 557/IL_0039 → 1332
+1085,btnClone_Click,357,saveContract,12,1085/IL_0304 → 749/IL_00CF → 357
+1085,btnClone_Click,364,saveContract,6,1085/IL_0304 → 749/IL_00BC → 364
+1085,btnClone_Click,673,savePersonality,8,1085/IL_0304 → 749/IL_0070 → 673
+1085,btnClone_Click,716,savePlayerInfo,40,1085/IL_0304 → 749/IL_0083 → 716
+1085,btnClone_Click,749,savePlayer,6,1085/IL_0304 → 749
+1085,btnClone_Click,845,savePositions,25,1085/IL_0304 → 749/IL_0096 → 845
+1085,btnClone_Click,959,saveAttributes,54,1085/IL_0304 → 749/IL_00A9 → 959
+1144,btnHealAll_Click,357,saveContract,12,1144/IL_0085 → 749/IL_00CF → 357
+1144,btnHealAll_Click,364,saveContract,6,1144/IL_0085 → 749/IL_00BC → 364
+1144,btnHealAll_Click,673,savePersonality,8,1144/IL_0085 → 749/IL_0070 → 673
+1144,btnHealAll_Click,716,savePlayerInfo,40,1144/IL_0085 → 749/IL_0083 → 716
+1144,btnHealAll_Click,749,savePlayer,6,1144/IL_0085 → 749
+1144,btnHealAll_Click,845,savePositions,25,1144/IL_0085 → 749/IL_0096 → 845
+1144,btnHealAll_Click,959,saveAttributes,54,1144/IL_0085 → 749/IL_00A9 → 959
+1145,btnUnbanAll_Click,357,saveContract,12,1145/IL_0085 → 749/IL_00CF → 357
+1145,btnUnbanAll_Click,364,saveContract,6,1145/IL_0085 → 749/IL_00BC → 364
+1145,btnUnbanAll_Click,673,savePersonality,8,1145/IL_0085 → 749/IL_0070 → 673
+1145,btnUnbanAll_Click,716,savePlayerInfo,40,1145/IL_0085 → 749/IL_0083 → 716
+1145,btnUnbanAll_Click,749,savePlayer,6,1145/IL_0085 → 749
+1145,btnUnbanAll_Click,845,savePositions,25,1145/IL_0085 → 749/IL_0096 → 845
+1145,btnUnbanAll_Click,959,saveAttributes,54,1145/IL_0085 → 749/IL_00A9 → 959
+1146,btnInspireTeam_Click,357,saveContract,12,1146/IL_013F → 749/IL_00CF → 357
+1146,btnInspireTeam_Click,364,saveContract,6,1146/IL_013F → 749/IL_00BC → 364
+1146,btnInspireTeam_Click,673,savePersonality,8,1146/IL_013F → 749/IL_0070 → 673
+1146,btnInspireTeam_Click,716,savePlayerInfo,40,1146/IL_013F → 749/IL_0083 → 716
+1146,btnInspireTeam_Click,749,savePlayer,6,1146/IL_013F → 749
+1146,btnInspireTeam_Click,845,savePositions,25,1146/IL_013F → 749/IL_0096 → 845
+1146,btnInspireTeam_Click,959,saveAttributes,54,1146/IL_013F → 749/IL_00A9 → 959

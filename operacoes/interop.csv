@@ -1,0 +1,78 @@
+rid,IL,origem,alvo,metodo,proximo,opcode,protecao_local,alcance
+594,IL_0014,readStringValue,1409,OpenProcess,IL_0019,newobj,,ativação
+594,IL_0030,readStringValue,1411,ReadProcessMemory,IL_0035,stloc.1,,ativação
+594,IL_007E,readStringValue,1410,CloseHandle,IL_0083,ldnull,,ativação
+595,IL_0014,compareStringValueAtPtr,1409,OpenProcess,IL_0019,ldarg.1,,ativação
+595,IL_0033,compareStringValueAtPtr,1411,ReadProcessMemory,IL_0038,stloc.1,,ativação
+595,IL_0065,compareStringValueAtPtr,1410,CloseHandle,IL_006A,ldnull,,ativação
+596,IL_0014,readStringValue2,1409,OpenProcess,IL_0019,newobj,,sem entrada
+596,IL_002E,readStringValue2,1411,ReadProcessMemory,IL_0033,stloc.1,,sem entrada
+596,IL_0096,readStringValue2,1410,CloseHandle,IL_009B,ldnull,,sem entrada
+597,IL_001C,readByteValue,1409,OpenProcess,IL_0021,ldloc.3,,ativação
+597,IL_0026,readByteValue,1411,ReadProcessMemory,IL_002B,stloc.1,,ativação
+597,IL_002D,readByteValue,1410,CloseHandle,IL_0032,ldnull,,ativação
+598,IL_001C,read16BitsValue,1409,OpenProcess,IL_0021,ldloc.3,,ativação
+598,IL_0026,read16BitsValue,1411,ReadProcessMemory,IL_002B,stloc.1,,ativação
+598,IL_002D,read16BitsValue,1410,CloseHandle,IL_0032,ldnull,,ativação
+599,IL_001C,read32BitsValue,1409,OpenProcess,IL_0021,ldloc.3,,ativação
+599,IL_0026,read32BitsValue,1411,ReadProcessMemory,IL_002B,stloc.1,,ativação
+599,IL_002D,read32BitsValue,1410,CloseHandle,IL_0032,ldnull,,ativação
+600,IL_001C,readXBytesValue,1409,OpenProcess,IL_0021,ldloc.3,,sem entrada
+600,IL_0026,readXBytesValue,1411,ReadProcessMemory,IL_002B,stloc.1,,sem entrada
+600,IL_002D,readXBytesValue,1410,CloseHandle,IL_0032,ldnull,,sem entrada
+601,IL_001C,read64BitsValue,1409,OpenProcess,IL_0021,ldloc.3,,ativação
+601,IL_0026,read64BitsValue,1411,ReadProcessMemory,IL_002B,stloc.1,,ativação
+601,IL_002D,read64BitsValue,1410,CloseHandle,IL_0032,ldnull,,ativação
+602,IL_0012,save64BitsValue,1409,OpenProcess,IL_0017,ldloc.1,,ativação
+602,IL_0026,save64BitsValue,1413,WriteProcessMemory,IL_002B,ldloc.1,,ativação
+602,IL_002C,save64BitsValue,1410,CloseHandle,IL_0031,ldnull,,ativação
+603,IL_0012,save32BitsValue,1409,OpenProcess,IL_0017,ldloc.1,,ativação
+603,IL_0026,save32BitsValue,1413,WriteProcessMemory,IL_002B,ldloc.1,,ativação
+603,IL_002C,save32BitsValue,1410,CloseHandle,IL_0031,ldnull,,ativação
+604,IL_0012,save16BitsValue,1409,OpenProcess,IL_0017,ldloc.1,,ativação
+604,IL_0026,save16BitsValue,1413,WriteProcessMemory,IL_002B,ldloc.1,,ativação
+604,IL_002C,save16BitsValue,1410,CloseHandle,IL_0031,ldnull,,ativação
+605,IL_0012,saveByteValue,1409,OpenProcess,IL_0017,ldloc.1,,ativação
+605,IL_0026,saveByteValue,1412,WriteProcessMemoryByte,IL_002B,ldloc.1,,ativação
+605,IL_002C,saveByteValue,1410,CloseHandle,IL_0031,ldnull,,ativação
+1344,IL_0015,Int16Scaner,1409,OpenProcess,IL_001A,ldarg.0,,cadeia sem raiz
+1344,IL_00B5,Int16Scaner,1411,ReadProcessMemory,IL_00BA,stloc.s,,cadeia sem raiz
+1344,IL_0135,Int16Scaner,1411,ReadProcessMemory,IL_013A,stloc.s,,cadeia sem raiz
+1344,IL_019F,Int16Scaner,1411,ReadProcessMemory,IL_01A4,stloc.s,,cadeia sem raiz
+1344,IL_01DD,Int16Scaner,1410,CloseHandle,IL_01E2,ldc.i4.s,,cadeia sem raiz
+1345,IL_0015,Int32Scaner,1409,OpenProcess,IL_001A,ldsfld,,ativação
+1345,IL_0110,Int32Scaner,1411,ReadProcessMemory,IL_0115,stloc.s,finally IL_01AA,ativação
+1345,IL_01BE,Int32Scaner,1410,CloseHandle,IL_01C3,ldc.i4.s,,ativação
+1346,IL_0015,Int32ScanerX,1409,OpenProcess,IL_001A,ldsfld,,sem entrada
+1346,IL_0130,Int32ScanerX,1411,ReadProcessMemory,IL_0135,stloc.s,finally IL_0260,sem entrada
+1346,IL_01B0,Int32ScanerX,1411,ReadProcessMemory,IL_01B5,stloc.s,finally IL_0260,sem entrada
+1346,IL_021A,Int32ScanerX,1411,ReadProcessMemory,IL_021F,stloc.s,finally IL_0260,sem entrada
+1346,IL_0274,Int32ScanerX,1410,CloseHandle,IL_0279,ldc.i4.s,,sem entrada
+1347,IL_0015,Int64Scaner,1409,OpenProcess,IL_001A,ldsfld,,cadeia sem raiz
+1347,IL_0128,Int64Scaner,1411,ReadProcessMemory,IL_012D,stloc.s,finally IL_01F9,cadeia sem raiz
+1347,IL_020D,Int64Scaner,1410,CloseHandle,IL_0212,ldc.i4.s,,cadeia sem raiz
+1348,IL_0015,Int64ScanerX,1409,OpenProcess,IL_001A,ldsfld,,sem entrada
+1348,IL_0130,Int64ScanerX,1411,ReadProcessMemory,IL_0135,stloc.s,finally IL_0260,sem entrada
+1348,IL_01B0,Int64ScanerX,1411,ReadProcessMemory,IL_01B5,stloc.s,finally IL_0260,sem entrada
+1348,IL_021A,Int64ScanerX,1411,ReadProcessMemory,IL_021F,stloc.s,finally IL_0260,sem entrada
+1348,IL_0274,Int64ScanerX,1410,CloseHandle,IL_0279,ldc.i4.s,,sem entrada
+1372,IL_0013,Int16Scaner,1409,OpenProcess,IL_0018,ldc.i4.0,,cadeia sem raiz
+1372,IL_0061,Int16Scaner,1411,ReadProcessMemory,IL_0066,stloc.s,,cadeia sem raiz
+1372,IL_009F,Int16Scaner,1410,CloseHandle,IL_00A4,ldc.i4.s,,cadeia sem raiz
+1373,IL_0013,Int32Scaner,1409,OpenProcess,IL_0018,ldc.i4.0,,cadeia sem raiz
+1373,IL_0061,Int32Scaner,1411,ReadProcessMemory,IL_0066,stloc.s,,cadeia sem raiz
+1373,IL_009F,Int32Scaner,1410,CloseHandle,IL_00A4,ldc.i4.s,,cadeia sem raiz
+1374,IL_0013,Int64Scaner,1409,OpenProcess,IL_0018,ldc.i4.0,,cadeia sem raiz
+1374,IL_0061,Int64Scaner,1411,ReadProcessMemory,IL_0066,stloc.s,,cadeia sem raiz
+1374,IL_009F,Int64Scaner,1410,CloseHandle,IL_00A4,ldc.i4.s,,cadeia sem raiz
+1394,IL_0006,timer_Elapsed,1409,OpenProcess,IL_000B,ldc.i4.0,,cadeia sem raiz
+1394,IL_005F,timer_Elapsed,1413,WriteProcessMemory,IL_0064,ldarg.0,,cadeia sem raiz
+1394,IL_00B1,timer_Elapsed,1413,WriteProcessMemory,IL_00B6,ldarg.0,,cadeia sem raiz
+1394,IL_0103,timer_Elapsed,1413,WriteProcessMemory,IL_0108,ldloc.1,,cadeia sem raiz
+1394,IL_0123,timer_Elapsed,1410,CloseHandle,IL_0128,ret,,cadeia sem raiz
+1408,IL_002E,getMemRange,1419,VirtualQueryEx,IL_0033,pop,,ativação
+1409,IL_0014,OpenProcess,1415,OpenProcess,IL_0019,stfld,,ativação
+1410,IL_0006,CloseHandle,1416,CloseHandle,IL_000B,stloc.0,catch IL_001C,ativação
+1411,IL_0016,ReadProcessMemory,1417,ReadProcessMemory,IL_001B,pop,,ativação
+1412,IL_000F,WriteProcessMemoryByte,1418,WriteProcessMemory,IL_0014,pop,,ativação
+1413,IL_000D,WriteProcessMemory,1418,WriteProcessMemory,IL_0012,pop,,ativação

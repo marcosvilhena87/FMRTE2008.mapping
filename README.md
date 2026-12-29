@@ -2,6 +2,10 @@
 
 Este repositório documenta como o editor [FMRTE2008](https://github.com/marcosvilhena87/FMRTE2008) se organiza internamente e como suas rotinas se relacionam. O executável original é a fonte primária. A reconstrução modernizada e os testes em partidas pertencem a projetos separados.
 
+## [Fase 11.5 — Auditoria transversal de leitura e gravação](operacoes/README.md)
+
+[725 locais CIL](operacoes/locais.csv), [contrapartes](operacoes/pares.csv) e [262 gravações](operacoes/interface.csv) nas quatro builds.
+
 ## [Fase 11.4 — Grafo global e alcançabilidade](alcance/README.md)
 
 [Grafo DOT](alcance/global.dot), [1.421 métodos](alcance/metodos.csv) e [225 definições sem caminho identificado](alcance/sem_caminho.csv). O modelo estático parte de Program.Main e diferencia chamadas, eventos, vinculações e reflexão.

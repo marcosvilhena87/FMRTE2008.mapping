@@ -1,0 +1,11 @@
+rid,assinatura,bytes,locais,IL_intermediario,intermediario,IL_nativa,nativa,IL_pop_nativo,abrir,fechar
+594,static string readStringValue(int32 ptr),texto,4,IL_0030,1411,IL_0016,1417,IL_001B,IL_0014,IL_007E
+595,"static bool compareStringValueAtPtr(int32 ptr, string txt)",2×Length,1,IL_0033,1411,IL_0016,1417,IL_001B,IL_0014,IL_0065
+597,static uint8 readByteValue(int32 ptr),1,182,IL_0026,1411,IL_0016,1417,IL_001B,IL_001C,IL_002D
+598,static int16 read16BitsValue(int32 ptr),2,65,IL_0026,1411,IL_0016,1417,IL_001B,IL_001C,IL_002D
+599,static int32 read32BitsValue(int32 ptr),4,208,IL_0026,1411,IL_0016,1417,IL_001B,IL_001C,IL_002D
+601,static int64 read64BitsValue(int32 ptr),8,3,IL_0026,1411,IL_0016,1417,IL_001B,IL_001C,IL_002D
+602,"static int32 save64BitsValue(int32 ptr, int64 value)",8,3,IL_0026,1413,IL_000D,1418,IL_0012,IL_0012,IL_002C
+603,"static int32 save32BitsValue(int32 ptr, int32 value)",4,33,IL_0026,1413,IL_000D,1418,IL_0012,IL_0012,IL_002C
+604,"static int32 save16BitsValue(int32 ptr, int16 value)",2,51,IL_0026,1413,IL_000D,1418,IL_0012,IL_0012,IL_002C
+605,"static int32 saveByteValue(int32 ptr, uint8 value)",1,175,IL_0026,1412,IL_000F,1418,IL_0014,IL_0012,IL_002C

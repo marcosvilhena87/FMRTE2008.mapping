@@ -1,0 +1,12 @@
+chave,VA_DC2200,valor,seletor_DC2D60,VA_DC2E60,seletor_DC2E60
+0,0xdc221b,saldo,DC2200,0xdc2efa,saldo
+1,0xdc222e,GM,DC2200,0xdc2efa,GM
+2,0xdc2237,vitórias,DC2200,0xdc2efa,vitórias
+3,0xdc22c0,zero,ignorado,0xdc2fb6,R+68 i8
+4,0xdc22c0,zero,ignorado,0xdc2fe0,continua
+5,0xdc222e,GM,ignorado,0xdc2fc2,R+58 i16
+6,0xdc22c0,zero,R+69 i8,0xdc2faa,R+69 i8
+7,0xdc2241,condicional,ignorado,0xdc2efa,condicional
+8,0xdc22c0,zero,ignorado,0xdc2fce,DBEC50
+9,0xdc228b,aux+19 i8,ignorado,0xdc2f49,aux+19 crescente
+10,0xdc228b,aux+20 i8,ignorado,0xdc2f49,aux+20 crescente

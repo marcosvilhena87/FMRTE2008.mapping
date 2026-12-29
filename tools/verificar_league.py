@@ -103,5 +103,38 @@ def verify():
         assert writes==[p+x for p in (3000,3080) for x in (21,22,24,23,28,26,30)]
         assert struct.unpack_from('<HHh',mem,3026)==(306,511,-1)
         assert mem[3022]==0 and mem[3103]==9 and mem[3101]==0
+        # Duas fases com contagens independentes. A segunda tem equipe válida.
+        mem[1212]=2
+        struct.pack_into('<i',mem,1504,2200)
+        struct.pack_into('<i',mem,2252,4000)
+        mem[3996]=1
+        mem[4021]=73
+        struct.pack_into('<I',mem,2996,256)
+        mem[2056]=1
+        empty={}
+        run(305,empty,1000)
+        assert not empty.get('FMRTE.GameClasses.League::Standings')
+        struct.pack_into('<I',mem,2996,258)
+        pair={}
+        run(305,pair,1000)
+        assert len(pair['FMRTE.GameClasses.League::Standings'])==2
+        writes.clear()
+        run(306,pair)
+        assert len(writes)==14 and max(writes)==3110 and mem[4021]==73
+        # Inverter os ponteiros muda a origem, independentemente de L+212.
+        struct.pack_into('<ii',mem,1500,2200,2000)
+        mem[1212]=0
+        other={}
+        run(305,other,1000)
+        only,=other['FMRTE.GameClasses.League::Standings']
+        assert only[pre+'gamesPlayed']==73
+        for total in (0,255,256,32767,32768,65535):
+            struct.pack_into('<HH',mem,4026,total,total)
+            run(326,only,4000)
+            for key in ('goalsScored','goalsAllowed'):
+                assert only[pre+key]==total%256
+                only[pre+key]=1
+            run(327,only)
+            assert struct.unpack_from('<HH',mem,4026)==((total&0xff00)+1,)*2
         print(v,'OK')
 if __name__=='__main__':verify()

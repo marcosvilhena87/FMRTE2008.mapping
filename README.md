@@ -2,6 +2,10 @@
 
 Este repositório documenta como o editor [FMRTE2008](https://github.com/marcosvilhena87/FMRTE2008) se organiza internamente e como suas rotinas se relacionam. O executável original é a fonte primária. A reconstrução modernizada e os testes em partidas pertencem a projetos separados.
 
+## [Fase 08.1 — Consolidação de League e Standing](league/consolidacao/README.md)
+
+A auditoria distingue as contagens de fases, equipes e alocação, rastreia seis configurações brasileiras e compara onze chaves de classificação. A [matriz de larguras](league/consolidacao/larguras.csv) separa a evidência da 52395 dos demais perfis.
+
 ## [Fase 08 — League, Leagues, Standing e Standings](league/README.md)
 
 A [matriz funcional](league/funcional.csv) e as [164 operações por perfil e integração](league/operacoes.csv) cobrem os quatro perfis. A análise nativa da 52395 mostra como o jogo compara equipes e por que os gols podem divergir da grade do editor.

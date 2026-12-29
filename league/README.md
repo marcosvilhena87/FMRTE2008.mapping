@@ -82,3 +82,5 @@ python tools/verificar_league.py
 ```
 
 O [gerador](../tools/league.py) confere a imagem gerenciada, os idiomas e o hash nativo. O [teste offline](../tools/verificar_league.py) regenera as tabelas independentes das imagens e interpreta os RIDs 297, 305, 306 e 325–327 com primitivas simuladas. Verifica a última vaga, zero e duas equipes, passo, posição 255 → 0, pontos −1, gols 300 e 511, escrita parcial com retorno zero e continuidade das 14 tentativas. Preserva as inconsistências para futura modernização. Faltam comparação nativa das outras três imagens e testes em partidas, inclusive persistência e reordenação após avanço de data.
+
+A [Fase 08.1](consolidacao/README.md) detalha o vetor de fases, os IDs das divisões brasileiras e o terceiro comparador DC2E60.

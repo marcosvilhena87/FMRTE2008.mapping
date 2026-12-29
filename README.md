@@ -2,6 +2,10 @@
 
 Este repositório documenta como o editor [FMRTE2008](https://github.com/marcosvilhena87/FMRTE2008) se organiza internamente e como suas rotinas se relacionam. O executável original é a fonte primária. A reconstrução modernizada e os testes em partidas pertencem a projetos separados.
 
+## [Fase 04 — Player](player/README.md)
+
+A [listagem de Player](player/player.csv) cobre os 33 métodos do tipo original. As matrizes de [leitura e gravação](player/pares.csv), [vínculos de tela](player/vinculos.csv) e [perfis](player/perfis.csv) acompanham os componentes e documentam as divergências mantidas para a modernização.
+
 ## [Fase 03 — Pesquisa, indexação e resolução de entidades](pesquisa/README.md)
 
 O [inventário de 327 métodos](pesquisa/metodos.csv) acompanha 18.064 instruções. As matrizes de [diálogos](pesquisa/dialogos.csv), [páginas](pesquisa/paginas.csv) e [perfis](pesquisa/perfis.csv) distinguem índices, ponteiros, modos da interface e marcadores de cada build.

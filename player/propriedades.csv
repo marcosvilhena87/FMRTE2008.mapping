@@ -1,0 +1,15 @@
+token,nome,tipo,acesso,get,leitura,usos_get,set,operacoes,usos_set
+0x1700005F,IsInjured,bool,get=public set=public,717,IL_0001/ldfld/_isInjured,422/IL_00E7,718,IL_0001/ldfld/_isInjured IL_000D/stfld/_isInjured,425/IL_0011 1144/IL_0062
+0x17000060,IsBaned,bool,set=public get=public,719,IL_0001/ldfld/_isBaned,422/IL_00B4,720,IL_0001/ldfld/_isBaned IL_000D/stfld/_isBaned,424/IL_0011 1145/IL_0062
+0x17000061,Pointer,int32,get=public set=public,721,IL_0001/ldfld/pointer,1085/IL_004A 1141/IL_0184,722,IL_0002/stfld/pointer,1085/IL_004F
+0x17000062,PlayerID,int32,set=public get=public,723,IL_0001/ldfld/playerID,422/IL_0388,724,IL_0002/stfld/playerID,
+0x17000063,FirstNamePointer,int32,set=public get=public,725,IL_0001/ldfld/firstNamePointer,1085/IL_016F,726,IL_0002/stfld/firstNamePointer,416/IL_004C 1085/IL_0174
+0x17000064,SecondNamePointer,int32,set=public get=public,727,IL_0001/ldfld/secondNamePointer,1085/IL_017B,728,IL_0002/stfld/secondNamePointer,417/IL_004C 1085/IL_0180
+0x17000065,CommonNamePointer,int32,set=public get=public,729,IL_0001/ldfld/commonNamePointer,1085/IL_018C,730,IL_0002/stfld/commonNamePointer,418/IL_004C 1085/IL_0191
+0x17000066,NationPointer,int32,get=public set=public,731,IL_0001/ldfld/nationPointer,110/IL_07D7 110/IL_07E3 422/IL_009F 1085/IL_01A9 1141/IL_01F9,732,IL_0002/stfld/nationPointer,423/IL_0023 1085/IL_01AE
+0x17000067,NationID,int32,set=public get=public,733,IL_0001/ldfld/nationID,1085/IL_019D,734,IL_0002/stfld/nationID,1085/IL_01A2
+0x17000068,FirsName,string,set=public get=public,735,IL_0001/ldfld/firsName,110/IL_068C 110/IL_06D2 110/IL_06F6 416/IL_0068 422/IL_005D 1141/IL_00A5,736,IL_0002/stfld/firsName,747/IL_026C 748/IL_0012
+0x17000069,SecondName,string,get=public set=public,737,IL_0001/ldfld/secondName,110/IL_06A0 110/IL_06DE 110/IL_0702 417/IL_0068 422/IL_0073 1141/IL_00C3,738,IL_0002/stfld/secondName,747/IL_0283 748/IL_0029
+0x1700006A,CommonName,string,get=public set=public,739,IL_0001/ldfld/commonName,110/IL_05F3 110/IL_061C 110/IL_0643 110/IL_0656 418/IL_0068 422/IL_0089 1141/IL_007E,740,IL_0002/stfld/commonName,747/IL_029A 748/IL_0040
+0x1700006B,RelationsPtr,int32,get=public,741,IL_0001/ldfld/Relations,,,,
+0x1700006C,RelationsTotal,int32,get=public,742,IL_0001/ldfld/Relations,,,,

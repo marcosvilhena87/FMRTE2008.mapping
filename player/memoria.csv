@@ -1,0 +1,360 @@
+rid,IL,sentido,destino,operacao,offsets_nas_8_anteriores,proximo_opcode
+356,IL_0015,ler,599,read32BitsValue,IL_000F/OffsetApearsBonus,stfld
+356,IL_0027,ler,599,read32BitsValue,IL_000F/OffsetApearsBonus IL_0021/OffsetCleanSheetBonus,stfld
+356,IL_0039,ler,599,read32BitsValue,IL_0021/OffsetCleanSheetBonus IL_0033/OffsetClubPointer,stfld
+356,IL_004B,ler,599,read32BitsValue,IL_0033/OffsetClubPointer IL_0045/OffsetPlayerPointer,stfld
+356,IL_005D,ler,599,read32BitsValue,IL_0045/OffsetPlayerPointer IL_0057/OffsetSalario,stfld
+356,IL_006F,ler,597,readByteValue,IL_0057/OffsetSalario IL_0069/OffsetSquadNumber,stfld
+356,IL_0081,ler,597,readByteValue,IL_0069/OffsetSquadNumber IL_007B/OffsetSquadStatus,stfld
+356,IL_0093,ler,597,readByteValue,IL_007B/OffsetSquadStatus IL_008D/OffsetTransfLoanStatus,stfld
+356,IL_00A5,ler,601,read64BitsValue,IL_008D/OffsetTransfLoanStatus IL_009F/OffsetUnhappy,stfld
+356,IL_00B7,ler,597,readByteValue,IL_009F/OffsetUnhappy IL_00B1/OffsetHappiness,stfld
+356,IL_00C9,ler,598,read16BitsValue,IL_00B1/OffsetHappiness IL_00C3/OffsetDataFimAno,stfld
+356,IL_00DB,ler,598,read16BitsValue,IL_00C3/OffsetDataFimAno IL_00D5/OffsetDataFimDM,stfld
+356,IL_00ED,ler,598,read16BitsValue,IL_00D5/OffsetDataFimDM IL_00E7/OffsetDataInicioAno,stfld
+356,IL_00FF,ler,598,read16BitsValue,IL_00E7/OffsetDataInicioAno IL_00F9/OffsetDataInicioDM,stfld
+357,IL_0012,gravar,603,save32BitsValue,IL_0006/OffsetApearsBonus,pop
+357,IL_002A,gravar,603,save32BitsValue,IL_001E/OffsetCleanSheetBonus,pop
+357,IL_0042,gravar,603,save32BitsValue,IL_0036/OffsetSalario,pop
+357,IL_005A,gravar,605,saveByteValue,IL_004E/OffsetSquadNumber,pop
+357,IL_0072,gravar,605,saveByteValue,IL_0066/OffsetSquadStatus,pop
+357,IL_008A,gravar,605,saveByteValue,IL_007E/OffsetTransfLoanStatus,pop
+357,IL_00A2,gravar,602,save64BitsValue,IL_0096/OffsetUnhappy,pop
+357,IL_00BA,gravar,605,saveByteValue,IL_00AE/OffsetHappiness,pop
+357,IL_00D2,gravar,604,save16BitsValue,IL_00C6/OffsetDataFimAno,pop
+357,IL_00EA,gravar,604,save16BitsValue,IL_00DE/OffsetDataFimDM,pop
+357,IL_0102,gravar,604,save16BitsValue,IL_00F6/OffsetDataInicioAno,pop
+357,IL_011A,gravar,604,save16BitsValue,IL_010E/OffsetDataInicioDM,pop
+363,IL_0022,ler,599,read32BitsValue,IL_001C/OffsetClubPointer,stfld
+363,IL_0034,ler,599,read32BitsValue,IL_001C/OffsetClubPointer IL_002E/OffsetPlayerPointer,stfld
+363,IL_0046,ler,599,read32BitsValue,IL_002E/OffsetPlayerPointer IL_0040/OffsetSalario,call
+363,IL_0058,ler,599,read32BitsValue,IL_0040/OffsetSalario IL_0052/OffsetAgreedPrice,stfld
+363,IL_006A,ler,598,read16BitsValue,IL_0052/OffsetAgreedPrice IL_0064/OffsetDataFimAno,call
+363,IL_007C,ler,598,read16BitsValue,IL_0064/OffsetDataFimAno IL_0076/OffsetDataFimDM,call
+363,IL_008E,ler,598,read16BitsValue,IL_0076/OffsetDataFimDM IL_0088/OffsetDataInicioAno,call
+363,IL_00A0,ler,598,read16BitsValue,IL_0088/OffsetDataInicioAno IL_009A/OffsetDataInicioDM,call
+364,IL_0012,gravar,603,save32BitsValue,IL_0006/OffsetSalario,pop
+364,IL_002A,gravar,604,save16BitsValue,IL_001E/OffsetDataFimAno,pop
+364,IL_0042,gravar,604,save16BitsValue,IL_0036/OffsetDataFimDM,pop
+364,IL_005A,gravar,604,save16BitsValue,IL_004E/OffsetDataInicioAno,pop
+364,IL_0072,gravar,604,save16BitsValue,IL_0066/OffsetDataInicioDM,pop
+364,IL_008A,gravar,603,save32BitsValue,IL_007E/OffsetAgreedPrice,pop
+367,IL_000A,ler,599,read32BitsValue,IL_0001/OffsetPlayerContract,starg.s
+367,IL_0015,ler,599,read32BitsValue,,ret
+368,IL_000A,ler,599,read32BitsValue,IL_0001/OffsetPlayerContract,starg.s
+368,IL_0014,ler,599,read32BitsValue,,stloc.0
+368,IL_001E,ler,599,read32BitsValue,,ldc.i4
+672,IL_000F,ler,597,readByteValue,IL_0009/OffsetAdaptability,stfld
+672,IL_0021,ler,597,readByteValue,IL_0009/OffsetAdaptability IL_001B/OffsetAmbition,stfld
+672,IL_0033,ler,597,readByteValue,IL_001B/OffsetAmbition IL_002D/OffsetControversy,stfld
+672,IL_0045,ler,597,readByteValue,IL_002D/OffsetControversy IL_003F/OffsetLoyalty,stfld
+672,IL_0057,ler,597,readByteValue,IL_003F/OffsetLoyalty IL_0051/OffsetPressure,stfld
+672,IL_0069,ler,597,readByteValue,IL_0051/OffsetPressure IL_0063/OffsetProfessional,stfld
+672,IL_007B,ler,597,readByteValue,IL_0063/OffsetProfessional IL_0075/OffsetSportmanship,stfld
+672,IL_008D,ler,597,readByteValue,IL_0075/OffsetSportmanship IL_0087/OffsetTemperament,stfld
+673,IL_0012,gravar,605,saveByteValue,IL_0006/OffsetAdaptability,pop
+673,IL_002A,gravar,605,saveByteValue,IL_001E/OffsetAmbition,pop
+673,IL_0042,gravar,605,saveByteValue,IL_0036/OffsetControversy,pop
+673,IL_005A,gravar,605,saveByteValue,IL_004E/OffsetLoyalty,pop
+673,IL_0072,gravar,605,saveByteValue,IL_0066/OffsetPressure,pop
+673,IL_008A,gravar,605,saveByteValue,IL_007E/OffsetProfessional,pop
+673,IL_00A2,gravar,605,saveByteValue,IL_0096/OffsetSportmanship,pop
+673,IL_00BA,gravar,605,saveByteValue,IL_00AE/OffsetTemperament,pop
+715,IL_001B,ler,598,read16BitsValue,IL_0015/OffsetPlayerCoachCA,stfld
+715,IL_002D,ler,598,read16BitsValue,IL_0015/OffsetPlayerCoachCA IL_0027/OffsetPlayerCoachPA,stfld
+715,IL_003F,ler,598,read16BitsValue,IL_0027/OffsetPlayerCoachPA IL_0039/OffsetPlayerAltura,stfld
+715,IL_0051,ler,598,read16BitsValue,IL_0039/OffsetPlayerAltura IL_004B/OffsetPlayerPeso,stfld
+715,IL_0063,ler,598,read16BitsValue,IL_004B/OffsetPlayerPeso IL_005D/OffsetPlayerCoachHomeRep,stfld
+715,IL_0075,ler,598,read16BitsValue,IL_005D/OffsetPlayerCoachHomeRep IL_006F/OffsetPlayerCoachCurRep,stfld
+715,IL_0087,ler,598,read16BitsValue,IL_006F/OffsetPlayerCoachCurRep IL_0081/OffsetPlayerCoachWorldRep,stfld
+715,IL_0099,ler,598,read16BitsValue,IL_0081/OffsetPlayerCoachWorldRep IL_0093/OffsetPlayerJadeness,stfld
+715,IL_00AB,ler,598,read16BitsValue,IL_0093/OffsetPlayerJadeness IL_00A5/OffsetPlayerMatchExer,stfld
+715,IL_00BD,ler,598,read16BitsValue,IL_00A5/OffsetPlayerMatchExer IL_00B7/OffsetPlayerFitness,stfld
+715,IL_00CF,ler,598,read16BitsValue,IL_00B7/OffsetPlayerFitness IL_00C9/OffsetPlayerDiaMesNasc,stfld
+715,IL_00E1,ler,598,read16BitsValue,IL_00C9/OffsetPlayerDiaMesNasc IL_00DB/OffsetPlayerAnoNasc,stfld
+715,IL_00F3,ler,599,read32BitsValue,IL_00DB/OffsetPlayerAnoNasc IL_00ED/OffsetPlayerAskValue,stfld
+715,IL_0105,ler,599,read32BitsValue,IL_00ED/OffsetPlayerAskValue IL_00FF/OffsetPlayerValue,stfld
+715,IL_0117,ler,601,read64BitsValue,IL_00FF/OffsetPlayerValue IL_0111/OffsetPlayerPrefMoves,stfld
+715,IL_0129,ler,597,readByteValue,IL_0111/OffsetPlayerPrefMoves IL_0123/OffsetPlayerIntCaps,stfld
+715,IL_013B,ler,597,readByteValue,IL_0123/OffsetPlayerIntCaps IL_0135/OffsetPlayerIntGoals,stfld
+715,IL_014D,ler,597,readByteValue,IL_0135/OffsetPlayerIntGoals IL_0147/OffsetPlayerSubCaps,stfld
+715,IL_015F,ler,597,readByteValue,IL_0147/OffsetPlayerSubCaps IL_0159/OffsetPlayerSubGoals,stfld
+715,IL_0171,ler,597,readByteValue,IL_0159/OffsetPlayerSubGoals IL_016B/OffsetPlayerMorale,stfld
+715,IL_0184,ler,597,readByteValue,IL_017E/OffsetIntCaps,stfld
+715,IL_0196,ler,597,readByteValue,IL_017E/OffsetIntCaps IL_0190/OffsetIntGoals,stfld
+715,IL_01A8,ler,597,readByteValue,IL_0190/OffsetIntGoals IL_01A2/OffsetSubCaps,stfld
+715,IL_01BA,ler,597,readByteValue,IL_01A2/OffsetSubCaps IL_01B4/OffsetSubGoals,stfld
+715,IL_01CC,ler,597,readByteValue,IL_01B4/OffsetSubGoals IL_01C6/OffsetMorale,stfld
+715,IL_01DE,ler,598,read16BitsValue,IL_01C6/OffsetMorale IL_01D8/OffsetCa,stfld
+715,IL_01F0,ler,598,read16BitsValue,IL_01D8/OffsetCa IL_01EA/OffsetPa,stfld
+715,IL_0202,ler,598,read16BitsValue,IL_01EA/OffsetPa IL_01FC/OffsetAltura,stfld
+715,IL_0214,ler,598,read16BitsValue,IL_01FC/OffsetAltura IL_020E/OffsetPeso,stfld
+715,IL_0226,ler,598,read16BitsValue,IL_020E/OffsetPeso IL_0220/OffsetWorldRep,stfld
+715,IL_0238,ler,598,read16BitsValue,IL_0220/OffsetWorldRep IL_0232/OffsetCurRep,stfld
+715,IL_024A,ler,598,read16BitsValue,IL_0232/OffsetCurRep IL_0244/OffsetHomeRep,stfld
+715,IL_025C,ler,598,read16BitsValue,IL_0244/OffsetHomeRep IL_0256/OffsetJadeness,stfld
+715,IL_026E,ler,598,read16BitsValue,IL_0256/OffsetJadeness IL_0268/OffsetMatchExer,stfld
+715,IL_0280,ler,598,read16BitsValue,IL_0268/OffsetMatchExer IL_027A/OffsetFitness,stfld
+715,IL_0292,ler,598,read16BitsValue,IL_027A/OffsetFitness IL_028C/OffsetDiaMesNasc,stfld
+715,IL_02A4,ler,598,read16BitsValue,IL_028C/OffsetDiaMesNasc IL_029E/OffsetAnoNasc,stfld
+715,IL_02B6,ler,599,read32BitsValue,IL_029E/OffsetAnoNasc IL_02B0/OffsetAskValue,stfld
+715,IL_02C8,ler,599,read32BitsValue,IL_02B0/OffsetAskValue IL_02C2/OffsetValue,stfld
+715,IL_02DA,ler,601,read64BitsValue,IL_02C2/OffsetValue IL_02D4/OffsetPrefMoves,stfld
+716,IL_001E,gravar,604,save16BitsValue,IL_0012/OffsetPlayerCoachCA,pop
+716,IL_0036,gravar,604,save16BitsValue,IL_002A/OffsetPlayerCoachPA,pop
+716,IL_004E,gravar,604,save16BitsValue,IL_0042/OffsetPlayerAltura,pop
+716,IL_0066,gravar,604,save16BitsValue,IL_005A/OffsetPlayerPeso,pop
+716,IL_007E,gravar,604,save16BitsValue,IL_0072/OffsetPlayerCoachHomeRep,pop
+716,IL_0096,gravar,604,save16BitsValue,IL_008A/OffsetPlayerCoachCurRep,pop
+716,IL_00AE,gravar,604,save16BitsValue,IL_00A2/OffsetPlayerCoachWorldRep,pop
+716,IL_00C6,gravar,604,save16BitsValue,IL_00BA/OffsetPlayerJadeness,pop
+716,IL_00DE,gravar,604,save16BitsValue,IL_00D2/OffsetPlayerMatchExer,pop
+716,IL_00F6,gravar,604,save16BitsValue,IL_00EA/OffsetPlayerFitness,pop
+716,IL_010E,gravar,604,save16BitsValue,IL_0102/OffsetPlayerDiaMesNasc,pop
+716,IL_0126,gravar,604,save16BitsValue,IL_011A/OffsetPlayerAnoNasc,pop
+716,IL_013E,gravar,603,save32BitsValue,IL_0132/OffsetPlayerAskValue,pop
+716,IL_0156,gravar,603,save32BitsValue,IL_014A/OffsetPlayerValue,pop
+716,IL_016E,gravar,602,save64BitsValue,IL_0162/OffsetPlayerPrefMoves,pop
+716,IL_0186,gravar,605,saveByteValue,IL_017A/OffsetPlayerIntCaps,pop
+716,IL_019E,gravar,605,saveByteValue,IL_0192/OffsetPlayerIntGoals,pop
+716,IL_01B6,gravar,605,saveByteValue,IL_01AA/OffsetPlayerSubCaps,pop
+716,IL_01CE,gravar,605,saveByteValue,IL_01C2/OffsetPlayerSubGoals,pop
+716,IL_01E6,gravar,605,saveByteValue,IL_01DA/OffsetPlayerMorale,pop
+716,IL_01FF,gravar,605,saveByteValue,IL_01F3/OffsetIntCaps,pop
+716,IL_0217,gravar,605,saveByteValue,IL_020B/OffsetIntGoals,pop
+716,IL_022F,gravar,605,saveByteValue,IL_0223/OffsetSubCaps,pop
+716,IL_0247,gravar,605,saveByteValue,IL_023B/OffsetSubGoals,pop
+716,IL_025F,gravar,605,saveByteValue,IL_0253/OffsetMorale,pop
+716,IL_0277,gravar,604,save16BitsValue,IL_026B/OffsetCa,pop
+716,IL_028F,gravar,604,save16BitsValue,IL_0283/OffsetPa,pop
+716,IL_02A7,gravar,604,save16BitsValue,IL_029B/OffsetAltura,pop
+716,IL_02BF,gravar,604,save16BitsValue,IL_02B3/OffsetPeso,pop
+716,IL_02D7,gravar,604,save16BitsValue,IL_02CB/OffsetWorldRep,pop
+716,IL_02EF,gravar,604,save16BitsValue,IL_02E3/OffsetCurRep,pop
+716,IL_0307,gravar,604,save16BitsValue,IL_02FB/OffsetHomeRep,pop
+716,IL_031F,gravar,604,save16BitsValue,IL_0313/OffsetJadeness,pop
+716,IL_0337,gravar,604,save16BitsValue,IL_032B/OffsetMatchExer,pop
+716,IL_034F,gravar,604,save16BitsValue,IL_0343/OffsetFitness,pop
+716,IL_0367,gravar,604,save16BitsValue,IL_035B/OffsetDiaMesNasc,pop
+716,IL_037F,gravar,604,save16BitsValue,IL_0373/OffsetAnoNasc,pop
+716,IL_0397,gravar,603,save32BitsValue,IL_038B/OffsetAskValue,pop
+716,IL_03AF,gravar,603,save32BitsValue,IL_03A3/OffsetValue,pop
+716,IL_03C7,gravar,602,save64BitsValue,IL_03BB/OffsetPrefMoves,pop
+747,IL_000E,ler,599,read32BitsValue,IL_0008/OffsetPlayerBanInjuryPtr,stloc.0
+747,IL_001D,ler,599,read32BitsValue,IL_0015/OffsetPlayerBanFromPtr,ldsfld
+747,IL_0031,ler,597,readByteValue,IL_0022/OffsetPlayerBan IL_002B/OffsetPlayerBanFromPtr,stfld
+747,IL_0044,ler,599,read32BitsValue,IL_003C/OffsetPlayerInjuryFromPtr,ldsfld
+747,IL_0058,ler,597,readByteValue,IL_0049/OffsetPlayerInjury IL_0052/OffsetPlayerInjuryFromPtr,stfld
+747,IL_007C,ler,599,read32BitsValue,IL_0076/OffsetPlayerID,stfld
+747,IL_0124,ler,599,read32BitsValue,,stloc.1
+747,IL_012D,ler,599,read32BitsValue,,stloc.2
+747,IL_0136,ler,599,read32BitsValue,,stloc.1
+747,IL_0186,ler,599,read32BitsValue,,stloc.3
+747,IL_018F,ler,599,read32BitsValue,,stloc.s
+747,IL_0199,ler,599,read32BitsValue,,stloc.3
+747,IL_01BE,ler,599,read32BitsValue,IL_01B8/OffsetCoachID,stfld
+747,IL_01D0,ler,599,read32BitsValue,IL_01B8/OffsetCoachID IL_01CA/OffsetCoachFirstNamePTR,stfld
+747,IL_01E2,ler,599,read32BitsValue,IL_01CA/OffsetCoachFirstNamePTR IL_01DC/OffsetCoachLastNamePTR,stfld
+747,IL_01F4,ler,599,read32BitsValue,IL_01DC/OffsetCoachLastNamePTR IL_01EE/OffsetCoachCommonNamePTR,stfld
+747,IL_0206,ler,599,read32BitsValue,IL_01EE/OffsetCoachCommonNamePTR IL_0200/OffsetCoachNationPTR,stfld
+747,IL_023E,ler,599,read32BitsValue,IL_0238/OffsetPlayerID,stfld
+747,IL_0250,ler,599,read32BitsValue,IL_0238/OffsetPlayerID IL_024A/OffsetNationPtr,stfld
+749,IL_000C,ler,599,read32BitsValue,IL_0006/OffsetPlayerBanInjuryPtr,stloc.0
+749,IL_001B,ler,599,read32BitsValue,IL_0013/OffsetPlayerBanFromPtr,ldsfld
+749,IL_0034,gravar,605,saveByteValue,IL_0020/OffsetPlayerBan IL_0028/OffsetPlayerBanFromPtr,pop
+749,IL_0043,ler,599,read32BitsValue,IL_003B/OffsetPlayerInjuryFromPtr,ldsfld
+749,IL_005C,gravar,605,saveByteValue,IL_0048/OffsetPlayerInjury IL_0050/OffsetPlayerInjuryFromPtr,pop
+749,IL_00E6,gravar,603,save32BitsValue,IL_00DA/OffsetFirstName,pop
+749,IL_00FE,gravar,603,save32BitsValue,IL_00F2/OffsetLastName,pop
+749,IL_0116,gravar,603,save32BitsValue,IL_010A/OffsetCommonName,pop
+749,IL_012E,gravar,603,save32BitsValue,IL_0122/OffsetNationPtr,pop
+759,IL_000B,ler,599,read32BitsValue,,stloc.1
+759,IL_0018,ler,599,read32BitsValue,IL_0012/OffsetPlayerID,stloc.2
+761,IL_0012,ler,599,read32BitsValue,IL_000A/OffsetFirstName,stloc.1
+762,IL_0012,ler,599,read32BitsValue,IL_000A/OffsetLastName,stloc.1
+763,IL_0012,ler,599,read32BitsValue,IL_000A/OffsetCommonName,stloc.1
+771,IL_000F,ler,599,read32BitsValue,IL_0001/OffsetNames,stloc.0
+771,IL_001A,ler,599,read32BitsValue,,stloc.1
+771,IL_0021,ler,594,readStringValue,,ret
+780,IL_000B,ler,599,read32BitsValue,,ret
+781,IL_000B,ler,599,read32BitsValue,,ldsfld
+784,IL_0009,ler,599,read32BitsValue,IL_0001/OffsetStaffPlayerAttributesAndPositions,ret
+785,IL_0009,ler,599,read32BitsValue,IL_0001/OffsetAttributesAndPositions,ret
+786,IL_0009,ler,599,read32BitsValue,IL_0001/OffsetPersonality,ret
+787,IL_0001,ler,599,read32BitsValue,,stloc.0
+844,IL_000D,ler,597,readByteValue,IL_0007/OffsetsPosGK,stfld
+844,IL_0024,ler,597,readByteValue,IL_001E/OffsetsPosSweeper,stfld
+844,IL_003B,ler,597,readByteValue,IL_0035/OffsetsPosDefender,stfld
+844,IL_0052,ler,597,readByteValue,IL_004C/OffsetsPosDefMid,stfld
+844,IL_0069,ler,597,readByteValue,IL_0063/OffsetsPosMidfielder,stfld
+844,IL_0080,ler,597,readByteValue,IL_007A/OffsetsPosAtcMid,stfld
+844,IL_0097,ler,597,readByteValue,IL_0091/OffsetsPosAtacker,stfld
+844,IL_00AE,ler,597,readByteValue,IL_00A8/OffsetsPosWingBack,stfld
+844,IL_00C5,ler,597,readByteValue,IL_00BF/OffsetsPosFreeRole,stfld
+844,IL_00DC,ler,597,readByteValue,IL_00D6/OffsetsPosRightSide,stfld
+844,IL_00F3,ler,597,readByteValue,IL_00ED/OffsetsPosLeftSide,stfld
+844,IL_010A,ler,597,readByteValue,IL_0104/OffsetsPosCenterSide,stfld
+844,IL_0121,ler,597,readByteValue,IL_011B/OffsetsNewPosLeftDefender,stfld
+844,IL_0138,ler,597,readByteValue,IL_0132/OffsetsNewPosCenterDefender,stfld
+844,IL_014F,ler,597,readByteValue,IL_0149/OffsetsNewPosRightDefender,stfld
+844,IL_0166,ler,597,readByteValue,IL_0160/OffsetsNewPosDefCM,stfld
+844,IL_017D,ler,597,readByteValue,IL_0177/OffsetsNewPosMidLeft,stfld
+844,IL_0194,ler,597,readByteValue,IL_018E/OffsetsNewPosMidCenter,stfld
+844,IL_01AB,ler,597,readByteValue,IL_01A5/OffsetsNewPosMidRight,stfld
+844,IL_01C2,ler,597,readByteValue,IL_01BC/OffsetsNewPosAtcMidLeft,stfld
+844,IL_01D9,ler,597,readByteValue,IL_01D3/OffsetsNewPosAtcMidRight,stfld
+844,IL_01F0,ler,597,readByteValue,IL_01EA/OffsetsNewPosAtcMidCenter,stfld
+844,IL_0207,ler,597,readByteValue,IL_0201/OffsetsNewPosAtcCenter,stfld
+844,IL_021E,ler,597,readByteValue,IL_0218/OffsetsNewPosWingBL,stfld
+844,IL_0235,ler,597,readByteValue,IL_022F/OffsetsNewPosWingBR,stfld
+845,IL_0012,gravar,605,saveByteValue,IL_0006/OffsetsPosGK,pop
+845,IL_002A,gravar,605,saveByteValue,IL_001E/OffsetsPosSweeper,pop
+845,IL_0042,gravar,605,saveByteValue,IL_0036/OffsetsPosDefender,pop
+845,IL_005A,gravar,605,saveByteValue,IL_004E/OffsetsPosDefMid,pop
+845,IL_0072,gravar,605,saveByteValue,IL_0066/OffsetsPosMidfielder,pop
+845,IL_008A,gravar,605,saveByteValue,IL_007E/OffsetsPosAtcMid,pop
+845,IL_00A2,gravar,605,saveByteValue,IL_0096/OffsetsPosAtacker,pop
+845,IL_00BA,gravar,605,saveByteValue,IL_00AE/OffsetsPosWingBack,pop
+845,IL_00D2,gravar,605,saveByteValue,IL_00C6/OffsetsPosFreeRole,pop
+845,IL_00EA,gravar,605,saveByteValue,IL_00DE/OffsetsPosRightSide,pop
+845,IL_0102,gravar,605,saveByteValue,IL_00F6/OffsetsPosLeftSide,pop
+845,IL_011A,gravar,605,saveByteValue,IL_010E/OffsetsPosCenterSide,pop
+845,IL_0132,gravar,605,saveByteValue,IL_0126/OffsetsNewPosLeftDefender,pop
+845,IL_014A,gravar,605,saveByteValue,IL_013E/OffsetsNewPosCenterDefender,pop
+845,IL_0162,gravar,605,saveByteValue,IL_0156/OffsetsNewPosRightDefender,pop
+845,IL_017A,gravar,605,saveByteValue,IL_016E/OffsetsNewPosDefCM,pop
+845,IL_0192,gravar,605,saveByteValue,IL_0186/OffsetsNewPosMidLeft,pop
+845,IL_01AA,gravar,605,saveByteValue,IL_019E/OffsetsNewPosMidCenter,pop
+845,IL_01C2,gravar,605,saveByteValue,IL_01B6/OffsetsNewPosMidRight,pop
+845,IL_01DA,gravar,605,saveByteValue,IL_01CE/OffsetsNewPosAtcMidLeft,pop
+845,IL_01F2,gravar,605,saveByteValue,IL_01E6/OffsetsNewPosAtcMidCenter,pop
+845,IL_020A,gravar,605,saveByteValue,IL_01FE/OffsetsNewPosAtcMidRight,pop
+845,IL_0222,gravar,605,saveByteValue,IL_0216/OffsetsNewPosAtcCenter,pop
+845,IL_023A,gravar,605,saveByteValue,IL_022E/OffsetsNewPosWingBL,pop
+845,IL_0252,gravar,605,saveByteValue,IL_0246/OffsetsNewPosWingBR,pop
+958,IL_000D,ler,597,readByteValue,IL_0007/OffsetGkHandling,stfld
+958,IL_0024,ler,597,readByteValue,IL_001E/OffsetGkAerialAbility,stfld
+958,IL_003B,ler,597,readByteValue,IL_0035/OffsetGkCmdOfArea,stfld
+958,IL_0052,ler,597,readByteValue,IL_004C/OffsetGkCommunication,stfld
+958,IL_0069,ler,597,readByteValue,IL_0063/OffsetGkKicking,stfld
+958,IL_0080,ler,597,readByteValue,IL_007A/OffsetGkThrowing,stfld
+958,IL_0097,ler,597,readByteValue,IL_0091/OffsetGkEccentricity,stfld
+958,IL_00AE,ler,597,readByteValue,IL_00A8/OffsetGkRushingOut,stfld
+958,IL_00C5,ler,597,readByteValue,IL_00BF/OffsetGkTendencyToPunch,stfld
+958,IL_00DC,ler,597,readByteValue,IL_00D6/OffsetGkReflexes,stfld
+958,IL_00F3,ler,597,readByteValue,IL_00ED/OffsetGkOneOnOnes,stfld
+958,IL_010A,ler,597,readByteValue,IL_0104/OffsetCrossing,stfld
+958,IL_0121,ler,597,readByteValue,IL_011B/OffsetDribling,stfld
+958,IL_0138,ler,597,readByteValue,IL_0132/OffsetFinishing,stfld
+958,IL_014F,ler,597,readByteValue,IL_0149/OffsetHeading,stfld
+958,IL_0166,ler,597,readByteValue,IL_0160/OffsetLongShots,stfld
+958,IL_017D,ler,597,readByteValue,IL_0177/OffsetMarking,stfld
+958,IL_0194,ler,597,readByteValue,IL_018E/OffsetOffTheBall,stfld
+958,IL_01AB,ler,597,readByteValue,IL_01A5/OffsetPassing,stfld
+958,IL_01C2,ler,597,readByteValue,IL_01BC/OffsetPenalty,stfld
+958,IL_01D9,ler,597,readByteValue,IL_01D3/OffsetTackling,stfld
+958,IL_01F0,ler,597,readByteValue,IL_01EA/OffsetCreativity,stfld
+958,IL_0207,ler,597,readByteValue,IL_0201/OffsetAnticipation,stfld
+958,IL_021E,ler,597,readByteValue,IL_0218/OffsetDecision,stfld
+958,IL_0235,ler,597,readByteValue,IL_022F/OffsetPositioning,stfld
+958,IL_024C,ler,597,readByteValue,IL_0246/OffsetFirstTouch,stfld
+958,IL_0263,ler,597,readByteValue,IL_025D/OffsetTechnique,stfld
+958,IL_027A,ler,597,readByteValue,IL_0274/OffsetLeftFoot,stfld
+958,IL_0291,ler,597,readByteValue,IL_028B/OffsetRightFoot,stfld
+958,IL_02A8,ler,597,readByteValue,IL_02A2/OffsetFlair,stfld
+958,IL_02BF,ler,597,readByteValue,IL_02B9/OffsetCorner,stfld
+958,IL_02D6,ler,597,readByteValue,IL_02D0/OffsetTeamWork,stfld
+958,IL_02ED,ler,597,readByteValue,IL_02E7/OffsetWorkRate,stfld
+958,IL_0304,ler,597,readByteValue,IL_02FE/OffsetLongThrows,stfld
+958,IL_031B,ler,597,readByteValue,IL_0315/OffsetAcceleration,stfld
+958,IL_0332,ler,597,readByteValue,IL_032C/OffsetSetPieces,stfld
+958,IL_0349,ler,597,readByteValue,IL_0343/OffsetStrength,stfld
+958,IL_0360,ler,597,readByteValue,IL_035A/OffsetStamia,stfld
+958,IL_0377,ler,597,readByteValue,IL_0371/OffsetPace,stfld
+958,IL_038E,ler,597,readByteValue,IL_0388/OffsetJumping,stfld
+958,IL_03A5,ler,597,readByteValue,IL_039F/OffsetInfluence,stfld
+958,IL_03BC,ler,597,readByteValue,IL_03B6/OffsetDirtiness,stfld
+958,IL_03D3,ler,597,readByteValue,IL_03CD/OffsetBalance,stfld
+958,IL_03EA,ler,597,readByteValue,IL_03E4/OffsetBravery,stfld
+958,IL_0401,ler,597,readByteValue,IL_03FB/OffsetConsistency,stfld
+958,IL_0418,ler,597,readByteValue,IL_0412/OffsetAggression,stfld
+958,IL_042F,ler,597,readByteValue,IL_0429/OffsetAgility,stfld
+958,IL_0446,ler,597,readByteValue,IL_0440/OffsetImpMatch,stfld
+958,IL_045D,ler,597,readByteValue,IL_0457/OffsetInjuryProne,stfld
+958,IL_0474,ler,597,readByteValue,IL_046E/OffsetVersatility,stfld
+958,IL_048B,ler,597,readByteValue,IL_0485/OffsetNaturalFitness,stfld
+958,IL_04A2,ler,597,readByteValue,IL_049C/OffsetDetermination,stfld
+958,IL_04B9,ler,597,readByteValue,IL_04B3/OffsetComposure,stfld
+958,IL_04D0,ler,597,readByteValue,IL_04CA/OffsetConcentration,stfld
+959,IL_0012,gravar,605,saveByteValue,IL_0006/OffsetGkHandling,pop
+959,IL_002A,gravar,605,saveByteValue,IL_001E/OffsetGkAerialAbility,pop
+959,IL_0042,gravar,605,saveByteValue,IL_0036/OffsetGkCmdOfArea,pop
+959,IL_005A,gravar,605,saveByteValue,IL_004E/OffsetGkCommunication,pop
+959,IL_0072,gravar,605,saveByteValue,IL_0066/OffsetGkKicking,pop
+959,IL_008A,gravar,605,saveByteValue,IL_007E/OffsetGkThrowing,pop
+959,IL_00A2,gravar,605,saveByteValue,IL_0096/OffsetGkEccentricity,pop
+959,IL_00BA,gravar,605,saveByteValue,IL_00AE/OffsetGkRushingOut,pop
+959,IL_00D2,gravar,605,saveByteValue,IL_00C6/OffsetGkTendencyToPunch,pop
+959,IL_00EA,gravar,605,saveByteValue,IL_00DE/OffsetGkReflexes,pop
+959,IL_0102,gravar,605,saveByteValue,IL_00F6/OffsetGkOneOnOnes,pop
+959,IL_011A,gravar,605,saveByteValue,IL_010E/OffsetCrossing,pop
+959,IL_0132,gravar,605,saveByteValue,IL_0126/OffsetDribling,pop
+959,IL_014A,gravar,605,saveByteValue,IL_013E/OffsetFinishing,pop
+959,IL_0162,gravar,605,saveByteValue,IL_0156/OffsetHeading,pop
+959,IL_017A,gravar,605,saveByteValue,IL_016E/OffsetLongShots,pop
+959,IL_0192,gravar,605,saveByteValue,IL_0186/OffsetMarking,pop
+959,IL_01AA,gravar,605,saveByteValue,IL_019E/OffsetOffTheBall,pop
+959,IL_01C2,gravar,605,saveByteValue,IL_01B6/OffsetPassing,pop
+959,IL_01DA,gravar,605,saveByteValue,IL_01CE/OffsetPenalty,pop
+959,IL_01F2,gravar,605,saveByteValue,IL_01E6/OffsetTackling,pop
+959,IL_020A,gravar,605,saveByteValue,IL_01FE/OffsetCreativity,pop
+959,IL_0222,gravar,605,saveByteValue,IL_0216/OffsetAnticipation,pop
+959,IL_023A,gravar,605,saveByteValue,IL_022E/OffsetDecision,pop
+959,IL_0252,gravar,605,saveByteValue,IL_0246/OffsetPositioning,pop
+959,IL_026A,gravar,605,saveByteValue,IL_025E/OffsetFirstTouch,pop
+959,IL_0282,gravar,605,saveByteValue,IL_0276/OffsetTechnique,pop
+959,IL_029A,gravar,605,saveByteValue,IL_028E/OffsetLeftFoot,pop
+959,IL_02B2,gravar,605,saveByteValue,IL_02A6/OffsetRightFoot,pop
+959,IL_02CA,gravar,605,saveByteValue,IL_02BE/OffsetFlair,pop
+959,IL_02E2,gravar,605,saveByteValue,IL_02D6/OffsetCorner,pop
+959,IL_02FA,gravar,605,saveByteValue,IL_02EE/OffsetTeamWork,pop
+959,IL_0312,gravar,605,saveByteValue,IL_0306/OffsetWorkRate,pop
+959,IL_032A,gravar,605,saveByteValue,IL_031E/OffsetLongThrows,pop
+959,IL_0342,gravar,605,saveByteValue,IL_0336/OffsetAcceleration,pop
+959,IL_035A,gravar,605,saveByteValue,IL_034E/OffsetSetPieces,pop
+959,IL_0372,gravar,605,saveByteValue,IL_0366/OffsetStrength,pop
+959,IL_038A,gravar,605,saveByteValue,IL_037E/OffsetStamia,pop
+959,IL_03A2,gravar,605,saveByteValue,IL_0396/OffsetPace,pop
+959,IL_03BA,gravar,605,saveByteValue,IL_03AE/OffsetJumping,pop
+959,IL_03D2,gravar,605,saveByteValue,IL_03C6/OffsetInfluence,pop
+959,IL_03EA,gravar,605,saveByteValue,IL_03DE/OffsetDirtiness,pop
+959,IL_0402,gravar,605,saveByteValue,IL_03F6/OffsetBalance,pop
+959,IL_041A,gravar,605,saveByteValue,IL_040E/OffsetBravery,pop
+959,IL_0432,gravar,605,saveByteValue,IL_0426/OffsetConsistency,pop
+959,IL_044A,gravar,605,saveByteValue,IL_043E/OffsetAggression,pop
+959,IL_0462,gravar,605,saveByteValue,IL_0456/OffsetAgility,pop
+959,IL_047A,gravar,605,saveByteValue,IL_046E/OffsetImpMatch,pop
+959,IL_0492,gravar,605,saveByteValue,IL_0486/OffsetInjuryProne,pop
+959,IL_04AA,gravar,605,saveByteValue,IL_049E/OffsetVersatility,pop
+959,IL_04C2,gravar,605,saveByteValue,IL_04B6/OffsetNaturalFitness,pop
+959,IL_04DA,gravar,605,saveByteValue,IL_04CE/OffsetDetermination,pop
+959,IL_04F2,gravar,605,saveByteValue,IL_04E6/OffsetComposure,pop
+959,IL_050A,gravar,605,saveByteValue,IL_04FE/OffsetConcentration,pop
+1078,IL_0008,ler,597,readByteValue,IL_0002/OffsetTeamsTeamType,stfld
+1078,IL_0019,ler,597,readByteValue,IL_0002/OffsetTeamsTeamType IL_0013/OffsetTeamsTeamTotalPlayers,stloc.0
+1078,IL_0036,ler,599,read32BitsValue,IL_0030/OffsetTeamsPlayerListPtr,starg.s
+1078,IL_004E,ler,599,read32BitsValue,,stloc.2
+1177,IL_000B,ler,599,read32BitsValue,,stloc.0
+1177,IL_0012,ler,599,read32BitsValue,,stloc.0
+1178,IL_0009,ler,599,read32BitsValue,IL_0001/OffsetCoachPersonalityPTR,ret
+1181,IL_000A,ler,599,read32BitsValue,IL_0001/OffsetCoachContractPTR,starg.s
+1181,IL_0015,ler,599,read32BitsValue,,ret
+1183,IL_000B,ler,599,read32BitsValue,,ret
+1331,IL_000B,ler,597,readByteValue,,stfld
+1331,IL_0019,ler,597,readByteValue,,stfld
+1331,IL_0027,ler,597,readByteValue,,stfld
+1331,IL_0033,ler,599,read32BitsValue,,stfld
+1332,IL_000E,gravar,605,saveByteValue,,pop
+1332,IL_0022,gravar,605,saveByteValue,,pop
+1332,IL_0036,gravar,605,saveByteValue,,pop
+1332,IL_0048,gravar,603,save32BitsValue,,pop

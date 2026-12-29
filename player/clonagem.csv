@@ -1,0 +1,16 @@
+indice,inicio,limite_exclusivo,atribuicoes_RID1085
+0,IL_016D,IL_018A,IL_0174/set_FirstNamePointer IL_0180/set_SecondNamePointer
+1,IL_018A,IL_019B,IL_0191/set_CommonNamePointer
+2,IL_019B,IL_01B8,IL_01A2/set_NationID IL_01AE/set_NationPointer
+3,IL_01B8,IL_01E9,IL_01C9/set_DiaMesNasc IL_01DF/set_AnoNasc
+4,IL_01E9,IL_01FA,IL_01F0/Personality
+5,IL_01FA,IL_020B,IL_0201/Attributes
+6,IL_020B,IL_021C,IL_0212/Positions
+7,IL_021C,IL_0237,IL_022D/set_Value
+8,IL_0237,IL_0252,IL_0248/set_AskValue
+9,IL_0252,IL_026A,IL_0263/set_IntCaps
+10,IL_026A,IL_0282,IL_027B/set_IntGoals
+11,IL_0282,IL_029A,IL_0293/set_SubCaps
+12,IL_029A,IL_02B2,IL_02AB/set_SubGoals
+13,IL_02B2,IL_02CA,IL_02C3/set_Altura
+14,IL_02CA,IL_02E0,IL_02DB/set_Peso

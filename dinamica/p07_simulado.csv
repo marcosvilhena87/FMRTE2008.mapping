@@ -1,0 +1,5 @@
+cenario,objeto_MAE,objeto_MAC,objeto_MAD,releitura_MAE,releitura_MAC,releitura_MAD,bytes
+normal,13,7,16,13,16,7,25
+falha MAE,13,7,16,10,16,7,24
+falha MAD,13,7,16,13,19,7,24
+falha MAC,13,7,16,13,16,10,24

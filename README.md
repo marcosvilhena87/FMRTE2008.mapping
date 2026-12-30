@@ -8,6 +8,8 @@ Este repositório documenta como o editor [FMRTE2008](https://github.com/marcosv
 
 **Continuação — [Fase 12.1, ensaios isolados e piloto assistido na build 52395](dinamica/README.md)**
 
+[Piloto 12.1.2 — Edição explícita de MAE, MAC e MAD](dinamica/P07.md)
+
 ## [Fase 11.8 — Matriz funcional do editor original](funcionalidades/README.md)
 
 [311 pontos funcionais](funcionalidades/matriz.csv), [29 rotas de página](funcionalidades/paginas.csv) e [compatibilidade nas quatro builds](funcionalidades/builds.csv).
